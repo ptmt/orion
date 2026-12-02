@@ -39,7 +39,7 @@ def segments(paths):
 
 def field(p, wires):
     """Vacuum tesla per ampere-turn. Exact straight-segment integral."""
-    a, b = wires
+    a, b = wires[:2]
     u, v = p[:, None, :] - a, p[:, None, :] - b
     la = np.sqrt(np.sum(u * u, axis=-1))
     lb = np.sqrt(np.sum(v * v, axis=-1))
@@ -47,7 +47,10 @@ def field(p, wires):
     den = ll * (ll + np.sum(u * v, axis=-1))
     if np.any(den <= 0):
         raise ValueError("Singular filament sample; rerun with a smaller step")
-    return 1e-7 * np.sum(np.cross(u, v) * ((la + lb) / den)[..., None], axis=1)
+    factor = (la + lb) / den
+    if len(wires) == 3:
+        factor *= wires[2]  # weights for superposed fixed-current coils
+    return 1e-7 * np.sum(np.cross(u, v) * factor[..., None], axis=1)
 
 
 def advance(p, u, ds, strength, field_at):
@@ -147,27 +150,38 @@ def verify_against_r0(wires):
               " ".join(f"{z*1e9:.6f}" for z in vals), flush=True)
 
 
-def trace(pair, wires, bvh, objects, ds, start):
+def trace(pair, wires, bvh, objects, ds, start, *, sample=None,
+          initialize=None, upstream=None, after_origin=PATH_BUDGET_AFTER_ORIGIN,
+          observer=None):
     from mathutils import Vector
     yz = [("center", 0.0, 0.0)]
     for radius in (1.5, 2.95):
         for k in range(8):
             angle = k * math.pi / 4
             yz.append((f"r{radius}-{k}", radius*math.cos(angle), radius*math.sin(angle)))
-    cases = [(beta, species, ma, ray, y, z)
+    cases = sample if sample is not None else [(beta, species, ma, ray, y, z)
              for beta in BETAS for species in SPECIES for ma in CURRENTS
              for ray, y, z in yz if (ma == 0 or SPECIES[species][1])]
     p = np.array([[start, y, z] for _, _, _, _, y, z in cases])
     u = np.zeros_like(p)
     u[:, 0] = 1
     strength = np.array([[q_over_p(sp, be) * ma * 1e6] for be, sp, ma, *_ in cases])
+    if initialize is not None:
+        p, u = initialize(cases, start, strength, wires)
+    if upstream is None:
+        upstream = start
     active = np.arange(len(cases))
     traveled = np.zeros(len(cases))
-    budget = abs(start) + PATH_BUDGET_AFTER_ORIGIN
+    budget = abs(start) + after_origin
     out = [None] * len(cases)
+    if observer is not None:
+        for i in active:
+            observer(i, p[i])
 
     def settle(i, outcome, obj, p1):
         out[i] = (outcome, obj, *[round(float(x), 6) for x in p1])
+        if observer is not None:
+            observer(i, p1)
 
     for _ in range(math.ceil(budget / ds) + 1):
         if not len(active):
@@ -191,8 +205,8 @@ def trace(pair, wires, bvh, objects, ds, start):
             boundary = None
             if target[0] >= X_PAYLOAD:
                 boundary = (X_PAYLOAD, "payload")
-            elif target[0] < start and dx < 0:
-                boundary = (start, "upstream")
+            elif origin[0] >= upstream > target[0] and dx < 0:
+                boundary = (upstream, "upstream")
             if boundary:
                 direction = direction * ((boundary[0] - origin[0]) / dx)
             distance = np.linalg.norm(direction)
@@ -213,6 +227,8 @@ def trace(pair, wires, bvh, objects, ds, start):
                 settle(i, kind, "", endpoint)
             else:
                 p[i], u[i] = q[j], v[j]
+                if observer is not None:
+                    observer(i, p[i])
                 traveled[i] += step[j]
                 if budget - traveled[i] > 1e-8:
                     keep.append(i)

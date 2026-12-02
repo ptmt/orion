@@ -1,0 +1,3208 @@
+{
+  "baseline_layout_delta": {
+    "category_changes": 201,
+    "max_endpoint_shift_same_category_object_m": 32.294225,
+    "object_changes": 472,
+    "transitions": {
+      "catcher -> front": 5,
+      "catcher -> interceptor": 6,
+      "front -> magnet_hardware": 1,
+      "front -> outside_at_payload_plane": 51,
+      "front -> support": 1,
+      "front -> unresolved": 9,
+      "interceptor -> front": 3,
+      "magnet_hardware -> catcher": 4,
+      "magnet_hardware -> front": 11,
+      "magnet_hardware -> outside_at_payload_plane": 22,
+      "magnet_hardware -> protected_plane_crossing": 5,
+      "magnet_hardware -> support": 6,
+      "magnet_hardware -> unresolved": 10,
+      "outside_at_payload_plane -> catcher": 9,
+      "outside_at_payload_plane -> front": 2,
+      "outside_at_payload_plane -> magnet_hardware": 20,
+      "outside_at_payload_plane -> support": 8,
+      "outside_at_payload_plane -> unresolved": 4,
+      "protected_plane_crossing -> magnet_hardware": 3,
+      "protected_plane_crossing -> support": 6,
+      "support -> magnet_hardware": 1,
+      "support -> outside_at_payload_plane": 3,
+      "support -> protected_plane_crossing": 11
+    }
+  },
+  "layouts": {
+    "compact": {
+      "baseline_counts": {
+        "catcher": 31,
+        "front": 5219,
+        "interceptor": 8,
+        "magnet_hardware": 384,
+        "outside_at_payload_plane": 1869,
+        "protected_plane_crossing": 36,
+        "support": 33,
+        "unresolved": 416,
+        "upstream": 4
+      },
+      "baseline_counts_by_pair_beta_species_current_region": {
+        "A/0.5/H+/100.0/inner": {
+          "outside_at_payload_plane": 55,
+          "unresolved": 30
+        },
+        "A/0.5/H+/100.0/outer": {
+          "outside_at_payload_plane": 15,
+          "unresolved": 25
+        },
+        "A/0.5/H+/30.0/inner": {
+          "front": 47,
+          "magnet_hardware": 3,
+          "outside_at_payload_plane": 29,
+          "support": 4,
+          "upstream": 2
+        },
+        "A/0.5/H+/30.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "A/0.5/H0/0.0/inner": {
+          "front": 85
+        },
+        "A/0.5/H0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "A/0.5/He+/100.0/inner": {
+          "front": 70,
+          "outside_at_payload_plane": 15
+        },
+        "A/0.5/He+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "A/0.5/He+/30.0/inner": {
+          "front": 85
+        },
+        "A/0.5/He+/30.0/outer": {
+          "front": 15,
+          "magnet_hardware": 6,
+          "outside_at_payload_plane": 16,
+          "protected_plane_crossing": 1,
+          "unresolved": 2
+        },
+        "A/0.5/He0/0.0/inner": {
+          "front": 85
+        },
+        "A/0.5/He0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "A/0.5/He2+/100.0/inner": {
+          "front": 20,
+          "outside_at_payload_plane": 65
+        },
+        "A/0.5/He2+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "A/0.5/He2+/30.0/inner": {
+          "front": 74,
+          "magnet_hardware": 4,
+          "outside_at_payload_plane": 5,
+          "support": 2
+        },
+        "A/0.5/He2+/30.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "A/0.9/H+/100.0/inner": {
+          "front": 59,
+          "magnet_hardware": 1,
+          "outside_at_payload_plane": 22,
+          "unresolved": 2,
+          "upstream": 1
+        },
+        "A/0.9/H+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "A/0.9/H+/30.0/inner": {
+          "front": 85
+        },
+        "A/0.9/H+/30.0/outer": {
+          "front": 15,
+          "magnet_hardware": 2,
+          "outside_at_payload_plane": 12,
+          "protected_plane_crossing": 1,
+          "unresolved": 10
+        },
+        "A/0.9/H0/0.0/inner": {
+          "front": 85
+        },
+        "A/0.9/H0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "A/0.9/He+/100.0/inner": {
+          "front": 85
+        },
+        "A/0.9/He+/100.0/outer": {
+          "front": 15,
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 14,
+          "protected_plane_crossing": 1
+        },
+        "A/0.9/He+/30.0/inner": {
+          "front": 85
+        },
+        "A/0.9/He+/30.0/outer": {
+          "magnet_hardware": 6,
+          "outside_at_payload_plane": 25,
+          "protected_plane_crossing": 5,
+          "support": 4
+        },
+        "A/0.9/He0/0.0/inner": {
+          "front": 85
+        },
+        "A/0.9/He0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "A/0.9/He2+/100.0/inner": {
+          "front": 76,
+          "magnet_hardware": 3,
+          "outside_at_payload_plane": 3,
+          "support": 2,
+          "upstream": 1
+        },
+        "A/0.9/He2+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "A/0.9/He2+/30.0/inner": {
+          "front": 85
+        },
+        "A/0.9/He2+/30.0/outer": {
+          "catcher": 9,
+          "front": 4,
+          "magnet_hardware": 4,
+          "outside_at_payload_plane": 20,
+          "protected_plane_crossing": 2,
+          "support": 1
+        },
+        "B/0.5/H+/100.0/inner": {
+          "outside_at_payload_plane": 57,
+          "unresolved": 28
+        },
+        "B/0.5/H+/100.0/outer": {
+          "front": 4,
+          "outside_at_payload_plane": 15,
+          "unresolved": 21
+        },
+        "B/0.5/H+/30.0/inner": {
+          "front": 70,
+          "outside_at_payload_plane": 15
+        },
+        "B/0.5/H+/30.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "B/0.5/H0/0.0/inner": {
+          "front": 85
+        },
+        "B/0.5/H0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "B/0.5/He+/100.0/inner": {
+          "front": 70,
+          "outside_at_payload_plane": 15
+        },
+        "B/0.5/He+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "B/0.5/He+/30.0/inner": {
+          "front": 85
+        },
+        "B/0.5/He+/30.0/outer": {
+          "front": 11,
+          "interceptor": 4,
+          "magnet_hardware": 4,
+          "outside_at_payload_plane": 20,
+          "protected_plane_crossing": 1
+        },
+        "B/0.5/He0/0.0/inner": {
+          "front": 85
+        },
+        "B/0.5/He0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "B/0.5/He2+/100.0/inner": {
+          "front": 33,
+          "outside_at_payload_plane": 52
+        },
+        "B/0.5/He2+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "B/0.5/He2+/30.0/inner": {
+          "front": 81,
+          "magnet_hardware": 1,
+          "outside_at_payload_plane": 3
+        },
+        "B/0.5/He2+/30.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "B/0.9/H+/100.0/inner": {
+          "front": 70,
+          "outside_at_payload_plane": 15
+        },
+        "B/0.9/H+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "B/0.9/H+/30.0/inner": {
+          "front": 85
+        },
+        "B/0.9/H+/30.0/outer": {
+          "front": 13,
+          "interceptor": 2,
+          "magnet_hardware": 4,
+          "outside_at_payload_plane": 14,
+          "support": 1,
+          "unresolved": 6
+        },
+        "B/0.9/H0/0.0/inner": {
+          "front": 85
+        },
+        "B/0.9/H0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "B/0.9/He+/100.0/inner": {
+          "front": 85
+        },
+        "B/0.9/He+/100.0/outer": {
+          "catcher": 4,
+          "front": 11,
+          "magnet_hardware": 6,
+          "outside_at_payload_plane": 18,
+          "support": 1
+        },
+        "B/0.9/He+/30.0/inner": {
+          "front": 85
+        },
+        "B/0.9/He+/30.0/outer": {
+          "magnet_hardware": 16,
+          "outside_at_payload_plane": 19,
+          "protected_plane_crossing": 4,
+          "support": 1
+        },
+        "B/0.9/He0/0.0/inner": {
+          "front": 85
+        },
+        "B/0.9/He0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "B/0.9/He2+/100.0/inner": {
+          "front": 84,
+          "support": 1
+        },
+        "B/0.9/He2+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "B/0.9/He2+/30.0/inner": {
+          "front": 85
+        },
+        "B/0.9/He2+/30.0/outer": {
+          "catcher": 4,
+          "front": 1,
+          "magnet_hardware": 16,
+          "outside_at_payload_plane": 14,
+          "protected_plane_crossing": 1,
+          "support": 4
+        },
+        "C/0.5/H+/100.0/inner": {
+          "front": 5,
+          "outside_at_payload_plane": 64,
+          "unresolved": 16
+        },
+        "C/0.5/H+/100.0/outer": {
+          "front": 5,
+          "outside_at_payload_plane": 15,
+          "unresolved": 20
+        },
+        "C/0.5/H+/30.0/inner": {
+          "front": 70,
+          "outside_at_payload_plane": 15
+        },
+        "C/0.5/H+/30.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "C/0.5/H0/0.0/inner": {
+          "front": 85
+        },
+        "C/0.5/H0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "C/0.5/He+/100.0/inner": {
+          "front": 70,
+          "outside_at_payload_plane": 14,
+          "protected_plane_crossing": 1
+        },
+        "C/0.5/He+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "C/0.5/He+/30.0/inner": {
+          "front": 85
+        },
+        "C/0.5/He+/30.0/outer": {
+          "catcher": 6,
+          "front": 9,
+          "magnet_hardware": 4,
+          "outside_at_payload_plane": 20,
+          "protected_plane_crossing": 1
+        },
+        "C/0.5/He0/0.0/inner": {
+          "front": 85
+        },
+        "C/0.5/He0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "C/0.5/He2+/100.0/inner": {
+          "front": 45,
+          "outside_at_payload_plane": 40
+        },
+        "C/0.5/He2+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "C/0.5/He2+/30.0/inner": {
+          "front": 85
+        },
+        "C/0.5/He2+/30.0/outer": {
+          "front": 15,
+          "magnet_hardware": 2,
+          "outside_at_payload_plane": 15,
+          "unresolved": 8
+        },
+        "C/0.9/H+/100.0/inner": {
+          "front": 70,
+          "outside_at_payload_plane": 15
+        },
+        "C/0.9/H+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "C/0.9/H+/30.0/inner": {
+          "front": 85
+        },
+        "C/0.9/H+/30.0/outer": {
+          "catcher": 6,
+          "front": 9,
+          "magnet_hardware": 3,
+          "outside_at_payload_plane": 15,
+          "protected_plane_crossing": 1,
+          "unresolved": 6
+        },
+        "C/0.9/H0/0.0/inner": {
+          "front": 85
+        },
+        "C/0.9/H0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "C/0.9/He+/100.0/inner": {
+          "front": 85
+        },
+        "C/0.9/He+/100.0/outer": {
+          "front": 8,
+          "interceptor": 1,
+          "magnet_hardware": 7,
+          "outside_at_payload_plane": 23,
+          "protected_plane_crossing": 1
+        },
+        "C/0.9/He+/30.0/inner": {
+          "front": 85
+        },
+        "C/0.9/He+/30.0/outer": {
+          "magnet_hardware": 15,
+          "outside_at_payload_plane": 18,
+          "protected_plane_crossing": 4,
+          "support": 3
+        },
+        "C/0.9/He0/0.0/inner": {
+          "front": 85
+        },
+        "C/0.9/He0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "C/0.9/He2+/100.0/inner": {
+          "front": 85
+        },
+        "C/0.9/He2+/100.0/outer": {
+          "front": 15,
+          "magnet_hardware": 2,
+          "outside_at_payload_plane": 15,
+          "unresolved": 8
+        },
+        "C/0.9/He2+/30.0/inner": {
+          "front": 85
+        },
+        "C/0.9/He2+/30.0/outer": {
+          "magnet_hardware": 22,
+          "outside_at_payload_plane": 15,
+          "protected_plane_crossing": 1,
+          "support": 2
+        },
+        "D/0.5/H+/100.0/inner": {
+          "front": 11,
+          "outside_at_payload_plane": 66,
+          "unresolved": 8
+        },
+        "D/0.5/H+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "D/0.5/H+/30.0/inner": {
+          "front": 70,
+          "outside_at_payload_plane": 15
+        },
+        "D/0.5/H+/30.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "D/0.5/H0/0.0/inner": {
+          "front": 85
+        },
+        "D/0.5/H0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "D/0.5/He+/100.0/inner": {
+          "front": 78,
+          "outside_at_payload_plane": 6,
+          "protected_plane_crossing": 1
+        },
+        "D/0.5/He+/100.0/outer": {
+          "front": 15,
+          "magnet_hardware": 2,
+          "outside_at_payload_plane": 15,
+          "unresolved": 8
+        },
+        "D/0.5/He+/30.0/inner": {
+          "front": 85
+        },
+        "D/0.5/He+/30.0/outer": {
+          "catcher": 1,
+          "front": 4,
+          "magnet_hardware": 14,
+          "outside_at_payload_plane": 18,
+          "protected_plane_crossing": 1,
+          "support": 2
+        },
+        "D/0.5/He0/0.0/inner": {
+          "front": 85
+        },
+        "D/0.5/He0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "D/0.5/He2+/100.0/inner": {
+          "front": 63,
+          "outside_at_payload_plane": 22
+        },
+        "D/0.5/He2+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "D/0.5/He2+/30.0/inner": {
+          "front": 85
+        },
+        "D/0.5/He2+/30.0/outer": {
+          "front": 15,
+          "magnet_hardware": 2,
+          "outside_at_payload_plane": 15,
+          "unresolved": 8
+        },
+        "D/0.9/H+/100.0/inner": {
+          "front": 72,
+          "outside_at_payload_plane": 13
+        },
+        "D/0.9/H+/100.0/outer": {
+          "front": 15,
+          "magnet_hardware": 2,
+          "outside_at_payload_plane": 15,
+          "unresolved": 8
+        },
+        "D/0.9/H+/30.0/inner": {
+          "front": 85
+        },
+        "D/0.9/H+/30.0/outer": {
+          "front": 8,
+          "interceptor": 1,
+          "magnet_hardware": 8,
+          "outside_at_payload_plane": 18,
+          "protected_plane_crossing": 1,
+          "unresolved": 4
+        },
+        "D/0.9/H0/0.0/inner": {
+          "front": 85
+        },
+        "D/0.9/H0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "D/0.9/He+/100.0/inner": {
+          "front": 85
+        },
+        "D/0.9/He+/100.0/outer": {
+          "catcher": 1,
+          "front": 4,
+          "magnet_hardware": 17,
+          "outside_at_payload_plane": 15,
+          "protected_plane_crossing": 1,
+          "support": 2
+        },
+        "D/0.9/He+/30.0/inner": {
+          "front": 85
+        },
+        "D/0.9/He+/30.0/outer": {
+          "magnet_hardware": 15,
+          "outside_at_payload_plane": 18,
+          "protected_plane_crossing": 6,
+          "support": 1
+        },
+        "D/0.9/He0/0.0/inner": {
+          "front": 85
+        },
+        "D/0.9/He0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "D/0.9/He2+/100.0/inner": {
+          "front": 85
+        },
+        "D/0.9/He2+/100.0/outer": {
+          "front": 15,
+          "magnet_hardware": 2,
+          "outside_at_payload_plane": 15,
+          "unresolved": 8
+        },
+        "D/0.9/He2+/30.0/inner": {
+          "front": 85
+        },
+        "D/0.9/He2+/30.0/outer": {
+          "magnet_hardware": 21,
+          "outside_at_payload_plane": 16,
+          "protected_plane_crossing": 1,
+          "support": 2
+        }
+      },
+      "checks_against_baseline": {
+        "far": {
+          "category_changes": 0,
+          "max_endpoint_shift_same_category_object_m": 0.199564,
+          "object_changes": 0,
+          "transitions": {}
+        },
+        "half": {
+          "category_changes": 0,
+          "max_endpoint_shift_same_category_object_m": 0.159314,
+          "object_changes": 1,
+          "transitions": {}
+        },
+        "long": {
+          "category_changes": 194,
+          "max_endpoint_shift_same_category_object_m": 240.000001,
+          "object_changes": 0,
+          "transitions": {
+            "unresolved -> outside_at_payload_plane": 52,
+            "unresolved -> upstream": 142
+          }
+        },
+        "raw": {
+          "category_changes": 269,
+          "max_endpoint_shift_same_category_object_m": 92.137123,
+          "object_changes": 435,
+          "transitions": {
+            "catcher -> magnet_hardware": 3,
+            "catcher -> outside_at_payload_plane": 15,
+            "front -> catcher": 6,
+            "front -> interceptor": 3,
+            "front -> magnet_hardware": 8,
+            "interceptor -> catcher": 5,
+            "magnet_hardware -> front": 6,
+            "magnet_hardware -> outside_at_payload_plane": 17,
+            "magnet_hardware -> support": 4,
+            "outside_at_payload_plane -> front": 53,
+            "outside_at_payload_plane -> magnet_hardware": 14,
+            "outside_at_payload_plane -> protected_plane_crossing": 5,
+            "outside_at_payload_plane -> support": 14,
+            "outside_at_payload_plane -> unresolved": 75,
+            "protected_plane_crossing -> support": 5,
+            "support -> catcher": 1,
+            "support -> front": 4,
+            "support -> magnet_hardware": 3,
+            "support -> outside_at_payload_plane": 4,
+            "support -> protected_plane_crossing": 1,
+            "unresolved -> front": 9,
+            "unresolved -> magnet_hardware": 2,
+            "unresolved -> outside_at_payload_plane": 6,
+            "unresolved -> support": 2,
+            "upstream -> front": 3,
+            "upstream -> outside_at_payload_plane": 1
+          }
+        }
+      },
+      "crossings_in_all_corrected_variants": [
+        [
+          "A",
+          "0.5",
+          "He+",
+          "30.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "A",
+          "0.9",
+          "H+",
+          "30.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "A",
+          "0.9",
+          "He+",
+          "100.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "A",
+          "0.9",
+          "He+",
+          "30.0",
+          "+y:r4.5-1"
+        ],
+        [
+          "A",
+          "0.9",
+          "He+",
+          "30.0",
+          "+y:r4.5-7"
+        ],
+        [
+          "A",
+          "0.9",
+          "He+",
+          "30.0",
+          "+z:r4.5-1"
+        ],
+        [
+          "A",
+          "0.9",
+          "He+",
+          "30.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "A",
+          "0.9",
+          "He+",
+          "30.0",
+          "-z:r4.5-7"
+        ],
+        [
+          "A",
+          "0.9",
+          "He2+",
+          "30.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "A",
+          "0.9",
+          "He2+",
+          "30.0",
+          "axial:r4.5-0"
+        ],
+        [
+          "B",
+          "0.5",
+          "He+",
+          "30.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "B",
+          "0.9",
+          "He+",
+          "30.0",
+          "+y:r4.5-7"
+        ],
+        [
+          "B",
+          "0.9",
+          "He+",
+          "30.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "B",
+          "0.9",
+          "He+",
+          "30.0",
+          "-z:r4.5-7"
+        ],
+        [
+          "B",
+          "0.9",
+          "He+",
+          "30.0",
+          "axial:r4.5-7"
+        ],
+        [
+          "B",
+          "0.9",
+          "He2+",
+          "30.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "C",
+          "0.5",
+          "He+",
+          "100.0",
+          "-y:r2.95-0"
+        ],
+        [
+          "C",
+          "0.5",
+          "He+",
+          "30.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "C",
+          "0.9",
+          "H+",
+          "30.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "C",
+          "0.9",
+          "He+",
+          "100.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "C",
+          "0.9",
+          "He+",
+          "30.0",
+          "+z:r4.5-7"
+        ],
+        [
+          "C",
+          "0.9",
+          "He+",
+          "30.0",
+          "-y:r4.5-1"
+        ],
+        [
+          "C",
+          "0.9",
+          "He+",
+          "30.0",
+          "-y:r4.5-7"
+        ],
+        [
+          "C",
+          "0.9",
+          "He+",
+          "30.0",
+          "axial:r4.5-7"
+        ],
+        [
+          "C",
+          "0.9",
+          "He2+",
+          "30.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "D",
+          "0.5",
+          "He+",
+          "100.0",
+          "-y:r2.95-0"
+        ],
+        [
+          "D",
+          "0.5",
+          "He+",
+          "30.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "D",
+          "0.9",
+          "H+",
+          "30.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "D",
+          "0.9",
+          "He+",
+          "100.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "D",
+          "0.9",
+          "He+",
+          "30.0",
+          "+z:r4.5-1"
+        ],
+        [
+          "D",
+          "0.9",
+          "He+",
+          "30.0",
+          "+z:r4.5-7"
+        ],
+        [
+          "D",
+          "0.9",
+          "He+",
+          "30.0",
+          "-y:r4.5-1"
+        ],
+        [
+          "D",
+          "0.9",
+          "He+",
+          "30.0",
+          "-y:r4.5-7"
+        ],
+        [
+          "D",
+          "0.9",
+          "He+",
+          "30.0",
+          "-z:r4.5-7"
+        ],
+        [
+          "D",
+          "0.9",
+          "He+",
+          "30.0",
+          "axial:r4.5-7"
+        ],
+        [
+          "D",
+          "0.9",
+          "He2+",
+          "30.0",
+          "-y:r4.5-0"
+        ]
+      ],
+      "crossings_in_any_variant": [
+        {
+          "case": [
+            "A",
+            "0.5",
+            "He+",
+            "30.0",
+            "+z:r4.5-0"
+          ],
+          "outcome": {
+            "base": "outside_at_payload_plane",
+            "far": "outside_at_payload_plane",
+            "half": "outside_at_payload_plane",
+            "long": "outside_at_payload_plane",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.5",
+            "He+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.5",
+            "He+",
+            "30.0",
+            "-z:r4.5-0"
+          ],
+          "outcome": {
+            "base": "outside_at_payload_plane",
+            "far": "outside_at_payload_plane",
+            "half": "outside_at_payload_plane",
+            "long": "outside_at_payload_plane",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.5",
+            "He+",
+            "30.0",
+            "axial:r4.5-0"
+          ],
+          "outcome": {
+            "base": "outside_at_payload_plane",
+            "far": "outside_at_payload_plane",
+            "half": "outside_at_payload_plane",
+            "long": "outside_at_payload_plane",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.9",
+            "H+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.9",
+            "He+",
+            "100.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.9",
+            "He+",
+            "30.0",
+            "+y:r4.5-1"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.9",
+            "He+",
+            "30.0",
+            "+y:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.9",
+            "He+",
+            "30.0",
+            "+z:r4.5-1"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.9",
+            "He+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.9",
+            "He+",
+            "30.0",
+            "-z:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.9",
+            "He2+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.9",
+            "He2+",
+            "30.0",
+            "-z:r4.5-0"
+          ],
+          "outcome": {
+            "base": "outside_at_payload_plane",
+            "far": "outside_at_payload_plane",
+            "half": "outside_at_payload_plane",
+            "long": "outside_at_payload_plane",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.9",
+            "He2+",
+            "30.0",
+            "axial:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "support"
+          }
+        },
+        {
+          "case": [
+            "B",
+            "0.5",
+            "He+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "B",
+            "0.9",
+            "He+",
+            "100.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "support",
+            "far": "support",
+            "half": "support",
+            "long": "support",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "B",
+            "0.9",
+            "He+",
+            "30.0",
+            "+y:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "support"
+          }
+        },
+        {
+          "case": [
+            "B",
+            "0.9",
+            "He+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "B",
+            "0.9",
+            "He+",
+            "30.0",
+            "-z:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "B",
+            "0.9",
+            "He+",
+            "30.0",
+            "axial:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "B",
+            "0.9",
+            "He2+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "C",
+            "0.5",
+            "He+",
+            "100.0",
+            "-y:r2.95-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "support"
+          }
+        },
+        {
+          "case": [
+            "C",
+            "0.5",
+            "He+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "support"
+          }
+        },
+        {
+          "case": [
+            "C",
+            "0.9",
+            "H+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "C",
+            "0.9",
+            "He+",
+            "100.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "support"
+          }
+        },
+        {
+          "case": [
+            "C",
+            "0.9",
+            "He+",
+            "30.0",
+            "+z:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "C",
+            "0.9",
+            "He+",
+            "30.0",
+            "-y:r4.5-1"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "C",
+            "0.9",
+            "He+",
+            "30.0",
+            "-y:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "C",
+            "0.9",
+            "He+",
+            "30.0",
+            "axial:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "C",
+            "0.9",
+            "He2+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.5",
+            "He+",
+            "100.0",
+            "-y:r2.95-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.5",
+            "He+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.9",
+            "H+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.9",
+            "He+",
+            "100.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.9",
+            "He+",
+            "30.0",
+            "+z:r4.5-1"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.9",
+            "He+",
+            "30.0",
+            "+z:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.9",
+            "He+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "outside_at_payload_plane",
+            "far": "outside_at_payload_plane",
+            "half": "outside_at_payload_plane",
+            "long": "outside_at_payload_plane",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.9",
+            "He+",
+            "30.0",
+            "-y:r4.5-1"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.9",
+            "He+",
+            "30.0",
+            "-y:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.9",
+            "He+",
+            "30.0",
+            "-z:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.9",
+            "He+",
+            "30.0",
+            "axial:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.9",
+            "He2+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        }
+      ]
+    },
+    "spaced": {
+      "baseline_counts": {
+        "catcher": 29,
+        "front": 5260,
+        "interceptor": 5,
+        "magnet_hardware": 417,
+        "outside_at_payload_plane": 1836,
+        "protected_plane_crossing": 29,
+        "support": 27,
+        "unresolved": 393,
+        "upstream": 4
+      },
+      "baseline_counts_by_pair_beta_species_current_region": {
+        "A/0.5/H+/100.0/inner": {
+          "outside_at_payload_plane": 55,
+          "unresolved": 30
+        },
+        "A/0.5/H+/100.0/outer": {
+          "outside_at_payload_plane": 15,
+          "unresolved": 25
+        },
+        "A/0.5/H+/30.0/inner": {
+          "front": 47,
+          "magnet_hardware": 3,
+          "outside_at_payload_plane": 29,
+          "support": 4,
+          "upstream": 2
+        },
+        "A/0.5/H+/30.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "A/0.5/H0/0.0/inner": {
+          "front": 85
+        },
+        "A/0.5/H0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "A/0.5/He+/100.0/inner": {
+          "front": 70,
+          "outside_at_payload_plane": 15
+        },
+        "A/0.5/He+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "A/0.5/He+/30.0/inner": {
+          "front": 85
+        },
+        "A/0.5/He+/30.0/outer": {
+          "front": 15,
+          "magnet_hardware": 4,
+          "outside_at_payload_plane": 18,
+          "protected_plane_crossing": 1,
+          "unresolved": 2
+        },
+        "A/0.5/He0/0.0/inner": {
+          "front": 85
+        },
+        "A/0.5/He0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "A/0.5/He2+/100.0/inner": {
+          "front": 20,
+          "outside_at_payload_plane": 65
+        },
+        "A/0.5/He2+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "A/0.5/He2+/30.0/inner": {
+          "front": 74,
+          "magnet_hardware": 4,
+          "outside_at_payload_plane": 5,
+          "support": 2
+        },
+        "A/0.5/He2+/30.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "A/0.9/H+/100.0/inner": {
+          "front": 59,
+          "magnet_hardware": 1,
+          "outside_at_payload_plane": 22,
+          "unresolved": 2,
+          "upstream": 1
+        },
+        "A/0.9/H+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "A/0.9/H+/30.0/inner": {
+          "front": 85
+        },
+        "A/0.9/H+/30.0/outer": {
+          "front": 15,
+          "magnet_hardware": 2,
+          "outside_at_payload_plane": 12,
+          "protected_plane_crossing": 1,
+          "unresolved": 10
+        },
+        "A/0.9/H0/0.0/inner": {
+          "front": 85
+        },
+        "A/0.9/H0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "A/0.9/He+/100.0/inner": {
+          "front": 85
+        },
+        "A/0.9/He+/100.0/outer": {
+          "front": 15,
+          "magnet_hardware": 6,
+          "outside_at_payload_plane": 18,
+          "protected_plane_crossing": 1
+        },
+        "A/0.9/He+/30.0/inner": {
+          "front": 85
+        },
+        "A/0.9/He+/30.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 27,
+          "protected_plane_crossing": 3
+        },
+        "A/0.9/He0/0.0/inner": {
+          "front": 85
+        },
+        "A/0.9/He0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "A/0.9/He2+/100.0/inner": {
+          "front": 76,
+          "magnet_hardware": 2,
+          "outside_at_payload_plane": 4,
+          "support": 2,
+          "upstream": 1
+        },
+        "A/0.9/He2+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "A/0.9/He2+/30.0/inner": {
+          "front": 85
+        },
+        "A/0.9/He2+/30.0/outer": {
+          "catcher": 9,
+          "front": 4,
+          "magnet_hardware": 5,
+          "outside_at_payload_plane": 19,
+          "protected_plane_crossing": 2,
+          "support": 1
+        },
+        "B/0.5/H+/100.0/inner": {
+          "outside_at_payload_plane": 57,
+          "unresolved": 28
+        },
+        "B/0.5/H+/100.0/outer": {
+          "front": 5,
+          "outside_at_payload_plane": 15,
+          "unresolved": 20
+        },
+        "B/0.5/H+/30.0/inner": {
+          "front": 70,
+          "outside_at_payload_plane": 15
+        },
+        "B/0.5/H+/30.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "B/0.5/H0/0.0/inner": {
+          "front": 85
+        },
+        "B/0.5/H0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "B/0.5/He+/100.0/inner": {
+          "front": 70,
+          "outside_at_payload_plane": 15
+        },
+        "B/0.5/He+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "B/0.5/He+/30.0/inner": {
+          "front": 85
+        },
+        "B/0.5/He+/30.0/outer": {
+          "catcher": 4,
+          "front": 11,
+          "magnet_hardware": 3,
+          "outside_at_payload_plane": 21,
+          "support": 1
+        },
+        "B/0.5/He0/0.0/inner": {
+          "front": 85
+        },
+        "B/0.5/He0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "B/0.5/He2+/100.0/inner": {
+          "front": 41,
+          "outside_at_payload_plane": 44
+        },
+        "B/0.5/He2+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "B/0.5/He2+/30.0/inner": {
+          "front": 84,
+          "outside_at_payload_plane": 1
+        },
+        "B/0.5/He2+/30.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "B/0.9/H+/100.0/inner": {
+          "front": 70,
+          "outside_at_payload_plane": 15
+        },
+        "B/0.9/H+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "B/0.9/H+/30.0/inner": {
+          "front": 85
+        },
+        "B/0.9/H+/30.0/outer": {
+          "front": 11,
+          "interceptor": 4,
+          "magnet_hardware": 2,
+          "outside_at_payload_plane": 16,
+          "support": 1,
+          "unresolved": 6
+        },
+        "B/0.9/H0/0.0/inner": {
+          "front": 85
+        },
+        "B/0.9/H0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "B/0.9/He+/100.0/inner": {
+          "front": 85
+        },
+        "B/0.9/He+/100.0/outer": {
+          "catcher": 6,
+          "front": 9,
+          "magnet_hardware": 6,
+          "outside_at_payload_plane": 18,
+          "protected_plane_crossing": 1
+        },
+        "B/0.9/He+/30.0/inner": {
+          "front": 85
+        },
+        "B/0.9/He+/30.0/outer": {
+          "magnet_hardware": 16,
+          "outside_at_payload_plane": 18,
+          "protected_plane_crossing": 3,
+          "support": 3
+        },
+        "B/0.9/He0/0.0/inner": {
+          "front": 85
+        },
+        "B/0.9/He0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "B/0.9/He2+/100.0/inner": {
+          "front": 85
+        },
+        "B/0.9/He2+/100.0/outer": {
+          "front": 15,
+          "magnet_hardware": 2,
+          "outside_at_payload_plane": 15,
+          "unresolved": 8
+        },
+        "B/0.9/He2+/30.0/inner": {
+          "front": 85
+        },
+        "B/0.9/He2+/30.0/outer": {
+          "front": 1,
+          "magnet_hardware": 18,
+          "outside_at_payload_plane": 19,
+          "support": 2
+        },
+        "C/0.5/H+/100.0/inner": {
+          "front": 5,
+          "outside_at_payload_plane": 66,
+          "unresolved": 14
+        },
+        "C/0.5/H+/100.0/outer": {
+          "front": 5,
+          "outside_at_payload_plane": 15,
+          "unresolved": 20
+        },
+        "C/0.5/H+/30.0/inner": {
+          "front": 70,
+          "outside_at_payload_plane": 15
+        },
+        "C/0.5/H+/30.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "C/0.5/H0/0.0/inner": {
+          "front": 85
+        },
+        "C/0.5/H0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "C/0.5/He+/100.0/inner": {
+          "front": 74,
+          "outside_at_payload_plane": 10,
+          "support": 1
+        },
+        "C/0.5/He+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "C/0.5/He+/30.0/inner": {
+          "front": 85
+        },
+        "C/0.5/He+/30.0/outer": {
+          "front": 6,
+          "interceptor": 1,
+          "magnet_hardware": 11,
+          "outside_at_payload_plane": 19,
+          "protected_plane_crossing": 1,
+          "support": 2
+        },
+        "C/0.5/He0/0.0/inner": {
+          "front": 85
+        },
+        "C/0.5/He0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "C/0.5/He2+/100.0/inner": {
+          "front": 47,
+          "outside_at_payload_plane": 38
+        },
+        "C/0.5/He2+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "C/0.5/He2+/30.0/inner": {
+          "front": 85
+        },
+        "C/0.5/He2+/30.0/outer": {
+          "front": 15,
+          "magnet_hardware": 2,
+          "outside_at_payload_plane": 15,
+          "unresolved": 8
+        },
+        "C/0.9/H+/100.0/inner": {
+          "front": 70,
+          "outside_at_payload_plane": 15
+        },
+        "C/0.9/H+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "C/0.9/H+/30.0/inner": {
+          "front": 85
+        },
+        "C/0.9/H+/30.0/outer": {
+          "catcher": 4,
+          "front": 9,
+          "magnet_hardware": 4,
+          "outside_at_payload_plane": 18,
+          "protected_plane_crossing": 1,
+          "unresolved": 4
+        },
+        "C/0.9/H0/0.0/inner": {
+          "front": 85
+        },
+        "C/0.9/H0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "C/0.9/He+/100.0/inner": {
+          "front": 85
+        },
+        "C/0.9/He+/100.0/outer": {
+          "catcher": 1,
+          "front": 4,
+          "magnet_hardware": 14,
+          "outside_at_payload_plane": 20,
+          "protected_plane_crossing": 1
+        },
+        "C/0.9/He+/30.0/inner": {
+          "front": 85
+        },
+        "C/0.9/He+/30.0/outer": {
+          "magnet_hardware": 16,
+          "outside_at_payload_plane": 18,
+          "protected_plane_crossing": 5,
+          "support": 1
+        },
+        "C/0.9/He0/0.0/inner": {
+          "front": 85
+        },
+        "C/0.9/He0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "C/0.9/He2+/100.0/inner": {
+          "front": 85
+        },
+        "C/0.9/He2+/100.0/outer": {
+          "front": 15,
+          "magnet_hardware": 2,
+          "outside_at_payload_plane": 15,
+          "unresolved": 8
+        },
+        "C/0.9/He2+/30.0/inner": {
+          "front": 85
+        },
+        "C/0.9/He2+/30.0/outer": {
+          "magnet_hardware": 22,
+          "outside_at_payload_plane": 16,
+          "protected_plane_crossing": 1,
+          "support": 1
+        },
+        "D/0.5/H+/100.0/inner": {
+          "front": 30,
+          "outside_at_payload_plane": 55
+        },
+        "D/0.5/H+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 17,
+          "unresolved": 8
+        },
+        "D/0.5/H+/30.0/inner": {
+          "front": 76,
+          "outside_at_payload_plane": 9
+        },
+        "D/0.5/H+/30.0/outer": {
+          "front": 15,
+          "magnet_hardware": 2,
+          "outside_at_payload_plane": 15,
+          "unresolved": 8
+        },
+        "D/0.5/H0/0.0/inner": {
+          "front": 85
+        },
+        "D/0.5/H0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "D/0.5/He+/100.0/inner": {
+          "front": 81,
+          "outside_at_payload_plane": 3,
+          "support": 1
+        },
+        "D/0.5/He+/100.0/outer": {
+          "front": 15,
+          "magnet_hardware": 2,
+          "outside_at_payload_plane": 15,
+          "unresolved": 8
+        },
+        "D/0.5/He+/30.0/inner": {
+          "front": 85
+        },
+        "D/0.5/He+/30.0/outer": {
+          "catcher": 4,
+          "front": 1,
+          "magnet_hardware": 17,
+          "outside_at_payload_plane": 17,
+          "support": 1
+        },
+        "D/0.5/He0/0.0/inner": {
+          "front": 85
+        },
+        "D/0.5/He0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "D/0.5/He2+/100.0/inner": {
+          "front": 70,
+          "outside_at_payload_plane": 15
+        },
+        "D/0.5/He2+/100.0/outer": {
+          "front": 15,
+          "outside_at_payload_plane": 15,
+          "unresolved": 10
+        },
+        "D/0.5/He2+/30.0/inner": {
+          "front": 85
+        },
+        "D/0.5/He2+/30.0/outer": {
+          "front": 15,
+          "magnet_hardware": 2,
+          "outside_at_payload_plane": 15,
+          "unresolved": 8
+        },
+        "D/0.9/H+/100.0/inner": {
+          "front": 80,
+          "outside_at_payload_plane": 5
+        },
+        "D/0.9/H+/100.0/outer": {
+          "front": 15,
+          "magnet_hardware": 2,
+          "outside_at_payload_plane": 15,
+          "unresolved": 8
+        },
+        "D/0.9/H+/30.0/inner": {
+          "front": 85
+        },
+        "D/0.9/H+/30.0/outer": {
+          "catcher": 1,
+          "front": 4,
+          "magnet_hardware": 16,
+          "outside_at_payload_plane": 16,
+          "support": 1,
+          "unresolved": 2
+        },
+        "D/0.9/H0/0.0/inner": {
+          "front": 85
+        },
+        "D/0.9/H0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "D/0.9/He+/100.0/inner": {
+          "front": 85
+        },
+        "D/0.9/He+/100.0/outer": {
+          "front": 1,
+          "magnet_hardware": 20,
+          "outside_at_payload_plane": 17,
+          "protected_plane_crossing": 1,
+          "support": 1
+        },
+        "D/0.9/He+/30.0/inner": {
+          "front": 85
+        },
+        "D/0.9/He+/30.0/outer": {
+          "magnet_hardware": 16,
+          "outside_at_payload_plane": 18,
+          "protected_plane_crossing": 6
+        },
+        "D/0.9/He0/0.0/inner": {
+          "front": 85
+        },
+        "D/0.9/He0/0.0/outer": {
+          "magnet_hardware": 10,
+          "outside_at_payload_plane": 30
+        },
+        "D/0.9/He2+/100.0/inner": {
+          "front": 85
+        },
+        "D/0.9/He2+/100.0/outer": {
+          "front": 15,
+          "magnet_hardware": 4,
+          "outside_at_payload_plane": 15,
+          "unresolved": 6
+        },
+        "D/0.9/He2+/30.0/inner": {
+          "front": 85
+        },
+        "D/0.9/He2+/30.0/outer": {
+          "magnet_hardware": 21,
+          "outside_at_payload_plane": 16,
+          "protected_plane_crossing": 1,
+          "support": 2
+        }
+      },
+      "checks_against_baseline": {
+        "far": {
+          "category_changes": 0,
+          "max_endpoint_shift_same_category_object_m": 0.199564,
+          "object_changes": 0,
+          "transitions": {}
+        },
+        "half": {
+          "category_changes": 0,
+          "max_endpoint_shift_same_category_object_m": 0.159314,
+          "object_changes": 0,
+          "transitions": {}
+        },
+        "long": {
+          "category_changes": 182,
+          "max_endpoint_shift_same_category_object_m": 240.000001,
+          "object_changes": 0,
+          "transitions": {
+            "unresolved -> outside_at_payload_plane": 46,
+            "unresolved -> upstream": 136
+          }
+        },
+        "raw": {
+          "category_changes": 273,
+          "max_endpoint_shift_same_category_object_m": 103.31989,
+          "object_changes": 454,
+          "transitions": {
+            "catcher -> magnet_hardware": 7,
+            "catcher -> outside_at_payload_plane": 9,
+            "front -> catcher": 9,
+            "front -> interceptor": 6,
+            "front -> magnet_hardware": 2,
+            "interceptor -> catcher": 5,
+            "magnet_hardware -> front": 5,
+            "magnet_hardware -> outside_at_payload_plane": 11,
+            "magnet_hardware -> support": 3,
+            "outside_at_payload_plane -> front": 61,
+            "outside_at_payload_plane -> magnet_hardware": 16,
+            "outside_at_payload_plane -> protected_plane_crossing": 3,
+            "outside_at_payload_plane -> support": 19,
+            "outside_at_payload_plane -> unresolved": 63,
+            "protected_plane_crossing -> support": 4,
+            "support -> catcher": 1,
+            "support -> front": 3,
+            "support -> magnet_hardware": 1,
+            "support -> outside_at_payload_plane": 2,
+            "support -> protected_plane_crossing": 5,
+            "unresolved -> front": 24,
+            "unresolved -> magnet_hardware": 2,
+            "unresolved -> outside_at_payload_plane": 6,
+            "unresolved -> support": 2,
+            "upstream -> front": 3,
+            "upstream -> outside_at_payload_plane": 1
+          }
+        }
+      },
+      "crossings_in_all_corrected_variants": [
+        [
+          "A",
+          "0.5",
+          "He+",
+          "30.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "A",
+          "0.9",
+          "H+",
+          "30.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "A",
+          "0.9",
+          "He+",
+          "100.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "A",
+          "0.9",
+          "He+",
+          "30.0",
+          "+y:r4.5-1"
+        ],
+        [
+          "A",
+          "0.9",
+          "He+",
+          "30.0",
+          "+y:r4.5-7"
+        ],
+        [
+          "A",
+          "0.9",
+          "He+",
+          "30.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "A",
+          "0.9",
+          "He2+",
+          "30.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "A",
+          "0.9",
+          "He2+",
+          "30.0",
+          "axial:r4.5-0"
+        ],
+        [
+          "B",
+          "0.9",
+          "He+",
+          "100.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "B",
+          "0.9",
+          "He+",
+          "30.0",
+          "+z:r4.5-7"
+        ],
+        [
+          "B",
+          "0.9",
+          "He+",
+          "30.0",
+          "-y:r4.5-1"
+        ],
+        [
+          "B",
+          "0.9",
+          "He+",
+          "30.0",
+          "-y:r4.5-7"
+        ],
+        [
+          "C",
+          "0.5",
+          "He+",
+          "30.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "C",
+          "0.9",
+          "H+",
+          "30.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "C",
+          "0.9",
+          "He+",
+          "100.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "C",
+          "0.9",
+          "He+",
+          "30.0",
+          "+y:r4.5-7"
+        ],
+        [
+          "C",
+          "0.9",
+          "He+",
+          "30.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "C",
+          "0.9",
+          "He+",
+          "30.0",
+          "-y:r4.5-1"
+        ],
+        [
+          "C",
+          "0.9",
+          "He+",
+          "30.0",
+          "-y:r4.5-7"
+        ],
+        [
+          "C",
+          "0.9",
+          "He+",
+          "30.0",
+          "-z:r4.5-7"
+        ],
+        [
+          "C",
+          "0.9",
+          "He2+",
+          "30.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "D",
+          "0.9",
+          "He+",
+          "100.0",
+          "-y:r4.5-0"
+        ],
+        [
+          "D",
+          "0.9",
+          "He+",
+          "30.0",
+          "+y:r4.5-7"
+        ],
+        [
+          "D",
+          "0.9",
+          "He+",
+          "30.0",
+          "+z:r4.5-7"
+        ],
+        [
+          "D",
+          "0.9",
+          "He+",
+          "30.0",
+          "-y:r4.5-1"
+        ],
+        [
+          "D",
+          "0.9",
+          "He+",
+          "30.0",
+          "-y:r4.5-7"
+        ],
+        [
+          "D",
+          "0.9",
+          "He+",
+          "30.0",
+          "-z:r4.5-7"
+        ],
+        [
+          "D",
+          "0.9",
+          "He+",
+          "30.0",
+          "axial:r4.5-7"
+        ],
+        [
+          "D",
+          "0.9",
+          "He2+",
+          "30.0",
+          "+z:r4.5-7"
+        ]
+      ],
+      "crossings_in_any_variant": [
+        {
+          "case": [
+            "A",
+            "0.5",
+            "He+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.5",
+            "He+",
+            "30.0",
+            "-z:r4.5-0"
+          ],
+          "outcome": {
+            "base": "outside_at_payload_plane",
+            "far": "outside_at_payload_plane",
+            "half": "outside_at_payload_plane",
+            "long": "outside_at_payload_plane",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.5",
+            "He+",
+            "30.0",
+            "axial:r4.5-0"
+          ],
+          "outcome": {
+            "base": "outside_at_payload_plane",
+            "far": "outside_at_payload_plane",
+            "half": "outside_at_payload_plane",
+            "long": "outside_at_payload_plane",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.9",
+            "H+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.9",
+            "He+",
+            "100.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.9",
+            "He+",
+            "30.0",
+            "+y:r4.5-1"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.9",
+            "He+",
+            "30.0",
+            "+y:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.9",
+            "He+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.9",
+            "He2+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.9",
+            "He2+",
+            "30.0",
+            "-z:r4.5-0"
+          ],
+          "outcome": {
+            "base": "outside_at_payload_plane",
+            "far": "outside_at_payload_plane",
+            "half": "outside_at_payload_plane",
+            "long": "outside_at_payload_plane",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "A",
+            "0.9",
+            "He2+",
+            "30.0",
+            "axial:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "support"
+          }
+        },
+        {
+          "case": [
+            "B",
+            "0.9",
+            "He+",
+            "100.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "support"
+          }
+        },
+        {
+          "case": [
+            "B",
+            "0.9",
+            "He+",
+            "30.0",
+            "+y:r4.5-7"
+          ],
+          "outcome": {
+            "base": "support",
+            "far": "support",
+            "half": "support",
+            "long": "support",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "B",
+            "0.9",
+            "He+",
+            "30.0",
+            "+z:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "support"
+          }
+        },
+        {
+          "case": [
+            "B",
+            "0.9",
+            "He+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "support",
+            "far": "support",
+            "half": "support",
+            "long": "support",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "B",
+            "0.9",
+            "He+",
+            "30.0",
+            "-y:r4.5-1"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "B",
+            "0.9",
+            "He+",
+            "30.0",
+            "-y:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "C",
+            "0.5",
+            "He+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "C",
+            "0.9",
+            "H+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "C",
+            "0.9",
+            "He+",
+            "100.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "C",
+            "0.9",
+            "He+",
+            "30.0",
+            "+y:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "C",
+            "0.9",
+            "He+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "C",
+            "0.9",
+            "He+",
+            "30.0",
+            "-y:r4.5-1"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "C",
+            "0.9",
+            "He+",
+            "30.0",
+            "-y:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "C",
+            "0.9",
+            "He+",
+            "30.0",
+            "-z:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "C",
+            "0.9",
+            "He2+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.5",
+            "He+",
+            "100.0",
+            "-y:r2.95-0"
+          ],
+          "outcome": {
+            "base": "support",
+            "far": "support",
+            "half": "support",
+            "long": "support",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.5",
+            "He+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "support",
+            "far": "support",
+            "half": "support",
+            "long": "support",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.9",
+            "H+",
+            "30.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "support",
+            "far": "support",
+            "half": "support",
+            "long": "support",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.9",
+            "He+",
+            "100.0",
+            "-y:r4.5-0"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.9",
+            "He+",
+            "30.0",
+            "+y:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.9",
+            "He+",
+            "30.0",
+            "+z:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "support"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.9",
+            "He+",
+            "30.0",
+            "-y:r4.5-1"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.9",
+            "He+",
+            "30.0",
+            "-y:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.9",
+            "He+",
+            "30.0",
+            "-z:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.9",
+            "He+",
+            "30.0",
+            "axial:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        },
+        {
+          "case": [
+            "D",
+            "0.9",
+            "He2+",
+            "30.0",
+            "+z:r4.5-7"
+          ],
+          "outcome": {
+            "base": "protected_plane_crossing",
+            "far": "protected_plane_crossing",
+            "half": "protected_plane_crossing",
+            "long": "protected_plane_crossing",
+            "raw": "protected_plane_crossing"
+          }
+        }
+      ]
+    }
+  },
+  "neutral_rays_per_layout": 2000,
+  "rays_per_layout": 8000,
+  "static_handover_spaced_0.9c": {
+    "A100": {
+      "counts": {
+        "front": 265,
+        "magnet_hardware": 9,
+        "outside_at_payload_plane": 74,
+        "protected_plane_crossing": 1,
+        "support": 2,
+        "unresolved": 22,
+        "upstream": 2
+      },
+      "crossings_not_seen_at_either_endpoint": [],
+      "half_step_comparison": null,
+      "protected_crossing_rays": [
+        [
+          "He+",
+          "-y:r4.5-0"
+        ]
+      ]
+    },
+    "A25_B75": {
+      "counts": {
+        "catcher": 4,
+        "front": 280,
+        "magnet_hardware": 7,
+        "outside_at_payload_plane": 60,
+        "protected_plane_crossing": 1,
+        "support": 3,
+        "unresolved": 20
+      },
+      "crossings_not_seen_at_either_endpoint": [],
+      "half_step_comparison": {
+        "category_changes": 0,
+        "max_endpoint_shift_same_category_object_m": 0.030989,
+        "object_changes": 0,
+        "transitions": {}
+      },
+      "protected_crossing_rays": [
+        [
+          "He+",
+          "-y:r4.5-0"
+        ]
+      ]
+    },
+    "A50_B50": {
+      "counts": {
+        "front": 277,
+        "interceptor": 4,
+        "magnet_hardware": 6,
+        "outside_at_payload_plane": 65,
+        "protected_plane_crossing": 2,
+        "support": 1,
+        "unresolved": 20
+      },
+      "crossings_not_seen_at_either_endpoint": [
+        [
+          "He+",
+          "axial:r4.5-0"
+        ]
+      ],
+      "half_step_comparison": {
+        "category_changes": 0,
+        "max_endpoint_shift_same_category_object_m": 0.009853,
+        "object_changes": 0,
+        "transitions": {}
+      },
+      "protected_crossing_rays": [
+        [
+          "He+",
+          "-y:r4.5-0"
+        ],
+        [
+          "He+",
+          "axial:r4.5-0"
+        ]
+      ]
+    },
+    "A75_B25": {
+      "counts": {
+        "front": 276,
+        "interceptor": 2,
+        "magnet_hardware": 10,
+        "outside_at_payload_plane": 63,
+        "protected_plane_crossing": 3,
+        "support": 1,
+        "unresolved": 20
+      },
+      "crossings_not_seen_at_either_endpoint": [
+        [
+          "He+",
+          "-z:r4.5-0"
+        ],
+        [
+          "He+",
+          "axial:r4.5-0"
+        ]
+      ],
+      "half_step_comparison": {
+        "category_changes": 0,
+        "max_endpoint_shift_same_category_object_m": 0.025651,
+        "object_changes": 1,
+        "transitions": {}
+      },
+      "protected_crossing_rays": [
+        [
+          "He+",
+          "-y:r4.5-0"
+        ],
+        [
+          "He+",
+          "-z:r4.5-0"
+        ],
+        [
+          "He+",
+          "axial:r4.5-0"
+        ]
+      ]
+    },
+    "B100": {
+      "counts": {
+        "catcher": 6,
+        "front": 279,
+        "magnet_hardware": 8,
+        "outside_at_payload_plane": 63,
+        "protected_plane_crossing": 1,
+        "unresolved": 18
+      },
+      "crossings_not_seen_at_either_endpoint": [],
+      "half_step_comparison": null,
+      "protected_crossing_rays": [
+        [
+          "He+",
+          "-y:r4.5-0"
+        ]
+      ]
+    },
+    "BothOff": {
+      "counts": {
+        "front": 255,
+        "magnet_hardware": 30,
+        "outside_at_payload_plane": 90
+      },
+      "crossings_not_seen_at_either_endpoint": [],
+      "half_step_comparison": null,
+      "protected_crossing_rays": []
+    }
+  }
+}
