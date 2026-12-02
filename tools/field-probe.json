@@ -1,0 +1,22 @@
+{
+  "A": {
+    "Bz_nose_T_per_Aturn": -1.4994015089893252e-09,
+    "Bz_x0_T_per_Aturn": 1.0065239499897297e-08,
+    "upstream_integral_Tm_per_Aturn": -1.3023886355661903e-08
+  },
+  "B": {
+    "Bz_nose_T_per_Aturn": -1.0898642694941381e-09,
+    "Bz_x0_T_per_Aturn": -1.1811473008089659e-09,
+    "upstream_integral_Tm_per_Aturn": -8.52064696109264e-09
+  },
+  "C": {
+    "Bz_nose_T_per_Aturn": -6.528444954943102e-10,
+    "Bz_x0_T_per_Aturn": -1.2932260180199746e-09,
+    "upstream_integral_Tm_per_Aturn": -5.657893507367636e-09
+  },
+  "D": {
+    "Bz_nose_T_per_Aturn": -4.003630566810554e-10,
+    "Bz_x0_T_per_Aturn": -7.901916686856701e-10,
+    "upstream_integral_Tm_per_Aturn": -3.9374194175357985e-09
+  }
+}
