@@ -1,0 +1,1905 @@
+pair,beta,species,MAturn,ray,outcome,object,x_m,y_m,z_m
+A,0.5,H0,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+A,0.5,H0,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+A,0.5,H0,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+A,0.5,H0,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+A,0.5,H0,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+A,0.5,H0,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+A,0.5,H0,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+A,0.5,H0,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+A,0.5,H0,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+A,0.5,H0,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+A,0.5,H0,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+A,0.5,H0,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+A,0.5,H0,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+A,0.5,H0,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+A,0.5,H0,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+A,0.5,H0,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+A,0.5,H0,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+A,0.5,He0,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+A,0.5,He0,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+A,0.5,He0,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+A,0.5,He0,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+A,0.5,He0,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+A,0.5,He0,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+A,0.5,He0,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+A,0.5,He0,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+A,0.5,He0,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+A,0.5,He0,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+A,0.5,He0,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+A,0.5,He0,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+A,0.5,He0,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+A,0.5,He0,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+A,0.5,He0,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+A,0.5,He0,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+A,0.5,He0,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+A,0.5,H+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+A,0.5,H+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+A,0.5,H+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+A,0.5,H+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+A,0.5,H+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+A,0.5,H+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+A,0.5,H+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+A,0.5,H+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+A,0.5,H+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+A,0.5,H+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+A,0.5,H+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+A,0.5,H+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+A,0.5,H+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+A,0.5,H+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+A,0.5,H+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+A,0.5,H+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+A,0.5,H+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+A,0.5,H+,10.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,0.962353,0.0
+A,0.5,H+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.454498,-0.0
+A,0.5,H+,10.0,r1.5-1,front,Sacrificial sector 01,-4.273292,1.897291,1.067816
+A,0.5,H+,10.0,r1.5-2,front,Sacrificial sector 03,-4.450558,0.824298,1.504466
+A,0.5,H+,10.0,r1.5-3,front,Sacrificial sector 04,-4.649325,-0.248501,1.059942
+A,0.5,H+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-0.539577,0.0
+A,0.5,H+,10.0,r1.5-5,front,Sacrificial sector 09,-4.649325,-0.248501,-1.059942
+A,0.5,H+,10.0,r1.5-6,front,Sacrificial sector 10,-4.450557,0.824298,-1.504466
+A,0.5,H+,10.0,r1.5-7,front,Sacrificial sector 12,-4.273293,1.897291,-1.067816
+A,0.5,H+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.888154,0.0
+A,0.5,H+,10.0,r2.95-1,front,Sacrificial sector 02,-3.389826,2.976982,2.111113
+A,0.5,H+,10.0,r2.95-2,front,Sacrificial sector 03,-3.798626,0.857852,2.960512
+A,0.5,H+,10.0,r2.95-3,front,Sacrificial sector 05,-4.155796,-1.249111,2.076849
+A,0.5,H+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.000679,0.0
+A,0.5,H+,10.0,r2.95-5,front,Sacrificial sector 08,-4.155795,-1.249111,-2.076849
+A,0.5,H+,10.0,r2.95-6,front,Sacrificial sector 10,-3.798626,0.857852,-2.960512
+A,0.5,H+,10.0,r2.95-7,front,Sacrificial sector 11,-3.389826,2.976982,-2.111113
+A,0.5,H+,30.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,2.898277,-0.0
+A,0.5,H+,30.0,r1.5-0,outside_at_payload_plane,,22.0,-58.562868,0.0
+A,0.5,H+,30.0,r1.5-1,front,Sacrificial sector 01,-3.00022,3.872562,1.11138
+A,0.5,H+,30.0,r1.5-2,front,Sacrificial sector 02,-3.823098,2.624121,1.546293
+A,0.5,H+,30.0,r1.5-3,front,Sacrificial sector 02,-4.423924,1.439617,1.077816
+A,0.5,H+,30.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,1.411111,0.0
+A,0.5,H+,30.0,r1.5-5,front,Sacrificial sector 11,-4.423924,1.439617,-1.077816
+A,0.5,H+,30.0,r1.5-6,front,Sacrificial sector 11,-3.823098,2.624121,-1.546293
+A,0.5,H+,30.0,r1.5-7,front,Sacrificial sector 12,-3.00022,3.872562,-1.11138
+A,0.5,H+,30.0,r2.95-0,outside_at_payload_plane,,22.0,11.522935,0.0
+A,0.5,H+,30.0,r2.95-1,outside_at_payload_plane,,22.0,19.653089,-9.452046
+A,0.5,H+,30.0,r2.95-2,outside_at_payload_plane,,22.0,66.57171,-84.750929
+A,0.5,H+,30.0,r2.95-3,front,Sacrificial sector 03,-4.291146,0.417579,2.098176
+A,0.5,H+,30.0,r2.95-4,front,Central replaceable nose boss,-4.682769,-0.513372,0.0
+A,0.5,H+,30.0,r2.95-5,front,Sacrificial sector 10,-4.291146,0.417579,-2.098176
+A,0.5,H+,30.0,r2.95-6,outside_at_payload_plane,,22.0,66.57171,84.750929
+A,0.5,H+,30.0,r2.95-7,outside_at_payload_plane,,22.0,19.653089,9.452046
+A,0.5,H+,100.0,center,outside_at_payload_plane,,22.0,153.535879,-0.0
+A,0.5,H+,100.0,r1.5-0,outside_at_payload_plane,,22.0,83.870108,0.0
+A,0.5,H+,100.0,r1.5-1,outside_at_payload_plane,,22.0,99.253561,19.288154
+A,0.5,H+,100.0,r1.5-2,unresolved,,20.550654,181.209576,52.809132
+A,0.5,H+,100.0,r1.5-3,unresolved,,6.957665,185.702047,34.96703
+A,0.5,H+,100.0,r1.5-4,unresolved,,4.553212,188.563526,0.0
+A,0.5,H+,100.0,r1.5-5,unresolved,,6.957665,185.702047,-34.96703
+A,0.5,H+,100.0,r1.5-6,unresolved,,20.550654,181.209576,-52.809132
+A,0.5,H+,100.0,r1.5-7,outside_at_payload_plane,,22.0,99.253561,-19.288154
+A,0.5,H+,100.0,r2.95-0,outside_at_payload_plane,,22.0,61.741814,0.0
+A,0.5,H+,100.0,r2.95-1,outside_at_payload_plane,,22.0,74.937038,30.310654
+A,0.5,H+,100.0,r2.95-2,unresolved,,8.405051,151.617322,114.43811
+A,0.5,H+,100.0,r2.95-3,unresolved,,-21.619742,171.645956,75.41151
+A,0.5,H+,100.0,r2.95-4,unresolved,,-16.156508,186.714374,0.0
+A,0.5,H+,100.0,r2.95-5,unresolved,,-21.619742,171.645956,-75.41151
+A,0.5,H+,100.0,r2.95-6,unresolved,,8.405051,151.617322,-114.43811
+A,0.5,H+,100.0,r2.95-7,outside_at_payload_plane,,22.0,74.937038,-30.310654
+A,0.5,He+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+A,0.5,He+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+A,0.5,He+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+A,0.5,He+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+A,0.5,He+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+A,0.5,He+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+A,0.5,He+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+A,0.5,He+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+A,0.5,He+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+A,0.5,He+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+A,0.5,He+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+A,0.5,He+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+A,0.5,He+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+A,0.5,He+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+A,0.5,He+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+A,0.5,He+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+A,0.5,He+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+A,0.5,He+,10.0,center,front,Central replaceable nose boss,-4.685,0.204494,0.0
+A,0.5,He+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.740689,0.0
+A,0.5,He+,10.0,r1.5-1,front,Sacrificial sector 02,-4.470436,1.267818,1.061817
+A,0.5,He+,10.0,r1.5-2,front,Sacrificial sector 03,-4.515235,0.206213,1.500279
+A,0.5,He+,10.0,r1.5-3,front,Sacrificial sector 05,-4.564428,-0.855029,1.059906
+A,0.5,He+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.258937,0.0
+A,0.5,He+,10.0,r1.5-5,front,Sacrificial sector 08,-4.564428,-0.855029,-1.059906
+A,0.5,He+,10.0,r1.5-6,front,Sacrificial sector 10,-4.515235,0.206213,-1.500279
+A,0.5,He+,10.0,r1.5-7,front,Sacrificial sector 11,-4.470436,1.267818,-1.061817
+A,0.5,He+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.187071,0.0
+A,0.5,He+,10.0,r2.95-1,front,Sacrificial sector 02,-3.780757,2.302838,2.090578
+A,0.5,He+,10.0,r2.95-2,front,Sacrificial sector 03,-3.880124,0.214201,2.950652
+A,0.5,He+,10.0,r2.95-3,front,Sacrificial sector 05,-3.976503,-1.872537,2.082348
+A,0.5,He+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.712225,0.0
+A,0.5,He+,10.0,r2.95-5,front,Sacrificial sector 08,-3.976503,-1.872537,-2.082348
+A,0.5,He+,10.0,r2.95-6,front,Sacrificial sector 10,-3.880124,0.214201,-2.950652
+A,0.5,He+,10.0,r2.95-7,front,Sacrificial sector 11,-3.780757,2.302838,-2.090578
+A,0.5,He+,30.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,0.726497,-0.0
+A,0.5,He+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.221115,-0.0
+A,0.5,He+,30.0,r1.5-1,front,Sacrificial sector 02,-4.359419,1.687809,1.065396
+A,0.5,He+,30.0,r1.5-2,front,Sacrificial sector 03,-4.479423,0.62071,1.502529
+A,0.5,He+,30.0,r1.5-3,front,Sacrificial sector 04,-4.632508,-0.446838,1.059561
+A,0.5,He+,30.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-0.775513,0.0
+A,0.5,He+,30.0,r1.5-5,front,Sacrificial sector 09,-4.632508,-0.446838,-1.059561
+A,0.5,He+,30.0,r1.5-6,front,Sacrificial sector 10,-4.479423,0.62071,-1.502529
+A,0.5,He+,30.0,r1.5-7,front,Sacrificial sector 11,-4.359419,1.687809,-1.065396
+A,0.5,He+,30.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.659264,0.0
+A,0.5,He+,30.0,r2.95-1,front,Sacrificial sector 02,-3.549356,2.749386,2.1031
+A,0.5,He+,30.0,r2.95-2,front,Sacrificial sector 03,-3.836334,0.645365,2.955936
+A,0.5,He+,30.0,r2.95-3,front,Sacrificial sector 05,-4.10274,-1.451674,2.077815
+A,0.5,He+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.234382,0.0
+A,0.5,He+,30.0,r2.95-5,front,Sacrificial sector 08,-4.10274,-1.451674,-2.077815
+A,0.5,He+,30.0,r2.95-6,front,Sacrificial sector 10,-3.836334,0.645365,-2.955936
+A,0.5,He+,30.0,r2.95-7,front,Sacrificial sector 11,-3.549356,2.749386,-2.1031
+A,0.5,He+,100.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,2.428404,0.0
+A,0.5,He+,100.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.896989,0.0
+A,0.5,He+,100.0,r1.5-1,front,Sacrificial sector 01,-3.534773,3.30767,1.095257
+A,0.5,He+,100.0,r1.5-2,front,Sacrificial sector 02,-4.051365,2.154048,1.530992
+A,0.5,He+,100.0,r1.5-3,front,Sacrificial sector 02,-4.527981,1.01406,1.070801
+A,0.5,He+,100.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,0.935258,0.0
+A,0.5,He+,100.0,r1.5-5,front,Sacrificial sector 11,-4.527981,1.01406,-1.070801
+A,0.5,He+,100.0,r1.5-6,front,Sacrificial sector 11,-4.051365,2.154048,-1.530992
+A,0.5,He+,100.0,r1.5-7,front,Sacrificial sector 12,-3.534773,3.30767,-1.095257
+A,0.5,He+,100.0,r2.95-0,outside_at_payload_plane,,22.0,5.281627,0.0
+A,0.5,He+,100.0,r2.95-1,outside_at_payload_plane,,22.0,9.971768,-11.554152
+A,0.5,He+,100.0,r2.95-2,front,Sacrificial sector 02,-3.25618,2.281038,3.026553
+A,0.5,He+,100.0,r2.95-3,front,Sacrificial sector 03,-4.270332,0.013226,2.088145
+A,0.5,He+,100.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-0.532309,0.0
+A,0.5,He+,100.0,r2.95-5,front,Sacrificial sector 10,-4.27055,0.013183,-2.088145
+A,0.5,He+,100.0,r2.95-6,front,Sacrificial sector 11,-3.25618,2.281038,-3.026553
+A,0.5,He+,100.0,r2.95-7,outside_at_payload_plane,,22.0,9.971768,11.554152
+A,0.5,He2+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+A,0.5,He2+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+A,0.5,He2+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+A,0.5,He2+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+A,0.5,He2+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+A,0.5,He2+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+A,0.5,He2+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+A,0.5,He2+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+A,0.5,He2+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+A,0.5,He2+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+A,0.5,He2+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+A,0.5,He2+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+A,0.5,He2+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+A,0.5,He2+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+A,0.5,He2+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+A,0.5,He2+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+A,0.5,He2+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+A,0.5,He2+,10.0,center,front,Central replaceable nose boss,-4.685,0.409062,0.0
+A,0.5,He2+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.981112,0.0
+A,0.5,He2+,10.0,r1.5-1,front,Sacrificial sector 02,-4.417045,1.476842,1.063391
+A,0.5,He2+,10.0,r1.5-2,front,Sacrificial sector 03,-4.501646,0.412995,1.501119
+A,0.5,He2+,10.0,r1.5-3,front,Sacrificial sector 05,-4.602457,-0.650514,1.059542
+A,0.5,He2+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.01739,0.0
+A,0.5,He2+,10.0,r1.5-5,front,Sacrificial sector 08,-4.602457,-0.650514,-1.059542
+A,0.5,He2+,10.0,r1.5-6,front,Sacrificial sector 10,-4.501646,0.412995,-1.501119
+A,0.5,He2+,10.0,r1.5-7,front,Sacrificial sector 11,-4.417045,1.476842,-1.063391
+A,0.5,He2+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.423544,-0.0
+A,0.5,He2+,10.0,r2.95-1,front,Sacrificial sector 02,-3.66831,2.523894,2.096265
+A,0.5,He2+,10.0,r2.95-2,front,Sacrificial sector 03,-3.863545,0.429159,2.95262
+A,0.5,He2+,10.0,r2.95-3,front,Sacrificial sector 05,-4.042423,-1.661172,2.079643
+A,0.5,He2+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.473635,0.0
+A,0.5,He2+,10.0,r2.95-5,front,Sacrificial sector 08,-4.042423,-1.661172,-2.079643
+A,0.5,He2+,10.0,r2.95-6,front,Sacrificial sector 10,-3.863545,0.429159,-2.95262
+A,0.5,He2+,10.0,r2.95-7,front,Sacrificial sector 11,-3.66831,2.523894,-2.096265
+A,0.5,He2+,30.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,1.454371,0.0
+A,0.5,He2+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.9402,-0.0
+A,0.5,He2+,30.0,r1.5-1,front,Sacrificial sector 01,-4.081364,2.345329,1.074415
+A,0.5,He2+,30.0,r1.5-2,front,Sacrificial sector 02,-4.370873,1.254337,1.51038
+A,0.5,He2+,30.0,r1.5-3,front,Sacrificial sector 03,-4.651194,0.167268,1.061901
+A,0.5,He2+,30.0,r1.5-4,front,Central replaceable nose boss,-4.685,-0.273098,0.0
+A,0.5,He2+,30.0,r1.5-5,front,Sacrificial sector 10,-4.651194,0.167268,-1.061901
+A,0.5,He2+,30.0,r1.5-6,front,Sacrificial sector 11,-4.370873,1.254337,-1.51038
+A,0.5,He2+,30.0,r1.5-7,front,Sacrificial sector 12,-4.081364,2.345329,-1.074415
+A,0.5,He2+,30.0,r2.95-0,outside_at_payload_plane,,22.0,-8.597371,-0.0
+A,0.5,He2+,30.0,r2.95-1,front,Sacrificial sector 02,-2.914875,3.490864,2.133336
+A,0.5,He2+,30.0,r2.95-2,front,Sacrificial sector 03,-3.688822,1.309942,2.974677
+A,0.5,He2+,30.0,r2.95-3,front,Sacrificial sector 04,-4.244688,-0.829507,2.077323
+A,0.5,He2+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.51094,0.0
+A,0.5,He2+,30.0,r2.95-5,front,Sacrificial sector 09,-4.244688,-0.829507,-2.077323
+A,0.5,He2+,30.0,r2.95-6,front,Sacrificial sector 10,-3.688822,1.309942,-2.974677
+A,0.5,He2+,30.0,r2.95-7,front,Sacrificial sector 11,-2.914875,3.490864,-2.133336
+A,0.5,He2+,100.0,center,outside_at_payload_plane,,22.0,17.039296,0.0
+A,0.5,He2+,100.0,r1.5-0,outside_at_payload_plane,,22.0,28.425331,-0.0
+A,0.5,He2+,100.0,r1.5-1,outside_at_payload_plane,,22.0,31.705895,-2.608173
+A,0.5,He2+,100.0,r1.5-2,outside_at_payload_plane,,22.0,33.689401,-9.106741
+A,0.5,He2+,100.0,r1.5-3,front,Sacrificial sector 01,-3.175273,3.702455,1.142814
+A,0.5,He2+,100.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,3.461232,0.0
+A,0.5,He2+,100.0,r1.5-5,front,Sacrificial sector 12,-3.175273,3.702455,-1.142814
+A,0.5,He2+,100.0,r1.5-6,outside_at_payload_plane,,22.0,33.689401,9.106741
+A,0.5,He2+,100.0,r1.5-7,outside_at_payload_plane,,22.0,31.705895,2.608173
+A,0.5,He2+,100.0,r2.95-0,outside_at_payload_plane,,22.0,30.357317,-0.0
+A,0.5,He2+,100.0,r2.95-1,outside_at_payload_plane,,22.0,41.660733,6.323146
+A,0.5,He2+,100.0,r2.95-2,unresolved,,16.292457,181.549542,35.798453
+A,0.5,He2+,100.0,r2.95-3,front,Sacrificial sector 02,-3.668942,2.437175,2.195954
+A,0.5,He2+,100.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,2.015952,0.0
+A,0.5,He2+,100.0,r2.95-5,front,Sacrificial sector 11,-3.668942,2.437175,-2.195954
+A,0.5,He2+,100.0,r2.95-6,unresolved,,16.292457,181.549542,-35.798453
+A,0.5,He2+,100.0,r2.95-7,outside_at_payload_plane,,22.0,41.660733,-6.323146
+A,0.9,H0,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+A,0.9,H0,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+A,0.9,H0,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+A,0.9,H0,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+A,0.9,H0,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+A,0.9,H0,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+A,0.9,H0,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+A,0.9,H0,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+A,0.9,H0,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+A,0.9,H0,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+A,0.9,H0,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+A,0.9,H0,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+A,0.9,H0,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+A,0.9,H0,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+A,0.9,H0,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+A,0.9,H0,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+A,0.9,H0,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+A,0.9,He0,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+A,0.9,He0,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+A,0.9,He0,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+A,0.9,He0,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+A,0.9,He0,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+A,0.9,He0,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+A,0.9,He0,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+A,0.9,He0,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+A,0.9,He0,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+A,0.9,He0,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+A,0.9,He0,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+A,0.9,He0,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+A,0.9,He0,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+A,0.9,He0,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+A,0.9,He0,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+A,0.9,He0,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+A,0.9,He0,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+A,0.9,H+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+A,0.9,H+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+A,0.9,H+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+A,0.9,H+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+A,0.9,H+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+A,0.9,H+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+A,0.9,H+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+A,0.9,H+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+A,0.9,H+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+A,0.9,H+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+A,0.9,H+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+A,0.9,H+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+A,0.9,H+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+A,0.9,H+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+A,0.9,H+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+A,0.9,H+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+A,0.9,H+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+A,0.9,H+,10.0,center,front,Central replaceable nose boss,-4.685,0.22719,0.0
+A,0.9,H+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.76738,0.0
+A,0.9,H+,10.0,r1.5-1,front,Sacrificial sector 02,-4.464762,1.290915,1.061971
+A,0.9,H+,10.0,r1.5-2,front,Sacrificial sector 03,-4.51423,0.22912,1.500344
+A,0.9,H+,10.0,r1.5-3,front,Sacrificial sector 05,-4.568915,-0.832285,1.059846
+A,0.9,H+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.232158,0.0
+A,0.9,H+,10.0,r1.5-5,front,Sacrificial sector 08,-4.568915,-0.832285,-1.059846
+A,0.9,H+,10.0,r1.5-6,front,Sacrificial sector 10,-4.51423,0.22912,-1.500344
+A,0.9,H+,10.0,r1.5-7,front,Sacrificial sector 11,-4.464762,1.290915,-1.061971
+A,0.9,H+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.21334,0.0
+A,0.9,H+,10.0,r2.95-1,front,Sacrificial sector 02,-3.768681,2.327146,2.091155
+A,0.9,H+,10.0,r2.95-2,front,Sacrificial sector 03,-3.878731,0.238007,2.950805
+A,0.9,H+,10.0,r2.95-3,front,Sacrificial sector 05,-3.983929,-1.848986,2.082004
+A,0.9,H+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.68579,0.0
+A,0.9,H+,10.0,r2.95-5,front,Sacrificial sector 08,-3.983929,-1.848986,-2.082004
+A,0.9,H+,10.0,r2.95-6,front,Sacrificial sector 10,-3.878731,0.238007,-2.950805
+A,0.9,H+,10.0,r2.95-7,front,Sacrificial sector 11,-3.768682,2.327146,-2.091155
+A,0.9,H+,30.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,0.807177,0.0
+A,0.9,H+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.30099,0.0
+A,0.9,H+,30.0,r1.5-1,front,Sacrificial sector 02,-4.330357,1.759123,1.066172
+A,0.9,H+,30.0,r1.5-2,front,Sacrificial sector 03,-4.470339,0.690191,1.503128
+A,0.9,H+,30.0,r1.5-3,front,Sacrificial sector 04,-4.640384,-0.379067,1.059651
+A,0.9,H+,30.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-0.694846,0.0
+A,0.9,H+,30.0,r1.5-5,front,Sacrificial sector 09,-4.640384,-0.379067,-1.059651
+A,0.9,H+,30.0,r1.5-6,front,Sacrificial sector 10,-4.470339,0.690191,-1.503128
+A,0.9,H+,30.0,r1.5-7,front,Sacrificial sector 11,-4.330357,1.759123,-1.066172
+A,0.9,H+,30.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.737638,-0.0
+A,0.9,H+,30.0,r2.95-1,front,Sacrificial sector 02,-3.50872,2.825527,2.105645
+A,0.9,H+,30.0,r2.95-2,front,Sacrificial sector 03,-3.824283,0.717833,2.95735
+A,0.9,H+,30.0,r2.95-3,front,Sacrificial sector 05,-4.121752,-1.382249,2.077396
+A,0.9,H+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.154515,0.0
+A,0.9,H+,30.0,r2.95-5,front,Sacrificial sector 08,-4.121752,-1.382249,-2.077396
+A,0.9,H+,30.0,r2.95-6,front,Sacrificial sector 10,-3.824283,0.717833,-2.95735
+A,0.9,H+,30.0,r2.95-7,front,Sacrificial sector 11,-3.50872,2.825527,-2.105645
+A,0.9,H+,100.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,2.69987,0.0
+A,0.9,H+,100.0,r1.5-0,support,Recessed truss diagonal.007,5.750094,-2.401035,0.0
+A,0.9,H+,100.0,r1.5-1,front,Sacrificial sector 01,-3.261347,3.619754,1.103896
+A,0.9,H+,100.0,r1.5-2,front,Sacrificial sector 02,-3.940254,2.418756,1.539212
+A,0.9,H+,100.0,r1.5-3,front,Sacrificial sector 02,-4.47002,1.258546,1.074619
+A,0.9,H+,100.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,1.209981,0.0
+A,0.9,H+,100.0,r1.5-5,front,Sacrificial sector 11,-4.47002,1.258546,-1.074619
+A,0.9,H+,100.0,r1.5-6,front,Sacrificial sector 11,-3.940254,2.418756,-1.539212
+A,0.9,H+,100.0,r1.5-7,front,Sacrificial sector 12,-3.261347,3.619754,-1.103896
+A,0.9,H+,100.0,r2.95-0,outside_at_payload_plane,,22.0,9.023768,-0.0
+A,0.9,H+,100.0,r2.95-1,outside_at_payload_plane,,22.0,15.969673,-10.651921
+A,0.9,H+,100.0,r2.95-2,front,Sacrificial sector 02,-3.034871,2.593535,3.049868
+A,0.9,H+,100.0,r2.95-3,front,Sacrificial sector 03,-4.306489,0.241603,2.093466
+A,0.9,H+,100.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-0.25731,0.0
+A,0.9,H+,100.0,r2.95-5,front,Sacrificial sector 10,-4.306489,0.241603,-2.093466
+A,0.9,H+,100.0,r2.95-6,front,Sacrificial sector 11,-3.034871,2.593535,-3.049868
+A,0.9,H+,100.0,r2.95-7,outside_at_payload_plane,,22.0,15.969673,10.651921
+A,0.9,He+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+A,0.9,He+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+A,0.9,He+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+A,0.9,He+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+A,0.9,He+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+A,0.9,He+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+A,0.9,He+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+A,0.9,He+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+A,0.9,He+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+A,0.9,He+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+A,0.9,He+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+A,0.9,He+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+A,0.9,He+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+A,0.9,He+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+A,0.9,He+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+A,0.9,He+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+A,0.9,He+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+A,0.9,He+,10.0,center,front,Central replaceable nose boss,-4.685,0.057181,-0.0
+A,0.9,He+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.567338,0.0
+A,0.9,He+,10.0,r1.5-1,front,Sacrificial sector 02,-4.506485,1.118418,1.060943
+A,0.9,He+,10.0,r1.5-2,front,Sacrificial sector 03,-4.51951,0.057639,1.500022
+A,0.9,He+,10.0,r1.5-3,front,Sacrificial sector 05,-4.532851,-1.003021,1.060409
+A,0.9,He+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.432633,0.0
+A,0.9,He+,10.0,r1.5-5,front,Sacrificial sector 08,-4.532851,-1.003021,-1.060409
+A,0.9,He+,10.0,r1.5-6,front,Sacrificial sector 10,-4.519511,0.057639,-1.500022
+A,0.9,He+,10.0,r1.5-7,front,Sacrificial sector 11,-4.506485,1.118418,-1.060943
+A,0.9,He+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.01636,-0.0
+A,0.9,He+,10.0,r2.95-1,front,Sacrificial sector 02,-3.856934,2.14623,2.087151
+A,0.9,He+,10.0,r2.95-2,front,Sacrificial sector 03,-3.885254,0.059866,2.950051
+A,0.9,He+,10.0,r2.95-3,front,Sacrificial sector 05,-3.913873,-2.025982,2.084857
+A,0.9,He+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.883585,0.0
+A,0.9,He+,10.0,r2.95-5,front,Sacrificial sector 08,-3.913873,-2.025982,-2.084857
+A,0.9,He+,10.0,r2.95-6,front,Sacrificial sector 10,-3.885254,0.059866,-2.950051
+A,0.9,He+,10.0,r2.95-7,front,Sacrificial sector 11,-3.856934,2.14623,-2.087151
+A,0.9,He+,30.0,center,front,Central replaceable nose boss,-4.685,0.171543,-0.0
+A,0.9,He+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.70193,0.0
+A,0.9,He+,30.0,r1.5-1,front,Sacrificial sector 02,-4.478663,1.234322,1.061603
+A,0.9,He+,30.0,r1.5-2,front,Sacrificial sector 03,-4.51669,0.172963,1.500196
+A,0.9,He+,30.0,r1.5-3,front,Sacrificial sector 05,-4.557581,-0.888071,1.060001
+A,0.9,He+,30.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.297807,0.0
+A,0.9,He+,30.0,r1.5-5,front,Sacrificial sector 08,-4.557581,-0.888071,-1.060001
+A,0.9,He+,30.0,r1.5-6,front,Sacrificial sector 10,-4.51669,0.172963,-1.500196
+A,0.9,He+,30.0,r1.5-7,front,Sacrificial sector 11,-4.478663,1.234322,-1.061603
+A,0.9,He+,30.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.148918,-0.0
+A,0.9,He+,30.0,r2.95-1,front,Sacrificial sector 02,-3.797898,2.267639,2.089764
+A,0.9,He+,30.0,r2.95-2,front,Sacrificial sector 03,-3.882128,0.179652,2.950459
+A,0.9,He+,30.0,r2.95-3,front,Sacrificial sector 05,-3.965217,-1.906768,2.082868
+A,0.9,He+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.750587,0.0
+A,0.9,He+,30.0,r2.95-5,front,Sacrificial sector 08,-3.965217,-1.906768,-2.082868
+A,0.9,He+,30.0,r2.95-6,front,Sacrificial sector 10,-3.882128,0.179652,-2.950459
+A,0.9,He+,30.0,r2.95-7,front,Sacrificial sector 11,-3.797898,2.267639,-2.089764
+A,0.9,He+,100.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,0.677128,-0.0
+A,0.9,He+,100.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.172219,-0.0
+A,0.9,He+,100.0,r1.5-1,front,Sacrificial sector 02,-4.372211,1.644595,1.064951
+A,0.9,He+,100.0,r1.5-2,front,Sacrificial sector 03,-4.484711,0.578262,1.502194
+A,0.9,He+,100.0,r1.5-3,front,Sacrificial sector 04,-4.62713,-0.48832,1.059527
+A,0.9,He+,100.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-0.824852,0.0
+A,0.9,He+,100.0,r1.5-5,front,Sacrificial sector 09,-4.62713,-0.48832,-1.059527
+A,0.9,He+,100.0,r1.5-6,front,Sacrificial sector 10,-4.484711,0.578262,-1.502194
+A,0.9,He+,100.0,r1.5-7,front,Sacrificial sector 11,-4.372211,1.644595,-1.064951
+A,0.9,He+,100.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.611268,0.0
+A,0.9,He+,100.0,r2.95-1,front,Sacrificial sector 02,-3.574064,2.703044,2.10161
+A,0.9,He+,100.0,r2.95-2,front,Sacrificial sector 03,-3.842628,0.601161,2.955149
+A,0.9,He+,100.0,r2.95-3,front,Sacrificial sector 05,-4.091062,-1.494256,2.078118
+A,0.9,He+,100.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.283213,0.0
+A,0.9,He+,100.0,r2.95-5,front,Sacrificial sector 08,-4.091062,-1.494256,-2.078118
+A,0.9,He+,100.0,r2.95-6,front,Sacrificial sector 10,-3.842628,0.601161,-2.955149
+A,0.9,He+,100.0,r2.95-7,front,Sacrificial sector 11,-3.574064,2.703044,-2.10161
+A,0.9,He2+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+A,0.9,He2+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+A,0.9,He2+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+A,0.9,He2+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+A,0.9,He2+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+A,0.9,He2+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+A,0.9,He2+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+A,0.9,He2+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+A,0.9,He2+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+A,0.9,He2+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+A,0.9,He2+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+A,0.9,He2+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+A,0.9,He2+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+A,0.9,He2+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+A,0.9,He2+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+A,0.9,He2+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+A,0.9,He2+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+A,0.9,He2+,10.0,center,front,Central replaceable nose boss,-4.685,0.114377,0.0
+A,0.9,He2+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.634666,0.0
+A,0.9,He2+,10.0,r1.5-1,front,Sacrificial sector 02,-4.492905,1.176317,1.061257
+A,0.9,He2+,10.0,r1.5-2,front,Sacrificial sector 03,-4.518418,0.115306,1.500087
+A,0.9,He2+,10.0,r1.5-3,front,Sacrificial sector 05,-4.545515,-0.945478,1.060189
+A,0.9,He2+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.365217,0.0
+A,0.9,He2+,10.0,r1.5-5,front,Sacrificial sector 08,-4.545515,-0.945478,-1.060189
+A,0.9,He2+,10.0,r1.5-6,front,Sacrificial sector 10,-4.518418,0.115306,-1.500087
+A,0.9,He2+,10.0,r1.5-7,front,Sacrificial sector 11,-4.492905,1.176317,-1.061257
+A,0.9,He2+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.082683,-0.0
+A,0.9,He2+,10.0,r2.95-1,front,Sacrificial sector 02,-3.827497,2.206804,2.088418
+A,0.9,He2+,10.0,r2.95-2,front,Sacrificial sector 03,-3.883905,0.119763,2.950204
+A,0.9,He2+,10.0,r2.95-3,front,Sacrificial sector 05,-3.941405,-1.966254,2.083825
+A,0.9,He2+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.817096,0.0
+A,0.9,He2+,10.0,r2.95-5,front,Sacrificial sector 08,-3.941405,-1.966254,-2.083825
+A,0.9,He2+,10.0,r2.95-6,front,Sacrificial sector 10,-3.883905,0.119763,-2.950204
+A,0.9,He2+,10.0,r2.95-7,front,Sacrificial sector 11,-3.827497,2.206804,-2.088418
+A,0.9,He2+,30.0,center,front,Central replaceable nose boss,-4.685,0.343144,-0.0
+A,0.9,He2+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.903678,-0.0
+A,0.9,He2+,30.0,r1.5-1,front,Sacrificial sector 02,-4.434594,1.409282,1.062837
+A,0.9,He2+,30.0,r1.5-2,front,Sacrificial sector 03,-4.506944,0.346281,1.500786
+A,0.9,He2+,30.0,r1.5-3,front,Sacrificial sector 05,-4.590988,-0.716308,1.059617
+A,0.9,He2+,30.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.095269,0.0
+A,0.9,He2+,30.0,r1.5-5,front,Sacrificial sector 08,-4.590988,-0.716308,-1.059617
+A,0.9,He2+,30.0,r1.5-6,front,Sacrificial sector 10,-4.506944,0.346281,-1.500786
+A,0.9,He2+,30.0,r1.5-7,front,Sacrificial sector 11,-4.434594,1.409282,-1.062837
+A,0.9,He2+,30.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.347419,-0.0
+A,0.9,He2+,30.0,r2.95-1,front,Sacrificial sector 02,-3.704927,2.452193,2.094311
+A,0.9,He2+,30.0,r2.95-2,front,Sacrificial sector 03,-3.870141,0.359776,2.951841
+A,0.9,He2+,30.0,r2.95-3,front,Sacrificial sector 05,-4.021681,-1.72907,2.080417
+A,0.9,He2+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.550597,0.0
+A,0.9,He2+,30.0,r2.95-5,front,Sacrificial sector 08,-4.021681,-1.72907,-2.080417
+A,0.9,He2+,30.0,r2.95-6,front,Sacrificial sector 10,-3.870141,0.359776,-2.951841
+A,0.9,He2+,30.0,r2.95-7,front,Sacrificial sector 11,-3.704927,2.452193,-2.094311
+A,0.9,He2+,100.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,1.355391,-0.0
+A,0.9,He2+,100.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.842617,0.0
+A,0.9,He2+,100.0,r1.5-1,front,Sacrificial sector 01,-4.121016,2.254002,1.072911
+A,0.9,He2+,100.0,r1.5-2,front,Sacrificial sector 02,-4.388687,1.167187,1.50898
+A,0.9,He2+,100.0,r1.5-3,front,Sacrificial sector 03,-4.652546,0.083437,1.061379
+A,0.9,He2+,100.0,r1.5-4,front,Central replaceable nose boss,-4.685,-0.35681,0.0
+A,0.9,He2+,100.0,r1.5-5,front,Sacrificial sector 10,-4.652546,0.083437,-1.061379
+A,0.9,He2+,100.0,r1.5-6,front,Sacrificial sector 11,-4.388687,1.167187,-1.50898
+A,0.9,He2+,100.0,r1.5-7,front,Sacrificial sector 12,-4.121016,2.254002,-1.072911
+A,0.9,He2+,100.0,r2.95-0,outside_at_payload_plane,,22.0,-9.087881,-0.0
+A,0.9,He2+,100.0,r2.95-1,front,Sacrificial sector 02,-3.048779,3.37922,2.128014
+A,0.9,He2+,100.0,r2.95-2,front,Sacrificial sector 03,-3.713862,1.217895,2.971298
+A,0.9,He2+,100.0,r2.95-3,front,Sacrificial sector 04,-4.229599,-0.913754,2.076962
+A,0.9,He2+,100.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.609705,0.0
+A,0.9,He2+,100.0,r2.95-5,front,Sacrificial sector 09,-4.229599,-0.913754,-2.076962
+A,0.9,He2+,100.0,r2.95-6,front,Sacrificial sector 10,-3.713862,1.217895,-2.971298
+A,0.9,He2+,100.0,r2.95-7,front,Sacrificial sector 11,-3.048778,3.37922,-2.128014
+B,0.5,H0,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+B,0.5,H0,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+B,0.5,H0,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+B,0.5,H0,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+B,0.5,H0,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+B,0.5,H0,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+B,0.5,H0,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+B,0.5,H0,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+B,0.5,H0,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+B,0.5,H0,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+B,0.5,H0,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+B,0.5,H0,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+B,0.5,H0,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+B,0.5,H0,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+B,0.5,H0,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+B,0.5,H0,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+B,0.5,H0,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+B,0.5,He0,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+B,0.5,He0,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+B,0.5,He0,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+B,0.5,He0,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+B,0.5,He0,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+B,0.5,He0,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+B,0.5,He0,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+B,0.5,He0,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+B,0.5,He0,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+B,0.5,He0,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+B,0.5,He0,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+B,0.5,He0,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+B,0.5,He0,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+B,0.5,He0,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+B,0.5,He0,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+B,0.5,He0,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+B,0.5,He0,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+B,0.5,H+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+B,0.5,H+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+B,0.5,H+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+B,0.5,H+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+B,0.5,H+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+B,0.5,H+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+B,0.5,H+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+B,0.5,H+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+B,0.5,H+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+B,0.5,H+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+B,0.5,H+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+B,0.5,H+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+B,0.5,H+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+B,0.5,H+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+B,0.5,H+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+B,0.5,H+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+B,0.5,H+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+B,0.5,H+,10.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,0.716796,0.0
+B,0.5,H+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.212589,-0.0
+B,0.5,H+,10.0,r1.5-1,front,Sacrificial sector 02,-4.359974,1.687226,1.064126
+B,0.5,H+,10.0,r1.5-2,front,Sacrificial sector 03,-4.479684,0.620036,1.501927
+B,0.5,H+,10.0,r1.5-3,front,Sacrificial sector 04,-4.632495,-0.44589,1.059995
+B,0.5,H+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-0.784589,0.0
+B,0.5,H+,10.0,r1.5-5,front,Sacrificial sector 09,-4.632495,-0.44589,-1.059995
+B,0.5,H+,10.0,r1.5-6,front,Sacrificial sector 10,-4.479684,0.620036,-1.501927
+B,0.5,H+,10.0,r1.5-7,front,Sacrificial sector 11,-4.359974,1.687226,-1.064126
+B,0.5,H+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.653492,0.0
+B,0.5,H+,10.0,r2.95-1,front,Sacrificial sector 02,-3.555152,2.741974,2.098269
+B,0.5,H+,10.0,r2.95-2,front,Sacrificial sector 03,-3.838627,0.637205,2.954312
+B,0.5,H+,10.0,r2.95-3,front,Sacrificial sector 05,-4.10087,-1.454671,2.080514
+B,0.5,H+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.241189,0.0
+B,0.5,H+,10.0,r2.95-5,front,Sacrificial sector 08,-4.10087,-1.454671,-2.080514
+B,0.5,H+,10.0,r2.95-6,front,Sacrificial sector 10,-3.838627,0.637205,-2.954312
+B,0.5,H+,10.0,r2.95-7,front,Sacrificial sector 11,-3.555152,2.741974,-2.098269
+B,0.5,H+,30.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,2.152756,0.0
+B,0.5,H+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.631655,-0.0
+B,0.5,H+,30.0,r1.5-1,front,Sacrificial sector 01,-3.705658,3.036618,1.082264
+B,0.5,H+,30.0,r1.5-2,front,Sacrificial sector 02,-4.147783,1.910113,1.518851
+B,0.5,H+,30.0,r1.5-3,front,Sacrificial sector 02,-4.574136,0.796799,1.066745
+B,0.5,H+,30.0,r1.5-4,front,Central replaceable nose boss,-4.685,0.348022,0.0
+B,0.5,H+,30.0,r1.5-5,front,Sacrificial sector 11,-4.574135,0.796799,-1.066745
+B,0.5,H+,30.0,r1.5-6,front,Sacrificial sector 11,-4.147783,1.910113,-1.518851
+B,0.5,H+,30.0,r1.5-7,front,Sacrificial sector 12,-3.705658,3.036618,-1.082264
+B,0.5,H+,30.0,r2.95-0,outside_at_payload_plane,,22.0,10.461465,-0.0
+B,0.5,H+,30.0,r2.95-1,outside_at_payload_plane,,22.0,16.990712,-7.311095
+B,0.5,H+,30.0,r2.95-2,front,Sacrificial sector 02,-3.453112,1.97166,2.992858
+B,0.5,H+,30.0,r2.95-3,front,Sacrificial sector 04,-4.311175,-0.214109,2.086587
+B,0.5,H+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-0.804633,0.0
+B,0.5,H+,30.0,r2.95-5,front,Sacrificial sector 09,-4.311175,-0.214109,-2.086587
+B,0.5,H+,30.0,r2.95-6,front,Sacrificial sector 11,-3.453112,1.97166,-2.992858
+B,0.5,H+,30.0,r2.95-7,outside_at_payload_plane,,22.0,16.990712,7.311095
+B,0.5,H+,100.0,center,outside_at_payload_plane,,22.0,125.712085,-0.0
+B,0.5,H+,100.0,r1.5-0,outside_at_payload_plane,,22.0,70.582234,-0.0
+B,0.5,H+,100.0,r1.5-1,outside_at_payload_plane,,22.0,82.805661,15.943164
+B,0.5,H+,100.0,r1.5-2,outside_at_payload_plane,,22.0,159.957435,46.476326
+B,0.5,H+,100.0,r1.5-3,unresolved,,10.365294,182.391017,34.343912
+B,0.5,H+,100.0,r1.5-4,unresolved,,8.003631,185.195648,0.0
+B,0.5,H+,100.0,r1.5-5,unresolved,,10.365294,182.391017,-34.343912
+B,0.5,H+,100.0,r1.5-6,outside_at_payload_plane,,22.0,159.957435,-46.476326
+B,0.5,H+,100.0,r1.5-7,outside_at_payload_plane,,22.0,82.805661,-15.943164
+B,0.5,H+,100.0,r2.95-0,outside_at_payload_plane,,22.0,52.983305,-0.0
+B,0.5,H+,100.0,r2.95-1,outside_at_payload_plane,,22.0,63.40398,25.270681
+B,0.5,H+,100.0,r2.95-2,unresolved,,11.79654,148.980257,112.337546
+B,0.5,H+,100.0,r2.95-3,unresolved,,-17.659917,168.614862,74.059996
+B,0.5,H+,100.0,r2.95-4,unresolved,,-12.312158,183.37953,0.0
+B,0.5,H+,100.0,r2.95-5,unresolved,,-17.659917,168.614862,-74.059996
+B,0.5,H+,100.0,r2.95-6,unresolved,,11.79654,148.980257,-112.337546
+B,0.5,H+,100.0,r2.95-7,outside_at_payload_plane,,22.0,63.40398,-25.270681
+B,0.5,He+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+B,0.5,He+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+B,0.5,He+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+B,0.5,He+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+B,0.5,He+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+B,0.5,He+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+B,0.5,He+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+B,0.5,He+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+B,0.5,He+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+B,0.5,He+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+B,0.5,He+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+B,0.5,He+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+B,0.5,He+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+B,0.5,He+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+B,0.5,He+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+B,0.5,He+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+B,0.5,He+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+B,0.5,He+,10.0,center,front,Central replaceable nose boss,-4.685,0.154767,0.0
+B,0.5,He+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.679595,-0.0
+B,0.5,He+,10.0,r1.5-1,front,Sacrificial sector 02,-4.482975,1.216967,1.061257
+B,0.5,He+,10.0,r1.5-2,front,Sacrificial sector 03,-4.517336,0.155592,1.500121
+B,0.5,He+,10.0,r1.5-3,front,Sacrificial sector 05,-4.553953,-0.905122,1.06024
+B,0.5,He+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.320227,0.0
+B,0.5,He+,10.0,r1.5-5,front,Sacrificial sector 08,-4.553953,-0.905122,-1.06024
+B,0.5,He+,10.0,r1.5-6,front,Sacrificial sector 10,-4.517336,0.155592,-1.500121
+B,0.5,He+,10.0,r1.5-7,front,Sacrificial sector 11,-4.482975,1.216967,-1.061257
+B,0.5,He+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.127538,-0.0
+B,0.5,He+,10.0,r2.95-1,front,Sacrificial sector 02,-3.807857,2.248083,2.08835
+B,0.5,He+,10.0,r2.95-2,front,Sacrificial sector 03,-3.883027,0.159816,2.95027
+B,0.5,He+,10.0,r2.95-3,front,Sacrificial sector 05,-3.95865,-1.925576,2.084013
+B,0.5,He+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.772126,0.0
+B,0.5,He+,10.0,r2.95-5,front,Sacrificial sector 08,-3.95865,-1.925576,-2.084013
+B,0.5,He+,10.0,r2.95-6,front,Sacrificial sector 10,-3.883027,0.159816,-2.95027
+B,0.5,He+,10.0,r2.95-7,front,Sacrificial sector 11,-3.807857,2.248083,-2.08835
+B,0.5,He+,30.0,center,front,Central replaceable nose boss,-4.685,0.464321,-0.0
+B,0.5,He+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.038285,0.0
+B,0.5,He+,30.0,r1.5-1,front,Sacrificial sector 02,-4.402452,1.53231,1.063001
+B,0.5,He+,30.0,r1.5-2,front,Sacrificial sector 03,-4.49668,0.467532,1.501094
+B,0.5,He+,30.0,r1.5-3,front,Sacrificial sector 04,-4.611345,-0.59584,1.059913
+B,0.5,He+,30.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-0.960107,0.0
+B,0.5,He+,30.0,r1.5-5,front,Sacrificial sector 09,-4.611345,-0.59584,-1.059913
+B,0.5,He+,30.0,r1.5-6,front,Sacrificial sector 10,-4.49668,0.467532,-1.501094
+B,0.5,He+,30.0,r1.5-7,front,Sacrificial sector 11,-4.402452,1.53231,-1.063001
+B,0.5,He+,30.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.481643,0.0
+B,0.5,He+,30.0,r2.95-1,front,Sacrificial sector 02,-3.641867,2.578189,2.094527
+B,0.5,He+,30.0,r2.95-2,front,Sacrificial sector 03,-3.858984,0.480362,2.952446
+B,0.5,He+,30.0,r2.95-3,front,Sacrificial sector 05,-4.057297,-1.607947,2.081293
+B,0.5,He+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.415326,0.0
+B,0.5,He+,30.0,r2.95-5,front,Sacrificial sector 08,-4.057297,-1.607947,-2.081293
+B,0.5,He+,30.0,r2.95-6,front,Sacrificial sector 10,-3.858984,0.480362,-2.952446
+B,0.5,He+,30.0,r2.95-7,front,Sacrificial sector 11,-3.641867,2.578189,-2.094527
+B,0.5,He+,100.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,1.805403,0.0
+B,0.5,He+,100.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.28943,0.0
+B,0.5,He+,100.0,r1.5-1,front,Sacrificial sector 01,-3.919694,2.69101,1.076077
+B,0.5,He+,100.0,r1.5-2,front,Sacrificial sector 02,-4.265587,1.587375,1.512877
+B,0.5,He+,100.0,r1.5-3,front,Sacrificial sector 03,-4.625516,0.490474,1.064055
+B,0.5,He+,100.0,r1.5-4,front,Central replaceable nose boss,-4.685,0.049027,0.0
+B,0.5,He+,100.0,r1.5-5,front,Sacrificial sector 10,-4.625516,0.490474,-1.064055
+B,0.5,He+,100.0,r1.5-6,front,Sacrificial sector 11,-4.265587,1.587375,-1.512877
+B,0.5,He+,100.0,r1.5-7,front,Sacrificial sector 12,-3.919694,2.69101,-1.076077
+B,0.5,He+,100.0,r2.95-0,outside_at_payload_plane,,22.0,5.253552,-0.0
+B,0.5,He+,100.0,r2.95-1,outside_at_payload_plane,,22.0,8.936758,-9.106846
+B,0.5,He+,100.0,r2.95-2,front,Sacrificial sector 03,-3.590764,1.635831,2.979108
+B,0.5,He+,100.0,r2.95-3,front,Sacrificial sector 04,-4.288044,-0.514588,2.083118
+B,0.5,He+,100.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.154223,0.0
+B,0.5,He+,100.0,r2.95-5,front,Sacrificial sector 09,-4.288044,-0.514588,-2.083118
+B,0.5,He+,100.0,r2.95-6,front,Sacrificial sector 10,-3.590763,1.635831,-2.979108
+B,0.5,He+,100.0,r2.95-7,outside_at_payload_plane,,22.0,8.936758,9.106846
+B,0.5,He2+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+B,0.5,He2+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+B,0.5,He2+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+B,0.5,He2+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+B,0.5,He2+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+B,0.5,He2+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+B,0.5,He2+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+B,0.5,He2+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+B,0.5,He2+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+B,0.5,He2+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+B,0.5,He2+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+B,0.5,He2+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+B,0.5,He2+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+B,0.5,He2+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+B,0.5,He2+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+B,0.5,He2+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+B,0.5,He2+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+B,0.5,He2+,10.0,center,front,Central replaceable nose boss,-4.685,0.309582,-0.0
+B,0.5,He2+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.859069,0.0
+B,0.5,He2+,10.0,r1.5-1,front,Sacrificial sector 02,-4.443686,1.374203,1.062035
+B,0.5,He2+,10.0,r1.5-2,front,Sacrificial sector 03,-4.509512,0.311415,1.500485
+B,0.5,He2+,10.0,r1.5-3,front,Sacrificial sector 05,-4.584678,-0.750188,1.059992
+B,0.5,He2+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.140216,0.0
+B,0.5,He2+,10.0,r1.5-5,front,Sacrificial sector 08,-4.584678,-0.750188,-1.059992
+B,0.5,He2+,10.0,r1.5-6,front,Sacrificial sector 10,-4.509512,0.311415,-1.500485
+B,0.5,He2+,10.0,r1.5-7,front,Sacrificial sector 11,-4.443686,1.374203,-1.062035
+B,0.5,He2+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.304797,-0.0
+B,0.5,He2+,10.0,r2.95-1,front,Sacrificial sector 02,-3.726246,2.412145,2.091195
+B,0.5,He2+,10.0,r2.95-2,front,Sacrificial sector 03,-3.8741,0.319903,2.951083
+B,0.5,He2+,10.0,r2.95-3,front,Sacrificial sector 05,-4.009417,-1.766244,2.082461
+B,0.5,He2+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.593856,0.0
+B,0.5,He2+,10.0,r2.95-5,front,Sacrificial sector 08,-4.009417,-1.766244,-2.082461
+B,0.5,He2+,10.0,r2.95-6,front,Sacrificial sector 10,-3.8741,0.319903,-2.951083
+B,0.5,He2+,10.0,r2.95-7,front,Sacrificial sector 11,-3.726246,2.412145,-2.091195
+B,0.5,He2+,30.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,1.082784,0.0
+B,0.5,He2+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.575347,-0.0
+B,0.5,He2+,30.0,r1.5-1,front,Sacrificial sector 01,-4.22332,2.016657,1.067146
+B,0.5,He2+,30.0,r1.5-2,front,Sacrificial sector 02,-4.431707,0.940075,1.504449
+B,0.5,He2+,30.0,r1.5-3,front,Sacrificial sector 04,-4.651972,-0.132972,1.060669
+B,0.5,He2+,30.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-0.418205,0.0
+B,0.5,He2+,30.0,r1.5-5,front,Sacrificial sector 09,-4.651972,-0.132972,-1.060669
+B,0.5,He2+,30.0,r1.5-6,front,Sacrificial sector 11,-4.431707,0.940075,-1.504449
+B,0.5,He2+,30.0,r1.5-7,front,Sacrificial sector 12,-4.22332,2.016657,-1.067146
+B,0.5,He2+,30.0,r2.95-0,front,Outer face retention band,-2.846641,4.004992,-0.0
+B,0.5,He2+,30.0,r2.95-1,front,Sacrificial sector 02,-3.298186,3.096115,2.108104
+B,0.5,He2+,30.0,r2.95-2,front,Sacrificial sector 03,-3.778336,0.96697,2.959986
+B,0.5,He2+,30.0,r2.95-3,front,Sacrificial sector 04,-4.18094,-1.137314,2.079987
+B,0.5,He2+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.877185,0.0
+B,0.5,He2+,30.0,r2.95-5,front,Sacrificial sector 09,-4.180941,-1.137314,-2.079987
+B,0.5,He2+,30.0,r2.95-6,front,Sacrificial sector 10,-3.778336,0.96697,-2.959986
+B,0.5,He2+,30.0,r2.95-7,front,Sacrificial sector 11,-3.298186,3.096115,-2.108104
+B,0.5,He2+,100.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,3.620691,-0.0
+B,0.5,He2+,100.0,r1.5-0,outside_at_payload_plane,,22.0,24.40354,0.0
+B,0.5,He2+,100.0,r1.5-1,outside_at_payload_plane,,22.0,26.987002,-1.904808
+B,0.5,He2+,100.0,r1.5-2,front,Sacrificial sector 01,-3.258071,3.448928,1.566555
+B,0.5,He2+,100.0,r1.5-3,front,Sacrificial sector 01,-4.152769,2.173186,1.087991
+B,0.5,He2+,100.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,2.14397,0.0
+B,0.5,He2+,100.0,r1.5-5,front,Sacrificial sector 12,-4.152769,2.173186,-1.087991
+B,0.5,He2+,100.0,r1.5-6,front,Sacrificial sector 12,-3.258071,3.448928,-1.566555
+B,0.5,He2+,100.0,r1.5-7,outside_at_payload_plane,,22.0,26.987002,1.904808
+B,0.5,He2+,100.0,r2.95-0,outside_at_payload_plane,,22.0,26.31023,-0.0
+B,0.5,He2+,100.0,r2.95-1,outside_at_payload_plane,,22.0,35.401159,5.590815
+B,0.5,He2+,100.0,r2.95-2,unresolved,,19.517406,178.227005,35.247086
+B,0.5,He2+,100.0,r2.95-3,front,Sacrificial sector 03,-4.171792,1.107579,2.117708
+B,0.5,He2+,100.0,r2.95-4,front,Central replaceable nose boss,-4.685,0.157257,0.0
+B,0.5,He2+,100.0,r2.95-5,front,Sacrificial sector 10,-4.171791,1.10758,-2.117708
+B,0.5,He2+,100.0,r2.95-6,unresolved,,19.517406,178.227005,-35.247086
+B,0.5,He2+,100.0,r2.95-7,outside_at_payload_plane,,22.0,35.401159,-5.590815
+B,0.9,H0,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+B,0.9,H0,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+B,0.9,H0,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+B,0.9,H0,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+B,0.9,H0,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+B,0.9,H0,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+B,0.9,H0,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+B,0.9,H0,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+B,0.9,H0,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+B,0.9,H0,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+B,0.9,H0,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+B,0.9,H0,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+B,0.9,H0,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+B,0.9,H0,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+B,0.9,H0,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+B,0.9,H0,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+B,0.9,H0,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+B,0.9,He0,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+B,0.9,He0,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+B,0.9,He0,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+B,0.9,He0,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+B,0.9,He0,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+B,0.9,He0,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+B,0.9,He0,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+B,0.9,He0,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+B,0.9,He0,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+B,0.9,He0,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+B,0.9,He0,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+B,0.9,He0,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+B,0.9,He0,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+B,0.9,He0,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+B,0.9,He0,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+B,0.9,He0,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+B,0.9,He0,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+B,0.9,H+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+B,0.9,H+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+B,0.9,H+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+B,0.9,H+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+B,0.9,H+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+B,0.9,H+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+B,0.9,H+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+B,0.9,H+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+B,0.9,H+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+B,0.9,H+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+B,0.9,H+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+B,0.9,H+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+B,0.9,H+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+B,0.9,H+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+B,0.9,H+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+B,0.9,H+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+B,0.9,H+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+B,0.9,H+,10.0,center,front,Central replaceable nose boss,-4.685,0.171944,-0.0
+B,0.9,H+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.699516,0.0
+B,0.9,H+,10.0,r1.5-1,front,Sacrificial sector 02,-4.478708,1.234368,1.061334
+B,0.9,H+,10.0,r1.5-2,front,Sacrificial sector 03,-4.516708,0.172868,1.500149
+B,0.9,H+,10.0,r1.5-3,front,Sacrificial sector 05,-4.557567,-0.887902,1.060204
+B,0.9,H+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.300263,0.0
+B,0.9,H+,10.0,r1.5-5,front,Sacrificial sector 08,-4.557567,-0.887902,-1.060204
+B,0.9,H+,10.0,r1.5-6,front,Sacrificial sector 10,-4.516708,0.172868,-1.500149
+B,0.9,H+,10.0,r1.5-7,front,Sacrificial sector 11,-4.478708,1.234368,-1.061334
+B,0.9,H+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.147221,0.0
+B,0.9,H+,10.0,r2.95-1,front,Sacrificial sector 02,-3.799098,2.266187,2.088642
+B,0.9,H+,10.0,r2.95-2,front,Sacrificial sector 03,-3.882323,0.177563,2.950334
+B,0.9,H+,10.0,r2.95-3,front,Sacrificial sector 05,-3.964534,-1.907847,2.083822
+B,0.9,H+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.752363,0.0
+B,0.9,H+,10.0,r2.95-5,front,Sacrificial sector 08,-3.964534,-1.907847,-2.083822
+B,0.9,H+,10.0,r2.95-6,front,Sacrificial sector 10,-3.882323,0.177563,-2.950334
+B,0.9,H+,10.0,r2.95-7,front,Sacrificial sector 11,-3.799098,2.266187,-2.088642
+B,0.9,H+,30.0,center,front,Central replaceable nose boss,-4.681684,0.515991,-0.0
+B,0.9,H+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.097937,-0.0
+B,0.9,H+,30.0,r1.5-1,front,Sacrificial sector 02,-4.388405,1.585188,1.063365
+B,0.9,H+,30.0,r1.5-2,front,Sacrificial sector 03,-4.491318,0.519644,1.501352
+B,0.9,H+,30.0,r1.5-3,front,Sacrificial sector 04,-4.619141,-0.544512,1.059923
+B,0.9,H+,30.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-0.900077,0.0
+B,0.9,H+,30.0,r1.5-5,front,Sacrificial sector 09,-4.619141,-0.544512,-1.059923
+B,0.9,H+,30.0,r1.5-6,front,Sacrificial sector 10,-4.491318,0.519644,-1.501352
+B,0.9,H+,30.0,r1.5-7,front,Sacrificial sector 11,-4.388405,1.585188,-1.063365
+B,0.9,H+,30.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.540472,-0.0
+B,0.9,H+,30.0,r2.95-1,front,Sacrificial sector 02,-3.612341,2.633995,2.095752
+B,0.9,H+,30.0,r2.95-2,front,Sacrificial sector 03,-3.852128,0.533964,2.953024
+B,0.9,H+,30.0,r2.95-3,front,Sacrificial sector 05,-4.072703,-1.555427,2.080987
+B,0.9,H+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.355786,0.0
+B,0.9,H+,30.0,r2.95-5,front,Sacrificial sector 08,-4.072703,-1.555427,-2.080987
+B,0.9,H+,30.0,r2.95-6,front,Sacrificial sector 10,-3.852128,0.533964,-2.953024
+B,0.9,H+,30.0,r2.95-7,front,Sacrificial sector 11,-3.612341,2.633995,-2.095752
+B,0.9,H+,100.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,2.006201,-0.0
+B,0.9,H+,100.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.487345,0.0
+B,0.9,H+,100.0,r1.5-1,front,Sacrificial sector 01,-3.797748,2.889062,1.079481
+B,0.9,H+,100.0,r1.5-2,front,Sacrificial sector 02,-4.198848,1.773083,1.516168
+B,0.9,H+,100.0,r1.5-3,front,Sacrificial sector 02,-4.598033,0.666954,1.06552
+B,0.9,H+,100.0,r1.5-4,front,Central replaceable nose boss,-4.685,0.221837,0.0
+B,0.9,H+,100.0,r1.5-5,front,Sacrificial sector 11,-4.598034,0.666954,-1.06552
+B,0.9,H+,100.0,r1.5-6,front,Sacrificial sector 11,-4.198848,1.773083,-1.516168
+B,0.9,H+,100.0,r1.5-7,front,Sacrificial sector 12,-3.797748,2.889062,-1.079481
+B,0.9,H+,100.0,r2.95-0,outside_at_payload_plane,,22.0,8.373653,-0.0
+B,0.9,H+,100.0,r2.95-1,outside_at_payload_plane,,22.0,13.924357,-8.307678
+B,0.9,H+,100.0,r2.95-2,front,Sacrificial sector 02,-3.523309,1.827256,2.986552
+B,0.9,H+,100.0,r2.95-3,front,Sacrificial sector 04,-4.304031,-0.341157,2.084964
+B,0.9,H+,100.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-0.9523,0.0
+B,0.9,H+,100.0,r2.95-5,front,Sacrificial sector 09,-4.304031,-0.341157,-2.084964
+B,0.9,H+,100.0,r2.95-6,front,Sacrificial sector 11,-3.523309,1.827256,-2.986552
+B,0.9,H+,100.0,r2.95-7,outside_at_payload_plane,,22.0,13.924357,8.307678
+B,0.9,He+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+B,0.9,He+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+B,0.9,He+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+B,0.9,He+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+B,0.9,He+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+B,0.9,He+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+B,0.9,He+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+B,0.9,He+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+B,0.9,He+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+B,0.9,He+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+B,0.9,He+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+B,0.9,He+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+B,0.9,He+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+B,0.9,He+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+B,0.9,He+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+B,0.9,He+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+B,0.9,He+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+B,0.9,He+,10.0,center,front,Central replaceable nose boss,-4.685,0.043276,0.0
+B,0.9,He+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.550237,0.0
+B,0.9,He+,10.0,r1.5-1,front,Sacrificial sector 02,-4.509811,1.104284,1.060809
+B,0.9,He+,10.0,r1.5-2,front,Sacrificial sector 03,-4.519659,0.043499,1.500009
+B,0.9,He+,10.0,r1.5-3,front,Sacrificial sector 05,-4.529705,-1.017096,1.060525
+B,0.9,He+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.44975,0.0
+B,0.9,He+,10.0,r1.5-5,front,Sacrificial sector 08,-4.529705,-1.017096,-1.060525
+B,0.9,He+,10.0,r1.5-6,front,Sacrificial sector 10,-4.51966,0.043499,-1.500009
+B,0.9,He+,10.0,r1.5-7,front,Sacrificial sector 11,-4.509811,1.104284,-1.060809
+B,0.9,He+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.999677,0.0
+B,0.9,He+,10.0,r2.95-1,front,Sacrificial sector 02,-3.864392,2.131115,2.086587
+B,0.9,He+,10.0,r2.95-2,front,Sacrificial sector 03,-3.88559,0.044679,2.950021
+B,0.9,He+,10.0,r2.95-3,front,Sacrificial sector 05,-3.906848,-2.040951,2.085377
+B,0.9,He+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.900297,0.0
+B,0.9,He+,10.0,r2.95-5,front,Sacrificial sector 08,-3.906848,-2.040951,-2.085377
+B,0.9,He+,10.0,r2.95-6,front,Sacrificial sector 10,-3.885591,0.044679,-2.950021
+B,0.9,He+,10.0,r2.95-7,front,Sacrificial sector 11,-3.864392,2.131115,-2.086587
+B,0.9,He+,30.0,center,front,Central replaceable nose boss,-4.685,0.129829,-0.0
+B,0.9,He+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.650669,-0.0
+B,0.9,He+,30.0,r1.5-1,front,Sacrificial sector 02,-4.489164,1.191723,1.061148
+B,0.9,He+,30.0,r1.5-2,front,Sacrificial sector 03,-4.518014,0.130514,1.500085
+B,0.9,He+,30.0,r1.5-3,front,Sacrificial sector 05,-4.548701,-0.930137,1.060296
+B,0.9,He+,30.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.349206,0.0
+B,0.9,He+,30.0,r1.5-5,front,Sacrificial sector 08,-4.548701,-0.930137,-1.060296
+B,0.9,He+,30.0,r1.5-6,front,Sacrificial sector 10,-4.518014,0.130514,-1.500085
+B,0.9,He+,30.0,r1.5-7,front,Sacrificial sector 11,-4.489164,1.191723,-1.061148
+B,0.9,He+,30.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.098953,0.0
+B,0.9,He+,30.0,r2.95-1,front,Sacrificial sector 02,-3.820551,2.221838,2.087935
+B,0.9,He+,30.0,r2.95-2,front,Sacrificial sector 03,-3.883616,0.134059,2.95019
+B,0.9,He+,30.0,r2.95-3,front,Sacrificial sector 05,-3.947942,-1.951317,2.0843
+B,0.9,He+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.80081,0.0
+B,0.9,He+,30.0,r2.95-5,front,Sacrificial sector 08,-3.947942,-1.951317,-2.0843
+B,0.9,He+,30.0,r2.95-6,front,Sacrificial sector 10,-3.883616,0.134059,-2.95019
+B,0.9,He+,30.0,r2.95-7,front,Sacrificial sector 11,-3.820551,2.221838,-2.087935
+B,0.9,He+,100.0,center,front,Central replaceable nose boss,-4.685,0.432781,0.0
+B,0.9,He+,100.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.001769,-0.0
+B,0.9,He+,100.0,r1.5-1,front,Sacrificial sector 02,-4.411032,1.500003,1.062788
+B,0.9,He+,100.0,r1.5-2,front,Sacrificial sector 03,-4.499629,0.435673,1.500949
+B,0.9,He+,100.0,r1.5-3,front,Sacrificial sector 05,-4.606298,-0.627268,1.059915
+B,0.9,He+,100.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-0.996833,0.0
+B,0.9,He+,100.0,r1.5-5,front,Sacrificial sector 08,-4.606298,-0.627268,-1.059915
+B,0.9,He+,100.0,r1.5-6,front,Sacrificial sector 10,-4.499629,0.435673,-1.500949
+B,0.9,He+,100.0,r1.5-7,front,Sacrificial sector 11,-4.411032,1.500003,-1.062788
+B,0.9,He+,100.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.445623,0.0
+B,0.9,He+,100.0,r2.95-1,front,Sacrificial sector 02,-3.65924,2.544177,2.093807
+B,0.9,He+,100.0,r2.95-2,front,Sacrificial sector 03,-3.862249,0.447619,2.952123
+B,0.9,He+,100.0,r2.95-3,front,Sacrificial sector 05,-4.047846,-1.640141,2.0815
+B,0.9,He+,100.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.451743,0.0
+B,0.9,He+,100.0,r2.95-5,front,Sacrificial sector 08,-4.047846,-1.640141,-2.0815
+B,0.9,He+,100.0,r2.95-6,front,Sacrificial sector 10,-3.862249,0.447619,-2.952123
+B,0.9,He+,100.0,r2.95-7,front,Sacrificial sector 11,-3.65924,2.544177,-2.093807
+B,0.9,He2+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+B,0.9,He2+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+B,0.9,He2+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+B,0.9,He2+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+B,0.9,He2+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+B,0.9,He2+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+B,0.9,He2+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+B,0.9,He2+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+B,0.9,He2+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+B,0.9,He2+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+B,0.9,He2+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+B,0.9,He2+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+B,0.9,He2+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+B,0.9,He2+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+B,0.9,He2+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+B,0.9,He2+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+B,0.9,He2+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+B,0.9,He2+,10.0,center,front,Central replaceable nose boss,-4.685,0.086565,-0.0
+B,0.9,He2+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.600473,-0.0
+B,0.9,He2+,10.0,r1.5-1,front,Sacrificial sector 02,-4.499582,1.147982,1.060972
+B,0.9,He2+,10.0,r1.5-2,front,Sacrificial sector 03,-4.519186,0.087014,1.500038
+B,0.9,He2+,10.0,r1.5-3,front,Sacrificial sector 05,-4.539377,-0.973577,1.060404
+B,0.9,He2+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.399471,0.0
+B,0.9,He2+,10.0,r1.5-5,front,Sacrificial sector 08,-4.539377,-0.973577,-1.060404
+B,0.9,He2+,10.0,r1.5-6,front,Sacrificial sector 10,-4.519186,0.087014,-1.500038
+B,0.9,He2+,10.0,r1.5-7,front,Sacrificial sector 11,-4.499582,1.147982,-1.060972
+B,0.9,He2+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.049342,0.0
+B,0.9,He2+,10.0,r2.95-1,front,Sacrificial sector 02,-3.842507,2.176419,2.087244
+B,0.9,He2+,10.0,r2.95-2,front,Sacrificial sector 03,-3.884617,0.089378,2.950085
+B,0.9,He2+,10.0,r2.95-3,front,Sacrificial sector 05,-3.927438,-1.996056,2.084822
+B,0.9,He2+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.850553,0.0
+B,0.9,He2+,10.0,r2.95-5,front,Sacrificial sector 08,-3.927438,-1.996056,-2.084822
+B,0.9,He2+,10.0,r2.95-6,front,Sacrificial sector 10,-3.884617,0.089378,-2.950085
+B,0.9,He2+,10.0,r2.95-7,front,Sacrificial sector 11,-3.842507,2.176419,-2.087244
+B,0.9,He2+,30.0,center,front,Central replaceable nose boss,-4.685,0.259697,-0.0
+B,0.9,He2+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.801258,-0.0
+B,0.9,He2+,30.0,r1.5-1,front,Sacrificial sector 02,-4.456667,1.323436,1.061764
+B,0.9,He2+,30.0,r1.5-2,front,Sacrificial sector 03,-4.512532,0.261176,1.500341
+B,0.9,He2+,30.0,r1.5-3,front,Sacrificial sector 05,-4.575201,-0.800048,1.060053
+B,0.9,He2+,30.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.198239,0.0
+B,0.9,He2+,30.0,r1.5-5,front,Sacrificial sector 08,-4.575201,-0.800048,-1.060053
+B,0.9,He2+,30.0,r1.5-6,front,Sacrificial sector 10,-4.512532,0.261176,-1.500341
+B,0.9,He2+,30.0,r1.5-7,front,Sacrificial sector 11,-4.456667,1.323436,-1.061764
+B,0.9,He2+,30.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.247716,-0.0
+B,0.9,He2+,30.0,r2.95-1,front,Sacrificial sector 02,-3.753157,2.35905,2.090226
+B,0.9,He2+,30.0,r2.95-2,front,Sacrificial sector 03,-3.877114,0.268293,2.950762
+B,0.9,He2+,30.0,r2.95-3,front,Sacrificial sector 05,-3.993369,-1.817473,2.082918
+B,0.9,He2+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.651335,0.0
+B,0.9,He2+,30.0,r2.95-5,front,Sacrificial sector 08,-3.993369,-1.817473,-2.082918
+B,0.9,He2+,30.0,r2.95-6,front,Sacrificial sector 10,-3.877114,0.268293,-2.950762
+B,0.9,He2+,30.0,r2.95-7,front,Sacrificial sector 11,-3.753157,2.35905,-2.090226
+B,0.9,He2+,100.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,1.009202,0.0
+B,0.9,He2+,100.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.502473,-0.0
+B,0.9,He2+,100.0,r1.5-1,front,Sacrificial sector 01,-4.251541,1.949816,1.066464
+B,0.9,He2+,100.0,r1.5-2,front,Sacrificial sector 02,-4.364958,0.880769,1.503931
+B,0.9,He2+,100.0,r1.5-3,front,Sacrificial sector 04,-4.650696,-0.196006,1.060478
+B,0.9,He2+,100.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-0.491928,0.0
+B,0.9,He2+,100.0,r1.5-5,front,Sacrificial sector 09,-4.650696,-0.196006,-1.060478
+B,0.9,He2+,100.0,r1.5-6,front,Sacrificial sector 11,-4.366498,0.880664,-1.503929
+B,0.9,He2+,100.0,r1.5-7,front,Sacrificial sector 12,-4.251541,1.949816,-1.066464
+B,0.9,He2+,100.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.938963,-0.0
+B,0.9,He2+,100.0,r2.95-1,front,Sacrificial sector 02,-3.356336,3.023383,2.105884
+B,0.9,He2+,100.0,r2.95-2,front,Sacrificial sector 03,-3.791887,0.900335,2.958647
+B,0.9,He2+,100.0,r2.95-3,front,"Continuous staggered backing, prevents open seams",-2.78,-1.095903,2.078835
+B,0.9,He2+,100.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.950484,0.0
+B,0.9,He2+,100.0,r2.95-5,front,"Continuous staggered backing, prevents open seams",-2.78,-1.095903,-2.078835
+B,0.9,He2+,100.0,r2.95-6,front,Sacrificial sector 10,-3.791887,0.900335,-2.958647
+B,0.9,He2+,100.0,r2.95-7,front,Sacrificial sector 11,-3.356336,3.023383,-2.105884
+C,0.5,H0,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+C,0.5,H0,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+C,0.5,H0,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+C,0.5,H0,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+C,0.5,H0,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+C,0.5,H0,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+C,0.5,H0,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+C,0.5,H0,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+C,0.5,H0,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+C,0.5,H0,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+C,0.5,H0,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+C,0.5,H0,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+C,0.5,H0,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+C,0.5,H0,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+C,0.5,H0,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+C,0.5,H0,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+C,0.5,H0,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+C,0.5,He0,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+C,0.5,He0,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+C,0.5,He0,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+C,0.5,He0,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+C,0.5,He0,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+C,0.5,He0,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+C,0.5,He0,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+C,0.5,He0,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+C,0.5,He0,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+C,0.5,He0,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+C,0.5,He0,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+C,0.5,He0,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+C,0.5,He0,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+C,0.5,He0,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+C,0.5,He0,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+C,0.5,He0,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+C,0.5,He0,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+C,0.5,H+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+C,0.5,H+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+C,0.5,H+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+C,0.5,H+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+C,0.5,H+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+C,0.5,H+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+C,0.5,H+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+C,0.5,H+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+C,0.5,H+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+C,0.5,H+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+C,0.5,H+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+C,0.5,H+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+C,0.5,H+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+C,0.5,H+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+C,0.5,H+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+C,0.5,H+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+C,0.5,H+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+C,0.5,H+,10.0,center,front,Central replaceable nose boss,-4.685,0.484193,0.0
+C,0.5,H+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.049811,-0.0
+C,0.5,H+,10.0,r1.5-1,front,Sacrificial sector 02,-4.397404,1.55181,1.062414
+C,0.5,H+,10.0,r1.5-2,front,Sacrificial sector 03,-4.494921,0.487336,1.500857
+C,0.5,H+,10.0,r1.5-3,front,Sacrificial sector 04,-4.614302,-0.575929,1.060153
+C,0.5,H+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-0.948994,0.0
+C,0.5,H+,10.0,r1.5-5,front,Sacrificial sector 09,-4.614303,-0.575929,-1.060153
+C,0.5,H+,10.0,r1.5-6,front,Sacrificial sector 10,-4.494921,0.487336,-1.500857
+C,0.5,H+,10.0,r1.5-7,front,Sacrificial sector 11,-4.397404,1.55181,-1.062414
+C,0.5,H+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.49503,0.0
+C,0.5,H+,10.0,r2.95-1,front,Sacrificial sector 02,-3.633424,2.596176,2.092249
+C,0.5,H+,10.0,r2.95-2,front,Sacrificial sector 03,-3.857045,0.49939,2.951885
+C,0.5,H+,10.0,r2.95-3,front,Sacrificial sector 05,-4.062307,-1.588963,2.082663
+C,0.5,H+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.402696,0.0
+C,0.5,H+,10.0,r2.95-5,front,Sacrificial sector 08,-4.062307,-1.588963,-2.082663
+C,0.5,H+,10.0,r2.95-6,front,Sacrificial sector 10,-3.857045,0.49939,-2.951885
+C,0.5,H+,10.0,r2.95-7,front,Sacrificial sector 11,-3.633424,2.596176,-2.092249
+C,0.5,H+,30.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,1.656412,0.0
+C,0.5,H+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.146538,-0.0
+C,0.5,H+,30.0,r1.5-1,front,Sacrificial sector 01,-3.98219,2.574084,1.070371
+C,0.5,H+,30.0,r1.5-2,front,Sacrificial sector 02,-4.303422,1.481053,1.508058
+C,0.5,H+,30.0,r1.5-3,front,Sacrificial sector 03,-4.637939,0.393301,1.062697
+C,0.5,H+,30.0,r1.5-4,front,Central replaceable nose boss,-4.685,-0.046822,0.0
+C,0.5,H+,30.0,r1.5-5,front,Sacrificial sector 10,-4.637939,0.393301,-1.062697
+C,0.5,H+,30.0,r1.5-6,front,Sacrificial sector 11,-4.303422,1.481053,-1.508058
+C,0.5,H+,30.0,r1.5-7,front,Sacrificial sector 12,-3.98219,2.574084,-1.070371
+C,0.5,H+,30.0,r2.95-0,outside_at_payload_plane,,22.0,9.479186,-0.0
+C,0.5,H+,30.0,r2.95-1,outside_at_payload_plane,,22.0,14.42744,-5.215917
+C,0.5,H+,30.0,r2.95-2,front,Sacrificial sector 03,-3.632936,1.52099,2.967852
+C,0.5,H+,30.0,r2.95-3,front,Sacrificial sector 04,-4.275629,-0.612137,2.083708
+C,0.5,H+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.30044,0.0
+C,0.5,H+,30.0,r2.95-5,front,Sacrificial sector 09,-4.275629,-0.612137,-2.083708
+C,0.5,H+,30.0,r2.95-6,front,Sacrificial sector 10,-3.632936,1.52099,-2.967852
+C,0.5,H+,30.0,r2.95-7,outside_at_payload_plane,,22.0,14.42744,5.215917
+C,0.5,H+,100.0,center,outside_at_payload_plane,,22.0,98.610444,-0.0
+C,0.5,H+,100.0,r1.5-0,outside_at_payload_plane,,22.0,57.668945,-0.0
+C,0.5,H+,100.0,r1.5-1,outside_at_payload_plane,,22.0,66.804129,12.686625
+C,0.5,H+,100.0,r1.5-2,outside_at_payload_plane,,22.0,124.100105,35.787018
+C,0.5,H+,100.0,r1.5-3,unresolved,,13.768027,179.080104,33.720133
+C,0.5,H+,100.0,r1.5-4,front,Outer face retention band,-2.839584,4.072045,0.0
+C,0.5,H+,100.0,r1.5-5,unresolved,,13.768027,179.080104,-33.720133
+C,0.5,H+,100.0,r1.5-6,outside_at_payload_plane,,22.0,124.100105,-35.787018
+C,0.5,H+,100.0,r1.5-7,outside_at_payload_plane,,22.0,66.804129,-12.686625
+C,0.5,H+,100.0,r2.95-0,outside_at_payload_plane,,22.0,44.480201,0.0
+C,0.5,H+,100.0,r2.95-1,outside_at_payload_plane,,22.0,52.186625,20.365073
+C,0.5,H+,100.0,r2.95-2,unresolved,,15.182172,146.342354,110.238175
+C,0.5,H+,100.0,r2.95-3,front,Sacrificial sector 02,-3.0538,3.328629,2.201246
+C,0.5,H+,100.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,2.664734,0.0
+C,0.5,H+,100.0,r2.95-5,front,Sacrificial sector 11,-3.0538,3.328629,-2.201246
+C,0.5,H+,100.0,r2.95-6,unresolved,,15.182172,146.342354,-110.238175
+C,0.5,H+,100.0,r2.95-7,outside_at_payload_plane,,22.0,52.186625,-20.365073
+C,0.5,He+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+C,0.5,He+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+C,0.5,He+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+C,0.5,He+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+C,0.5,He+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+C,0.5,He+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+C,0.5,He+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+C,0.5,He+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+C,0.5,He+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+C,0.5,He+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+C,0.5,He+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+C,0.5,He+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+C,0.5,He+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+C,0.5,He+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+C,0.5,He+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+C,0.5,He+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+C,0.5,He+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+C,0.5,He+,10.0,center,front,Central replaceable nose boss,-4.685,0.121862,-0.0
+C,0.5,He+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.638488,0.0
+C,0.5,He+,10.0,r1.5-1,front,Sacrificial sector 02,-4.491194,1.183557,1.06098
+C,0.5,He+,10.0,r1.5-2,front,Sacrificial sector 03,-4.518239,0.122467,1.500054
+C,0.5,He+,10.0,r1.5-3,front,Sacrificial sector 05,-4.546988,-0.938175,1.060419
+C,0.5,He+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.361437,0.0
+C,0.5,He+,10.0,r1.5-5,front,Sacrificial sector 08,-4.546988,-0.938175,-1.060419
+C,0.5,He+,10.0,r1.5-6,front,Sacrificial sector 10,-4.518239,0.122467,-1.500054
+C,0.5,He+,10.0,r1.5-7,front,Sacrificial sector 11,-4.491194,1.183557,-1.06098
+C,0.5,He+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.087385,0.0
+C,0.5,He+,10.0,r2.95-1,front,Sacrificial sector 02,-3.825145,2.212852,2.087245
+C,0.5,He+,10.0,r2.95-2,front,Sacrificial sector 03,-3.883842,0.125466,2.950119
+C,0.5,He+,10.0,r2.95-3,front,Sacrificial sector 05,-3.943736,-1.960001,2.084875
+C,0.5,He+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.812471,0.0
+C,0.5,He+,10.0,r2.95-5,front,Sacrificial sector 08,-3.943736,-1.960001,-2.084875
+C,0.5,He+,10.0,r2.95-6,front,Sacrificial sector 10,-3.883842,0.125466,-2.950119
+C,0.5,He+,10.0,r2.95-7,front,Sacrificial sector 11,-3.825145,2.212852,-2.087245
+C,0.5,He+,30.0,center,front,Central replaceable nose boss,-4.685,0.365594,0.0
+C,0.5,He+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.915247,0.0
+C,0.5,He+,30.0,r1.5-1,front,Sacrificial sector 02,-4.429313,1.430775,1.061863
+C,0.5,He+,30.0,r1.5-2,front,Sacrificial sector 03,-4.505424,0.367712,1.500488
+C,0.5,He+,30.0,r1.5-3,front,Sacrificial sector 05,-4.594868,-0.694244,1.060167
+C,0.5,He+,30.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.084072,0.0
+C,0.5,He+,30.0,r1.5-5,front,Sacrificial sector 08,-4.594868,-0.694244,-1.060167
+C,0.5,He+,30.0,r1.5-6,front,Sacrificial sector 10,-4.505424,0.367712,-1.500488
+C,0.5,He+,30.0,r1.5-7,front,Sacrificial sector 11,-4.429313,1.430775,-1.061863
+C,0.5,He+,30.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.361736,-0.0
+C,0.5,He+,30.0,r2.95-1,front,Sacrificial sector 02,-3.697887,2.46965,2.090405
+C,0.5,He+,30.0,r2.95-2,front,Sacrificial sector 03,-3.869151,0.376769,2.951072
+C,0.5,He+,30.0,r2.95-3,front,Sacrificial sector 05,-4.026603,-1.709926,2.083222
+C,0.5,He+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.536968,0.0
+C,0.5,He+,30.0,r2.95-5,front,Sacrificial sector 08,-4.026603,-1.709926,-2.083222
+C,0.5,He+,30.0,r2.95-6,front,Sacrificial sector 10,-3.869151,0.376769,-2.951072
+C,0.5,He+,30.0,r2.95-7,front,Sacrificial sector 11,-3.697887,2.46965,-2.090405
+C,0.5,He+,100.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,1.389473,-0.0
+C,0.5,He+,100.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.881915,0.0
+C,0.5,He+,100.0,r1.5-1,front,Sacrificial sector 01,-4.093088,2.321221,1.067834
+C,0.5,He+,100.0,r1.5-2,front,Sacrificial sector 02,-4.375772,1.236537,1.505581
+C,0.5,He+,100.0,r1.5-3,front,Sacrificial sector 03,-4.651401,0.157644,1.061641
+C,0.5,He+,100.0,r1.5-4,front,Central replaceable nose boss,-4.685,-0.281418,0.0
+C,0.5,He+,100.0,r1.5-5,front,Sacrificial sector 10,-4.651401,0.157644,-1.061641
+C,0.5,He+,100.0,r1.5-6,front,Sacrificial sector 11,-4.375772,1.236537,-1.505581
+C,0.5,He+,100.0,r1.5-7,front,Sacrificial sector 12,-4.093088,2.321221,-1.067834
+C,0.5,He+,100.0,r2.95-0,outside_at_payload_plane,,22.0,5.303412,0.0
+C,0.5,He+,100.0,r2.95-1,front,Sacrificial sector 02,-3.010788,3.423223,2.109655
+C,0.5,He+,100.0,r2.95-2,front,Sacrificial sector 03,-3.706359,1.269715,2.962355
+C,0.5,He+,100.0,r2.95-3,front,Sacrificial sector 04,-4.239166,-0.847252,2.082566
+C,0.5,He+,100.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.567703,0.0
+C,0.5,He+,100.0,r2.95-5,front,Sacrificial sector 09,-4.239166,-0.847252,-2.082566
+C,0.5,He+,100.0,r2.95-6,front,Sacrificial sector 10,-3.706359,1.269715,-2.962355
+C,0.5,He+,100.0,r2.95-7,front,Sacrificial sector 11,-3.010788,3.423223,-2.109655
+C,0.5,He2+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+C,0.5,He2+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+C,0.5,He2+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+C,0.5,He2+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+C,0.5,He2+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+C,0.5,He2+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+C,0.5,He2+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+C,0.5,He2+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+C,0.5,He2+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+C,0.5,He2+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+C,0.5,He2+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+C,0.5,He2+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+C,0.5,He2+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+C,0.5,He2+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+C,0.5,He2+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+C,0.5,He2+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+C,0.5,He2+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+C,0.5,He2+,10.0,center,front,Central replaceable nose boss,-4.685,0.24376,-0.0
+C,0.5,He2+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.77694,-0.0
+C,0.5,He2+,10.0,r1.5-1,front,Sacrificial sector 02,-4.46094,1.306951,1.061381
+C,0.5,He2+,10.0,r1.5-2,front,Sacrificial sector 03,-4.513526,0.245043,1.500216
+C,0.5,He2+,10.0,r1.5-3,front,Sacrificial sector 05,-4.572009,-0.816021,1.060255
+C,0.5,He2+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.222757,0.0
+C,0.5,He2+,10.0,r1.5-5,front,Sacrificial sector 08,-4.572009,-0.816021,-1.060255
+C,0.5,He2+,10.0,r1.5-6,front,Sacrificial sector 10,-4.513526,0.245043,-1.500216
+C,0.5,He2+,10.0,r1.5-7,front,Sacrificial sector 11,-4.46094,1.306951,-1.061381
+C,0.5,He2+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.224667,-0.0
+C,0.5,He2+,10.0,r2.95-1,front,Sacrificial sector 02,-3.762935,2.340746,2.088722
+C,0.5,He2+,10.0,r2.95-2,front,Sacrificial sector 03,-3.878237,0.251061,2.950475
+C,0.5,He2+,10.0,r2.95-3,front,Sacrificial sector 05,-3.98766,-1.834669,2.083962
+C,0.5,He2+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.674757,0.0
+C,0.5,He2+,10.0,r2.95-5,front,Sacrificial sector 08,-3.98766,-1.834669,-2.083962
+C,0.5,He2+,10.0,r2.95-6,front,Sacrificial sector 10,-3.878237,0.251061,-2.950475
+C,0.5,He2+,10.0,r2.95-7,front,Sacrificial sector 11,-3.762935,2.340746,-2.088722
+C,0.5,He2+,30.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,0.833631,-0.0
+C,0.5,He2+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.329999,-0.0
+C,0.5,He2+,30.0,r1.5-1,front,Sacrificial sector 02,-4.311772,1.806486,1.063833
+C,0.5,He2+,30.0,r1.5-2,front,Sacrificial sector 03,-4.464169,0.737588,1.50197
+C,0.5,He2+,30.0,r1.5-3,front,Sacrificial sector 04,-4.645228,-0.329794,1.060351
+C,0.5,He2+,30.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-0.667273,0.0
+C,0.5,He2+,30.0,r1.5-5,front,Sacrificial sector 09,-4.645228,-0.329794,-1.060351
+C,0.5,He2+,30.0,r1.5-6,front,Sacrificial sector 10,-4.464169,0.737588,-1.50197
+C,0.5,He2+,30.0,r1.5-7,front,Sacrificial sector 11,-4.311772,1.806486,-1.063833
+C,0.5,He2+,30.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.772369,-0.0
+C,0.5,He2+,30.0,r2.95-1,front,Sacrificial sector 02,-3.486242,2.863743,2.096798
+C,0.5,He2+,30.0,r2.95-2,front,Sacrificial sector 03,-3.820323,0.756104,2.954335
+C,0.5,He2+,30.0,r2.95-3,front,Sacrificial sector 05,-4.131325,-1.338256,2.081994
+C,0.5,He2+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.122441,0.0
+C,0.5,He2+,30.0,r2.95-5,front,Sacrificial sector 08,-4.131324,-1.338256,-2.081994
+C,0.5,He2+,30.0,r2.95-6,front,Sacrificial sector 10,-3.820323,0.756104,-2.954335
+C,0.5,He2+,30.0,r2.95-7,front,Sacrificial sector 11,-3.486242,2.863743,-2.096798
+C,0.5,He2+,100.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,2.782278,-0.0
+C,0.5,He2+,100.0,r1.5-0,outside_at_payload_plane,,22.0,20.519286,0.0
+C,0.5,He2+,100.0,r1.5-1,front,Sacrificial sector 01,-3.14845,3.747939,1.088249
+C,0.5,He2+,100.0,r1.5-2,front,Sacrificial sector 02,-3.865642,2.561118,1.525069
+C,0.5,He2+,100.0,r1.5-3,front,Sacrificial sector 02,-4.430985,1.417353,1.070741
+C,0.5,He2+,100.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,1.290173,0.0
+C,0.5,He2+,100.0,r1.5-5,front,Sacrificial sector 11,-4.430985,1.417353,-1.070741
+C,0.5,He2+,100.0,r1.5-6,front,Sacrificial sector 11,-3.865642,2.561118,-1.525069
+C,0.5,He2+,100.0,r1.5-7,front,Sacrificial sector 12,-3.14845,3.747939,-1.088249
+C,0.5,He2+,100.0,r2.95-0,outside_at_payload_plane,,22.0,22.385083,0.0
+C,0.5,He2+,100.0,r2.95-1,outside_at_payload_plane,,22.0,29.293467,4.871419
+C,0.5,He2+,100.0,r2.95-2,front,Sacrificial sector 02,-3.0167,2.662746,3.007999
+C,0.5,He2+,100.0,r2.95-3,front,Sacrificial sector 03,-4.294957,0.39134,2.094949
+C,0.5,He2+,100.0,r2.95-4,front,Central replaceable nose boss,-4.6833,-0.512089,0.0
+C,0.5,He2+,100.0,r2.95-5,front,Sacrificial sector 10,-4.294957,0.39134,-2.094949
+C,0.5,He2+,100.0,r2.95-6,front,Sacrificial sector 11,-3.0167,2.662745,-3.007999
+C,0.5,He2+,100.0,r2.95-7,outside_at_payload_plane,,22.0,29.293467,-4.871419
+C,0.9,H0,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+C,0.9,H0,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+C,0.9,H0,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+C,0.9,H0,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+C,0.9,H0,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+C,0.9,H0,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+C,0.9,H0,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+C,0.9,H0,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+C,0.9,H0,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+C,0.9,H0,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+C,0.9,H0,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+C,0.9,H0,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+C,0.9,H0,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+C,0.9,H0,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+C,0.9,H0,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+C,0.9,H0,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+C,0.9,H0,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+C,0.9,He0,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+C,0.9,He0,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+C,0.9,He0,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+C,0.9,He0,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+C,0.9,He0,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+C,0.9,He0,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+C,0.9,He0,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+C,0.9,He0,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+C,0.9,He0,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+C,0.9,He0,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+C,0.9,He0,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+C,0.9,He0,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+C,0.9,He0,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+C,0.9,He0,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+C,0.9,He0,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+C,0.9,He0,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+C,0.9,He0,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+C,0.9,H+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+C,0.9,H+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+C,0.9,H+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+C,0.9,H+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+C,0.9,H+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+C,0.9,H+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+C,0.9,H+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+C,0.9,H+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+C,0.9,H+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+C,0.9,H+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+C,0.9,H+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+C,0.9,H+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+C,0.9,H+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+C,0.9,H+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+C,0.9,H+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+C,0.9,H+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+C,0.9,H+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+C,0.9,H+,10.0,center,front,Central replaceable nose boss,-4.685,0.135387,0.0
+C,0.9,H+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.653853,0.0
+C,0.9,H+,10.0,r1.5-1,front,Sacrificial sector 02,-4.487847,1.197226,1.061021
+C,0.9,H+,10.0,r1.5-2,front,Sacrificial sector 03,-4.517873,0.136062,1.500067
+C,0.9,H+,10.0,r1.5-3,front,Sacrificial sector 05,-4.549835,-0.924605,1.060397
+C,0.9,H+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.346053,0.0
+C,0.9,H+,10.0,r1.5-5,front,Sacrificial sector 08,-4.549835,-0.924605,-1.060397
+C,0.9,H+,10.0,r1.5-6,front,Sacrificial sector 10,-4.517873,0.136062,-1.500067
+C,0.9,H+,10.0,r1.5-7,front,Sacrificial sector 11,-4.487847,1.197226,-1.061021
+C,0.9,H+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.102624,-0.0
+C,0.9,H+,10.0,r2.95-1,front,Sacrificial sector 02,-3.818337,2.226994,2.087399
+C,0.9,H+,10.0,r2.95-2,front,Sacrificial sector 03,-3.883533,0.139394,2.950147
+C,0.9,H+,10.0,r2.95-3,front,Sacrificial sector 05,-3.950093,-1.946076,2.084765
+C,0.9,H+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.797198,0.0
+C,0.9,H+,10.0,r2.95-5,front,Sacrificial sector 08,-3.950093,-1.946076,-2.084765
+C,0.9,H+,10.0,r2.95-6,front,Sacrificial sector 10,-3.883534,0.139394,-2.950147
+C,0.9,H+,10.0,r2.95-7,front,Sacrificial sector 11,-3.818337,2.226994,-2.087399
+C,0.9,H+,30.0,center,front,Central replaceable nose boss,-4.685,0.406171,0.0
+C,0.9,H+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.961294,-0.0
+C,0.9,H+,30.0,r1.5-1,front,Sacrificial sector 02,-4.418539,1.472128,1.062043
+C,0.9,H+,30.0,r1.5-2,front,Sacrificial sector 03,-4.502205,0.408609,1.500602
+C,0.9,H+,30.0,r1.5-3,front,Sacrificial sector 05,-4.601743,-0.65374,1.060154
+C,0.9,H+,30.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.037865,0.0
+C,0.9,H+,30.0,r1.5-5,front,Sacrificial sector 08,-4.601742,-0.65374,-1.060154
+C,0.9,H+,30.0,r1.5-6,front,Sacrificial sector 10,-4.502205,0.408609,-1.500602
+C,0.9,H+,30.0,r1.5-7,front,Sacrificial sector 11,-4.418539,1.472128,-1.062043
+C,0.9,H+,30.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.407355,0.0
+C,0.9,H+,30.0,r2.95-1,front,Sacrificial sector 02,-3.676084,2.512819,2.091012
+C,0.9,H+,30.0,r2.95-2,front,Sacrificial sector 03,-3.865308,0.418692,2.951324
+C,0.9,H+,30.0,r2.95-3,front,Sacrificial sector 05,-4.039022,-1.668489,2.083013
+C,0.9,H+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.491044,0.0
+C,0.9,H+,30.0,r2.95-5,front,Sacrificial sector 08,-4.039022,-1.668489,-2.083013
+C,0.9,H+,30.0,r2.95-6,front,Sacrificial sector 10,-3.865308,0.418692,-2.951324
+C,0.9,H+,30.0,r2.95-7,front,Sacrificial sector 11,-3.676084,2.512819,-2.091012
+C,0.9,H+,100.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,1.543801,-0.0
+C,0.9,H+,100.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.034938,-0.0
+C,0.9,H+,100.0,r1.5-1,front,Sacrificial sector 01,-4.029639,2.466869,1.069246
+C,0.9,H+,100.0,r1.5-2,front,Sacrificial sector 02,-4.337856,1.377281,1.506948
+C,0.9,H+,100.0,r1.5-3,front,Sacrificial sector 03,-4.647558,0.293479,1.062214
+C,0.9,H+,100.0,r1.5-4,front,Central replaceable nose boss,-4.685,-0.145801,0.0
+C,0.9,H+,100.0,r1.5-5,front,Sacrificial sector 10,-4.647558,0.293479,-1.062214
+C,0.9,H+,100.0,r1.5-6,front,Sacrificial sector 11,-4.337856,1.377281,-1.506948
+C,0.9,H+,100.0,r1.5-7,front,Sacrificial sector 12,-4.029639,2.466869,-1.069246
+C,0.9,H+,100.0,r2.95-0,outside_at_payload_plane,,22.0,7.801207,0.0
+C,0.9,H+,100.0,r2.95-1,outside_at_payload_plane,,22.0,11.975034,-6.012481
+C,0.9,H+,100.0,r2.95-2,front,Sacrificial sector 03,-3.665035,1.414602,2.965396
+C,0.9,H+,100.0,r2.95-3,front,Sacrificial sector 04,-4.261624,-0.711329,2.083158
+C,0.9,H+,100.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.413256,0.0
+C,0.9,H+,100.0,r2.95-5,front,Sacrificial sector 09,-4.261624,-0.711329,-2.083158
+C,0.9,H+,100.0,r2.95-6,front,Sacrificial sector 10,-3.665035,1.414602,-2.965396
+C,0.9,H+,100.0,r2.95-7,outside_at_payload_plane,,22.0,11.975034,6.012481
+C,0.9,He+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+C,0.9,He+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+C,0.9,He+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+C,0.9,He+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+C,0.9,He+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+C,0.9,He+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+C,0.9,He+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+C,0.9,He+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+C,0.9,He+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+C,0.9,He+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+C,0.9,He+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+C,0.9,He+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+C,0.9,He+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+C,0.9,He+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+C,0.9,He+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+C,0.9,He+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+C,0.9,He+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+C,0.9,He+,10.0,center,front,Central replaceable nose boss,-4.685,0.034076,-0.0
+C,0.9,He+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.538732,0.0
+C,0.9,He+,10.0,r1.5-1,front,Sacrificial sector 02,-4.511996,1.094982,1.060742
+C,0.9,He+,10.0,r1.5-2,front,Sacrificial sector 03,-4.519754,0.034241,1.500004
+C,0.9,He+,10.0,r1.5-3,front,Sacrificial sector 05,-4.527636,-1.026371,1.060585
+C,0.9,He+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.461262,0.0
+C,0.9,He+,10.0,r1.5-5,front,Sacrificial sector 08,-4.527636,-1.026371,-1.060585
+C,0.9,He+,10.0,r1.5-6,front,Sacrificial sector 10,-4.519755,0.034241,-1.500004
+C,0.9,He+,10.0,r1.5-7,front,Sacrificial sector 11,-4.511996,1.094982,-1.060742
+C,0.9,He+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.988431,0.0
+C,0.9,He+,10.0,r2.95-1,front,Sacrificial sector 02,-3.869174,2.12135,2.086303
+C,0.9,He+,10.0,r2.95-2,front,Sacrificial sector 03,-3.885798,0.035079,2.950009
+C,0.9,He+,10.0,r2.95-3,front,Sacrificial sector 05,-3.90233,-2.050653,2.085641
+C,0.9,He+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.911558,0.0
+C,0.9,He+,10.0,r2.95-5,front,Sacrificial sector 08,-3.90233,-2.050653,-2.085641
+C,0.9,He+,10.0,r2.95-6,front,Sacrificial sector 10,-3.885798,0.035079,-2.950009
+C,0.9,He+,10.0,r2.95-7,front,Sacrificial sector 11,-3.869174,2.12135,-2.086303
+C,0.9,He+,30.0,center,front,Central replaceable nose boss,-4.685,0.102227,-0.0
+C,0.9,He+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.616178,-0.0
+C,0.9,He+,30.0,r1.5-1,front,Sacrificial sector 02,-4.495922,1.163725,1.060923
+C,0.9,He+,30.0,r1.5-2,front,Sacrificial sector 03,-4.518768,0.10273,1.500038
+C,0.9,He+,30.0,r1.5-3,front,Sacrificial sector 05,-4.542843,-0.957886,1.060452
+C,0.9,He+,30.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.383769,0.0
+C,0.9,He+,30.0,r1.5-5,front,Sacrificial sector 08,-4.542843,-0.957886,-1.060452
+C,0.9,He+,30.0,r1.5-6,front,Sacrificial sector 10,-4.518768,0.10273,-1.500038
+C,0.9,He+,30.0,r1.5-7,front,Sacrificial sector 11,-4.495922,1.163725,-1.060923
+C,0.9,He+,30.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.065258,-0.0
+C,0.9,He+,30.0,r2.95-1,front,Sacrificial sector 02,-3.835018,2.192343,2.087025
+C,0.9,He+,30.0,r2.95-2,front,Sacrificial sector 03,-3.884286,0.105247,2.950083
+C,0.9,He+,30.0,r2.95-3,front,Sacrificial sector 05,-3.934497,-1.980238,2.085038
+C,0.9,He+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.834641,0.0
+C,0.9,He+,30.0,r2.95-5,front,Sacrificial sector 08,-3.934497,-1.980238,-2.085038
+C,0.9,He+,30.0,r2.95-6,front,Sacrificial sector 10,-3.884287,0.105247,-2.950083
+C,0.9,He+,30.0,r2.95-7,front,Sacrificial sector 11,-3.835018,2.192343,-2.087025
+C,0.9,He+,100.0,center,front,Central replaceable nose boss,-4.685,0.340761,-0.0
+C,0.9,He+,100.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.887063,0.0
+C,0.9,He+,100.0,r1.5-1,front,Sacrificial sector 02,-4.435771,1.405497,1.061758
+C,0.9,He+,100.0,r1.5-2,front,Sacrificial sector 03,-4.507328,0.342693,1.500424
+C,0.9,He+,100.0,r1.5-3,front,Sacrificial sector 05,-4.590339,-0.719041,1.060179
+C,0.9,He+,100.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.112345,0.0
+C,0.9,He+,100.0,r1.5-5,front,Sacrificial sector 08,-4.590339,-0.719041,-1.060179
+C,0.9,He+,100.0,r1.5-6,front,Sacrificial sector 10,-4.507328,0.342693,-1.500424
+C,0.9,He+,100.0,r1.5-7,front,Sacrificial sector 11,-4.435771,1.405497,-1.061758
+C,0.9,He+,100.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.333809,-0.0
+C,0.9,He+,100.0,r2.95-1,front,Sacrificial sector 02,-3.711196,2.443289,2.090044
+C,0.9,He+,100.0,r2.95-2,front,Sacrificial sector 03,-3.871494,0.351123,2.95093
+C,0.9,He+,100.0,r2.95-3,front,Sacrificial sector 05,-4.018684,-1.735307,2.083359
+C,0.9,He+,100.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.565065,0.0
+C,0.9,He+,100.0,r2.95-5,front,Sacrificial sector 08,-4.018684,-1.735307,-2.083359
+C,0.9,He+,100.0,r2.95-6,front,Sacrificial sector 10,-3.871494,0.351123,-2.95093
+C,0.9,He+,100.0,r2.95-7,front,Sacrificial sector 11,-3.711196,2.443289,-2.090044
+C,0.9,He2+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+C,0.9,He2+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+C,0.9,He2+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+C,0.9,He2+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+C,0.9,He2+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+C,0.9,He2+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+C,0.9,He2+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+C,0.9,He2+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+C,0.9,He2+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+C,0.9,He2+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+C,0.9,He2+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+C,0.9,He2+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+C,0.9,He2+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+C,0.9,He2+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+C,0.9,He2+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+C,0.9,He2+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+C,0.9,He2+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+C,0.9,He2+,10.0,center,front,Central replaceable nose boss,-4.685,0.06816,-0.0
+C,0.9,He2+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.577469,0.0
+C,0.9,He2+,10.0,r1.5-1,front,Sacrificial sector 02,-4.503961,1.129346,1.060829
+C,0.9,He2+,10.0,r1.5-2,front,Sacrificial sector 03,-4.519401,0.068493,1.500017
+C,0.9,He2+,10.0,r1.5-3,front,Sacrificial sector 05,-4.535245,-0.992104,1.060516
+C,0.9,He2+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.422508,0.0
+C,0.9,He2+,10.0,r1.5-5,front,Sacrificial sector 08,-4.535246,-0.992104,-1.060516
+C,0.9,He2+,10.0,r1.5-6,front,Sacrificial sector 10,-4.519402,0.068493,-1.500017
+C,0.9,He2+,10.0,r1.5-7,front,Sacrificial sector 11,-4.503961,1.129346,-1.060829
+C,0.9,He2+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.02686,0.0
+C,0.9,He2+,10.0,r2.95-1,front,Sacrificial sector 02,-3.852112,2.156818,2.086657
+C,0.9,He2+,10.0,r2.95-2,front,Sacrificial sector 03,-3.885048,0.07017,2.950037
+C,0.9,He2+,10.0,r2.95-3,front,Sacrificial sector 05,-3.918437,-2.0154,2.085332
+C,0.9,He2+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.873095,0.0
+C,0.9,He2+,10.0,r2.95-5,front,Sacrificial sector 08,-3.918437,-2.0154,-2.085332
+C,0.9,He2+,10.0,r2.95-6,front,Sacrificial sector 10,-3.885049,0.07017,-2.950037
+C,0.9,He2+,10.0,r2.95-7,front,Sacrificial sector 11,-3.852112,2.156818,-2.086657
+C,0.9,He2+,30.0,center,front,Central replaceable nose boss,-4.685,0.204482,0.0
+C,0.9,He2+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.732337,0.0
+C,0.9,He2+,30.0,r1.5-1,front,Sacrificial sector 02,-4.470722,1.267141,1.061243
+C,0.9,He2+,30.0,r1.5-2,front,Sacrificial sector 03,-4.515305,0.205536,1.500152
+C,0.9,He2+,30.0,r1.5-3,front,Sacrificial sector 05,-4.564265,-0.855345,1.060299
+C,0.9,He2+,30.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.26745,0.0
+C,0.9,He2+,30.0,r1.5-5,front,Sacrificial sector 08,-4.564265,-0.855345,-1.060299
+C,0.9,He2+,30.0,r1.5-6,front,Sacrificial sector 10,-4.515305,0.205536,-1.500152
+C,0.9,He2+,30.0,r1.5-7,front,Sacrificial sector 11,-4.470722,1.267141,-1.061243
+C,0.9,He2+,30.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.180448,-0.0
+C,0.9,He2+,30.0,r2.95-1,front,Sacrificial sector 02,-3.78345,2.299424,2.088223
+C,0.9,He2+,30.0,r2.95-2,front,Sacrificial sector 03,-3.880529,0.210575,2.950335
+C,0.9,He2+,30.0,r2.95-3,front,Sacrificial sector 05,-3.975056,-1.875002,2.084238
+C,0.9,He2+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.719147,0.0
+C,0.9,He2+,30.0,r2.95-5,front,Sacrificial sector 08,-3.975056,-1.875002,-2.084238
+C,0.9,He2+,30.0,r2.95-6,front,Sacrificial sector 10,-3.880529,0.210575,-2.950335
+C,0.9,He2+,30.0,r2.95-7,front,Sacrificial sector 11,-3.78345,2.299424,-2.088223
+C,0.9,He2+,100.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,0.776998,0.0
+C,0.9,He2+,100.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.273699,-0.0
+C,0.9,He2+,100.0,r1.5-1,front,Sacrificial sector 02,-4.332732,1.754903,1.063516
+C,0.9,He2+,100.0,r1.5-2,front,Sacrificial sector 03,-4.471168,0.687162,1.501709
+C,0.9,He2+,100.0,r1.5-3,front,Sacrificial sector 04,-4.640172,-0.379255,1.060287
+C,0.9,He2+,100.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-0.723932,0.0
+C,0.9,He2+,100.0,r1.5-5,front,Sacrificial sector 09,-4.640172,-0.379255,-1.060287
+C,0.9,He2+,100.0,r1.5-6,front,Sacrificial sector 10,-4.471168,0.687162,-1.501709
+C,0.9,He2+,100.0,r1.5-7,front,Sacrificial sector 11,-4.332732,1.754903,-1.063516
+C,0.9,He2+,100.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.716663,-0.0
+C,0.9,He2+,100.0,r2.95-1,front,Sacrificial sector 02,-3.521123,2.809292,2.095795
+C,0.9,He2+,100.0,r2.95-2,front,Sacrificial sector 03,-3.82865,0.704357,2.953759
+C,0.9,He2+,100.0,r2.95-3,front,Sacrificial sector 05,-4.118216,-1.388527,2.082075
+C,0.9,He2+,100.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.178828,0.0
+C,0.9,He2+,100.0,r2.95-5,front,Sacrificial sector 08,-4.118216,-1.388527,-2.082075
+C,0.9,He2+,100.0,r2.95-6,front,Sacrificial sector 10,-3.82865,0.704357,-2.953759
+C,0.9,He2+,100.0,r2.95-7,front,Sacrificial sector 11,-3.521123,2.809292,-2.095795
+D,0.5,H0,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+D,0.5,H0,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+D,0.5,H0,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+D,0.5,H0,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+D,0.5,H0,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+D,0.5,H0,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+D,0.5,H0,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+D,0.5,H0,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+D,0.5,H0,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+D,0.5,H0,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+D,0.5,H0,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+D,0.5,H0,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+D,0.5,H0,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+D,0.5,H0,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+D,0.5,H0,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+D,0.5,H0,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+D,0.5,H0,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+D,0.5,He0,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+D,0.5,He0,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+D,0.5,He0,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+D,0.5,He0,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+D,0.5,He0,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+D,0.5,He0,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+D,0.5,He0,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+D,0.5,He0,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+D,0.5,He0,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+D,0.5,He0,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+D,0.5,He0,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+D,0.5,He0,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+D,0.5,He0,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+D,0.5,He0,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+D,0.5,He0,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+D,0.5,He0,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+D,0.5,He0,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+D,0.5,H+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+D,0.5,H+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+D,0.5,H+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+D,0.5,H+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+D,0.5,H+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+D,0.5,H+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+D,0.5,H+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+D,0.5,H+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+D,0.5,H+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+D,0.5,H+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+D,0.5,H+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+D,0.5,H+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+D,0.5,H+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+D,0.5,H+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+D,0.5,H+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+D,0.5,H+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+D,0.5,H+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+D,0.5,H+,10.0,center,front,Central replaceable nose boss,-4.685,0.394501,0.0
+D,0.5,H+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.940421,0.0
+D,0.5,H+,10.0,r1.5-1,front,Sacrificial sector 02,-4.421889,1.45974,1.061631
+D,0.5,H+,10.0,r1.5-2,front,Sacrificial sector 03,-4.503258,0.396763,1.500419
+D,0.5,H+,10.0,r1.5-3,front,Sacrificial sector 05,-4.599736,-0.665338,1.060298
+D,0.5,H+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.05903,0.0
+D,0.5,H+,10.0,r1.5-5,front,Sacrificial sector 08,-4.599735,-0.665338,-1.060298
+D,0.5,H+,10.0,r1.5-6,front,Sacrificial sector 10,-4.503258,0.396763,-1.500419
+D,0.5,H+,10.0,r1.5-7,front,Sacrificial sector 11,-4.421889,1.45974,-1.061631
+D,0.5,H+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.387734,0.0
+D,0.5,H+,10.0,r2.95-1,front,Sacrificial sector 02,-3.683941,2.498394,2.089473
+D,0.5,H+,10.0,r2.95-2,front,Sacrificial sector 03,-3.866696,0.40594,2.950911
+D,0.5,H+,10.0,r2.95-3,front,Sacrificial sector 05,-4.034983,-1.681239,2.083881
+D,0.5,H+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.511214,0.0
+D,0.5,H+,10.0,r2.95-5,front,Sacrificial sector 08,-4.034983,-1.681239,-2.083881
+D,0.5,H+,10.0,r2.95-6,front,Sacrificial sector 10,-3.866696,0.40594,-2.950911
+D,0.5,H+,10.0,r2.95-7,front,Sacrificial sector 11,-3.683941,2.498394,-2.089473
+D,0.5,H+,30.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,1.324924,0.0
+D,0.5,H+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.819883,-0.0
+D,0.5,H+,30.0,r1.5-1,front,Sacrificial sector 01,-4.111827,2.278765,1.065629
+D,0.5,H+,30.0,r1.5-2,front,Sacrificial sector 02,-4.383803,1.198651,1.503866
+D,0.5,H+,30.0,r1.5-3,front,Sacrificial sector 03,-4.652069,0.122745,1.061316
+D,0.5,H+,30.0,r1.5-4,front,Central replaceable nose boss,-4.685,-0.316596,0.0
+D,0.5,H+,30.0,r1.5-5,front,Sacrificial sector 10,-4.652069,0.122745,-1.061316
+D,0.5,H+,30.0,r1.5-6,front,Sacrificial sector 11,-4.383803,1.198651,-1.503866
+D,0.5,H+,30.0,r1.5-7,front,Sacrificial sector 12,-4.111827,2.278765,-1.065629
+D,0.5,H+,30.0,r2.95-0,outside_at_payload_plane,,22.0,8.623433,-0.0
+D,0.5,H+,30.0,r2.95-1,front,Sacrificial sector 02,-3.083159,3.365865,2.101972
+D,0.5,H+,30.0,r2.95-2,front,Sacrificial sector 03,-3.719076,1.228317,2.958441
+D,0.5,H+,30.0,r2.95-3,front,Sacrificial sector 04,-4.232179,-0.883605,2.08349
+D,0.5,H+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.630186,0.0
+D,0.5,H+,30.0,r2.95-5,front,Sacrificial sector 09,-4.232179,-0.883605,-2.08349
+D,0.5,H+,30.0,r2.95-6,front,Sacrificial sector 10,-3.719076,1.228317,-2.958441
+D,0.5,H+,30.0,r2.95-7,front,Sacrificial sector 11,-3.083159,3.365865,-2.101972
+D,0.5,H+,100.0,center,outside_at_payload_plane,,22.0,72.694458,0.0
+D,0.5,H+,100.0,r1.5-0,outside_at_payload_plane,,22.0,45.347604,-0.0
+D,0.5,H+,100.0,r1.5-1,outside_at_payload_plane,,22.0,51.521157,9.573067
+D,0.5,H+,100.0,r1.5-2,outside_at_payload_plane,,22.0,89.7014,25.528257
+D,0.5,H+,100.0,r1.5-3,front,Sacrificial sector 01,-3.638371,3.142766,1.089028
+D,0.5,H+,100.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,2.946643,0.0
+D,0.5,H+,100.0,r1.5-5,front,Sacrificial sector 12,-3.638371,3.142766,-1.089028
+D,0.5,H+,100.0,r1.5-6,outside_at_payload_plane,,22.0,89.7014,-25.528257
+D,0.5,H+,100.0,r1.5-7,outside_at_payload_plane,,22.0,51.521157,-9.573067
+D,0.5,H+,100.0,r2.95-0,outside_at_payload_plane,,22.0,36.362109,-0.0
+D,0.5,H+,100.0,r2.95-1,outside_at_payload_plane,,22.0,41.46657,15.672078
+D,0.5,H+,100.0,r2.95-2,unresolved,,18.562102,143.703637,108.139979
+D,0.5,H+,100.0,r2.95-3,front,Sacrificial sector 02,-3.893903,2.02859,2.124286
+D,0.5,H+,100.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,1.499002,0.0
+D,0.5,H+,100.0,r2.95-5,front,Sacrificial sector 11,-3.893903,2.02859,-2.124286
+D,0.5,H+,100.0,r2.95-6,unresolved,,18.562102,143.703637,-108.139979
+D,0.5,H+,100.0,r2.95-7,outside_at_payload_plane,,22.0,41.46657,-15.672078
+D,0.5,He+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+D,0.5,He+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+D,0.5,He+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+D,0.5,He+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+D,0.5,He+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+D,0.5,He+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+D,0.5,He+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+D,0.5,He+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+D,0.5,He+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+D,0.5,He+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+D,0.5,He+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+D,0.5,He+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+D,0.5,He+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+D,0.5,He+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+D,0.5,He+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+D,0.5,He+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+D,0.5,He+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+D,0.5,He+,10.0,center,front,Central replaceable nose boss,-4.685,0.09929,0.0
+D,0.5,He+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.610899,0.0
+D,0.5,He+,10.0,r1.5-1,front,Sacrificial sector 02,-4.496645,1.160697,1.060846
+D,0.5,He+,10.0,r1.5-2,front,Sacrificial sector 03,-4.518851,0.099772,1.500026
+D,0.5,He+,10.0,r1.5-3,front,Sacrificial sector 05,-4.542169,-0.960863,1.060513
+D,0.5,He+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.389067,0.0
+D,0.5,He+,10.0,r1.5-5,front,Sacrificial sector 08,-4.542169,-0.960863,-1.060513
+D,0.5,He+,10.0,r1.5-6,front,Sacrificial sector 10,-4.518851,0.099772,-1.500026
+D,0.5,He+,10.0,r1.5-7,front,Sacrificial sector 11,-4.496645,1.160697,-1.060846
+D,0.5,He+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.060269,-0.0
+D,0.5,He+,10.0,r2.95-1,front,Sacrificial sector 02,-3.836798,2.188909,2.086706
+D,0.5,He+,10.0,r2.95-2,front,Sacrificial sector 03,-3.88437,0.102066,2.950058
+D,0.5,He+,10.0,r2.95-3,front,Sacrificial sector 05,-3.932864,-1.983554,2.085314
+D,0.5,He+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.839664,0.0
+D,0.5,He+,10.0,r2.95-5,front,Sacrificial sector 08,-3.932864,-1.983554,-2.085314
+D,0.5,He+,10.0,r2.95-6,front,Sacrificial sector 10,-3.884371,0.102066,-2.950058
+D,0.5,He+,10.0,r2.95-7,front,Sacrificial sector 11,-3.836798,2.188909,-2.086706
+D,0.5,He+,30.0,center,front,Central replaceable nose boss,-4.685,0.297873,0.0
+D,0.5,He+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.832596,-0.0
+D,0.5,He+,30.0,r1.5-1,front,Sacrificial sector 02,-4.447038,1.361581,1.061335
+D,0.5,He+,30.0,r1.5-2,front,Sacrificial sector 03,-4.510298,0.299463,1.500239
+D,0.5,He+,30.0,r1.5-3,front,Sacrificial sector 05,-4.582441,-0.761898,1.060332
+D,0.5,He+,30.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.167091,0.0
+D,0.5,He+,30.0,r1.5-5,front,Sacrificial sector 08,-4.582441,-0.761898,-1.060332
+D,0.5,He+,30.0,r1.5-6,front,Sacrificial sector 10,-4.510298,0.299463,-1.500239
+D,0.5,He+,30.0,r1.5-7,front,Sacrificial sector 11,-4.447038,1.361581,-1.061335
+D,0.5,He+,30.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.280613,0.0
+D,0.5,He+,30.0,r2.95-1,front,Sacrificial sector 02,-3.73522,2.396498,2.088472
+D,0.5,He+,30.0,r2.95-2,front,Sacrificial sector 03,-3.875205,0.306362,2.950518
+D,0.5,He+,30.0,r2.95-3,front,Sacrificial sector 05,-4.004531,-1.779894,2.08427
+D,0.5,He+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.618787,0.0
+D,0.5,He+,30.0,r2.95-5,front,Sacrificial sector 08,-4.004531,-1.779894,-2.08427
+D,0.5,He+,30.0,r2.95-6,front,Sacrificial sector 10,-3.875205,0.306362,-2.950518
+D,0.5,He+,30.0,r2.95-7,front,Sacrificial sector 11,-3.73522,2.396498,-2.088472
+D,0.5,He+,100.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,1.111495,0.0
+D,0.5,He+,100.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.607597,0.0
+D,0.5,He+,100.0,r1.5-1,front,Sacrificial sector 01,-4.198337,2.077634,1.064387
+D,0.5,He+,100.0,r1.5-2,front,Sacrificial sector 02,-4.421202,1.003429,1.502701
+D,0.5,He+,100.0,r1.5-3,front,Sacrificial sector 04,-4.652787,-0.068071,1.060857
+D,0.5,He+,100.0,r1.5-4,front,Central replaceable nose boss,-4.685,-0.50744,0.0
+D,0.5,He+,100.0,r1.5-5,front,Sacrificial sector 09,-4.652787,-0.068071,-1.060857
+D,0.5,He+,100.0,r1.5-6,front,Sacrificial sector 11,-4.421202,1.003429,-1.502701
+D,0.5,He+,100.0,r1.5-7,front,Sacrificial sector 12,-4.198337,2.077634,-1.064387
+D,0.5,He+,100.0,r2.95-0,front,Outer face retention band,-2.850689,4.045236,0.0
+D,0.5,He+,100.0,r2.95-1,front,Sacrificial sector 02,-3.262388,3.148759,2.098124
+D,0.5,He+,100.0,r2.95-2,front,Sacrificial sector 03,-3.767651,1.027575,2.955883
+D,0.5,He+,100.0,r2.95-3,front,Sacrificial sector 04,-4.193554,-1.07536,2.083144
+D,0.5,He+,100.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.843445,0.0
+D,0.5,He+,100.0,r2.95-5,front,Sacrificial sector 09,-4.193554,-1.07536,-2.083144
+D,0.5,He+,100.0,r2.95-6,front,Sacrificial sector 10,-3.767651,1.027575,-2.955883
+D,0.5,He+,100.0,r2.95-7,front,Sacrificial sector 11,-3.262388,3.148759,-2.098124
+D,0.5,He2+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+D,0.5,He2+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+D,0.5,He2+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+D,0.5,He2+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+D,0.5,He2+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+D,0.5,He2+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+D,0.5,He2+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+D,0.5,He2+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+D,0.5,He2+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+D,0.5,He2+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+D,0.5,He2+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+D,0.5,He2+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+D,0.5,He2+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+D,0.5,He2+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+D,0.5,He2+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+D,0.5,He2+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+D,0.5,He2+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+D,0.5,He2+,10.0,center,front,Central replaceable nose boss,-4.685,0.198608,0.0
+D,0.5,He2+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.721794,-0.0
+D,0.5,He2+,10.0,r1.5-1,front,Sacrificial sector 02,-4.472251,1.261026,1.061071
+D,0.5,He2+,10.0,r1.5-2,front,Sacrificial sector 03,-4.515574,0.199609,1.500106
+D,0.5,He2+,10.0,r1.5-3,front,Sacrificial sector 05,-4.563076,-0.861258,1.060404
+D,0.5,He2+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.278067,0.0
+D,0.5,He2+,10.0,r1.5-5,front,Sacrificial sector 08,-4.563076,-0.861258,-1.060404
+D,0.5,He2+,10.0,r1.5-6,front,Sacrificial sector 10,-4.515574,0.199609,-1.500106
+D,0.5,He2+,10.0,r1.5-7,front,Sacrificial sector 11,-4.472251,1.261026,-1.061071
+D,0.5,He2+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.170503,0.0
+D,0.5,He2+,10.0,r2.95-1,front,Sacrificial sector 02,-3.78709,2.292433,2.087541
+D,0.5,He2+,10.0,r2.95-2,front,Sacrificial sector 03,-3.880944,0.204201,2.95023
+D,0.5,He2+,10.0,r2.95-3,front,Sacrificial sector 05,-3.97284,-1.881552,2.08475
+D,0.5,He2+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.72923,0.0
+D,0.5,He2+,10.0,r2.95-5,front,Sacrificial sector 08,-3.97284,-1.881552,-2.08475
+D,0.5,He2+,10.0,r2.95-6,front,Sacrificial sector 10,-3.880944,0.204201,-2.95023
+D,0.5,He2+,10.0,r2.95-7,front,Sacrificial sector 11,-3.78709,2.292433,-2.087541
+D,0.5,He2+,30.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,0.666922,-0.0
+D,0.5,He2+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.164999,-0.0
+D,0.5,He2+,30.0,r1.5-1,front,Sacrificial sector 02,-4.367011,1.665216,1.062373
+D,0.5,He2+,30.0,r1.5-2,front,Sacrificial sector 03,-4.482423,0.599982,1.500961
+D,0.5,He2+,30.0,r1.5-3,front,Sacrificial sector 04,-4.630118,-0.4645,1.060338
+D,0.5,He2+,30.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-0.83375,0.0
+D,0.5,He2+,30.0,r1.5-5,front,Sacrificial sector 09,-4.630118,-0.4645,-1.060338
+D,0.5,He2+,30.0,r1.5-6,front,Sacrificial sector 10,-4.482423,0.599982,-1.500961
+D,0.5,He2+,30.0,r1.5-7,front,Sacrificial sector 11,-4.367011,1.665216,-1.062373
+D,0.5,He2+,30.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.610747,-0.0
+D,0.5,He2+,30.0,r2.95-1,front,Sacrificial sector 02,-3.572958,2.712686,2.091875
+D,0.5,He2+,30.0,r2.95-2,front,Sacrificial sector 03,-3.843059,0.613951,2.952087
+D,0.5,He2+,30.0,r2.95-3,front,Sacrificial sector 05,-4.093845,-1.476508,2.083317
+D,0.5,He2+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.286852,0.0
+D,0.5,He2+,30.0,r2.95-5,front,Sacrificial sector 08,-4.093845,-1.476508,-2.083317
+D,0.5,He2+,30.0,r2.95-6,front,Sacrificial sector 10,-3.843059,0.613951,-2.952087
+D,0.5,He2+,30.0,r2.95-7,front,Sacrificial sector 11,-3.572958,2.712686,-2.091875
+D,0.5,He2+,100.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,2.224405,0.0
+D,0.5,He2+,100.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.713141,0.0
+D,0.5,He2+,100.0,r1.5-1,front,Sacrificial sector 01,-3.629719,3.162258,1.073305
+D,0.5,He2+,100.0,r1.5-2,front,Sacrificial sector 02,-4.098915,2.045373,1.51152
+D,0.5,He2+,100.0,r1.5-3,front,Sacrificial sector 02,-4.545679,0.939255,1.06485
+D,0.5,He2+,100.0,r1.5-4,front,Central replaceable nose boss,-4.685,0.488462,0.0
+D,0.5,He2+,100.0,r1.5-5,front,Sacrificial sector 11,-4.54568,0.939255,-1.06485
+D,0.5,He2+,100.0,r1.5-6,front,Sacrificial sector 11,-4.098915,2.045373,-1.51152
+D,0.5,He2+,100.0,r1.5-7,front,Sacrificial sector 12,-3.629719,3.162258,-1.073305
+D,0.5,He2+,100.0,r2.95-0,outside_at_payload_plane,,22.0,18.651266,0.0
+D,0.5,He2+,100.0,r2.95-1,outside_at_payload_plane,,22.0,23.432349,4.177367
+D,0.5,He2+,100.0,r2.95-2,front,Sacrificial sector 02,-3.396694,2.100782,2.975374
+D,0.5,He2+,100.0,r2.95-3,front,Sacrificial sector 04,-4.314919,-0.074405,2.087981
+D,0.5,He2+,100.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-0.728619,0.0
+D,0.5,He2+,100.0,r2.95-5,front,Sacrificial sector 09,-4.314919,-0.074405,-2.087981
+D,0.5,He2+,100.0,r2.95-6,front,Sacrificial sector 11,-3.396694,2.100782,-2.975374
+D,0.5,He2+,100.0,r2.95-7,outside_at_payload_plane,,22.0,23.432349,-4.177367
+D,0.9,H0,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+D,0.9,H0,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+D,0.9,H0,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+D,0.9,H0,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+D,0.9,H0,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+D,0.9,H0,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+D,0.9,H0,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+D,0.9,H0,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+D,0.9,H0,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+D,0.9,H0,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+D,0.9,H0,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+D,0.9,H0,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+D,0.9,H0,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+D,0.9,H0,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+D,0.9,H0,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+D,0.9,H0,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+D,0.9,H0,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+D,0.9,He0,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+D,0.9,He0,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+D,0.9,He0,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+D,0.9,He0,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+D,0.9,He0,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+D,0.9,He0,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+D,0.9,He0,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+D,0.9,He0,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+D,0.9,He0,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+D,0.9,He0,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+D,0.9,He0,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+D,0.9,He0,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+D,0.9,He0,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+D,0.9,He0,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+D,0.9,He0,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+D,0.9,He0,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+D,0.9,He0,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+D,0.9,H+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+D,0.9,H+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+D,0.9,H+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+D,0.9,H+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+D,0.9,H+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+D,0.9,H+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+D,0.9,H+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+D,0.9,H+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+D,0.9,H+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+D,0.9,H+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+D,0.9,H+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+D,0.9,H+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+D,0.9,H+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+D,0.9,H+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+D,0.9,H+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+D,0.9,H+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+D,0.9,H+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+D,0.9,H+,10.0,center,front,Central replaceable nose boss,-4.685,0.11031,-0.0
+D,0.9,H+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.623205,0.0
+D,0.9,H+,10.0,r1.5-1,front,Sacrificial sector 02,-4.494046,1.171815,1.060869
+D,0.9,H+,10.0,r1.5-2,front,Sacrificial sector 03,-4.518554,0.110847,1.500033
+D,0.9,H+,10.0,r1.5-3,front,Sacrificial sector 05,-4.544534,-0.949801,1.060499
+D,0.9,H+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.376753,0.0
+D,0.9,H+,10.0,r1.5-5,front,Sacrificial sector 08,-4.544534,-0.949801,-1.060499
+D,0.9,H+,10.0,r1.5-6,front,Sacrificial sector 10,-4.518554,0.110847,-1.500033
+D,0.9,H+,10.0,r1.5-7,front,Sacrificial sector 11,-4.494046,1.171815,-1.060869
+D,0.9,H+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.072504,0.0
+D,0.9,H+,10.0,r2.95-1,front,Sacrificial sector 02,-3.831298,2.200368,2.086794
+D,0.9,H+,10.0,r2.95-2,front,Sacrificial sector 03,-3.884125,0.113396,2.950071
+D,0.9,H+,10.0,r2.95-3,front,Sacrificial sector 05,-3.938027,-1.972219,2.085248
+D,0.9,H+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.827414,0.0
+D,0.9,H+,10.0,r2.95-5,front,Sacrificial sector 08,-3.938027,-1.972219,-2.085248
+D,0.9,H+,10.0,r2.95-6,front,Sacrificial sector 10,-3.884125,0.113396,-2.950071
+D,0.9,H+,10.0,r2.95-7,front,Sacrificial sector 11,-3.831298,2.200368,-2.086794
+D,0.9,H+,30.0,center,front,Central replaceable nose boss,-4.685,0.330934,-0.0
+D,0.9,H+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.869491,0.0
+D,0.9,H+,30.0,r1.5-1,front,Sacrificial sector 02,-4.438474,1.395134,1.061432
+D,0.9,H+,30.0,r1.5-2,front,Sacrificial sector 03,-4.508117,0.33274,1.500295
+D,0.9,H+,30.0,r1.5-3,front,Sacrificial sector 05,-4.588505,-0.728844,1.060316
+D,0.9,H+,30.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.130123,0.0
+D,0.9,H+,30.0,r1.5-5,front,Sacrificial sector 08,-4.588505,-0.728844,-1.060316
+D,0.9,H+,30.0,r1.5-6,front,Sacrificial sector 10,-4.508117,0.33274,-1.500295
+D,0.9,H+,30.0,r1.5-7,front,Sacrificial sector 11,-4.438474,1.395134,-1.061432
+D,0.9,H+,30.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.31727,0.0
+D,0.9,H+,30.0,r2.95-1,front,Sacrificial sector 02,-3.717712,2.431296,2.088804
+D,0.9,H+,30.0,r2.95-2,front,Sacrificial sector 03,-3.872622,0.340415,2.95064
+D,0.9,H+,30.0,r2.95-3,front,Sacrificial sector 05,-4.015057,-1.746107,2.084128
+D,0.9,H+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.58199,0.0
+D,0.9,H+,30.0,r2.95-5,front,Sacrificial sector 08,-4.015057,-1.746107,-2.084128
+D,0.9,H+,30.0,r2.95-6,front,Sacrificial sector 10,-3.872622,0.340415,-2.95064
+D,0.9,H+,30.0,r2.95-7,front,Sacrificial sector 11,-3.717712,2.431296,-2.088804
+D,0.9,H+,100.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,1.234898,-0.0
+D,0.9,H+,100.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.730354,0.0
+D,0.9,H+,100.0,r1.5-1,front,Sacrificial sector 01,-4.148596,2.19368,1.065083
+D,0.9,H+,100.0,r1.5-2,front,Sacrificial sector 02,-4.400153,1.116169,1.503348
+D,0.9,H+,100.0,r1.5-3,front,Sacrificial sector 03,-4.652914,0.042215,1.061106
+D,0.9,H+,100.0,r1.5-4,front,Central replaceable nose boss,-4.685,-0.397105,0.0
+D,0.9,H+,100.0,r1.5-5,front,Sacrificial sector 10,-4.652914,0.042215,-1.061106
+D,0.9,H+,100.0,r1.5-6,front,Sacrificial sector 11,-4.400153,1.116169,-1.503348
+D,0.9,H+,100.0,r1.5-7,front,Sacrificial sector 12,-4.148596,2.19368,-1.065083
+D,0.9,H+,100.0,r2.95-0,outside_at_payload_plane,,22.0,7.3535,0.0
+D,0.9,H+,100.0,r2.95-1,front,Sacrificial sector 02,-3.161537,3.273586,2.100274
+D,0.9,H+,100.0,r2.95-2,front,Sacrificial sector 03,-3.740972,1.143411,2.957301
+D,0.9,H+,100.0,r2.95-3,front,Sacrificial sector 04,-4.216605,-0.964444,2.083311
+D,0.9,H+,100.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.720171,0.0
+D,0.9,H+,100.0,r2.95-5,front,Sacrificial sector 09,-4.216605,-0.964444,-2.083311
+D,0.9,H+,100.0,r2.95-6,front,Sacrificial sector 10,-3.740972,1.143411,-2.957301
+D,0.9,H+,100.0,r2.95-7,front,Sacrificial sector 11,-3.161537,3.273586,-2.100274
+D,0.9,He+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+D,0.9,He+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+D,0.9,He+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+D,0.9,He+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+D,0.9,He+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+D,0.9,He+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+D,0.9,He+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+D,0.9,He+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+D,0.9,He+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+D,0.9,He+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+D,0.9,He+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+D,0.9,He+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+D,0.9,He+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+D,0.9,He+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+D,0.9,He+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+D,0.9,He+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+D,0.9,He+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+D,0.9,He+,10.0,center,front,Central replaceable nose boss,-4.685,0.027764,0.0
+D,0.9,He+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.531013,-0.0
+D,0.9,He+,10.0,r1.5-1,front,Sacrificial sector 02,-4.51349,1.088608,1.060708
+D,0.9,He+,10.0,r1.5-2,front,Sacrificial sector 03,-4.51982,0.027897,1.500002
+D,0.9,He+,10.0,r1.5-3,front,Sacrificial sector 05,-4.526219,-1.032731,1.060615
+D,0.9,He+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.468984,0.0
+D,0.9,He+,10.0,r1.5-5,front,Sacrificial sector 08,-4.526219,-1.032731,-1.060615
+D,0.9,He+,10.0,r1.5-6,front,Sacrificial sector 10,-4.519821,0.027897,-1.500002
+D,0.9,He+,10.0,r1.5-7,front,Sacrificial sector 11,-4.51349,1.088608,-1.060708
+D,0.9,He+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.98084,0.0
+D,0.9,He+,10.0,r2.95-1,front,Sacrificial sector 02,-3.872408,2.114695,2.086163
+D,0.9,He+,10.0,r2.95-2,front,Sacrificial sector 03,-3.885937,0.028538,2.950004
+D,0.9,He+,10.0,r2.95-3,front,Sacrificial sector 05,-3.899267,-2.057276,2.085774
+D,0.9,He+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.919154,0.0
+D,0.9,He+,10.0,r2.95-5,front,Sacrificial sector 08,-3.899267,-2.057276,-2.085774
+D,0.9,He+,10.0,r2.95-6,front,Sacrificial sector 10,-3.885938,0.028538,-2.950004
+D,0.9,He+,10.0,r2.95-7,front,Sacrificial sector 11,-3.872408,2.114695,-2.086163
+D,0.9,He+,30.0,center,front,Central replaceable nose boss,-4.685,0.083292,0.0
+D,0.9,He+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.593032,0.0
+D,0.9,He+,30.0,r1.5-1,front,Sacrificial sector 02,-4.500416,1.144561,1.060813
+D,0.9,He+,30.0,r1.5-2,front,Sacrificial sector 03,-4.519246,0.083694,1.500019
+D,0.9,He+,30.0,r1.5-3,front,Sacrificial sector 05,-4.538604,-0.976928,1.060534
+D,0.9,He+,30.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.406944,0.0
+D,0.9,He+,30.0,r1.5-5,front,Sacrificial sector 08,-4.538604,-0.976928,-1.060534
+D,0.9,He+,30.0,r1.5-6,front,Sacrificial sector 10,-4.519246,0.083694,-1.500019
+D,0.9,He+,30.0,r1.5-7,front,Sacrificial sector 11,-4.500416,1.144561,-1.060813
+D,0.9,He+,30.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.042506,0.0
+D,0.9,He+,30.0,r2.95-1,front,Sacrificial sector 02,-3.844777,2.172285,2.086581
+D,0.9,He+,30.0,r2.95-2,front,Sacrificial sector 03,-3.884724,0.085619,2.950041
+D,0.9,He+,30.0,r2.95-3,front,Sacrificial sector 05,-3.925361,-2.000021,2.085413
+D,0.9,He+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.857447,0.0
+D,0.9,He+,30.0,r2.95-5,front,Sacrificial sector 08,-3.925361,-2.000021,-2.085413
+D,0.9,He+,30.0,r2.95-6,front,Sacrificial sector 10,-3.884724,0.085619,-2.950041
+D,0.9,He+,30.0,r2.95-7,front,Sacrificial sector 11,-3.844777,2.172285,-2.086581
+D,0.9,He+,100.0,center,front,Central replaceable nose boss,-4.685,0.277641,0.0
+D,0.9,He+,100.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.810015,0.0
+D,0.9,He+,100.0,r1.5-1,front,Sacrificial sector 02,-4.452274,1.341062,1.061278
+D,0.9,He+,100.0,r1.5-2,front,Sacrificial sector 03,-4.511513,0.279104,1.500207
+D,0.9,He+,100.0,r1.5-3,front,Sacrificial sector 05,-4.578649,-0.782136,1.060344
+D,0.9,He+,100.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.189714,0.0
+D,0.9,He+,100.0,r1.5-5,front,Sacrificial sector 08,-4.578649,-0.782136,-1.060344
+D,0.9,He+,100.0,r1.5-6,front,Sacrificial sector 10,-4.511513,0.279104,-1.500207
+D,0.9,He+,100.0,r1.5-7,front,Sacrificial sector 11,-4.452274,1.341062,-1.061278
+D,0.9,He+,100.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.258175,-0.0
+D,0.9,He+,100.0,r2.95-1,front,Sacrificial sector 02,-3.745915,2.375235,2.088274
+D,0.9,He+,100.0,r2.95-2,front,Sacrificial sector 03,-3.876381,0.285534,2.95045
+D,0.9,He+,100.0,r2.95-3,front,Sacrificial sector 05,-3.998082,-1.800588,2.084361
+D,0.9,He+,100.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.641304,0.0
+D,0.9,He+,100.0,r2.95-5,front,Sacrificial sector 08,-3.998082,-1.800588,-2.084361
+D,0.9,He+,100.0,r2.95-6,front,Sacrificial sector 10,-3.876381,0.285534,-2.95045
+D,0.9,He+,100.0,r2.95-7,front,Sacrificial sector 11,-3.745915,2.375235,-2.088274
+D,0.9,He2+,0.0,center,front,Central replaceable nose boss,-4.685,0.0,0.0
+D,0.9,He2+,0.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.5,0.0
+D,0.9,He2+,0.0,r1.5-1,front,Sacrificial sector 02,-4.520019,1.06066,1.06066
+D,0.9,He2+,0.0,r1.5-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,1.5
+D,0.9,He2+,0.0,r1.5-3,front,Sacrificial sector 05,-4.520019,-1.06066,1.06066
+D,0.9,He2+,0.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.5,0.0
+D,0.9,He2+,0.0,r1.5-5,front,Sacrificial sector 08,-4.520019,-1.06066,-1.06066
+D,0.9,He2+,0.0,r1.5-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-1.5
+D,0.9,He2+,0.0,r1.5-7,front,Sacrificial sector 11,-4.520019,1.06066,-1.06066
+D,0.9,He2+,0.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.95,0.0
+D,0.9,He2+,0.0,r2.95-1,front,Sacrificial sector 02,-3.886188,2.085965,2.085965
+D,0.9,He2+,0.0,r2.95-2,front,"Continuous staggered backing, prevents open seams",-2.78,0.0,2.95
+D,0.9,He2+,0.0,r2.95-3,front,Sacrificial sector 05,-3.886188,-2.085965,2.085965
+D,0.9,He2+,0.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.95,0.0
+D,0.9,He2+,0.0,r2.95-5,front,Sacrificial sector 08,-3.886188,-2.085965,-2.085965
+D,0.9,He2+,0.0,r2.95-6,front,"Continuous staggered backing, prevents open seams",-2.78,-0.0,-2.95
+D,0.9,He2+,0.0,r2.95-7,front,Sacrificial sector 11,-3.886188,2.085965,-2.085965
+D,0.9,He2+,10.0,center,front,Central replaceable nose boss,-4.685,0.055535,-0.0
+D,0.9,He2+,10.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.562032,0.0
+D,0.9,He2+,10.0,r1.5-1,front,Sacrificial sector 02,-4.506954,1.116582,1.060759
+D,0.9,He2+,10.0,r1.5-2,front,Sacrificial sector 03,-4.519533,0.055803,1.500008
+D,0.9,He2+,10.0,r1.5-3,front,Sacrificial sector 05,-4.532416,-1.004813,1.060573
+D,0.9,He2+,10.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.437957,0.0
+D,0.9,He2+,10.0,r1.5-5,front,Sacrificial sector 08,-4.532416,-1.004813,-1.060573
+D,0.9,He2+,10.0,r1.5-6,front,Sacrificial sector 10,-4.519534,0.055803,-1.500008
+D,0.9,He2+,10.0,r1.5-7,front,Sacrificial sector 11,-4.506954,1.116582,-1.060759
+D,0.9,He2+,10.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.011684,-0.0
+D,0.9,He2+,10.0,r2.95-1,front,Sacrificial sector 02,-3.858601,2.143476,2.086369
+D,0.9,He2+,10.0,r2.95-2,front,Sacrificial sector 03,-3.885334,0.057085,2.950018
+D,0.9,He2+,10.0,r2.95-3,front,Sacrificial sector 05,-3.912329,-2.02862,2.08559
+D,0.9,He2+,10.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.888295,0.0
+D,0.9,He2+,10.0,r2.95-5,front,Sacrificial sector 08,-3.912329,-2.02862,-2.08559
+D,0.9,He2+,10.0,r2.95-6,front,Sacrificial sector 10,-3.885334,0.057085,-2.950018
+D,0.9,He2+,10.0,r2.95-7,front,Sacrificial sector 11,-3.858601,2.143476,-2.086369
+D,0.9,He2+,30.0,center,front,Central replaceable nose boss,-4.685,0.166606,-0.0
+D,0.9,He2+,30.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,1.686065,-0.0
+D,0.9,He2+,30.0,r1.5-1,front,Sacrificial sector 02,-4.480172,1.228669,1.060994
+D,0.9,He2+,30.0,r1.5-2,front,Sacrificial sector 03,-4.516966,0.167433,1.500075
+D,0.9,He2+,30.0,r1.5-3,front,Sacrificial sector 05,-4.556375,-0.893329,1.060435
+D,0.9,He2+,30.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-1.313837,0.0
+D,0.9,He2+,30.0,r1.5-5,front,Sacrificial sector 08,-4.556375,-0.893329,-1.060435
+D,0.9,He2+,30.0,r1.5-6,front,Sacrificial sector 10,-4.516966,0.167433,-1.500075
+D,0.9,He2+,30.0,r1.5-7,front,Sacrificial sector 11,-4.480172,1.228669,-1.060994
+D,0.9,He2+,30.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.134991,-0.0
+D,0.9,He2+,30.0,r2.95-1,front,Sacrificial sector 02,-3.80314,2.259015,2.087262
+D,0.9,He2+,30.0,r2.95-2,front,Sacrificial sector 03,-3.882776,0.17128,2.950162
+D,0.9,He2+,30.0,r2.95-3,front,Sacrificial sector 05,-3.962006,-1.914391,2.084923
+D,0.9,He2+,30.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.764821,0.0
+D,0.9,He2+,30.0,r2.95-5,front,Sacrificial sector 08,-3.962006,-1.914391,-2.084923
+D,0.9,He2+,30.0,r2.95-6,front,Sacrificial sector 10,-3.882776,0.17128,-2.950162
+D,0.9,He2+,30.0,r2.95-7,front,Sacrificial sector 11,-3.80314,2.259015,-2.087262
+D,0.9,He2+,100.0,center,front,"Continuous staggered backing, prevents open seams",-2.78,0.621619,0.0
+D,0.9,He2+,100.0,r1.5-0,front,"Continuous staggered backing, prevents open seams",-2.78,2.119866,0.0
+D,0.9,He2+,100.0,r1.5-1,front,Sacrificial sector 02,-4.37836,1.623804,1.06221
+D,0.9,He2+,100.0,r1.5-2,front,Sacrificial sector 03,-4.487263,0.559072,1.500834
+D,0.9,He2+,100.0,r1.5-3,front,Sacrificial sector 04,-4.624631,-0.504841,1.060318
+D,0.9,He2+,100.0,r1.5-4,front,"Continuous staggered backing, prevents open seams",-2.78,-0.879047,0.0
+D,0.9,He2+,100.0,r1.5-5,front,Sacrificial sector 09,-4.624631,-0.504841,-1.060318
+D,0.9,He2+,100.0,r1.5-6,front,Sacrificial sector 10,-4.487263,0.559072,-1.500834
+D,0.9,He2+,100.0,r1.5-7,front,Sacrificial sector 11,-4.37836,1.623804,-1.06221
+D,0.9,He2+,100.0,r2.95-0,front,"Continuous staggered backing, prevents open seams",-2.78,3.565939,-0.0
+D,0.9,He2+,100.0,r2.95-1,front,Sacrificial sector 02,-3.595692,2.66939,2.091357
+D,0.9,He2+,100.0,r2.95-2,front,Sacrificial sector 03,-3.848301,0.572076,2.951812
+D,0.9,He2+,100.0,r2.95-3,front,Sacrificial sector 05,-4.08266,-1.517583,2.083405
+D,0.9,He2+,100.0,r2.95-4,front,"Continuous staggered backing, prevents open seams",-2.78,-2.331975,0.0
+D,0.9,He2+,100.0,r2.95-5,front,Sacrificial sector 08,-4.08266,-1.517583,-2.083405
+D,0.9,He2+,100.0,r2.95-6,front,Sacrificial sector 10,-3.848301,0.572076,-2.951812
+D,0.9,He2+,100.0,r2.95-7,front,Sacrificial sector 11,-3.595691,2.66939,-2.091357
