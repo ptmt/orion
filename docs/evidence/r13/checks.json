@@ -1,0 +1,1957 @@
+{
+  "grid_size_per_layout": 1764,
+  "layouts": {
+    "compact": {
+      "baseline_outcomes": {
+        "catcher": 4,
+        "front": 74,
+        "magnet_hardware": 317,
+        "outside_at_payload_plane": 536,
+        "protected_plane_crossing": 527,
+        "support": 302,
+        "unresolved": 4
+      },
+      "best_two_screen_geometry_only": {
+        "annuli": [
+          "x15-r3.34-4.60",
+          "x18-r3.34-4.10"
+        ],
+        "baseline_crossings_intercepted": 204,
+        "new_first_contacts": 552,
+        "outside_neutral_controls_intercepted": 147
+      },
+      "candidates": {
+        "x12-r3.00-4.10": {
+          "annulus_first_contacts": 370,
+          "crossings_intercepted_by_beta": {
+            "0.5": 15,
+            "0.9": 184
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 61,
+            "0.9": 267
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003",
+            "D / local cryogenic / power service envelope",
+            "D / local cryogenic / power service envelope.001",
+            "D / local service housing fin.004",
+            "D / local service housing fin.009",
+            "D / separated feed to service package",
+            "D / separated feed to service package.001",
+            "D lower / racetrack cryostat flange",
+            "D lower / thermal break clamp.003",
+            "D upper / racetrack cryostat flange",
+            "D upper / thermal break clamp.003"
+          ],
+          "neutral_controls_intercepted": 40,
+          "neutral_controls_previously_outside": 40,
+          "per_variant_crossings_intercepted": {
+            "base": 199,
+            "far": 199,
+            "half": 199
+          },
+          "persistent_crossings_intercepted": 199,
+          "persistent_crossings_missed": 328,
+          "previous_outcomes_of_contacts": {
+            "magnet_hardware": 1,
+            "outside_at_payload_plane": 51,
+            "protected_plane_crossing": 199,
+            "support": 119
+          }
+        },
+        "x12-r3.00-4.60": {
+          "annulus_first_contacts": 769,
+          "crossings_intercepted_by_beta": {
+            "0.5": 36,
+            "0.9": 312
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 40,
+            "0.9": 139
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003",
+            "D / local cryogenic / power service envelope",
+            "D / local cryogenic / power service envelope.001",
+            "D / local service housing fin.004",
+            "D / local service housing fin.009",
+            "D / separated feed to service package",
+            "D / separated feed to service package.001",
+            "D lower / racetrack cryostat flange",
+            "D lower / thermal break clamp.003",
+            "D upper / racetrack cryostat flange",
+            "D upper / thermal break clamp.003"
+          ],
+          "neutral_controls_intercepted": 157,
+          "neutral_controls_previously_outside": 157,
+          "per_variant_crossings_intercepted": {
+            "base": 348,
+            "far": 348,
+            "half": 348
+          },
+          "persistent_crossings_intercepted": 348,
+          "persistent_crossings_missed": 179,
+          "previous_outcomes_of_contacts": {
+            "magnet_hardware": 3,
+            "outside_at_payload_plane": 240,
+            "protected_plane_crossing": 348,
+            "support": 178
+          }
+        },
+        "x12-r3.30-4.10": {
+          "annulus_first_contacts": 292,
+          "crossings_intercepted_by_beta": {
+            "0.5": 11,
+            "0.9": 127
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 65,
+            "0.9": 324
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003",
+            "D / local cryogenic / power service envelope",
+            "D / local cryogenic / power service envelope.001",
+            "D / local service housing fin.004",
+            "D / local service housing fin.009",
+            "D / separated feed to service package",
+            "D / separated feed to service package.001",
+            "D lower / racetrack cryostat flange",
+            "D lower / thermal break clamp.003",
+            "D upper / racetrack cryostat flange",
+            "D upper / thermal break clamp.003"
+          ],
+          "neutral_controls_intercepted": 40,
+          "neutral_controls_previously_outside": 40,
+          "per_variant_crossings_intercepted": {
+            "base": 138,
+            "far": 138,
+            "half": 138
+          },
+          "persistent_crossings_intercepted": 138,
+          "persistent_crossings_missed": 389,
+          "previous_outcomes_of_contacts": {
+            "magnet_hardware": 1,
+            "outside_at_payload_plane": 48,
+            "protected_plane_crossing": 138,
+            "support": 105
+          }
+        },
+        "x12-r3.30-4.60": {
+          "annulus_first_contacts": 691,
+          "crossings_intercepted_by_beta": {
+            "0.5": 32,
+            "0.9": 255
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 44,
+            "0.9": 196
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003",
+            "D / local cryogenic / power service envelope",
+            "D / local cryogenic / power service envelope.001",
+            "D / local service housing fin.004",
+            "D / local service housing fin.009",
+            "D / separated feed to service package",
+            "D / separated feed to service package.001",
+            "D lower / racetrack cryostat flange",
+            "D lower / thermal break clamp.003",
+            "D upper / racetrack cryostat flange",
+            "D upper / thermal break clamp.003"
+          ],
+          "neutral_controls_intercepted": 157,
+          "neutral_controls_previously_outside": 157,
+          "per_variant_crossings_intercepted": {
+            "base": 287,
+            "far": 287,
+            "half": 287
+          },
+          "persistent_crossings_intercepted": 287,
+          "persistent_crossings_missed": 240,
+          "previous_outcomes_of_contacts": {
+            "magnet_hardware": 3,
+            "outside_at_payload_plane": 237,
+            "protected_plane_crossing": 287,
+            "support": 164
+          }
+        },
+        "x12-r3.34-4.10": {
+          "annulus_first_contacts": 285,
+          "crossings_intercepted_by_beta": {
+            "0.5": 11,
+            "0.9": 125
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 65,
+            "0.9": 326
+          },
+          "mesh_overlap_objects": [
+            "D / local cryogenic / power service envelope",
+            "D / local cryogenic / power service envelope.001",
+            "D / local service housing fin.004",
+            "D / local service housing fin.009",
+            "D / separated feed to service package",
+            "D / separated feed to service package.001",
+            "D lower / racetrack cryostat flange",
+            "D lower / thermal break clamp.003",
+            "D upper / racetrack cryostat flange",
+            "D upper / thermal break clamp.003"
+          ],
+          "neutral_controls_intercepted": 40,
+          "neutral_controls_previously_outside": 40,
+          "per_variant_crossings_intercepted": {
+            "base": 136,
+            "far": 136,
+            "half": 136
+          },
+          "persistent_crossings_intercepted": 136,
+          "persistent_crossings_missed": 391,
+          "previous_outcomes_of_contacts": {
+            "magnet_hardware": 1,
+            "outside_at_payload_plane": 48,
+            "protected_plane_crossing": 136,
+            "support": 100
+          }
+        },
+        "x12-r3.34-4.60": {
+          "annulus_first_contacts": 684,
+          "crossings_intercepted_by_beta": {
+            "0.5": 32,
+            "0.9": 253
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 44,
+            "0.9": 198
+          },
+          "mesh_overlap_objects": [
+            "D / local cryogenic / power service envelope",
+            "D / local cryogenic / power service envelope.001",
+            "D / local service housing fin.004",
+            "D / local service housing fin.009",
+            "D / separated feed to service package",
+            "D / separated feed to service package.001",
+            "D lower / racetrack cryostat flange",
+            "D lower / thermal break clamp.003",
+            "D upper / racetrack cryostat flange",
+            "D upper / thermal break clamp.003"
+          ],
+          "neutral_controls_intercepted": 157,
+          "neutral_controls_previously_outside": 157,
+          "per_variant_crossings_intercepted": {
+            "base": 285,
+            "far": 285,
+            "half": 285
+          },
+          "persistent_crossings_intercepted": 285,
+          "persistent_crossings_missed": 242,
+          "previous_outcomes_of_contacts": {
+            "magnet_hardware": 3,
+            "outside_at_payload_plane": 237,
+            "protected_plane_crossing": 285,
+            "support": 159
+          }
+        },
+        "x12-r3.55-4.10": {
+          "annulus_first_contacts": 223,
+          "crossings_intercepted_by_beta": {
+            "0.5": 9,
+            "0.9": 99
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 67,
+            "0.9": 352
+          },
+          "mesh_overlap_objects": [
+            "D / local cryogenic / power service envelope",
+            "D / local cryogenic / power service envelope.001",
+            "D / local service housing fin.004",
+            "D / local service housing fin.009",
+            "D / separated feed to service package",
+            "D / separated feed to service package.001",
+            "D lower / racetrack cryostat flange",
+            "D lower / thermal break clamp.003",
+            "D upper / racetrack cryostat flange",
+            "D upper / thermal break clamp.003"
+          ],
+          "neutral_controls_intercepted": 40,
+          "neutral_controls_previously_outside": 40,
+          "per_variant_crossings_intercepted": {
+            "base": 108,
+            "far": 108,
+            "half": 108
+          },
+          "persistent_crossings_intercepted": 108,
+          "persistent_crossings_missed": 419,
+          "previous_outcomes_of_contacts": {
+            "magnet_hardware": 1,
+            "outside_at_payload_plane": 47,
+            "protected_plane_crossing": 108,
+            "support": 67
+          }
+        },
+        "x12-r3.55-4.60": {
+          "annulus_first_contacts": 622,
+          "crossings_intercepted_by_beta": {
+            "0.5": 30,
+            "0.9": 227
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 46,
+            "0.9": 224
+          },
+          "mesh_overlap_objects": [
+            "D / local cryogenic / power service envelope",
+            "D / local cryogenic / power service envelope.001",
+            "D / local service housing fin.004",
+            "D / local service housing fin.009",
+            "D / separated feed to service package",
+            "D / separated feed to service package.001",
+            "D lower / racetrack cryostat flange",
+            "D lower / thermal break clamp.003",
+            "D upper / racetrack cryostat flange",
+            "D upper / thermal break clamp.003"
+          ],
+          "neutral_controls_intercepted": 157,
+          "neutral_controls_previously_outside": 157,
+          "per_variant_crossings_intercepted": {
+            "base": 257,
+            "far": 257,
+            "half": 257
+          },
+          "persistent_crossings_intercepted": 257,
+          "persistent_crossings_missed": 270,
+          "previous_outcomes_of_contacts": {
+            "magnet_hardware": 3,
+            "outside_at_payload_plane": 236,
+            "protected_plane_crossing": 257,
+            "support": 126
+          }
+        },
+        "x15-r3.00-4.10": {
+          "annulus_first_contacts": 476,
+          "crossings_intercepted_by_beta": {
+            "0.5": 53,
+            "0.9": 223
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 23,
+            "0.9": 228
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003"
+          ],
+          "neutral_controls_intercepted": 48,
+          "neutral_controls_previously_outside": 48,
+          "per_variant_crossings_intercepted": {
+            "base": 276,
+            "far": 276,
+            "half": 276
+          },
+          "persistent_crossings_intercepted": 276,
+          "persistent_crossings_missed": 251,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 100,
+            "protected_plane_crossing": 276,
+            "support": 100
+          }
+        },
+        "x15-r3.00-4.60": {
+          "annulus_first_contacts": 676,
+          "crossings_intercepted_by_beta": {
+            "0.5": 58,
+            "0.9": 245
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 18,
+            "0.9": 206
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003"
+          ],
+          "neutral_controls_intercepted": 147,
+          "neutral_controls_previously_outside": 147,
+          "per_variant_crossings_intercepted": {
+            "base": 303,
+            "far": 303,
+            "half": 303
+          },
+          "persistent_crossings_intercepted": 303,
+          "persistent_crossings_missed": 224,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 257,
+            "protected_plane_crossing": 303,
+            "support": 116
+          }
+        },
+        "x15-r3.30-4.10": {
+          "annulus_first_contacts": 362,
+          "crossings_intercepted_by_beta": {
+            "0.5": 43,
+            "0.9": 140
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 33,
+            "0.9": 311
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003"
+          ],
+          "neutral_controls_intercepted": 48,
+          "neutral_controls_previously_outside": 48,
+          "per_variant_crossings_intercepted": {
+            "base": 183,
+            "far": 183,
+            "half": 183
+          },
+          "persistent_crossings_intercepted": 183,
+          "persistent_crossings_missed": 344,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 99,
+            "protected_plane_crossing": 183,
+            "support": 80
+          }
+        },
+        "x15-r3.30-4.60": {
+          "annulus_first_contacts": 562,
+          "crossings_intercepted_by_beta": {
+            "0.5": 48,
+            "0.9": 162
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 28,
+            "0.9": 289
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003"
+          ],
+          "neutral_controls_intercepted": 147,
+          "neutral_controls_previously_outside": 147,
+          "per_variant_crossings_intercepted": {
+            "base": 210,
+            "far": 210,
+            "half": 210
+          },
+          "persistent_crossings_intercepted": 210,
+          "persistent_crossings_missed": 317,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 256,
+            "protected_plane_crossing": 210,
+            "support": 96
+          }
+        },
+        "x15-r3.34-4.10": {
+          "annulus_first_contacts": 346,
+          "crossings_intercepted_by_beta": {
+            "0.5": 40,
+            "0.9": 136
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 36,
+            "0.9": 315
+          },
+          "mesh_overlap_objects": [],
+          "neutral_controls_intercepted": 48,
+          "neutral_controls_previously_outside": 48,
+          "per_variant_crossings_intercepted": {
+            "base": 176,
+            "far": 176,
+            "half": 176
+          },
+          "persistent_crossings_intercepted": 176,
+          "persistent_crossings_missed": 351,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 99,
+            "protected_plane_crossing": 176,
+            "support": 71
+          }
+        },
+        "x15-r3.34-4.60": {
+          "annulus_first_contacts": 546,
+          "crossings_intercepted_by_beta": {
+            "0.5": 45,
+            "0.9": 158
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 31,
+            "0.9": 293
+          },
+          "mesh_overlap_objects": [],
+          "neutral_controls_intercepted": 147,
+          "neutral_controls_previously_outside": 147,
+          "per_variant_crossings_intercepted": {
+            "base": 203,
+            "far": 203,
+            "half": 203
+          },
+          "persistent_crossings_intercepted": 203,
+          "persistent_crossings_missed": 324,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 256,
+            "protected_plane_crossing": 203,
+            "support": 87
+          }
+        },
+        "x15-r3.55-4.10": {
+          "annulus_first_contacts": 267,
+          "crossings_intercepted_by_beta": {
+            "0.5": 33,
+            "0.9": 89
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 43,
+            "0.9": 362
+          },
+          "mesh_overlap_objects": [],
+          "neutral_controls_intercepted": 48,
+          "neutral_controls_previously_outside": 48,
+          "per_variant_crossings_intercepted": {
+            "base": 122,
+            "far": 122,
+            "half": 122
+          },
+          "persistent_crossings_intercepted": 122,
+          "persistent_crossings_missed": 405,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 97,
+            "protected_plane_crossing": 122,
+            "support": 48
+          }
+        },
+        "x15-r3.55-4.60": {
+          "annulus_first_contacts": 467,
+          "crossings_intercepted_by_beta": {
+            "0.5": 38,
+            "0.9": 111
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 38,
+            "0.9": 340
+          },
+          "mesh_overlap_objects": [],
+          "neutral_controls_intercepted": 147,
+          "neutral_controls_previously_outside": 147,
+          "per_variant_crossings_intercepted": {
+            "base": 149,
+            "far": 149,
+            "half": 149
+          },
+          "persistent_crossings_intercepted": 149,
+          "persistent_crossings_missed": 378,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 254,
+            "protected_plane_crossing": 149,
+            "support": 64
+          }
+        },
+        "x18-r3.00-4.10": {
+          "annulus_first_contacts": 369,
+          "crossings_intercepted_by_beta": {
+            "0.5": 33,
+            "0.9": 108
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 43,
+            "0.9": 343
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003",
+            "Recessed truss diagonal.005",
+            "Recessed truss diagonal.011",
+            "Recessed truss diagonal.017",
+            "Recessed truss diagonal.023"
+          ],
+          "neutral_controls_intercepted": 69,
+          "neutral_controls_previously_outside": 69,
+          "per_variant_crossings_intercepted": {
+            "base": 141,
+            "far": 141,
+            "half": 141
+          },
+          "persistent_crossings_intercepted": 141,
+          "persistent_crossings_missed": 386,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 185,
+            "protected_plane_crossing": 141,
+            "support": 43
+          }
+        },
+        "x18-r3.00-4.60": {
+          "annulus_first_contacts": 480,
+          "crossings_intercepted_by_beta": {
+            "0.5": 33,
+            "0.9": 108
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 43,
+            "0.9": 343
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003",
+            "Recessed truss diagonal.005",
+            "Recessed truss diagonal.011",
+            "Recessed truss diagonal.017",
+            "Recessed truss diagonal.023"
+          ],
+          "neutral_controls_intercepted": 144,
+          "neutral_controls_previously_outside": 144,
+          "per_variant_crossings_intercepted": {
+            "base": 141,
+            "far": 141,
+            "half": 141
+          },
+          "persistent_crossings_intercepted": 141,
+          "persistent_crossings_missed": 386,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 296,
+            "protected_plane_crossing": 141,
+            "support": 43
+          }
+        },
+        "x18-r3.30-4.10": {
+          "annulus_first_contacts": 255,
+          "crossings_intercepted_by_beta": {
+            "0.5": 12,
+            "0.9": 46
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 64,
+            "0.9": 405
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003"
+          ],
+          "neutral_controls_intercepted": 69,
+          "neutral_controls_previously_outside": 69,
+          "per_variant_crossings_intercepted": {
+            "base": 58,
+            "far": 58,
+            "half": 58
+          },
+          "persistent_crossings_intercepted": 58,
+          "persistent_crossings_missed": 469,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 170,
+            "protected_plane_crossing": 58,
+            "support": 27
+          }
+        },
+        "x18-r3.30-4.60": {
+          "annulus_first_contacts": 366,
+          "crossings_intercepted_by_beta": {
+            "0.5": 12,
+            "0.9": 46
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 64,
+            "0.9": 405
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003"
+          ],
+          "neutral_controls_intercepted": 144,
+          "neutral_controls_previously_outside": 144,
+          "per_variant_crossings_intercepted": {
+            "base": 58,
+            "far": 58,
+            "half": 58
+          },
+          "persistent_crossings_intercepted": 58,
+          "persistent_crossings_missed": 469,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 281,
+            "protected_plane_crossing": 58,
+            "support": 27
+          }
+        },
+        "x18-r3.34-4.10": {
+          "annulus_first_contacts": 238,
+          "crossings_intercepted_by_beta": {
+            "0.5": 10,
+            "0.9": 36
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 66,
+            "0.9": 415
+          },
+          "mesh_overlap_objects": [],
+          "neutral_controls_intercepted": 69,
+          "neutral_controls_previously_outside": 69,
+          "per_variant_crossings_intercepted": {
+            "base": 46,
+            "far": 46,
+            "half": 46
+          },
+          "persistent_crossings_intercepted": 46,
+          "persistent_crossings_missed": 481,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 170,
+            "protected_plane_crossing": 46,
+            "support": 22
+          }
+        },
+        "x18-r3.34-4.60": {
+          "annulus_first_contacts": 349,
+          "crossings_intercepted_by_beta": {
+            "0.5": 10,
+            "0.9": 36
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 66,
+            "0.9": 415
+          },
+          "mesh_overlap_objects": [],
+          "neutral_controls_intercepted": 144,
+          "neutral_controls_previously_outside": 144,
+          "per_variant_crossings_intercepted": {
+            "base": 46,
+            "far": 46,
+            "half": 46
+          },
+          "persistent_crossings_intercepted": 46,
+          "persistent_crossings_missed": 481,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 281,
+            "protected_plane_crossing": 46,
+            "support": 22
+          }
+        },
+        "x18-r3.55-4.10": {
+          "annulus_first_contacts": 176,
+          "crossings_intercepted_by_beta": {
+            "0.5": 2,
+            "0.9": 13
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 74,
+            "0.9": 438
+          },
+          "mesh_overlap_objects": [],
+          "neutral_controls_intercepted": 65,
+          "neutral_controls_previously_outside": 65,
+          "per_variant_crossings_intercepted": {
+            "base": 15,
+            "far": 15,
+            "half": 15
+          },
+          "persistent_crossings_intercepted": 15,
+          "persistent_crossings_missed": 512,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 147,
+            "protected_plane_crossing": 15,
+            "support": 14
+          }
+        },
+        "x18-r3.55-4.60": {
+          "annulus_first_contacts": 287,
+          "crossings_intercepted_by_beta": {
+            "0.5": 2,
+            "0.9": 13
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 74,
+            "0.9": 438
+          },
+          "mesh_overlap_objects": [],
+          "neutral_controls_intercepted": 140,
+          "neutral_controls_previously_outside": 140,
+          "per_variant_crossings_intercepted": {
+            "base": 15,
+            "far": 15,
+            "half": 15
+          },
+          "persistent_crossings_intercepted": 15,
+          "persistent_crossings_missed": 512,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 258,
+            "protected_plane_crossing": 15,
+            "support": 14
+          }
+        }
+      },
+      "crossing_count_each_run": {
+        "base": 527,
+        "far": 527,
+        "half": 527
+      },
+      "crossings_by_group": {
+        "0.5:anchor": 6,
+        "0.5:local": 70,
+        "0.9:anchor": 30,
+        "0.9:local": 421
+      },
+      "numerical_comparisons": {
+        "far": {
+          "changed_candidate_hits": 0,
+          "changes_baseline_outcome": 0,
+          "changes_hardware_label": 3
+        },
+        "half": {
+          "changed_candidate_hits": 0,
+          "changes_baseline_outcome": 0,
+          "changes_hardware_label": 6
+        }
+      },
+      "reference_pair": {
+        "He+": [
+          "anchor",
+          "protected_plane_crossing",
+          "",
+          [
+            22.0,
+            2.615076,
+            0.0
+          ],
+          {
+            "x12-r3.00-4.10": 3.68731943,
+            "x12-r3.00-4.60": 3.68731943,
+            "x12-r3.30-4.10": 3.68731943,
+            "x12-r3.30-4.60": 3.68731943,
+            "x12-r3.34-4.10": 3.68731943,
+            "x12-r3.34-4.60": 3.68731943,
+            "x12-r3.55-4.10": 3.68731943,
+            "x12-r3.55-4.60": 3.68731943,
+            "x15-r3.00-4.10": 3.35563291,
+            "x15-r3.00-4.60": 3.35563291,
+            "x15-r3.30-4.10": 3.35563291,
+            "x15-r3.30-4.60": 3.35563291,
+            "x15-r3.34-4.10": 3.35563291,
+            "x15-r3.34-4.60": 3.35563291,
+            "x18-r3.00-4.10": 3.03402954,
+            "x18-r3.00-4.60": 3.03402954
+          }
+        ],
+        "He0": [
+          "neutral",
+          "outside_at_payload_plane",
+          "",
+          [
+            22.0,
+            3.731743,
+            0.0
+          ],
+          {
+            "x12-r3.00-4.10": 4.08095077,
+            "x12-r3.00-4.60": 4.08095077,
+            "x12-r3.30-4.10": 4.08095077,
+            "x12-r3.30-4.60": 4.08095077,
+            "x12-r3.34-4.10": 4.08095077,
+            "x12-r3.34-4.60": 4.08095077,
+            "x12-r3.55-4.10": 4.08095077,
+            "x12-r3.55-4.60": 4.08095077,
+            "x15-r3.00-4.10": 3.97618846,
+            "x15-r3.00-4.60": 3.97618846,
+            "x15-r3.30-4.10": 3.97618846,
+            "x15-r3.30-4.60": 3.97618846,
+            "x15-r3.34-4.10": 3.97618846,
+            "x15-r3.34-4.60": 3.97618846,
+            "x15-r3.55-4.10": 3.97618846,
+            "x15-r3.55-4.60": 3.97618846,
+            "x18-r3.00-4.10": 3.87142615,
+            "x18-r3.00-4.60": 3.87142615,
+            "x18-r3.30-4.10": 3.87142615,
+            "x18-r3.30-4.60": 3.87142615,
+            "x18-r3.34-4.10": 3.87142615,
+            "x18-r3.34-4.60": 3.87142615,
+            "x18-r3.55-4.10": 3.87142615,
+            "x18-r3.55-4.60": 3.87142615
+          }
+        ]
+      },
+      "sample_trial_persistent_miss_cases": [
+        [
+          "A",
+          "0.5",
+          "He+",
+          "30.0",
+          "-2.5",
+          "0",
+          "4.25",
+          "0.0"
+        ],
+        [
+          "A",
+          "0.5",
+          "He+",
+          "30.0",
+          "-2.5",
+          "0",
+          "4.25",
+          "352.5"
+        ],
+        [
+          "A",
+          "0.5",
+          "He+",
+          "30.0",
+          "-2.5",
+          "0",
+          "4.5",
+          "0.0"
+        ],
+        [
+          "A",
+          "0.5",
+          "He+",
+          "30.0",
+          "-2.5",
+          "0",
+          "4.5",
+          "7.5"
+        ],
+        [
+          "A",
+          "0.5",
+          "He+",
+          "30.0",
+          "-2.0",
+          "0",
+          "4.25",
+          "0.0"
+        ],
+        [
+          "A",
+          "0.5",
+          "He+",
+          "30.0",
+          "-2.0",
+          "0",
+          "4.25",
+          "7.5"
+        ],
+        [
+          "A",
+          "0.5",
+          "He+",
+          "30.0",
+          "-2.0",
+          "0",
+          "4.5",
+          "0.0"
+        ],
+        [
+          "A",
+          "0.5",
+          "He+",
+          "30.0",
+          "-1.5",
+          "0",
+          "4.25",
+          "0.0"
+        ],
+        [
+          "A",
+          "0.5",
+          "He+",
+          "30.0",
+          "-1.5",
+          "0",
+          "4.25",
+          "7.5"
+        ],
+        [
+          "A",
+          "0.9",
+          "H+",
+          "30.0",
+          "-2.5",
+          "0",
+          "4.25",
+          "0.0"
+        ],
+        [
+          "A",
+          "0.9",
+          "H+",
+          "30.0",
+          "-2.5",
+          "0",
+          "4.25",
+          "7.5"
+        ],
+        [
+          "A",
+          "0.9",
+          "H+",
+          "30.0",
+          "-2.5",
+          "0",
+          "4.25",
+          "352.5"
+        ]
+      ]
+    },
+    "spaced": {
+      "baseline_outcomes": {
+        "catcher": 4,
+        "front": 77,
+        "magnet_hardware": 355,
+        "outside_at_payload_plane": 532,
+        "protected_plane_crossing": 533,
+        "support": 261,
+        "unresolved": 2
+      },
+      "best_two_screen_geometry_only": {
+        "annuli": [
+          "x12-r3.34-4.60",
+          "x15-r3.34-4.60"
+        ],
+        "baseline_crossings_intercepted": 397,
+        "new_first_contacts": 904,
+        "outside_neutral_controls_intercepted": 150
+      },
+      "candidates": {
+        "x12-r3.00-4.10": {
+          "annulus_first_contacts": 340,
+          "crossings_intercepted_by_beta": {
+            "0.5": 11,
+            "0.9": 159
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 53,
+            "0.9": 310
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003"
+          ],
+          "neutral_controls_intercepted": 40,
+          "neutral_controls_previously_outside": 36,
+          "per_variant_crossings_intercepted": {
+            "base": 170,
+            "far": 170,
+            "half": 170
+          },
+          "persistent_crossings_intercepted": 170,
+          "persistent_crossings_missed": 363,
+          "previous_outcomes_of_contacts": {
+            "magnet_hardware": 32,
+            "outside_at_payload_plane": 50,
+            "protected_plane_crossing": 170,
+            "support": 88
+          }
+        },
+        "x12-r3.00-4.60": {
+          "annulus_first_contacts": 717,
+          "crossings_intercepted_by_beta": {
+            "0.5": 23,
+            "0.9": 258
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 41,
+            "0.9": 211
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003"
+          ],
+          "neutral_controls_intercepted": 157,
+          "neutral_controls_previously_outside": 150,
+          "per_variant_crossings_intercepted": {
+            "base": 281,
+            "far": 281,
+            "half": 281
+          },
+          "persistent_crossings_intercepted": 281,
+          "persistent_crossings_missed": 252,
+          "previous_outcomes_of_contacts": {
+            "magnet_hardware": 65,
+            "outside_at_payload_plane": 227,
+            "protected_plane_crossing": 281,
+            "support": 144
+          }
+        },
+        "x12-r3.30-4.10": {
+          "annulus_first_contacts": 304,
+          "crossings_intercepted_by_beta": {
+            "0.5": 9,
+            "0.9": 137
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 55,
+            "0.9": 332
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003"
+          ],
+          "neutral_controls_intercepted": 40,
+          "neutral_controls_previously_outside": 36,
+          "per_variant_crossings_intercepted": {
+            "base": 146,
+            "far": 146,
+            "half": 146
+          },
+          "persistent_crossings_intercepted": 146,
+          "persistent_crossings_missed": 387,
+          "previous_outcomes_of_contacts": {
+            "magnet_hardware": 32,
+            "outside_at_payload_plane": 50,
+            "protected_plane_crossing": 146,
+            "support": 76
+          }
+        },
+        "x12-r3.30-4.60": {
+          "annulus_first_contacts": 681,
+          "crossings_intercepted_by_beta": {
+            "0.5": 21,
+            "0.9": 236
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 43,
+            "0.9": 233
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003"
+          ],
+          "neutral_controls_intercepted": 157,
+          "neutral_controls_previously_outside": 150,
+          "per_variant_crossings_intercepted": {
+            "base": 257,
+            "far": 257,
+            "half": 257
+          },
+          "persistent_crossings_intercepted": 257,
+          "persistent_crossings_missed": 276,
+          "previous_outcomes_of_contacts": {
+            "magnet_hardware": 65,
+            "outside_at_payload_plane": 227,
+            "protected_plane_crossing": 257,
+            "support": 132
+          }
+        },
+        "x12-r3.34-4.10": {
+          "annulus_first_contacts": 298,
+          "crossings_intercepted_by_beta": {
+            "0.5": 9,
+            "0.9": 137
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 55,
+            "0.9": 332
+          },
+          "mesh_overlap_objects": [],
+          "neutral_controls_intercepted": 40,
+          "neutral_controls_previously_outside": 36,
+          "per_variant_crossings_intercepted": {
+            "base": 146,
+            "far": 146,
+            "half": 146
+          },
+          "persistent_crossings_intercepted": 146,
+          "persistent_crossings_missed": 387,
+          "previous_outcomes_of_contacts": {
+            "magnet_hardware": 32,
+            "outside_at_payload_plane": 50,
+            "protected_plane_crossing": 146,
+            "support": 70
+          }
+        },
+        "x12-r3.34-4.60": {
+          "annulus_first_contacts": 675,
+          "crossings_intercepted_by_beta": {
+            "0.5": 21,
+            "0.9": 236
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 43,
+            "0.9": 233
+          },
+          "mesh_overlap_objects": [],
+          "neutral_controls_intercepted": 157,
+          "neutral_controls_previously_outside": 150,
+          "per_variant_crossings_intercepted": {
+            "base": 257,
+            "far": 257,
+            "half": 257
+          },
+          "persistent_crossings_intercepted": 257,
+          "persistent_crossings_missed": 276,
+          "previous_outcomes_of_contacts": {
+            "magnet_hardware": 65,
+            "outside_at_payload_plane": 227,
+            "protected_plane_crossing": 257,
+            "support": 126
+          }
+        },
+        "x12-r3.55-4.10": {
+          "annulus_first_contacts": 264,
+          "crossings_intercepted_by_beta": {
+            "0.5": 5,
+            "0.9": 123
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 59,
+            "0.9": 346
+          },
+          "mesh_overlap_objects": [],
+          "neutral_controls_intercepted": 40,
+          "neutral_controls_previously_outside": 36,
+          "per_variant_crossings_intercepted": {
+            "base": 128,
+            "far": 128,
+            "half": 128
+          },
+          "persistent_crossings_intercepted": 128,
+          "persistent_crossings_missed": 405,
+          "previous_outcomes_of_contacts": {
+            "magnet_hardware": 32,
+            "outside_at_payload_plane": 49,
+            "protected_plane_crossing": 128,
+            "support": 55
+          }
+        },
+        "x12-r3.55-4.60": {
+          "annulus_first_contacts": 641,
+          "crossings_intercepted_by_beta": {
+            "0.5": 17,
+            "0.9": 222
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 47,
+            "0.9": 247
+          },
+          "mesh_overlap_objects": [],
+          "neutral_controls_intercepted": 157,
+          "neutral_controls_previously_outside": 150,
+          "per_variant_crossings_intercepted": {
+            "base": 239,
+            "far": 239,
+            "half": 239
+          },
+          "persistent_crossings_intercepted": 239,
+          "persistent_crossings_missed": 294,
+          "previous_outcomes_of_contacts": {
+            "magnet_hardware": 65,
+            "outside_at_payload_plane": 226,
+            "protected_plane_crossing": 239,
+            "support": 111
+          }
+        },
+        "x15-r3.00-4.10": {
+          "annulus_first_contacts": 383,
+          "crossings_intercepted_by_beta": {
+            "0.5": 21,
+            "0.9": 179
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 43,
+            "0.9": 290
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003"
+          ],
+          "neutral_controls_intercepted": 42,
+          "neutral_controls_previously_outside": 42,
+          "per_variant_crossings_intercepted": {
+            "base": 200,
+            "far": 200,
+            "half": 200
+          },
+          "persistent_crossings_intercepted": 200,
+          "persistent_crossings_missed": 333,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 88,
+            "protected_plane_crossing": 200,
+            "support": 95
+          }
+        },
+        "x15-r3.00-4.60": {
+          "annulus_first_contacts": 689,
+          "crossings_intercepted_by_beta": {
+            "0.5": 42,
+            "0.9": 273
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 22,
+            "0.9": 196
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003"
+          ],
+          "neutral_controls_intercepted": 141,
+          "neutral_controls_previously_outside": 141,
+          "per_variant_crossings_intercepted": {
+            "base": 315,
+            "far": 315,
+            "half": 315
+          },
+          "persistent_crossings_intercepted": 315,
+          "persistent_crossings_missed": 218,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 249,
+            "protected_plane_crossing": 315,
+            "support": 125
+          }
+        },
+        "x15-r3.30-4.10": {
+          "annulus_first_contacts": 319,
+          "crossings_intercepted_by_beta": {
+            "0.5": 16,
+            "0.9": 138
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 48,
+            "0.9": 331
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003"
+          ],
+          "neutral_controls_intercepted": 42,
+          "neutral_controls_previously_outside": 42,
+          "per_variant_crossings_intercepted": {
+            "base": 154,
+            "far": 154,
+            "half": 154
+          },
+          "persistent_crossings_intercepted": 154,
+          "persistent_crossings_missed": 379,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 87,
+            "protected_plane_crossing": 154,
+            "support": 78
+          }
+        },
+        "x15-r3.30-4.60": {
+          "annulus_first_contacts": 625,
+          "crossings_intercepted_by_beta": {
+            "0.5": 37,
+            "0.9": 232
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 27,
+            "0.9": 237
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003"
+          ],
+          "neutral_controls_intercepted": 141,
+          "neutral_controls_previously_outside": 141,
+          "per_variant_crossings_intercepted": {
+            "base": 269,
+            "far": 269,
+            "half": 269
+          },
+          "persistent_crossings_intercepted": 269,
+          "persistent_crossings_missed": 264,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 248,
+            "protected_plane_crossing": 269,
+            "support": 108
+          }
+        },
+        "x15-r3.34-4.10": {
+          "annulus_first_contacts": 311,
+          "crossings_intercepted_by_beta": {
+            "0.5": 16,
+            "0.9": 134
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 48,
+            "0.9": 335
+          },
+          "mesh_overlap_objects": [],
+          "neutral_controls_intercepted": 42,
+          "neutral_controls_previously_outside": 42,
+          "per_variant_crossings_intercepted": {
+            "base": 150,
+            "far": 150,
+            "half": 150
+          },
+          "persistent_crossings_intercepted": 150,
+          "persistent_crossings_missed": 383,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 87,
+            "protected_plane_crossing": 150,
+            "support": 74
+          }
+        },
+        "x15-r3.34-4.60": {
+          "annulus_first_contacts": 617,
+          "crossings_intercepted_by_beta": {
+            "0.5": 37,
+            "0.9": 228
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 27,
+            "0.9": 241
+          },
+          "mesh_overlap_objects": [],
+          "neutral_controls_intercepted": 141,
+          "neutral_controls_previously_outside": 141,
+          "per_variant_crossings_intercepted": {
+            "base": 265,
+            "far": 265,
+            "half": 265
+          },
+          "persistent_crossings_intercepted": 265,
+          "persistent_crossings_missed": 268,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 248,
+            "protected_plane_crossing": 265,
+            "support": 104
+          }
+        },
+        "x15-r3.55-4.10": {
+          "annulus_first_contacts": 256,
+          "crossings_intercepted_by_beta": {
+            "0.5": 14,
+            "0.9": 103
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 50,
+            "0.9": 366
+          },
+          "mesh_overlap_objects": [],
+          "neutral_controls_intercepted": 42,
+          "neutral_controls_previously_outside": 42,
+          "per_variant_crossings_intercepted": {
+            "base": 117,
+            "far": 117,
+            "half": 117
+          },
+          "persistent_crossings_intercepted": 117,
+          "persistent_crossings_missed": 416,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 84,
+            "protected_plane_crossing": 117,
+            "support": 55
+          }
+        },
+        "x15-r3.55-4.60": {
+          "annulus_first_contacts": 562,
+          "crossings_intercepted_by_beta": {
+            "0.5": 35,
+            "0.9": 197
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 29,
+            "0.9": 272
+          },
+          "mesh_overlap_objects": [],
+          "neutral_controls_intercepted": 141,
+          "neutral_controls_previously_outside": 141,
+          "per_variant_crossings_intercepted": {
+            "base": 232,
+            "far": 232,
+            "half": 232
+          },
+          "persistent_crossings_intercepted": 232,
+          "persistent_crossings_missed": 301,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 245,
+            "protected_plane_crossing": 232,
+            "support": 85
+          }
+        },
+        "x18-r3.00-4.10": {
+          "annulus_first_contacts": 393,
+          "crossings_intercepted_by_beta": {
+            "0.5": 42,
+            "0.9": 149
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 22,
+            "0.9": 320
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003",
+            "Recessed truss diagonal.005",
+            "Recessed truss diagonal.011",
+            "Recessed truss diagonal.017",
+            "Recessed truss diagonal.023"
+          ],
+          "neutral_controls_intercepted": 63,
+          "neutral_controls_previously_outside": 63,
+          "per_variant_crossings_intercepted": {
+            "base": 191,
+            "far": 191,
+            "half": 191
+          },
+          "persistent_crossings_intercepted": 191,
+          "persistent_crossings_missed": 342,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 168,
+            "protected_plane_crossing": 191,
+            "support": 34
+          }
+        },
+        "x18-r3.00-4.60": {
+          "annulus_first_contacts": 525,
+          "crossings_intercepted_by_beta": {
+            "0.5": 42,
+            "0.9": 149
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 22,
+            "0.9": 320
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003",
+            "Recessed truss diagonal.005",
+            "Recessed truss diagonal.011",
+            "Recessed truss diagonal.017",
+            "Recessed truss diagonal.023"
+          ],
+          "neutral_controls_intercepted": 138,
+          "neutral_controls_previously_outside": 138,
+          "per_variant_crossings_intercepted": {
+            "base": 191,
+            "far": 191,
+            "half": 191
+          },
+          "persistent_crossings_intercepted": 191,
+          "persistent_crossings_missed": 342,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 297,
+            "protected_plane_crossing": 191,
+            "support": 37
+          }
+        },
+        "x18-r3.30-4.10": {
+          "annulus_first_contacts": 306,
+          "crossings_intercepted_by_beta": {
+            "0.5": 29,
+            "0.9": 87
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 35,
+            "0.9": 382
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003"
+          ],
+          "neutral_controls_intercepted": 63,
+          "neutral_controls_previously_outside": 63,
+          "per_variant_crossings_intercepted": {
+            "base": 116,
+            "far": 116,
+            "half": 116
+          },
+          "persistent_crossings_intercepted": 116,
+          "persistent_crossings_missed": 417,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 164,
+            "protected_plane_crossing": 116,
+            "support": 26
+          }
+        },
+        "x18-r3.30-4.60": {
+          "annulus_first_contacts": 438,
+          "crossings_intercepted_by_beta": {
+            "0.5": 29,
+            "0.9": 87
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 35,
+            "0.9": 382
+          },
+          "mesh_overlap_objects": [
+            "Common load rail, failure propagation TBD",
+            "Common load rail, failure propagation TBD.001",
+            "Common load rail, failure propagation TBD.002",
+            "Common load rail, failure propagation TBD.003"
+          ],
+          "neutral_controls_intercepted": 138,
+          "neutral_controls_previously_outside": 138,
+          "per_variant_crossings_intercepted": {
+            "base": 116,
+            "far": 116,
+            "half": 116
+          },
+          "persistent_crossings_intercepted": 116,
+          "persistent_crossings_missed": 417,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 293,
+            "protected_plane_crossing": 116,
+            "support": 29
+          }
+        },
+        "x18-r3.34-4.10": {
+          "annulus_first_contacts": 292,
+          "crossings_intercepted_by_beta": {
+            "0.5": 24,
+            "0.9": 82
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 40,
+            "0.9": 387
+          },
+          "mesh_overlap_objects": [],
+          "neutral_controls_intercepted": 63,
+          "neutral_controls_previously_outside": 63,
+          "per_variant_crossings_intercepted": {
+            "base": 106,
+            "far": 106,
+            "half": 106
+          },
+          "persistent_crossings_intercepted": 106,
+          "persistent_crossings_missed": 427,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 163,
+            "protected_plane_crossing": 106,
+            "support": 23
+          }
+        },
+        "x18-r3.34-4.60": {
+          "annulus_first_contacts": 424,
+          "crossings_intercepted_by_beta": {
+            "0.5": 24,
+            "0.9": 82
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 40,
+            "0.9": 387
+          },
+          "mesh_overlap_objects": [],
+          "neutral_controls_intercepted": 138,
+          "neutral_controls_previously_outside": 138,
+          "per_variant_crossings_intercepted": {
+            "base": 106,
+            "far": 106,
+            "half": 106
+          },
+          "persistent_crossings_intercepted": 106,
+          "persistent_crossings_missed": 427,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 292,
+            "protected_plane_crossing": 106,
+            "support": 26
+          }
+        },
+        "x18-r3.55-4.10": {
+          "annulus_first_contacts": 217,
+          "crossings_intercepted_by_beta": {
+            "0.5": 17,
+            "0.9": 32
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 47,
+            "0.9": 437
+          },
+          "mesh_overlap_objects": [],
+          "neutral_controls_intercepted": 59,
+          "neutral_controls_previously_outside": 59,
+          "per_variant_crossings_intercepted": {
+            "base": 49,
+            "far": 49,
+            "half": 49
+          },
+          "persistent_crossings_intercepted": 49,
+          "persistent_crossings_missed": 484,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 152,
+            "protected_plane_crossing": 49,
+            "support": 16
+          }
+        },
+        "x18-r3.55-4.60": {
+          "annulus_first_contacts": 349,
+          "crossings_intercepted_by_beta": {
+            "0.5": 17,
+            "0.9": 32
+          },
+          "crossings_missed_by_beta": {
+            "0.5": 47,
+            "0.9": 437
+          },
+          "mesh_overlap_objects": [],
+          "neutral_controls_intercepted": 134,
+          "neutral_controls_previously_outside": 134,
+          "per_variant_crossings_intercepted": {
+            "base": 49,
+            "far": 49,
+            "half": 49
+          },
+          "persistent_crossings_intercepted": 49,
+          "persistent_crossings_missed": 484,
+          "previous_outcomes_of_contacts": {
+            "outside_at_payload_plane": 281,
+            "protected_plane_crossing": 49,
+            "support": 19
+          }
+        }
+      },
+      "crossing_count_each_run": {
+        "base": 533,
+        "far": 533,
+        "half": 533
+      },
+      "crossings_by_group": {
+        "0.5:anchor": 2,
+        "0.5:local": 62,
+        "0.9:anchor": 27,
+        "0.9:local": 442
+      },
+      "numerical_comparisons": {
+        "far": {
+          "changed_candidate_hits": 0,
+          "changes_baseline_outcome": 0,
+          "changes_hardware_label": 1
+        },
+        "half": {
+          "changed_candidate_hits": 0,
+          "changes_baseline_outcome": 0,
+          "changes_hardware_label": 4
+        }
+      },
+      "reference_pair": {
+        "He+": [
+          "anchor",
+          "protected_plane_crossing",
+          "",
+          [
+            22.0,
+            2.615076,
+            0.0
+          ],
+          {
+            "x12-r3.00-4.10": 3.68731943,
+            "x12-r3.00-4.60": 3.68731943,
+            "x12-r3.30-4.10": 3.68731943,
+            "x12-r3.30-4.60": 3.68731943,
+            "x12-r3.34-4.10": 3.68731943,
+            "x12-r3.34-4.60": 3.68731943,
+            "x12-r3.55-4.10": 3.68731943,
+            "x12-r3.55-4.60": 3.68731943,
+            "x15-r3.00-4.10": 3.35563291,
+            "x15-r3.00-4.60": 3.35563291,
+            "x15-r3.30-4.10": 3.35563291,
+            "x15-r3.30-4.60": 3.35563291,
+            "x15-r3.34-4.10": 3.35563291,
+            "x15-r3.34-4.60": 3.35563291,
+            "x18-r3.00-4.10": 3.03402954,
+            "x18-r3.00-4.60": 3.03402954
+          }
+        ],
+        "He0": [
+          "neutral",
+          "outside_at_payload_plane",
+          "",
+          [
+            22.0,
+            3.731743,
+            0.0
+          ],
+          {
+            "x12-r3.00-4.10": 4.08095077,
+            "x12-r3.00-4.60": 4.08095077,
+            "x12-r3.30-4.10": 4.08095077,
+            "x12-r3.30-4.60": 4.08095077,
+            "x12-r3.34-4.10": 4.08095077,
+            "x12-r3.34-4.60": 4.08095077,
+            "x12-r3.55-4.10": 4.08095077,
+            "x12-r3.55-4.60": 4.08095077,
+            "x15-r3.00-4.10": 3.97618846,
+            "x15-r3.00-4.60": 3.97618846,
+            "x15-r3.30-4.10": 3.97618846,
+            "x15-r3.30-4.60": 3.97618846,
+            "x15-r3.34-4.10": 3.97618846,
+            "x15-r3.34-4.60": 3.97618846,
+            "x15-r3.55-4.10": 3.97618846,
+            "x15-r3.55-4.60": 3.97618846,
+            "x18-r3.00-4.10": 3.87142615,
+            "x18-r3.00-4.60": 3.87142615,
+            "x18-r3.30-4.10": 3.87142615,
+            "x18-r3.30-4.60": 3.87142615,
+            "x18-r3.34-4.10": 3.87142615,
+            "x18-r3.34-4.60": 3.87142615,
+            "x18-r3.55-4.10": 3.87142615,
+            "x18-r3.55-4.60": 3.87142615
+          }
+        ]
+      },
+      "sample_trial_persistent_miss_cases": [
+        [
+          "A",
+          "0.5",
+          "He+",
+          "30.0",
+          "-2.5",
+          "0",
+          "4.25",
+          "0.0"
+        ],
+        [
+          "A",
+          "0.5",
+          "He+",
+          "30.0",
+          "-2.5",
+          "0",
+          "4.25",
+          "7.5"
+        ],
+        [
+          "A",
+          "0.5",
+          "He+",
+          "30.0",
+          "-2.5",
+          "0",
+          "4.5",
+          "0.0"
+        ],
+        [
+          "A",
+          "0.5",
+          "He+",
+          "30.0",
+          "-2.5",
+          "0",
+          "4.5",
+          "7.5"
+        ],
+        [
+          "A",
+          "0.5",
+          "He+",
+          "30.0",
+          "-2.0",
+          "0",
+          "4.25",
+          "0.0"
+        ],
+        [
+          "A",
+          "0.5",
+          "He+",
+          "30.0",
+          "-2.0",
+          "0",
+          "4.25",
+          "7.5"
+        ],
+        [
+          "A",
+          "0.5",
+          "He+",
+          "30.0",
+          "-2.0",
+          "0",
+          "4.5",
+          "0.0"
+        ],
+        [
+          "A",
+          "0.5",
+          "He+",
+          "30.0",
+          "-1.5",
+          "0",
+          "4.25",
+          "0.0"
+        ],
+        [
+          "A",
+          "0.5",
+          "He+",
+          "30.0",
+          "-1.5",
+          "0",
+          "4.25",
+          "7.5"
+        ],
+        [
+          "A",
+          "0.9",
+          "H+",
+          "30.0",
+          "-2.5",
+          "0",
+          "4.25",
+          "0.0"
+        ],
+        [
+          "A",
+          "0.9",
+          "H+",
+          "30.0",
+          "-2.5",
+          "0",
+          "4.25",
+          "7.5"
+        ],
+        [
+          "A",
+          "0.9",
+          "H+",
+          "30.0",
+          "-2.5",
+          "0",
+          "4.5",
+          "0.0"
+        ]
+      ]
+    }
+  },
+  "neutral_controls_per_layout": 359,
+  "trial": "x15-r3.34-4.10"
+}
