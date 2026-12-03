@@ -1,0 +1,1919 @@
+{
+  "compact": {
+    "broad": {
+      "baseline_replay": {
+        "body_hits_net": 0,
+        "changed_hardware_label": 0,
+        "checked_cases": 514,
+        "cross_by_azimuth": {
+          "r2.95-0": 2,
+          "r4.5-0": 17,
+          "r4.5-1": 5,
+          "r4.5-7": 12
+        },
+        "cross_by_beta_species_current": {
+          "0.5/He+/100.0": 2,
+          "0.5/He+/30.0": 4,
+          "0.9/H+/30.0": 3,
+          "0.9/He+/100.0": 3,
+          "0.9/He+/30.0": 19,
+          "0.9/He2+/30.0": 5
+        },
+        "cross_by_pair": {
+          "A": 10,
+          "B": 6,
+          "C": 9,
+          "D": 11
+        },
+        "crossings_retained": 36,
+        "eliminated_crossing_new_destinations": {},
+        "eliminated_crossings": 0,
+        "exact_row_mismatches": 0,
+        "new_body_hit_objects": {},
+        "new_body_hits": 0,
+        "new_crossings": 0,
+        "outcomes": {
+          "catcher": 17,
+          "front": 158,
+          "interceptor": 5,
+          "magnet_hardware": 54,
+          "outside_at_payload_plane": 177,
+          "protected_plane_crossing": 36,
+          "support": 19,
+          "unresolved": 45,
+          "upstream": 3
+        },
+        "paired_outcome_transitions": {
+          "catcher -> catcher": 17,
+          "front -> front": 158,
+          "interceptor -> interceptor": 5,
+          "magnet_hardware -> magnet_hardware": 54,
+          "outside_at_payload_plane -> outside_at_payload_plane": 177,
+          "protected_plane_crossing -> protected_plane_crossing": 36,
+          "support -> support": 19,
+          "unresolved -> unresolved": 45,
+          "upstream -> upstream": 3
+        }
+      },
+      "charged_rays": 6000,
+      "opposed": {
+        "body_hits_net": 363,
+        "cross_by_azimuth": {
+          "r4.5-1": 2,
+          "r4.5-5": 2
+        },
+        "cross_by_beta_species_current": {
+          "0.9/He+/30.0": 4
+        },
+        "cross_by_pair": {
+          "D": 4
+        },
+        "crossings_retained": 1,
+        "eliminated_crossing_new_destinations": {
+          "front": 2,
+          "magnet_hardware": 4,
+          "outside_at_payload_plane": 27,
+          "support": 2
+        },
+        "eliminated_crossings": 35,
+        "new_body_hit_objects": {
+          "A / local cryogenic / power service envelope": 3,
+          "A / separated feed to service package": 36,
+          "A lower / local vibration isolation": 26,
+          "A lower / racetrack cryostat flange": 31,
+          "A lower / schematic closed winding 05": 2,
+          "A lower / schematic closed winding 06": 3,
+          "A lower / schematic closed winding 07": 4,
+          "A lower / schematic closed winding 08": 59,
+          "A upper / local vibration isolation": 29,
+          "A upper / racetrack cryostat flange": 31,
+          "A upper / schematic closed winding 05": 2,
+          "A upper / schematic closed winding 06": 3,
+          "A upper / schematic closed winding 07": 4,
+          "A upper / schematic closed winding 08": 59,
+          "B / local cryogenic / power service envelope": 7,
+          "B / separated feed to service package": 12,
+          "B lower / local vibration isolation": 15,
+          "B lower / racetrack cryostat flange": 2,
+          "B lower / schematic closed winding 05": 1,
+          "B upper / local vibration isolation": 16,
+          "B upper / racetrack cryostat flange": 2,
+          "B upper / schematic closed winding 05": 1,
+          "C / local cryogenic / power service envelope": 4,
+          "C / separated feed to service package": 4,
+          "C lower / local vibration isolation": 8,
+          "C lower / racetrack cryostat flange": 4,
+          "C upper / racetrack cryostat flange": 5,
+          "Common load rail, failure propagation TBD": 14,
+          "Cross frame / open": 26,
+          "D / local cryogenic / power service envelope": 2,
+          "D lower / local vibration isolation": 2,
+          "D lower / racetrack cryostat flange": 4,
+          "D upper / local vibration isolation": 1,
+          "D upper / racetrack cryostat flange": 5,
+          "Recessed truss diagonal": 20
+        },
+        "new_body_hits": 447,
+        "new_crossings": 3,
+        "numerical_checks": {
+          "far": {
+            "body_hits_net": -2,
+            "changed_hardware_label": 3,
+            "checked_cases": 514,
+            "cross_by_azimuth": {
+              "r4.5-1": 2,
+              "r4.5-5": 2
+            },
+            "cross_by_beta_species_current": {
+              "0.9/He+/30.0": 4
+            },
+            "cross_by_pair": {
+              "D": 4
+            },
+            "crossings_retained": 4,
+            "eliminated_crossing_new_destinations": {},
+            "eliminated_crossings": 0,
+            "new_body_hit_objects": {},
+            "new_body_hits": 0,
+            "new_crossings": 0,
+            "outcomes": {
+              "catcher": 19,
+              "front": 85,
+              "interceptor": 10,
+              "magnet_hardware": 121,
+              "outside_at_payload_plane": 153,
+              "protected_plane_crossing": 4,
+              "support": 40,
+              "unresolved": 41,
+              "upstream": 41
+            },
+            "paired_outcome_transitions": {
+              "catcher -> catcher": 19,
+              "front -> front": 85,
+              "interceptor -> interceptor": 10,
+              "magnet_hardware -> magnet_hardware": 121,
+              "outside_at_payload_plane -> outside_at_payload_plane": 153,
+              "protected_plane_crossing -> protected_plane_crossing": 4,
+              "support -> support": 40,
+              "support -> unresolved": 2,
+              "unresolved -> unresolved": 39,
+              "upstream -> upstream": 41
+            }
+          },
+          "half": {
+            "body_hits_net": 0,
+            "changed_hardware_label": 1,
+            "checked_cases": 514,
+            "cross_by_azimuth": {
+              "r4.5-1": 2,
+              "r4.5-5": 2
+            },
+            "cross_by_beta_species_current": {
+              "0.9/He+/30.0": 4
+            },
+            "cross_by_pair": {
+              "D": 4
+            },
+            "crossings_retained": 4,
+            "eliminated_crossing_new_destinations": {},
+            "eliminated_crossings": 0,
+            "new_body_hit_objects": {},
+            "new_body_hits": 0,
+            "new_crossings": 0,
+            "outcomes": {
+              "catcher": 19,
+              "front": 85,
+              "interceptor": 10,
+              "magnet_hardware": 121,
+              "outside_at_payload_plane": 153,
+              "protected_plane_crossing": 4,
+              "support": 42,
+              "unresolved": 39,
+              "upstream": 41
+            },
+            "paired_outcome_transitions": {
+              "catcher -> catcher": 19,
+              "front -> front": 85,
+              "interceptor -> interceptor": 10,
+              "magnet_hardware -> magnet_hardware": 121,
+              "outside_at_payload_plane -> outside_at_payload_plane": 153,
+              "protected_plane_crossing -> protected_plane_crossing": 4,
+              "support -> support": 42,
+              "unresolved -> unresolved": 39,
+              "upstream -> upstream": 41
+            }
+          }
+        },
+        "outcomes": {
+          "catcher": 80,
+          "front": 4148,
+          "interceptor": 22,
+          "magnet_hardware": 546,
+          "outside_at_payload_plane": 758,
+          "protected_plane_crossing": 4,
+          "support": 74,
+          "unresolved": 174,
+          "upstream": 194
+        },
+        "paired_outcome_transitions": {
+          "catcher -> magnet_hardware": 14,
+          "catcher -> outside_at_payload_plane": 14,
+          "catcher -> support": 3,
+          "front -> catcher": 39,
+          "front -> front": 3365,
+          "front -> interceptor": 8,
+          "front -> magnet_hardware": 68,
+          "front -> outside_at_payload_plane": 252,
+          "front -> support": 25,
+          "front -> unresolved": 71,
+          "front -> upstream": 31,
+          "interceptor -> magnet_hardware": 2,
+          "interceptor -> outside_at_payload_plane": 6,
+          "magnet_hardware -> front": 12,
+          "magnet_hardware -> magnet_hardware": 148,
+          "magnet_hardware -> outside_at_payload_plane": 50,
+          "magnet_hardware -> protected_plane_crossing": 2,
+          "magnet_hardware -> support": 12,
+          "outside_at_payload_plane -> catcher": 40,
+          "outside_at_payload_plane -> front": 655,
+          "outside_at_payload_plane -> interceptor": 11,
+          "outside_at_payload_plane -> magnet_hardware": 141,
+          "outside_at_payload_plane -> outside_at_payload_plane": 392,
+          "outside_at_payload_plane -> protected_plane_crossing": 1,
+          "outside_at_payload_plane -> support": 30,
+          "outside_at_payload_plane -> unresolved": 73,
+          "outside_at_payload_plane -> upstream": 46,
+          "protected_plane_crossing -> front": 2,
+          "protected_plane_crossing -> magnet_hardware": 4,
+          "protected_plane_crossing -> outside_at_payload_plane": 27,
+          "protected_plane_crossing -> protected_plane_crossing": 1,
+          "protected_plane_crossing -> support": 2,
+          "support -> front": 9,
+          "support -> magnet_hardware": 11,
+          "support -> outside_at_payload_plane": 11,
+          "support -> support": 2,
+          "unresolved -> catcher": 1,
+          "unresolved -> front": 101,
+          "unresolved -> interceptor": 3,
+          "unresolved -> magnet_hardware": 158,
+          "unresolved -> outside_at_payload_plane": 6,
+          "unresolved -> unresolved": 30,
+          "unresolved -> upstream": 117,
+          "upstream -> front": 4
+        }
+      },
+      "reversed": {
+        "body_hits_net": 0,
+        "cross_by_azimuth": {
+          "r2.95-4": 2,
+          "r4.5-3": 12,
+          "r4.5-4": 17,
+          "r4.5-5": 5
+        },
+        "cross_by_beta_species_current": {
+          "0.5/He+/100.0": 2,
+          "0.5/He+/30.0": 4,
+          "0.9/H+/30.0": 3,
+          "0.9/He+/100.0": 3,
+          "0.9/He+/30.0": 19,
+          "0.9/He2+/30.0": 5
+        },
+        "cross_by_pair": {
+          "A": 10,
+          "B": 6,
+          "C": 9,
+          "D": 11
+        },
+        "crossings_retained": 0,
+        "eliminated_crossing_new_destinations": {
+          "catcher": 4,
+          "front": 9,
+          "interceptor": 2,
+          "magnet_hardware": 6,
+          "outside_at_payload_plane": 15
+        },
+        "eliminated_crossings": 36,
+        "new_body_hit_objects": {
+          "A / local cryogenic / power service envelope": 5,
+          "A / separated feed to service package": 7,
+          "A lower / local vibration isolation": 11,
+          "A lower / schematic closed winding 08": 6,
+          "A upper / local vibration isolation": 8,
+          "A upper / schematic closed winding 08": 6,
+          "B / local cryogenic / power service envelope": 7,
+          "B / local service housing fin": 4,
+          "B / separated feed to service package": 3,
+          "B lower / local vibration isolation": 4,
+          "B upper / local vibration isolation": 2,
+          "C / local cryogenic / power service envelope": 4,
+          "C / local service housing fin": 3,
+          "C / separated feed to service package": 3,
+          "C lower / local vibration isolation": 4,
+          "C lower / racetrack cryostat flange": 1,
+          "C upper / local vibration isolation": 1,
+          "C upper / racetrack cryostat flange": 2,
+          "Common load rail, failure propagation TBD": 4,
+          "Cross frame / open": 10,
+          "D / local cryogenic / power service envelope": 6,
+          "D lower / local vibration isolation": 2,
+          "D lower / racetrack cryostat flange": 5,
+          "D lower / thermal break clamp": 1,
+          "D upper / local vibration isolation": 2,
+          "D upper / racetrack cryostat flange": 6,
+          "D upper / schematic closed winding 01": 1,
+          "D upper / thermal break clamp": 1,
+          "Recessed truss diagonal": 8
+        },
+        "new_body_hits": 127,
+        "new_crossings": 36,
+        "numerical_checks": {
+          "far": {
+            "body_hits_net": 0,
+            "changed_hardware_label": 0,
+            "checked_cases": 514,
+            "cross_by_azimuth": {
+              "r2.95-4": 2,
+              "r4.5-3": 12,
+              "r4.5-4": 17,
+              "r4.5-5": 5
+            },
+            "cross_by_beta_species_current": {
+              "0.5/He+/100.0": 2,
+              "0.5/He+/30.0": 4,
+              "0.9/H+/30.0": 3,
+              "0.9/He+/100.0": 3,
+              "0.9/He+/30.0": 19,
+              "0.9/He2+/30.0": 5
+            },
+            "cross_by_pair": {
+              "A": 10,
+              "B": 6,
+              "C": 9,
+              "D": 11
+            },
+            "crossings_retained": 36,
+            "eliminated_crossing_new_destinations": {},
+            "eliminated_crossings": 0,
+            "new_body_hit_objects": {},
+            "new_body_hits": 0,
+            "new_crossings": 0,
+            "outcomes": {
+              "catcher": 17,
+              "front": 150,
+              "interceptor": 6,
+              "magnet_hardware": 51,
+              "outside_at_payload_plane": 186,
+              "protected_plane_crossing": 36,
+              "support": 18,
+              "unresolved": 47,
+              "upstream": 3
+            },
+            "paired_outcome_transitions": {
+              "catcher -> catcher": 17,
+              "front -> front": 150,
+              "interceptor -> interceptor": 6,
+              "magnet_hardware -> magnet_hardware": 51,
+              "outside_at_payload_plane -> outside_at_payload_plane": 186,
+              "protected_plane_crossing -> protected_plane_crossing": 36,
+              "support -> support": 18,
+              "unresolved -> unresolved": 47,
+              "upstream -> upstream": 3
+            }
+          },
+          "half": {
+            "body_hits_net": 0,
+            "changed_hardware_label": 1,
+            "checked_cases": 514,
+            "cross_by_azimuth": {
+              "r2.95-4": 2,
+              "r4.5-3": 12,
+              "r4.5-4": 17,
+              "r4.5-5": 5
+            },
+            "cross_by_beta_species_current": {
+              "0.5/He+/100.0": 2,
+              "0.5/He+/30.0": 4,
+              "0.9/H+/30.0": 3,
+              "0.9/He+/100.0": 3,
+              "0.9/He+/30.0": 19,
+              "0.9/He2+/30.0": 5
+            },
+            "cross_by_pair": {
+              "A": 10,
+              "B": 6,
+              "C": 9,
+              "D": 11
+            },
+            "crossings_retained": 36,
+            "eliminated_crossing_new_destinations": {},
+            "eliminated_crossings": 0,
+            "new_body_hit_objects": {},
+            "new_body_hits": 0,
+            "new_crossings": 0,
+            "outcomes": {
+              "catcher": 17,
+              "front": 150,
+              "interceptor": 6,
+              "magnet_hardware": 51,
+              "outside_at_payload_plane": 186,
+              "protected_plane_crossing": 36,
+              "support": 18,
+              "unresolved": 47,
+              "upstream": 3
+            },
+            "paired_outcome_transitions": {
+              "catcher -> catcher": 17,
+              "front -> front": 150,
+              "interceptor -> interceptor": 6,
+              "magnet_hardware -> magnet_hardware": 51,
+              "outside_at_payload_plane -> outside_at_payload_plane": 186,
+              "protected_plane_crossing -> protected_plane_crossing": 36,
+              "support -> support": 18,
+              "unresolved -> unresolved": 47,
+              "upstream -> upstream": 3
+            }
+          }
+        },
+        "outcomes": {
+          "catcher": 31,
+          "front": 3859,
+          "interceptor": 8,
+          "magnet_hardware": 224,
+          "outside_at_payload_plane": 1389,
+          "protected_plane_crossing": 36,
+          "support": 33,
+          "unresolved": 416,
+          "upstream": 4
+        },
+        "paired_outcome_transitions": {
+          "catcher -> magnet_hardware": 11,
+          "catcher -> outside_at_payload_plane": 15,
+          "catcher -> protected_plane_crossing": 4,
+          "catcher -> support": 1,
+          "front -> front": 3016,
+          "front -> magnet_hardware": 32,
+          "front -> outside_at_payload_plane": 785,
+          "front -> protected_plane_crossing": 9,
+          "front -> support": 11,
+          "front -> unresolved": 2,
+          "front -> upstream": 4,
+          "interceptor -> magnet_hardware": 2,
+          "interceptor -> outside_at_payload_plane": 4,
+          "interceptor -> protected_plane_crossing": 2,
+          "magnet_hardware -> catcher": 11,
+          "magnet_hardware -> front": 32,
+          "magnet_hardware -> interceptor": 2,
+          "magnet_hardware -> magnet_hardware": 108,
+          "magnet_hardware -> outside_at_payload_plane": 52,
+          "magnet_hardware -> protected_plane_crossing": 6,
+          "magnet_hardware -> support": 11,
+          "magnet_hardware -> unresolved": 2,
+          "outside_at_payload_plane -> catcher": 15,
+          "outside_at_payload_plane -> front": 785,
+          "outside_at_payload_plane -> interceptor": 4,
+          "outside_at_payload_plane -> magnet_hardware": 52,
+          "outside_at_payload_plane -> outside_at_payload_plane": 388,
+          "outside_at_payload_plane -> protected_plane_crossing": 15,
+          "outside_at_payload_plane -> support": 10,
+          "outside_at_payload_plane -> unresolved": 120,
+          "protected_plane_crossing -> catcher": 4,
+          "protected_plane_crossing -> front": 9,
+          "protected_plane_crossing -> interceptor": 2,
+          "protected_plane_crossing -> magnet_hardware": 6,
+          "protected_plane_crossing -> outside_at_payload_plane": 15,
+          "support -> catcher": 1,
+          "support -> front": 11,
+          "support -> magnet_hardware": 11,
+          "support -> outside_at_payload_plane": 10,
+          "unresolved -> front": 2,
+          "unresolved -> magnet_hardware": 2,
+          "unresolved -> outside_at_payload_plane": 120,
+          "unresolved -> unresolved": 292,
+          "upstream -> front": 4
+        }
+      },
+      "same_baseline": {
+        "body_hits_net": 0,
+        "cross_by_azimuth": {
+          "r2.95-0": 2,
+          "r4.5-0": 17,
+          "r4.5-1": 5,
+          "r4.5-7": 12
+        },
+        "cross_by_beta_species_current": {
+          "0.5/He+/100.0": 2,
+          "0.5/He+/30.0": 4,
+          "0.9/H+/30.0": 3,
+          "0.9/He+/100.0": 3,
+          "0.9/He+/30.0": 19,
+          "0.9/He2+/30.0": 5
+        },
+        "cross_by_pair": {
+          "A": 10,
+          "B": 6,
+          "C": 9,
+          "D": 11
+        },
+        "crossings_retained": 36,
+        "eliminated_crossing_new_destinations": {},
+        "eliminated_crossings": 0,
+        "new_body_hit_objects": {},
+        "new_body_hits": 0,
+        "new_crossings": 0,
+        "outcomes": {
+          "catcher": 31,
+          "front": 3859,
+          "interceptor": 8,
+          "magnet_hardware": 224,
+          "outside_at_payload_plane": 1389,
+          "protected_plane_crossing": 36,
+          "support": 33,
+          "unresolved": 416,
+          "upstream": 4
+        },
+        "paired_outcome_transitions": {
+          "catcher -> catcher": 31,
+          "front -> front": 3859,
+          "interceptor -> interceptor": 8,
+          "magnet_hardware -> magnet_hardware": 224,
+          "outside_at_payload_plane -> outside_at_payload_plane": 1389,
+          "protected_plane_crossing -> protected_plane_crossing": 36,
+          "support -> support": 33,
+          "unresolved -> unresolved": 416,
+          "upstream -> upstream": 4
+        }
+      }
+    },
+    "local": {
+      "charged_rays": 1405,
+      "opposed": {
+        "body_hits_net": -150,
+        "cross_by_azimuth": {
+          "225.0": 2,
+          "37.5": 14,
+          "45.0": 20,
+          "52.5": 17
+        },
+        "cross_by_beta_species_current": {
+          "0.9/He+/30.0": 53
+        },
+        "cross_by_pair": {
+          "A": 8,
+          "B": 8,
+          "C": 11,
+          "D": 26
+        },
+        "crossings_retained": 22,
+        "eliminated_crossing_new_destinations": {
+          "front": 25,
+          "magnet_hardware": 114,
+          "outside_at_payload_plane": 357,
+          "support": 9
+        },
+        "eliminated_crossings": 505,
+        "new_body_hit_objects": {
+          "A / separated feed to service package": 8,
+          "A lower / local vibration isolation": 54,
+          "A lower / schematic closed winding 08": 4,
+          "A upper / local vibration isolation": 13,
+          "A upper / schematic closed winding 08": 4,
+          "B / local cryogenic / power service envelope": 1,
+          "B / local service housing fin": 4,
+          "B / separated feed to service package": 5,
+          "B lower / local vibration isolation": 20,
+          "B upper / local vibration isolation": 5,
+          "C / separated feed to service package": 4,
+          "C lower / local vibration isolation": 16,
+          "C upper / local vibration isolation": 3,
+          "C upper / racetrack cryostat flange": 2,
+          "Common load rail, failure propagation TBD": 6,
+          "Cross frame / open": 7,
+          "D lower / local vibration isolation": 21,
+          "D lower / racetrack cryostat flange": 7,
+          "D upper / local vibration isolation": 2,
+          "D upper / racetrack cryostat flange": 1,
+          "Recessed truss diagonal": 4
+        },
+        "new_body_hits": 191,
+        "new_crossings": 31,
+        "numerical_checks": {
+          "far": {
+            "body_hits_net": 0,
+            "changed_hardware_label": 0,
+            "checked_cases": 1405,
+            "cross_by_azimuth": {
+              "225.0": 2,
+              "37.5": 14,
+              "45.0": 20,
+              "52.5": 17
+            },
+            "cross_by_beta_species_current": {
+              "0.9/He+/30.0": 53
+            },
+            "cross_by_pair": {
+              "A": 8,
+              "B": 8,
+              "C": 11,
+              "D": 26
+            },
+            "crossings_retained": 53,
+            "eliminated_crossing_new_destinations": {},
+            "eliminated_crossings": 0,
+            "new_body_hit_objects": {},
+            "new_body_hits": 0,
+            "new_crossings": 0,
+            "outcomes": {
+              "front": 66,
+              "magnet_hardware": 356,
+              "outside_at_payload_plane": 900,
+              "protected_plane_crossing": 53,
+              "support": 29,
+              "unresolved": 1
+            },
+            "paired_outcome_transitions": {
+              "front -> front": 66,
+              "magnet_hardware -> magnet_hardware": 356,
+              "outside_at_payload_plane -> outside_at_payload_plane": 900,
+              "protected_plane_crossing -> protected_plane_crossing": 53,
+              "support -> support": 29,
+              "unresolved -> unresolved": 1
+            }
+          },
+          "half": {
+            "body_hits_net": 0,
+            "changed_hardware_label": 0,
+            "checked_cases": 1405,
+            "cross_by_azimuth": {
+              "225.0": 2,
+              "37.5": 14,
+              "45.0": 20,
+              "52.5": 17
+            },
+            "cross_by_beta_species_current": {
+              "0.9/He+/30.0": 53
+            },
+            "cross_by_pair": {
+              "A": 8,
+              "B": 8,
+              "C": 11,
+              "D": 26
+            },
+            "crossings_retained": 53,
+            "eliminated_crossing_new_destinations": {},
+            "eliminated_crossings": 0,
+            "new_body_hit_objects": {},
+            "new_body_hits": 0,
+            "new_crossings": 0,
+            "outcomes": {
+              "front": 66,
+              "magnet_hardware": 356,
+              "outside_at_payload_plane": 900,
+              "protected_plane_crossing": 53,
+              "support": 29,
+              "unresolved": 1
+            },
+            "paired_outcome_transitions": {
+              "front -> front": 66,
+              "magnet_hardware -> magnet_hardware": 356,
+              "outside_at_payload_plane -> outside_at_payload_plane": 900,
+              "protected_plane_crossing -> protected_plane_crossing": 53,
+              "support -> support": 29,
+              "unresolved -> unresolved": 1
+            }
+          }
+        },
+        "outcomes": {
+          "front": 66,
+          "magnet_hardware": 356,
+          "outside_at_payload_plane": 900,
+          "protected_plane_crossing": 53,
+          "support": 29,
+          "unresolved": 1
+        },
+        "paired_outcome_transitions": {
+          "catcher -> magnet_hardware": 3,
+          "catcher -> outside_at_payload_plane": 1,
+          "front -> front": 10,
+          "front -> magnet_hardware": 7,
+          "front -> outside_at_payload_plane": 25,
+          "magnet_hardware -> magnet_hardware": 139,
+          "magnet_hardware -> outside_at_payload_plane": 79,
+          "magnet_hardware -> protected_plane_crossing": 9,
+          "magnet_hardware -> support": 6,
+          "outside_at_payload_plane -> front": 26,
+          "outside_at_payload_plane -> magnet_hardware": 48,
+          "outside_at_payload_plane -> outside_at_payload_plane": 205,
+          "outside_at_payload_plane -> protected_plane_crossing": 6,
+          "outside_at_payload_plane -> support": 8,
+          "protected_plane_crossing -> front": 25,
+          "protected_plane_crossing -> magnet_hardware": 114,
+          "protected_plane_crossing -> outside_at_payload_plane": 357,
+          "protected_plane_crossing -> protected_plane_crossing": 22,
+          "protected_plane_crossing -> support": 9,
+          "support -> front": 5,
+          "support -> magnet_hardware": 43,
+          "support -> outside_at_payload_plane": 232,
+          "support -> protected_plane_crossing": 16,
+          "support -> support": 6,
+          "unresolved -> magnet_hardware": 2,
+          "unresolved -> outside_at_payload_plane": 1,
+          "unresolved -> unresolved": 1
+        }
+      },
+      "reversed": {
+        "body_hits_net": -254,
+        "cross_by_azimuth": {
+          "135.0": 12,
+          "180.0": 3,
+          "225.0": 5
+        },
+        "cross_by_beta_species_current": {
+          "0.9/He+/30.0": 19,
+          "0.9/He2+/30.0": 1
+        },
+        "cross_by_pair": {
+          "A": 6,
+          "B": 4,
+          "C": 4,
+          "D": 6
+        },
+        "crossings_retained": 0,
+        "eliminated_crossing_new_destinations": {
+          "catcher": 40,
+          "front": 190,
+          "interceptor": 21,
+          "magnet_hardware": 100,
+          "outside_at_payload_plane": 176
+        },
+        "eliminated_crossings": 527,
+        "new_body_hit_objects": {
+          "A / local cryogenic / power service envelope": 8,
+          "A / local service housing fin": 10,
+          "A / separated feed to service package": 13,
+          "A lower / local vibration isolation": 40,
+          "A upper / local vibration isolation": 13,
+          "B / local cryogenic / power service envelope": 1,
+          "B / local service housing fin": 2,
+          "B / separated feed to service package": 4,
+          "B lower / local vibration isolation": 12,
+          "B upper / local vibration isolation": 7,
+          "C / local cryogenic / power service envelope": 1,
+          "C / local service housing fin": 1,
+          "C / separated feed to service package": 2,
+          "C lower / local vibration isolation": 13,
+          "C upper / local vibration isolation": 6,
+          "Common load rail, failure propagation TBD": 3,
+          "Cross frame / open": 4,
+          "D lower / local vibration isolation": 15,
+          "D lower / racetrack cryostat flange": 1,
+          "D upper / local vibration isolation": 8,
+          "D upper / racetrack cryostat flange": 1
+        },
+        "new_body_hits": 165,
+        "new_crossings": 20,
+        "numerical_checks": {
+          "far": {
+            "body_hits_net": 0,
+            "changed_hardware_label": 0,
+            "checked_cases": 1405,
+            "cross_by_azimuth": {
+              "135.0": 12,
+              "180.0": 3,
+              "225.0": 5
+            },
+            "cross_by_beta_species_current": {
+              "0.9/He+/30.0": 19,
+              "0.9/He2+/30.0": 1
+            },
+            "cross_by_pair": {
+              "A": 6,
+              "B": 4,
+              "C": 4,
+              "D": 6
+            },
+            "crossings_retained": 20,
+            "eliminated_crossing_new_destinations": {},
+            "eliminated_crossings": 0,
+            "new_body_hit_objects": {},
+            "new_body_hits": 0,
+            "new_crossings": 0,
+            "outcomes": {
+              "catcher": 101,
+              "front": 393,
+              "interceptor": 38,
+              "magnet_hardware": 272,
+              "outside_at_payload_plane": 572,
+              "protected_plane_crossing": 20,
+              "support": 9
+            },
+            "paired_outcome_transitions": {
+              "catcher -> catcher": 101,
+              "front -> front": 393,
+              "interceptor -> interceptor": 38,
+              "magnet_hardware -> magnet_hardware": 272,
+              "outside_at_payload_plane -> outside_at_payload_plane": 572,
+              "protected_plane_crossing -> protected_plane_crossing": 20,
+              "support -> support": 9
+            }
+          },
+          "half": {
+            "body_hits_net": 0,
+            "changed_hardware_label": 0,
+            "checked_cases": 1405,
+            "cross_by_azimuth": {
+              "135.0": 12,
+              "180.0": 3,
+              "225.0": 5
+            },
+            "cross_by_beta_species_current": {
+              "0.9/He+/30.0": 19,
+              "0.9/He2+/30.0": 1
+            },
+            "cross_by_pair": {
+              "A": 6,
+              "B": 4,
+              "C": 4,
+              "D": 6
+            },
+            "crossings_retained": 20,
+            "eliminated_crossing_new_destinations": {},
+            "eliminated_crossings": 0,
+            "new_body_hit_objects": {},
+            "new_body_hits": 0,
+            "new_crossings": 0,
+            "outcomes": {
+              "catcher": 101,
+              "front": 393,
+              "interceptor": 38,
+              "magnet_hardware": 272,
+              "outside_at_payload_plane": 572,
+              "protected_plane_crossing": 20,
+              "support": 9
+            },
+            "paired_outcome_transitions": {
+              "catcher -> catcher": 101,
+              "front -> front": 393,
+              "interceptor -> interceptor": 38,
+              "magnet_hardware -> magnet_hardware": 272,
+              "outside_at_payload_plane -> outside_at_payload_plane": 572,
+              "protected_plane_crossing -> protected_plane_crossing": 20,
+              "support -> support": 9
+            }
+          }
+        },
+        "outcomes": {
+          "catcher": 101,
+          "front": 393,
+          "interceptor": 38,
+          "magnet_hardware": 272,
+          "outside_at_payload_plane": 572,
+          "protected_plane_crossing": 20,
+          "support": 9
+        },
+        "paired_outcome_transitions": {
+          "catcher -> magnet_hardware": 2,
+          "catcher -> outside_at_payload_plane": 1,
+          "catcher -> support": 1,
+          "front -> front": 6,
+          "front -> magnet_hardware": 2,
+          "front -> outside_at_payload_plane": 33,
+          "front -> protected_plane_crossing": 1,
+          "magnet_hardware -> catcher": 16,
+          "magnet_hardware -> front": 62,
+          "magnet_hardware -> interceptor": 1,
+          "magnet_hardware -> magnet_hardware": 78,
+          "magnet_hardware -> outside_at_payload_plane": 68,
+          "magnet_hardware -> protected_plane_crossing": 6,
+          "magnet_hardware -> support": 2,
+          "outside_at_payload_plane -> catcher": 15,
+          "outside_at_payload_plane -> front": 42,
+          "outside_at_payload_plane -> interceptor": 7,
+          "outside_at_payload_plane -> magnet_hardware": 54,
+          "outside_at_payload_plane -> outside_at_payload_plane": 156,
+          "outside_at_payload_plane -> protected_plane_crossing": 13,
+          "outside_at_payload_plane -> support": 6,
+          "protected_plane_crossing -> catcher": 40,
+          "protected_plane_crossing -> front": 190,
+          "protected_plane_crossing -> interceptor": 21,
+          "protected_plane_crossing -> magnet_hardware": 100,
+          "protected_plane_crossing -> outside_at_payload_plane": 176,
+          "support -> catcher": 30,
+          "support -> front": 93,
+          "support -> interceptor": 9,
+          "support -> magnet_hardware": 36,
+          "support -> outside_at_payload_plane": 134,
+          "unresolved -> outside_at_payload_plane": 4
+        }
+      },
+      "same_baseline": {
+        "body_hits_net": 0,
+        "cross_by_azimuth": {
+          "0.0": 112,
+          "307.5": 64,
+          "315.0": 79,
+          "322.5": 68,
+          "352.5": 87,
+          "37.5": 13,
+          "45.0": 27,
+          "52.5": 11,
+          "7.5": 66
+        },
+        "cross_by_beta_species_current": {
+          "0.5/He+/100.0": 24,
+          "0.5/He+/30.0": 52,
+          "0.9/H+/30.0": 43,
+          "0.9/He+/100.0": 58,
+          "0.9/He+/30.0": 277,
+          "0.9/He2+/30.0": 73
+        },
+        "cross_by_pair": {
+          "A": 86,
+          "B": 97,
+          "C": 163,
+          "D": 181
+        },
+        "crossings_retained": 527,
+        "eliminated_crossing_new_destinations": {},
+        "eliminated_crossings": 0,
+        "new_body_hit_objects": {},
+        "new_body_hits": 0,
+        "new_crossings": 0,
+        "outcomes": {
+          "catcher": 4,
+          "front": 42,
+          "magnet_hardware": 233,
+          "outside_at_payload_plane": 293,
+          "protected_plane_crossing": 527,
+          "support": 302,
+          "unresolved": 4
+        },
+        "paired_outcome_transitions": {
+          "catcher -> catcher": 4,
+          "front -> front": 42,
+          "magnet_hardware -> magnet_hardware": 233,
+          "outside_at_payload_plane -> outside_at_payload_plane": 293,
+          "protected_plane_crossing -> protected_plane_crossing": 527,
+          "support -> support": 302,
+          "unresolved -> unresolved": 4
+        }
+      }
+    }
+  },
+  "spaced": {
+    "broad": {
+      "baseline_replay": {
+        "body_hits_net": 0,
+        "changed_hardware_label": 0,
+        "checked_cases": 528,
+        "cross_by_azimuth": {
+          "r4.5-0": 13,
+          "r4.5-1": 4,
+          "r4.5-7": 12
+        },
+        "cross_by_beta_species_current": {
+          "0.5/He+/30.0": 2,
+          "0.9/H+/30.0": 2,
+          "0.9/He+/100.0": 4,
+          "0.9/He+/30.0": 17,
+          "0.9/He2+/30.0": 4
+        },
+        "cross_by_pair": {
+          "A": 8,
+          "B": 4,
+          "C": 9,
+          "D": 8
+        },
+        "crossings_retained": 29,
+        "eliminated_crossing_new_destinations": {},
+        "eliminated_crossings": 0,
+        "exact_row_mismatches": 0,
+        "new_body_hit_objects": {},
+        "new_body_hits": 0,
+        "new_crossings": 0,
+        "outcomes": {
+          "catcher": 17,
+          "front": 159,
+          "interceptor": 3,
+          "magnet_hardware": 57,
+          "outside_at_payload_plane": 193,
+          "protected_plane_crossing": 29,
+          "support": 20,
+          "unresolved": 47,
+          "upstream": 3
+        },
+        "paired_outcome_transitions": {
+          "catcher -> catcher": 17,
+          "front -> front": 159,
+          "interceptor -> interceptor": 3,
+          "magnet_hardware -> magnet_hardware": 57,
+          "outside_at_payload_plane -> outside_at_payload_plane": 193,
+          "protected_plane_crossing -> protected_plane_crossing": 29,
+          "support -> support": 20,
+          "unresolved -> unresolved": 47,
+          "upstream -> upstream": 3
+        }
+      },
+      "charged_rays": 6000,
+      "opposed": {
+        "body_hits_net": 372,
+        "cross_by_azimuth": {
+          "r4.5-1": 6,
+          "r4.5-5": 6
+        },
+        "cross_by_beta_species_current": {
+          "0.9/He+/30.0": 12
+        },
+        "cross_by_pair": {
+          "B": 2,
+          "C": 6,
+          "D": 4
+        },
+        "crossings_retained": 0,
+        "eliminated_crossing_new_destinations": {
+          "magnet_hardware": 5,
+          "outside_at_payload_plane": 20,
+          "support": 4
+        },
+        "eliminated_crossings": 29,
+        "new_body_hit_objects": {
+          "A / local cryogenic / power service envelope": 7,
+          "A / separated feed to service package": 39,
+          "A lower / local vibration isolation": 27,
+          "A lower / racetrack cryostat flange": 31,
+          "A lower / schematic closed winding 05": 1,
+          "A lower / schematic closed winding 06": 1,
+          "A lower / schematic closed winding 07": 4,
+          "A lower / schematic closed winding 08": 60,
+          "A lower / thermal break clamp": 1,
+          "A upper / local vibration isolation": 30,
+          "A upper / racetrack cryostat flange": 31,
+          "A upper / schematic closed winding 05": 1,
+          "A upper / schematic closed winding 06": 1,
+          "A upper / schematic closed winding 07": 4,
+          "A upper / schematic closed winding 08": 60,
+          "A upper / thermal break clamp": 1,
+          "B / local cryogenic / power service envelope": 8,
+          "B / separated feed to service package": 6,
+          "B lower / local vibration isolation": 21,
+          "B lower / racetrack cryostat flange": 2,
+          "B upper / local vibration isolation": 18,
+          "B upper / racetrack cryostat flange": 2,
+          "C / local cryogenic / power service envelope": 8,
+          "C lower / local vibration isolation": 13,
+          "C lower / racetrack cryostat flange": 5,
+          "C upper / local vibration isolation": 2,
+          "C upper / racetrack cryostat flange": 6,
+          "Common load rail, failure propagation TBD": 18,
+          "Cross frame / open": 33,
+          "D / local cryogenic / power service envelope": 1,
+          "D lower / local vibration isolation": 3,
+          "D lower / racetrack cryostat flange": 7,
+          "D upper / racetrack cryostat flange": 8,
+          "Recessed truss diagonal": 22
+        },
+        "new_body_hits": 482,
+        "new_crossings": 12,
+        "numerical_checks": {
+          "far": {
+            "body_hits_net": 1,
+            "changed_hardware_label": 1,
+            "checked_cases": 528,
+            "cross_by_azimuth": {
+              "r4.5-1": 6,
+              "r4.5-5": 6
+            },
+            "cross_by_beta_species_current": {
+              "0.9/He+/30.0": 12
+            },
+            "cross_by_pair": {
+              "B": 2,
+              "C": 6,
+              "D": 4
+            },
+            "crossings_retained": 12,
+            "eliminated_crossing_new_destinations": {},
+            "eliminated_crossings": 0,
+            "new_body_hit_objects": {
+              "Recessed truss diagonal": 1
+            },
+            "new_body_hits": 1,
+            "new_crossings": 0,
+            "outcomes": {
+              "catcher": 16,
+              "front": 78,
+              "interceptor": 8,
+              "magnet_hardware": 124,
+              "outside_at_payload_plane": 151,
+              "protected_plane_crossing": 12,
+              "support": 56,
+              "unresolved": 40,
+              "upstream": 43
+            },
+            "paired_outcome_transitions": {
+              "catcher -> catcher": 16,
+              "front -> front": 78,
+              "interceptor -> interceptor": 8,
+              "magnet_hardware -> magnet_hardware": 124,
+              "outside_at_payload_plane -> outside_at_payload_plane": 151,
+              "protected_plane_crossing -> protected_plane_crossing": 12,
+              "support -> support": 55,
+              "unresolved -> support": 1,
+              "unresolved -> unresolved": 40,
+              "upstream -> upstream": 43
+            }
+          },
+          "half": {
+            "body_hits_net": 1,
+            "changed_hardware_label": 1,
+            "checked_cases": 528,
+            "cross_by_azimuth": {
+              "r4.5-1": 6,
+              "r4.5-5": 6
+            },
+            "cross_by_beta_species_current": {
+              "0.9/He+/30.0": 12
+            },
+            "cross_by_pair": {
+              "B": 2,
+              "C": 6,
+              "D": 4
+            },
+            "crossings_retained": 12,
+            "eliminated_crossing_new_destinations": {},
+            "eliminated_crossings": 0,
+            "new_body_hit_objects": {
+              "Recessed truss diagonal": 1
+            },
+            "new_body_hits": 1,
+            "new_crossings": 0,
+            "outcomes": {
+              "catcher": 16,
+              "front": 78,
+              "interceptor": 8,
+              "magnet_hardware": 124,
+              "outside_at_payload_plane": 151,
+              "protected_plane_crossing": 12,
+              "support": 56,
+              "unresolved": 40,
+              "upstream": 43
+            },
+            "paired_outcome_transitions": {
+              "catcher -> catcher": 16,
+              "front -> front": 78,
+              "interceptor -> interceptor": 8,
+              "magnet_hardware -> magnet_hardware": 124,
+              "outside_at_payload_plane -> outside_at_payload_plane": 151,
+              "protected_plane_crossing -> protected_plane_crossing": 12,
+              "support -> support": 55,
+              "unresolved -> support": 1,
+              "unresolved -> unresolved": 40,
+              "upstream -> upstream": 43
+            }
+          }
+        },
+        "outcomes": {
+          "catcher": 52,
+          "front": 4138,
+          "interceptor": 20,
+          "magnet_hardware": 566,
+          "outside_at_payload_plane": 790,
+          "protected_plane_crossing": 12,
+          "support": 90,
+          "unresolved": 156,
+          "upstream": 176
+        },
+        "paired_outcome_transitions": {
+          "catcher -> magnet_hardware": 16,
+          "catcher -> outside_at_payload_plane": 11,
+          "catcher -> support": 2,
+          "front -> catcher": 19,
+          "front -> front": 3424,
+          "front -> interceptor": 9,
+          "front -> magnet_hardware": 76,
+          "front -> outside_at_payload_plane": 248,
+          "front -> support": 28,
+          "front -> unresolved": 62,
+          "front -> upstream": 34,
+          "interceptor -> magnet_hardware": 3,
+          "interceptor -> outside_at_payload_plane": 2,
+          "magnet_hardware -> front": 10,
+          "magnet_hardware -> magnet_hardware": 154,
+          "magnet_hardware -> outside_at_payload_plane": 70,
+          "magnet_hardware -> protected_plane_crossing": 7,
+          "magnet_hardware -> support": 16,
+          "outside_at_payload_plane -> catcher": 26,
+          "outside_at_payload_plane -> front": 602,
+          "outside_at_payload_plane -> interceptor": 10,
+          "outside_at_payload_plane -> magnet_hardware": 147,
+          "outside_at_payload_plane -> outside_at_payload_plane": 418,
+          "outside_at_payload_plane -> protected_plane_crossing": 5,
+          "outside_at_payload_plane -> support": 39,
+          "outside_at_payload_plane -> unresolved": 64,
+          "outside_at_payload_plane -> upstream": 45,
+          "protected_plane_crossing -> magnet_hardware": 5,
+          "protected_plane_crossing -> outside_at_payload_plane": 20,
+          "protected_plane_crossing -> support": 4,
+          "support -> front": 10,
+          "support -> magnet_hardware": 3,
+          "support -> outside_at_payload_plane": 13,
+          "support -> support": 1,
+          "unresolved -> catcher": 7,
+          "unresolved -> front": 88,
+          "unresolved -> interceptor": 1,
+          "unresolved -> magnet_hardware": 162,
+          "unresolved -> outside_at_payload_plane": 8,
+          "unresolved -> unresolved": 30,
+          "unresolved -> upstream": 97,
+          "upstream -> front": 4
+        }
+      },
+      "reversed": {
+        "body_hits_net": 0,
+        "cross_by_azimuth": {
+          "r4.5-3": 12,
+          "r4.5-4": 13,
+          "r4.5-5": 4
+        },
+        "cross_by_beta_species_current": {
+          "0.5/He+/30.0": 2,
+          "0.9/H+/30.0": 2,
+          "0.9/He+/100.0": 4,
+          "0.9/He+/30.0": 17,
+          "0.9/He2+/30.0": 4
+        },
+        "cross_by_pair": {
+          "A": 8,
+          "B": 4,
+          "C": 9,
+          "D": 8
+        },
+        "crossings_retained": 0,
+        "eliminated_crossing_new_destinations": {
+          "catcher": 2,
+          "front": 6,
+          "interceptor": 1,
+          "magnet_hardware": 8,
+          "outside_at_payload_plane": 12
+        },
+        "eliminated_crossings": 29,
+        "new_body_hit_objects": {
+          "A / local cryogenic / power service envelope": 5,
+          "A / separated feed to service package": 7,
+          "A lower / local vibration isolation": 17,
+          "A lower / schematic closed winding 08": 7,
+          "A upper / local vibration isolation": 16,
+          "A upper / schematic closed winding 08": 7,
+          "B / local cryogenic / power service envelope": 7,
+          "B / local service housing fin": 2,
+          "B / separated feed to service package": 3,
+          "B lower / local vibration isolation": 14,
+          "B upper / local vibration isolation": 9,
+          "C / local cryogenic / power service envelope": 2,
+          "C / local service housing fin": 2,
+          "C / separated feed to service package": 3,
+          "C lower / local vibration isolation": 5,
+          "C lower / racetrack cryostat flange": 3,
+          "C upper / local vibration isolation": 4,
+          "C upper / racetrack cryostat flange": 5,
+          "Common load rail, failure propagation TBD": 1,
+          "Cross frame / open": 14,
+          "D / local cryogenic / power service envelope": 2,
+          "D / local service housing fin": 1,
+          "D lower / local vibration isolation": 1,
+          "D lower / racetrack cryostat flange": 2,
+          "D upper / local vibration isolation": 1,
+          "D upper / racetrack cryostat flange": 2,
+          "Recessed truss diagonal": 8
+        },
+        "new_body_hits": 150,
+        "new_crossings": 29,
+        "numerical_checks": {
+          "far": {
+            "body_hits_net": 0,
+            "changed_hardware_label": 0,
+            "checked_cases": 528,
+            "cross_by_azimuth": {
+              "r4.5-3": 12,
+              "r4.5-4": 13,
+              "r4.5-5": 4
+            },
+            "cross_by_beta_species_current": {
+              "0.5/He+/30.0": 2,
+              "0.9/H+/30.0": 2,
+              "0.9/He+/100.0": 4,
+              "0.9/He+/30.0": 17,
+              "0.9/He2+/30.0": 4
+            },
+            "cross_by_pair": {
+              "A": 8,
+              "B": 4,
+              "C": 9,
+              "D": 8
+            },
+            "crossings_retained": 29,
+            "eliminated_crossing_new_destinations": {},
+            "eliminated_crossings": 0,
+            "new_body_hit_objects": {},
+            "new_body_hits": 0,
+            "new_crossings": 0,
+            "outcomes": {
+              "catcher": 14,
+              "front": 148,
+              "interceptor": 2,
+              "magnet_hardware": 63,
+              "outside_at_payload_plane": 199,
+              "protected_plane_crossing": 29,
+              "support": 20,
+              "unresolved": 50,
+              "upstream": 3
+            },
+            "paired_outcome_transitions": {
+              "catcher -> catcher": 14,
+              "front -> front": 148,
+              "interceptor -> interceptor": 2,
+              "magnet_hardware -> magnet_hardware": 63,
+              "outside_at_payload_plane -> outside_at_payload_plane": 199,
+              "protected_plane_crossing -> protected_plane_crossing": 29,
+              "support -> support": 20,
+              "unresolved -> unresolved": 50,
+              "upstream -> upstream": 3
+            }
+          },
+          "half": {
+            "body_hits_net": 0,
+            "changed_hardware_label": 0,
+            "checked_cases": 528,
+            "cross_by_azimuth": {
+              "r4.5-3": 12,
+              "r4.5-4": 13,
+              "r4.5-5": 4
+            },
+            "cross_by_beta_species_current": {
+              "0.5/He+/30.0": 2,
+              "0.9/H+/30.0": 2,
+              "0.9/He+/100.0": 4,
+              "0.9/He+/30.0": 17,
+              "0.9/He2+/30.0": 4
+            },
+            "cross_by_pair": {
+              "A": 8,
+              "B": 4,
+              "C": 9,
+              "D": 8
+            },
+            "crossings_retained": 29,
+            "eliminated_crossing_new_destinations": {},
+            "eliminated_crossings": 0,
+            "new_body_hit_objects": {},
+            "new_body_hits": 0,
+            "new_crossings": 0,
+            "outcomes": {
+              "catcher": 14,
+              "front": 148,
+              "interceptor": 2,
+              "magnet_hardware": 63,
+              "outside_at_payload_plane": 199,
+              "protected_plane_crossing": 29,
+              "support": 20,
+              "unresolved": 50,
+              "upstream": 3
+            },
+            "paired_outcome_transitions": {
+              "catcher -> catcher": 14,
+              "front -> front": 148,
+              "interceptor -> interceptor": 2,
+              "magnet_hardware -> magnet_hardware": 63,
+              "outside_at_payload_plane -> outside_at_payload_plane": 199,
+              "protected_plane_crossing -> protected_plane_crossing": 29,
+              "support -> support": 20,
+              "unresolved -> unresolved": 50,
+              "upstream -> upstream": 3
+            }
+          }
+        },
+        "outcomes": {
+          "catcher": 29,
+          "front": 3900,
+          "interceptor": 5,
+          "magnet_hardware": 257,
+          "outside_at_payload_plane": 1356,
+          "protected_plane_crossing": 29,
+          "support": 27,
+          "unresolved": 393,
+          "upstream": 4
+        },
+        "paired_outcome_transitions": {
+          "catcher -> magnet_hardware": 9,
+          "catcher -> outside_at_payload_plane": 15,
+          "catcher -> protected_plane_crossing": 2,
+          "catcher -> support": 3,
+          "front -> front": 3089,
+          "front -> magnet_hardware": 23,
+          "front -> outside_at_payload_plane": 764,
+          "front -> protected_plane_crossing": 6,
+          "front -> support": 12,
+          "front -> unresolved": 2,
+          "front -> upstream": 4,
+          "interceptor -> outside_at_payload_plane": 4,
+          "interceptor -> protected_plane_crossing": 1,
+          "magnet_hardware -> catcher": 9,
+          "magnet_hardware -> front": 23,
+          "magnet_hardware -> magnet_hardware": 126,
+          "magnet_hardware -> outside_at_payload_plane": 81,
+          "magnet_hardware -> protected_plane_crossing": 8,
+          "magnet_hardware -> support": 4,
+          "magnet_hardware -> unresolved": 6,
+          "outside_at_payload_plane -> catcher": 15,
+          "outside_at_payload_plane -> front": 764,
+          "outside_at_payload_plane -> interceptor": 4,
+          "outside_at_payload_plane -> magnet_hardware": 81,
+          "outside_at_payload_plane -> outside_at_payload_plane": 361,
+          "outside_at_payload_plane -> protected_plane_crossing": 12,
+          "outside_at_payload_plane -> support": 8,
+          "outside_at_payload_plane -> unresolved": 111,
+          "protected_plane_crossing -> catcher": 2,
+          "protected_plane_crossing -> front": 6,
+          "protected_plane_crossing -> interceptor": 1,
+          "protected_plane_crossing -> magnet_hardware": 8,
+          "protected_plane_crossing -> outside_at_payload_plane": 12,
+          "support -> catcher": 3,
+          "support -> front": 12,
+          "support -> magnet_hardware": 4,
+          "support -> outside_at_payload_plane": 8,
+          "unresolved -> front": 2,
+          "unresolved -> magnet_hardware": 6,
+          "unresolved -> outside_at_payload_plane": 111,
+          "unresolved -> unresolved": 274,
+          "upstream -> front": 4
+        }
+      },
+      "same_baseline": {
+        "body_hits_net": 0,
+        "cross_by_azimuth": {
+          "r4.5-0": 13,
+          "r4.5-1": 4,
+          "r4.5-7": 12
+        },
+        "cross_by_beta_species_current": {
+          "0.5/He+/30.0": 2,
+          "0.9/H+/30.0": 2,
+          "0.9/He+/100.0": 4,
+          "0.9/He+/30.0": 17,
+          "0.9/He2+/30.0": 4
+        },
+        "cross_by_pair": {
+          "A": 8,
+          "B": 4,
+          "C": 9,
+          "D": 8
+        },
+        "crossings_retained": 29,
+        "eliminated_crossing_new_destinations": {},
+        "eliminated_crossings": 0,
+        "new_body_hit_objects": {},
+        "new_body_hits": 0,
+        "new_crossings": 0,
+        "outcomes": {
+          "catcher": 29,
+          "front": 3900,
+          "interceptor": 5,
+          "magnet_hardware": 257,
+          "outside_at_payload_plane": 1356,
+          "protected_plane_crossing": 29,
+          "support": 27,
+          "unresolved": 393,
+          "upstream": 4
+        },
+        "paired_outcome_transitions": {
+          "catcher -> catcher": 29,
+          "front -> front": 3900,
+          "interceptor -> interceptor": 5,
+          "magnet_hardware -> magnet_hardware": 257,
+          "outside_at_payload_plane -> outside_at_payload_plane": 1356,
+          "protected_plane_crossing -> protected_plane_crossing": 29,
+          "support -> support": 27,
+          "unresolved -> unresolved": 393,
+          "upstream -> upstream": 4
+        }
+      }
+    },
+    "local": {
+      "charged_rays": 1405,
+      "opposed": {
+        "body_hits_net": -110,
+        "cross_by_azimuth": {
+          "225.0": 6,
+          "37.5": 6,
+          "45.0": 15,
+          "52.5": 17
+        },
+        "cross_by_beta_species_current": {
+          "0.9/He+/30.0": 44
+        },
+        "cross_by_pair": {
+          "A": 9,
+          "B": 8,
+          "C": 13,
+          "D": 14
+        },
+        "crossings_retained": 18,
+        "eliminated_crossing_new_destinations": {
+          "front": 12,
+          "magnet_hardware": 156,
+          "outside_at_payload_plane": 327,
+          "support": 20
+        },
+        "eliminated_crossings": 515,
+        "new_body_hit_objects": {
+          "A / separated feed to service package": 6,
+          "A lower / local vibration isolation": 49,
+          "A lower / schematic closed winding 08": 2,
+          "A upper / local vibration isolation": 11,
+          "A upper / schematic closed winding 08": 2,
+          "B / local cryogenic / power service envelope": 1,
+          "B / local service housing fin": 6,
+          "B / separated feed to service package": 7,
+          "B lower / local vibration isolation": 26,
+          "B lower / racetrack cryostat flange": 1,
+          "B upper / local vibration isolation": 5,
+          "C / local service housing fin": 2,
+          "C / separated feed to service package": 1,
+          "C lower / local vibration isolation": 19,
+          "C lower / racetrack cryostat flange": 12,
+          "C upper / local vibration isolation": 1,
+          "C upper / racetrack cryostat flange": 1,
+          "Common load rail, failure propagation TBD": 2,
+          "Cross frame / open": 26,
+          "D lower / local vibration isolation": 18,
+          "D lower / racetrack cryostat flange": 17,
+          "D lower / thermal break clamp": 1,
+          "Recessed truss diagonal": 4
+        },
+        "new_body_hits": 220,
+        "new_crossings": 26,
+        "numerical_checks": {
+          "far": {
+            "body_hits_net": 0,
+            "changed_hardware_label": 2,
+            "checked_cases": 1405,
+            "cross_by_azimuth": {
+              "225.0": 6,
+              "37.5": 6,
+              "45.0": 15,
+              "52.5": 17
+            },
+            "cross_by_beta_species_current": {
+              "0.9/He+/30.0": 44
+            },
+            "cross_by_pair": {
+              "A": 9,
+              "B": 8,
+              "C": 13,
+              "D": 14
+            },
+            "crossings_retained": 44,
+            "eliminated_crossing_new_destinations": {},
+            "eliminated_crossings": 0,
+            "new_body_hit_objects": {},
+            "new_body_hits": 0,
+            "new_crossings": 0,
+            "outcomes": {
+              "front": 66,
+              "magnet_hardware": 351,
+              "outside_at_payload_plane": 884,
+              "protected_plane_crossing": 44,
+              "support": 59,
+              "unresolved": 1
+            },
+            "paired_outcome_transitions": {
+              "front -> front": 66,
+              "magnet_hardware -> magnet_hardware": 351,
+              "outside_at_payload_plane -> outside_at_payload_plane": 884,
+              "protected_plane_crossing -> protected_plane_crossing": 44,
+              "support -> support": 59,
+              "unresolved -> unresolved": 1
+            }
+          },
+          "half": {
+            "body_hits_net": 0,
+            "changed_hardware_label": 0,
+            "checked_cases": 1405,
+            "cross_by_azimuth": {
+              "225.0": 6,
+              "37.5": 6,
+              "45.0": 15,
+              "52.5": 17
+            },
+            "cross_by_beta_species_current": {
+              "0.9/He+/30.0": 44
+            },
+            "cross_by_pair": {
+              "A": 9,
+              "B": 8,
+              "C": 13,
+              "D": 14
+            },
+            "crossings_retained": 44,
+            "eliminated_crossing_new_destinations": {},
+            "eliminated_crossings": 0,
+            "new_body_hit_objects": {},
+            "new_body_hits": 0,
+            "new_crossings": 0,
+            "outcomes": {
+              "front": 66,
+              "magnet_hardware": 351,
+              "outside_at_payload_plane": 884,
+              "protected_plane_crossing": 44,
+              "support": 59,
+              "unresolved": 1
+            },
+            "paired_outcome_transitions": {
+              "front -> front": 66,
+              "magnet_hardware -> magnet_hardware": 351,
+              "outside_at_payload_plane -> outside_at_payload_plane": 884,
+              "protected_plane_crossing -> protected_plane_crossing": 44,
+              "support -> support": 59,
+              "unresolved -> unresolved": 1
+            }
+          }
+        },
+        "outcomes": {
+          "front": 66,
+          "magnet_hardware": 351,
+          "outside_at_payload_plane": 884,
+          "protected_plane_crossing": 44,
+          "support": 59,
+          "unresolved": 1
+        },
+        "paired_outcome_transitions": {
+          "catcher -> magnet_hardware": 3,
+          "catcher -> outside_at_payload_plane": 1,
+          "front -> front": 19,
+          "front -> magnet_hardware": 1,
+          "front -> outside_at_payload_plane": 25,
+          "magnet_hardware -> front": 2,
+          "magnet_hardware -> magnet_hardware": 116,
+          "magnet_hardware -> outside_at_payload_plane": 116,
+          "magnet_hardware -> protected_plane_crossing": 8,
+          "magnet_hardware -> support": 17,
+          "outside_at_payload_plane -> front": 24,
+          "outside_at_payload_plane -> magnet_hardware": 28,
+          "outside_at_payload_plane -> outside_at_payload_plane": 229,
+          "outside_at_payload_plane -> protected_plane_crossing": 8,
+          "outside_at_payload_plane -> support": 12,
+          "protected_plane_crossing -> front": 12,
+          "protected_plane_crossing -> magnet_hardware": 156,
+          "protected_plane_crossing -> outside_at_payload_plane": 327,
+          "protected_plane_crossing -> protected_plane_crossing": 18,
+          "protected_plane_crossing -> support": 20,
+          "support -> front": 9,
+          "support -> magnet_hardware": 47,
+          "support -> outside_at_payload_plane": 185,
+          "support -> protected_plane_crossing": 10,
+          "support -> support": 10,
+          "unresolved -> outside_at_payload_plane": 1,
+          "unresolved -> unresolved": 1
+        }
+      },
+      "reversed": {
+        "body_hits_net": -201,
+        "cross_by_azimuth": {
+          "135.0": 11,
+          "180.0": 3,
+          "225.0": 4
+        },
+        "cross_by_beta_species_current": {
+          "0.9/He+/30.0": 17,
+          "0.9/He2+/30.0": 1
+        },
+        "cross_by_pair": {
+          "A": 4,
+          "B": 3,
+          "C": 5,
+          "D": 6
+        },
+        "crossings_retained": 0,
+        "eliminated_crossing_new_destinations": {
+          "catcher": 32,
+          "front": 162,
+          "interceptor": 20,
+          "magnet_hardware": 134,
+          "outside_at_payload_plane": 185
+        },
+        "eliminated_crossings": 533,
+        "new_body_hit_objects": {
+          "A / local cryogenic / power service envelope": 10,
+          "A / local service housing fin": 11,
+          "A / separated feed to service package": 10,
+          "A lower / local vibration isolation": 53,
+          "A upper / local vibration isolation": 17,
+          "B / local cryogenic / power service envelope": 5,
+          "B / local service housing fin": 4,
+          "B / separated feed to service package": 8,
+          "B lower / local vibration isolation": 17,
+          "B upper / local vibration isolation": 11,
+          "C / local cryogenic / power service envelope": 1,
+          "C / local service housing fin": 2,
+          "C / separated feed to service package": 3,
+          "C lower / local vibration isolation": 19,
+          "C lower / racetrack cryostat flange": 1,
+          "C upper / local vibration isolation": 9,
+          "C upper / racetrack cryostat flange": 1,
+          "Cross frame / open": 3,
+          "D / local cryogenic / power service envelope": 1,
+          "D / separated feed to service package": 1,
+          "D lower / local vibration isolation": 9,
+          "D upper / local vibration isolation": 3,
+          "Recessed truss diagonal": 2
+        },
+        "new_body_hits": 201,
+        "new_crossings": 18,
+        "numerical_checks": {
+          "far": {
+            "body_hits_net": 0,
+            "changed_hardware_label": 0,
+            "checked_cases": 1405,
+            "cross_by_azimuth": {
+              "135.0": 11,
+              "180.0": 3,
+              "225.0": 4
+            },
+            "cross_by_beta_species_current": {
+              "0.9/He+/30.0": 17,
+              "0.9/He2+/30.0": 1
+            },
+            "cross_by_pair": {
+              "A": 4,
+              "B": 3,
+              "C": 5,
+              "D": 6
+            },
+            "crossings_retained": 18,
+            "eliminated_crossing_new_destinations": {},
+            "eliminated_crossings": 0,
+            "new_body_hit_objects": {},
+            "new_body_hits": 0,
+            "new_crossings": 0,
+            "outcomes": {
+              "catcher": 75,
+              "front": 368,
+              "interceptor": 39,
+              "magnet_hardware": 313,
+              "outside_at_payload_plane": 586,
+              "protected_plane_crossing": 18,
+              "support": 6
+            },
+            "paired_outcome_transitions": {
+              "catcher -> catcher": 75,
+              "front -> front": 368,
+              "interceptor -> interceptor": 39,
+              "magnet_hardware -> magnet_hardware": 313,
+              "outside_at_payload_plane -> outside_at_payload_plane": 586,
+              "protected_plane_crossing -> protected_plane_crossing": 18,
+              "support -> support": 6
+            }
+          },
+          "half": {
+            "body_hits_net": 0,
+            "changed_hardware_label": 0,
+            "checked_cases": 1405,
+            "cross_by_azimuth": {
+              "135.0": 11,
+              "180.0": 3,
+              "225.0": 4
+            },
+            "cross_by_beta_species_current": {
+              "0.9/He+/30.0": 17,
+              "0.9/He2+/30.0": 1
+            },
+            "cross_by_pair": {
+              "A": 4,
+              "B": 3,
+              "C": 5,
+              "D": 6
+            },
+            "crossings_retained": 18,
+            "eliminated_crossing_new_destinations": {},
+            "eliminated_crossings": 0,
+            "new_body_hit_objects": {},
+            "new_body_hits": 0,
+            "new_crossings": 0,
+            "outcomes": {
+              "catcher": 75,
+              "front": 368,
+              "interceptor": 39,
+              "magnet_hardware": 313,
+              "outside_at_payload_plane": 586,
+              "protected_plane_crossing": 18,
+              "support": 6
+            },
+            "paired_outcome_transitions": {
+              "catcher -> catcher": 75,
+              "front -> front": 368,
+              "interceptor -> interceptor": 39,
+              "magnet_hardware -> magnet_hardware": 313,
+              "outside_at_payload_plane -> outside_at_payload_plane": 586,
+              "protected_plane_crossing -> protected_plane_crossing": 18,
+              "support -> support": 6
+            }
+          }
+        },
+        "outcomes": {
+          "catcher": 75,
+          "front": 368,
+          "interceptor": 39,
+          "magnet_hardware": 313,
+          "outside_at_payload_plane": 586,
+          "protected_plane_crossing": 18,
+          "support": 6
+        },
+        "paired_outcome_transitions": {
+          "catcher -> magnet_hardware": 1,
+          "catcher -> outside_at_payload_plane": 2,
+          "catcher -> support": 1,
+          "front -> front": 18,
+          "front -> magnet_hardware": 2,
+          "front -> outside_at_payload_plane": 24,
+          "front -> protected_plane_crossing": 1,
+          "magnet_hardware -> catcher": 14,
+          "magnet_hardware -> front": 58,
+          "magnet_hardware -> interceptor": 6,
+          "magnet_hardware -> magnet_hardware": 86,
+          "magnet_hardware -> outside_at_payload_plane": 87,
+          "magnet_hardware -> protected_plane_crossing": 7,
+          "magnet_hardware -> support": 1,
+          "outside_at_payload_plane -> catcher": 11,
+          "outside_at_payload_plane -> front": 41,
+          "outside_at_payload_plane -> interceptor": 5,
+          "outside_at_payload_plane -> magnet_hardware": 59,
+          "outside_at_payload_plane -> outside_at_payload_plane": 171,
+          "outside_at_payload_plane -> protected_plane_crossing": 10,
+          "outside_at_payload_plane -> support": 4,
+          "protected_plane_crossing -> catcher": 32,
+          "protected_plane_crossing -> front": 162,
+          "protected_plane_crossing -> interceptor": 20,
+          "protected_plane_crossing -> magnet_hardware": 134,
+          "protected_plane_crossing -> outside_at_payload_plane": 185,
+          "support -> catcher": 18,
+          "support -> front": 89,
+          "support -> interceptor": 8,
+          "support -> magnet_hardware": 31,
+          "support -> outside_at_payload_plane": 115,
+          "unresolved -> outside_at_payload_plane": 2
+        }
+      },
+      "same_baseline": {
+        "body_hits_net": 0,
+        "cross_by_azimuth": {
+          "0.0": 97,
+          "307.5": 72,
+          "315.0": 78,
+          "322.5": 83,
+          "352.5": 76,
+          "37.5": 21,
+          "45.0": 27,
+          "52.5": 17,
+          "7.5": 62
+        },
+        "cross_by_beta_species_current": {
+          "0.5/He+/100.0": 11,
+          "0.5/He+/30.0": 53,
+          "0.9/H+/30.0": 33,
+          "0.9/He+/100.0": 56,
+          "0.9/He+/30.0": 302,
+          "0.9/He2+/30.0": 78
+        },
+        "cross_by_pair": {
+          "A": 91,
+          "B": 115,
+          "C": 152,
+          "D": 175
+        },
+        "crossings_retained": 533,
+        "eliminated_crossing_new_destinations": {},
+        "eliminated_crossings": 0,
+        "new_body_hit_objects": {},
+        "new_body_hits": 0,
+        "new_crossings": 0,
+        "outcomes": {
+          "catcher": 4,
+          "front": 45,
+          "magnet_hardware": 259,
+          "outside_at_payload_plane": 301,
+          "protected_plane_crossing": 533,
+          "support": 261,
+          "unresolved": 2
+        },
+        "paired_outcome_transitions": {
+          "catcher -> catcher": 4,
+          "front -> front": 45,
+          "magnet_hardware -> magnet_hardware": 259,
+          "outside_at_payload_plane -> outside_at_payload_plane": 301,
+          "protected_plane_crossing -> protected_plane_crossing": 533,
+          "support -> support": 261,
+          "unresolved -> unresolved": 2
+        }
+      }
+    }
+  }
+}
