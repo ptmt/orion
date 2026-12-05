@@ -152,7 +152,7 @@ def verify_against_r0(wires):
 
 def trace(pair, wires, bvh, objects, ds, start, *, sample=None,
           initialize=None, upstream=None, after_origin=PATH_BUDGET_AFTER_ORIGIN,
-          observer=None):
+          observer=None, contact_observer=None):
     from mathutils import Vector
     yz = [("center", 0.0, 0.0)]
     for radius in (1.5, 2.95):
@@ -211,11 +211,13 @@ def trace(pair, wires, bvh, objects, ds, start, *, sample=None,
                 direction = direction * ((boundary[0] - origin[0]) / dx)
             distance = np.linalg.norm(direction)
             if distance and max(origin[0], (origin + direction)[0]) >= -5:
-                loc, _, face, _ = bvh.ray_cast(Vector(origin), Vector(direction/distance), distance)
+                loc, normal, face, _ = bvh.ray_cast(Vector(origin), Vector(direction/distance), distance)
                 if face is not None:
                     prefix, name = objects[face]
                     kind = {"01": "front", "02": "interceptor", "03": "catcher",
                             "04": "support"}.get(prefix, "magnet_hardware")
+                    if contact_observer is not None:
+                        contact_observer(i, loc, direction / distance, normal, face)
                     settle(i, kind, name, loc)
                     continue
             if boundary:

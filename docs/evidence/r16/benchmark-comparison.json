@@ -1,0 +1,876 @@
+{
+  "comparison": "MC bin average vs piecewise-linear interpolation of centers, only over measured support",
+  "measured": {
+    "150.0": {
+      "max_mev": 35.0,
+      "min_mev": 0.675,
+      "rows": 60
+    },
+    "30.0": {
+      "max_mev": 97.5,
+      "min_mev": 0.625,
+      "rows": 78
+    },
+    "60.0": {
+      "max_mev": 87.5,
+      "min_mev": 0.575,
+      "rows": 77
+    },
+    "7.5": {
+      "max_mev": 107.5,
+      "min_mev": 0.675,
+      "rows": 78
+    }
+  },
+  "runs": {
+    "graphite-g4med": [
+      {
+        "count": 3,
+        "high_mev": 2.0,
+        "low_mev": 1.0,
+        "mc_sample_se": 0.00013451130202702137,
+        "mc_to_exp": 0.5382931408048138,
+        "measured_interpolated": 0.00043281614583333335,
+        "simulated": 0.00023298196253165935,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 18,
+        "high_mev": 5.0,
+        "low_mev": 2.0,
+        "mc_sample_se": 0.00010982252655316197,
+        "mc_to_exp": 1.16603883438683,
+        "measured_interpolated": 0.0003996126984126984,
+        "simulated": 0.00046596392506331865,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 26,
+        "high_mev": 10.0,
+        "low_mev": 5.0,
+        "mc_sample_se": 7.91920380120654e-05,
+        "mc_to_exp": 1.5238599407569846,
+        "measured_interpolated": 0.0002650082142857143,
+        "simulated": 0.00040383540172154287,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 57,
+        "high_mev": 20.0,
+        "low_mev": 10.0,
+        "mc_sample_se": 5.862156228775583e-05,
+        "mc_to_exp": 1.7603268626785833,
+        "measured_interpolated": 0.0002514679166666667,
+        "simulated": 0.00044266572881015276,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 76,
+        "high_mev": 40.0,
+        "low_mev": 20.0,
+        "mc_sample_se": 3.384303035663251e-05,
+        "mc_to_exp": 1.090521200380992,
+        "measured_interpolated": 0.00027061416666666665,
+        "simulated": 0.0002951104858734352,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 42,
+        "high_mev": 60.0,
+        "low_mev": 40.0,
+        "mc_sample_se": 2.5161488644746765e-05,
+        "mc_to_exp": 0.6392011278879902,
+        "measured_interpolated": 0.0002551425,
+        "simulated": 0.00016308737377216154,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 19,
+        "high_mev": 80.0,
+        "low_mev": 60.0,
+        "mc_sample_se": 1.6924731590318778e-05,
+        "mc_to_exp": 0.42659894600619447,
+        "measured_interpolated": 0.00017294375,
+        "simulated": 7.37776214683588e-05,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 5,
+        "high_mev": 100.0,
+        "low_mev": 80.0,
+        "mc_sample_se": 8.682609324656755e-06,
+        "mc_to_exp": 0.3850414523849468,
+        "measured_interpolated": 5.04235671875e-05,
+        "simulated": 1.9415163544304946e-05,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 11,
+        "high_mev": 1.0,
+        "low_mev": 0.65,
+        "mc_sample_se": 0.00019210670809526772,
+        "mc_to_exp": 1.626559972659921,
+        "measured_interpolated": 0.00039172678571428574,
+        "simulated": 0.0006371671098615873,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 22,
+        "high_mev": 2.0,
+        "low_mev": 1.0,
+        "mc_sample_se": 9.508448232540939e-05,
+        "mc_to_exp": 1.0926387943127238,
+        "measured_interpolated": 0.00040820166666666666,
+        "simulated": 0.00044601697690311106,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 54,
+        "high_mev": 5.0,
+        "low_mev": 2.0,
+        "mc_sample_se": 4.965095367652808e-05,
+        "mc_to_exp": 1.0418499133743107,
+        "measured_interpolated": 0.00035026444444444444,
+        "simulated": 0.00036492298110254545,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 90,
+        "high_mev": 10.0,
+        "low_mev": 5.0,
+        "mc_sample_se": 3.8454846267712694e-05,
+        "mc_to_exp": 1.5721857449238448,
+        "measured_interpolated": 0.00023211187500000001,
+        "simulated": 0.00036492298110254534,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 140,
+        "high_mev": 20.0,
+        "low_mev": 10.0,
+        "mc_sample_se": 2.4147624869680838e-05,
+        "mc_to_exp": 1.4266892891938492,
+        "measured_interpolated": 0.00019894239583333334,
+        "simulated": 0.00028382898530197973,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 223,
+        "high_mev": 40.0,
+        "low_mev": 20.0,
+        "mc_sample_se": 1.5193968720590383e-05,
+        "mc_to_exp": 1.2534050585112704,
+        "measured_interpolated": 0.0001803483333333333,
+        "simulated": 0.00022604951329407673,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 83,
+        "high_mev": 60.0,
+        "low_mev": 40.0,
+        "mc_sample_se": 9.232493679869319e-06,
+        "mc_to_exp": 0.626994501777774,
+        "measured_interpolated": 0.0001341878125,
+        "simulated": 8.413502064308686e-05,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 36,
+        "high_mev": 80.0,
+        "low_mev": 60.0,
+        "mc_sample_se": 6.081340066451545e-06,
+        "mc_to_exp": 0.5545309897846681,
+        "measured_interpolated": 6.58075e-05,
+        "simulated": 3.649229811025454e-05,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 15,
+        "high_mev": 1.0,
+        "low_mev": 0.65,
+        "mc_sample_se": 0.0001295165891270494,
+        "mc_to_exp": 1.359616494554929,
+        "measured_interpolated": 0.00036895624999999996,
+        "simulated": 0.0005016390032691319,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 16,
+        "high_mev": 2.0,
+        "low_mev": 1.0,
+        "mc_sample_se": 4.6817299248968815e-05,
+        "mc_to_exp": 0.5458304011516578,
+        "measured_interpolated": 0.00034310760416666667,
+        "simulated": 0.00018727856122047589,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 77,
+        "high_mev": 5.0,
+        "low_mev": 2.0,
+        "mc_sample_se": 3.4669944467013884e-05,
+        "mc_to_exp": 1.035927429915133,
+        "measured_interpolated": 0.0002900068253968254,
+        "simulated": 0.0003004260252911801,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 96,
+        "high_mev": 10.0,
+        "low_mev": 5.0,
+        "mc_sample_se": 2.2929581204323598e-05,
+        "mc_to_exp": 1.4282177650012207,
+        "measured_interpolated": 0.00015735294642857143,
+        "simulated": 0.0002247342734645711,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 143,
+        "high_mev": 20.0,
+        "low_mev": 10.0,
+        "mc_sample_se": 1.408799782616728e-05,
+        "mc_to_exp": 1.5611729450119352,
+        "measured_interpolated": 0.00010721439583333332,
+        "simulated": 0.00016738021409080033,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 134,
+        "high_mev": 40.0,
+        "low_mev": 20.0,
+        "mc_sample_se": 6.7717023609340825e-06,
+        "mc_to_exp": 1.2946983085414288,
+        "measured_interpolated": 6.0572333333333336e-05,
+        "simulated": 7.842289751107428e-05,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 39,
+        "high_mev": 60.0,
+        "low_mev": 40.0,
+        "mc_sample_se": 3.6543940189261676e-06,
+        "mc_to_exp": 0.9112857163032052,
+        "measured_interpolated": 2.50465625e-05,
+        "simulated": 2.2824574648745496e-05,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 12,
+        "high_mev": 80.0,
+        "low_mev": 60.0,
+        "mc_sample_se": 2.027275556992849e-06,
+        "mc_to_exp": 1.1104130356768735,
+        "measured_interpolated": 6.3246250000000005e-06,
+        "simulated": 7.0229460457678466e-06,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 10,
+        "high_mev": 2.0,
+        "low_mev": 1.0,
+        "mc_sample_se": 6.410850946882145e-05,
+        "mc_to_exp": 0.7470707045200187,
+        "measured_interpolated": 0.00027137322916666665,
+        "simulated": 0.00020273498950141414,
+        "theta_deg": 150.0
+      },
+      {
+        "count": 24,
+        "high_mev": 5.0,
+        "low_mev": 2.0,
+        "mc_sample_se": 3.310394687437668e-05,
+        "mc_to_exp": 0.8886031698060987,
+        "measured_interpolated": 0.00018252015873015872,
+        "simulated": 0.0001621879916011313,
+        "theta_deg": 150.0
+      },
+      {
+        "count": 10,
+        "high_mev": 10.0,
+        "low_mev": 5.0,
+        "mc_sample_se": 1.282170189376429e-05,
+        "mc_to_exp": 0.5418638299077949,
+        "measured_interpolated": 7.482875892857143e-05,
+        "simulated": 4.054699790028282e-05,
+        "theta_deg": 150.0
+      },
+      {
+        "count": 8,
+        "high_mev": 20.0,
+        "low_mev": 10.0,
+        "mc_sample_se": 5.734077633689503e-06,
+        "mc_to_exp": 0.6158046229783656,
+        "measured_interpolated": 2.6337572916666665e-05,
+        "simulated": 1.621879916011313e-05,
+        "theta_deg": 150.0
+      }
+    ],
+    "graphite-pencil": [
+      {
+        "count": 9,
+        "high_mev": 2.0,
+        "low_mev": 1.0,
+        "mc_sample_se": 0.0002329757495550645,
+        "mc_to_exp": 1.6148794224144416,
+        "measured_interpolated": 0.00043281614583333335,
+        "simulated": 0.0006989458875949781,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 25,
+        "high_mev": 5.0,
+        "low_mev": 2.0,
+        "mc_sample_se": 0.00012942406839154836,
+        "mc_to_exp": 1.6194983810928192,
+        "measured_interpolated": 0.0003996126984126984,
+        "simulated": 0.0006471721181434981,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 36,
+        "high_mev": 10.0,
+        "low_mev": 5.0,
+        "mc_sample_se": 9.318191181428403e-05,
+        "mc_to_exp": 2.1099599179712096,
+        "measured_interpolated": 0.0002650082142857143,
+        "simulated": 0.0005591567100759825,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 45,
+        "high_mev": 20.0,
+        "low_mev": 10.0,
+        "mc_sample_se": 5.2088709165771706e-05,
+        "mc_to_exp": 1.3897317336936181,
+        "measured_interpolated": 0.0002514679166666667,
+        "simulated": 0.000349472943797489,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 80,
+        "high_mev": 40.0,
+        "low_mev": 20.0,
+        "mc_sample_se": 3.472175331420244e-05,
+        "mc_to_exp": 1.1479170530326233,
+        "measured_interpolated": 0.00027061416666666665,
+        "simulated": 0.00031064261670887914,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 50,
+        "high_mev": 60.0,
+        "low_mev": 40.0,
+        "mc_sample_se": 2.7452702529861953e-05,
+        "mc_to_exp": 0.7609537236761789,
+        "measured_interpolated": 0.0002551425,
+        "simulated": 0.00019415163544304946,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 11,
+        "high_mev": 80.0,
+        "low_mev": 60.0,
+        "mc_sample_se": 1.2878133248534091e-05,
+        "mc_to_exp": 0.246978337161481,
+        "measured_interpolated": 0.00017294375,
+        "simulated": 4.271335979747088e-05,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 0,
+        "high_mev": 100.0,
+        "low_mev": 80.0,
+        "mc_sample_se": 0.0,
+        "mc_to_exp": 0.0,
+        "measured_interpolated": 5.04235671875e-05,
+        "simulated": 0.0,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 4,
+        "high_mev": 1.0,
+        "low_mev": 0.65,
+        "mc_sample_se": 0.00011584740693020937,
+        "mc_to_exp": 0.5914763536945167,
+        "measured_interpolated": 0.00039172678571428574,
+        "simulated": 0.00023169713085875902,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 17,
+        "high_mev": 2.0,
+        "low_mev": 1.0,
+        "mc_sample_se": 8.35853193021991e-05,
+        "mc_to_exp": 0.8443117956052866,
+        "measured_interpolated": 0.00040820166666666666,
+        "simulated": 0.000344649482152404,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 55,
+        "high_mev": 5.0,
+        "low_mev": 2.0,
+        "mc_sample_se": 5.010840873765619e-05,
+        "mc_to_exp": 1.0611434302886495,
+        "measured_interpolated": 0.00035026444444444444,
+        "simulated": 0.0003716808140859259,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 88,
+        "high_mev": 10.0,
+        "low_mev": 5.0,
+        "mc_sample_se": 3.802542334742491e-05,
+        "mc_to_exp": 1.5372482839255373,
+        "measured_interpolated": 0.00023211187500000001,
+        "simulated": 0.00035681358152248884,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 147,
+        "high_mev": 20.0,
+        "low_mev": 10.0,
+        "mc_sample_se": 2.4568345750028118e-05,
+        "mc_to_exp": 1.498023753653542,
+        "measured_interpolated": 0.00019894239583333334,
+        "simulated": 0.00029802043456707874,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 247,
+        "high_mev": 40.0,
+        "low_mev": 20.0,
+        "mc_sample_se": 1.5918083323101737e-05,
+        "mc_to_exp": 1.3883006701896135,
+        "measured_interpolated": 0.0001803483333333333,
+        "simulated": 0.00025037771203424643,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 94,
+        "high_mev": 60.0,
+        "low_mev": 40.0,
+        "mc_sample_se": 9.824896094891021e-06,
+        "mc_to_exp": 0.7100901586398886,
+        "measured_interpolated": 0.0001341878125,
+        "simulated": 9.528544506566463e-05,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 38,
+        "high_mev": 80.0,
+        "low_mev": 60.0,
+        "mc_sample_se": 6.2479413137171e-06,
+        "mc_to_exp": 0.5853382669949274,
+        "measured_interpolated": 6.58075e-05,
+        "simulated": 3.851964800526868e-05,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 8,
+        "high_mev": 1.0,
+        "low_mev": 0.65,
+        "mc_sample_se": 9.458775043899567e-05,
+        "mc_to_exp": 0.725128797095962,
+        "measured_interpolated": 0.00036895624999999996,
+        "simulated": 0.000267540801743537,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 32,
+        "high_mev": 2.0,
+        "low_mev": 1.0,
+        "mc_sample_se": 6.620612789883913e-05,
+        "mc_to_exp": 1.0916608023033156,
+        "measured_interpolated": 0.00034310760416666667,
+        "simulated": 0.00037455712244095177,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 67,
+        "high_mev": 5.0,
+        "low_mev": 2.0,
+        "mc_sample_se": 3.240250739174983e-05,
+        "mc_to_exp": 0.9013914000560249,
+        "measured_interpolated": 0.0002900068253968254,
+        "simulated": 0.00026140965837024763,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 89,
+        "high_mev": 10.0,
+        "low_mev": 5.0,
+        "mc_sample_se": 2.2810803877902186e-05,
+        "mc_to_exp": 1.3240768863032146,
+        "measured_interpolated": 0.00015735294642857143,
+        "simulated": 0.0002083473993577794,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 108,
+        "high_mev": 20.0,
+        "low_mev": 10.0,
+        "mc_sample_se": 1.2159760038395106e-05,
+        "mc_to_exp": 1.1790676787502727,
+        "measured_interpolated": 0.00010721439583333332,
+        "simulated": 0.00012641302882382123,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 122,
+        "high_mev": 40.0,
+        "low_mev": 20.0,
+        "mc_sample_se": 6.4616400832732045e-06,
+        "mc_to_exp": 1.1787551764332411,
+        "measured_interpolated": 6.0572333333333336e-05,
+        "simulated": 7.139995146530643e-05,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 42,
+        "high_mev": 60.0,
+        "low_mev": 40.0,
+        "mc_sample_se": 3.7923059635838647e-06,
+        "mc_to_exp": 0.9813846175572979,
+        "measured_interpolated": 2.50465625e-05,
+        "simulated": 2.458031116018746e-05,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 9,
+        "high_mev": 80.0,
+        "low_mev": 60.0,
+        "mc_sample_se": 1.7556896908652364e-06,
+        "mc_to_exp": 0.832809776757655,
+        "measured_interpolated": 6.3246250000000005e-06,
+        "simulated": 5.267209534325884e-06,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 13,
+        "high_mev": 2.0,
+        "low_mev": 1.0,
+        "mc_sample_se": 7.309421603422676e-05,
+        "mc_to_exp": 0.9711919158760243,
+        "measured_interpolated": 0.00027137322916666665,
+        "simulated": 0.00026355548635183837,
+        "theta_deg": 150.0
+      },
+      {
+        "count": 22,
+        "high_mev": 5.0,
+        "low_mev": 2.0,
+        "mc_sample_se": 3.169482744180313e-05,
+        "mc_to_exp": 0.8145529056555904,
+        "measured_interpolated": 0.00018252015873015872,
+        "simulated": 0.00014867232563437035,
+        "theta_deg": 150.0
+      },
+      {
+        "count": 10,
+        "high_mev": 10.0,
+        "low_mev": 5.0,
+        "mc_sample_se": 1.282170189376429e-05,
+        "mc_to_exp": 0.5418638299077949,
+        "measured_interpolated": 7.482875892857143e-05,
+        "simulated": 4.054699790028282e-05,
+        "theta_deg": 150.0
+      },
+      {
+        "count": 8,
+        "high_mev": 20.0,
+        "low_mev": 10.0,
+        "mc_sample_se": 5.734077633689503e-06,
+        "mc_to_exp": 0.6158046229783656,
+        "measured_interpolated": 2.6337572916666665e-05,
+        "simulated": 1.621879916011313e-05,
+        "theta_deg": 150.0
+      }
+    ],
+    "graphite-sample": [
+      {
+        "count": 6,
+        "high_mev": 2.0,
+        "low_mev": 1.0,
+        "mc_sample_se": 0.0001902258052944428,
+        "mc_to_exp": 1.0765862816096277,
+        "measured_interpolated": 0.00043281614583333335,
+        "simulated": 0.0004659639250633187,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 16,
+        "high_mev": 5.0,
+        "low_mev": 2.0,
+        "mc_sample_se": 0.00010354236136205586,
+        "mc_to_exp": 1.0364789638994043,
+        "measured_interpolated": 0.0003996126984126984,
+        "simulated": 0.0004141901556118388,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 38,
+        "high_mev": 10.0,
+        "low_mev": 5.0,
+        "mc_sample_se": 9.573467527779924e-05,
+        "mc_to_exp": 2.2271799134140546,
+        "measured_interpolated": 0.0002650082142857143,
+        "simulated": 0.0005902209717468704,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 54,
+        "high_mev": 20.0,
+        "low_mev": 10.0,
+        "mc_sample_se": 5.7058609653788114e-05,
+        "mc_to_exp": 1.6676780804323421,
+        "measured_interpolated": 0.0002514679166666667,
+        "simulated": 0.00041936753255698687,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 75,
+        "high_mev": 40.0,
+        "low_mev": 20.0,
+        "mc_sample_se": 3.3619753698464294e-05,
+        "mc_to_exp": 1.0761722372180844,
+        "measured_interpolated": 0.00027061416666666665,
+        "simulated": 0.0002912274531645742,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 56,
+        "high_mev": 60.0,
+        "low_mev": 40.0,
+        "mc_sample_se": 2.905262822050242e-05,
+        "mc_to_exp": 0.8522681705173203,
+        "measured_interpolated": 0.0002551425,
+        "simulated": 0.00021744983169621538,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 29,
+        "high_mev": 80.0,
+        "low_mev": 60.0,
+        "mc_sample_se": 2.0908819312643104e-05,
+        "mc_to_exp": 0.6511247070620862,
+        "measured_interpolated": 0.00017294375,
+        "simulated": 0.00011260794855696869,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 3,
+        "high_mev": 100.0,
+        "low_mev": 80.0,
+        "mc_sample_se": 6.725565101351068e-06,
+        "mc_to_exp": 0.2310248714309681,
+        "measured_interpolated": 5.04235671875e-05,
+        "simulated": 1.1649098126582968e-05,
+        "theta_deg": 7.5
+      },
+      {
+        "count": 2,
+        "high_mev": 1.0,
+        "low_mev": 0.65,
+        "mc_sample_se": 8.191703314588484e-05,
+        "mc_to_exp": 0.29573817684725834,
+        "measured_interpolated": 0.00039172678571428574,
+        "simulated": 0.00011584856542937951,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 21,
+        "high_mev": 2.0,
+        "low_mev": 1.0,
+        "mc_sample_se": 9.289864963663168e-05,
+        "mc_to_exp": 1.0429733945712363,
+        "measured_interpolated": 0.00040820166666666666,
+        "simulated": 0.0004257434779529696,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 56,
+        "high_mev": 5.0,
+        "low_mev": 2.0,
+        "mc_sample_se": 5.056171914142641e-05,
+        "mc_to_exp": 1.0804369472029884,
+        "measured_interpolated": 0.00035026444444444444,
+        "simulated": 0.0003784386470693063,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 63,
+        "high_mev": 10.0,
+        "low_mev": 5.0,
+        "mc_sample_se": 3.217652993362243e-05,
+        "mc_to_exp": 1.1005300214466915,
+        "measured_interpolated": 0.00023211187500000001,
+        "simulated": 0.0002554460867717818,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 152,
+        "high_mev": 20.0,
+        "low_mev": 10.0,
+        "mc_sample_se": 2.5146249683295557e-05,
+        "mc_to_exp": 1.5489769425533222,
+        "measured_interpolated": 0.00019894239583333334,
+        "simulated": 0.00030815718404214945,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 198,
+        "high_mev": 40.0,
+        "low_mev": 20.0,
+        "mc_sample_se": 1.4254301230353833e-05,
+        "mc_to_exp": 1.1128887963463296,
+        "measured_interpolated": 0.0001803483333333333,
+        "simulated": 0.00020070763960639996,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 103,
+        "high_mev": 60.0,
+        "low_mev": 40.0,
+        "mc_sample_se": 1.0284178696120657e-05,
+        "mc_to_exp": 0.7780775142543461,
+        "measured_interpolated": 0.0001341878125,
+        "simulated": 0.00010440851959322827,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 34,
+        "high_mev": 80.0,
+        "low_mev": 60.0,
+        "mc_sample_se": 5.910039639940792e-06,
+        "mc_to_exp": 0.5237237125744086,
+        "measured_interpolated": 6.58075e-05,
+        "simulated": 3.44649482152404e-05,
+        "theta_deg": 30.0
+      },
+      {
+        "count": 9,
+        "high_mev": 1.0,
+        "low_mev": 0.65,
+        "mc_sample_se": 0.00010032512519229922,
+        "mc_to_exp": 0.8157698967329573,
+        "measured_interpolated": 0.00036895624999999996,
+        "simulated": 0.00030098340196147913,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 26,
+        "high_mev": 2.0,
+        "low_mev": 1.0,
+        "mc_sample_se": 5.967859101297984e-05,
+        "mc_to_exp": 0.886974401871444,
+        "measured_interpolated": 0.00034310760416666667,
+        "simulated": 0.00030432766198327333,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 80,
+        "high_mev": 5.0,
+        "low_mev": 2.0,
+        "mc_sample_se": 3.488810857435206e-05,
+        "mc_to_exp": 1.0762882388728656,
+        "measured_interpolated": 0.0002900068253968254,
+        "simulated": 0.00031213093536745985,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 93,
+        "high_mev": 10.0,
+        "low_mev": 5.0,
+        "mc_sample_se": 2.2568688696859146e-05,
+        "mc_to_exp": 1.3835859598449323,
+        "measured_interpolated": 0.00015735294642857143,
+        "simulated": 0.00021771132741880321,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 114,
+        "high_mev": 20.0,
+        "low_mev": 10.0,
+        "mc_sample_se": 1.2601907186399918e-05,
+        "mc_to_exp": 1.2445714386808435,
+        "measured_interpolated": 0.00010721439583333332,
+        "simulated": 0.00013343597486958908,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 128,
+        "high_mev": 40.0,
+        "low_mev": 20.0,
+        "mc_sample_se": 6.670043784357913e-06,
+        "mc_to_exp": 1.236726742487335,
+        "measured_interpolated": 6.0572333333333336e-05,
+        "simulated": 7.491142448819035e-05,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 50,
+        "high_mev": 60.0,
+        "low_mev": 40.0,
+        "mc_sample_se": 4.1376346602698045e-06,
+        "mc_to_exp": 1.1683150209015454,
+        "measured_interpolated": 2.50465625e-05,
+        "simulated": 2.926227519069936e-05,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 4,
+        "high_mev": 80.0,
+        "low_mev": 60.0,
+        "mc_sample_se": 1.170479302581339e-06,
+        "mc_to_exp": 0.3701376785589578,
+        "measured_interpolated": 6.3246250000000005e-06,
+        "simulated": 2.3409820152559486e-06,
+        "theta_deg": 60.0
+      },
+      {
+        "count": 9,
+        "high_mev": 2.0,
+        "low_mev": 1.0,
+        "mc_sample_se": 6.081887493806968e-05,
+        "mc_to_exp": 0.6723636340680168,
+        "measured_interpolated": 0.00027137322916666665,
+        "simulated": 0.00018246149055127273,
+        "theta_deg": 150.0
+      },
+      {
+        "count": 18,
+        "high_mev": 5.0,
+        "low_mev": 2.0,
+        "mc_sample_se": 2.866943242193938e-05,
+        "mc_to_exp": 0.666452377354574,
+        "measured_interpolated": 0.00018252015873015872,
+        "simulated": 0.00012164099370084847,
+        "theta_deg": 150.0
+      },
+      {
+        "count": 7,
+        "high_mev": 10.0,
+        "low_mev": 5.0,
+        "mc_sample_se": 1.0727512727318948e-05,
+        "mc_to_exp": 0.37930468093545644,
+        "measured_interpolated": 7.482875892857143e-05,
+        "simulated": 2.8382898530197973e-05,
+        "theta_deg": 150.0
+      },
+      {
+        "count": 9,
+        "high_mev": 20.0,
+        "low_mev": 10.0,
+        "mc_sample_se": 6.081887493806968e-06,
+        "mc_to_exp": 0.6927802008506614,
+        "measured_interpolated": 2.6337572916666665e-05,
+        "simulated": 1.824614905512727e-05,
+        "theta_deg": 150.0
+      }
+    ]
+  },
+  "sha256": "e43166e07a3ef3aae55390233c928896dcc461b631fba70856c03c8c4452b421",
+  "source": "EXFOR C0171011",
+  "warning": "Not exact experimental rebinning; no propagated EXFOR covariance or goodness of fit."
+}

@@ -1,0 +1,902 @@
+{
+  "beam": "disk",
+  "beam_radius_cm": 3.65,
+  "density_case": "sample",
+  "density_g_cm3": 1.6179793989824351,
+  "escape": [
+    {
+      "face": "back",
+      "origin": "primary",
+      "particle": "proton",
+      "per_primary": 0.8453466666666667,
+      "quantity": "count"
+    },
+    {
+      "face": "back",
+      "origin": "primary",
+      "particle": "proton",
+      "per_primary": 29.161925197060295,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "back",
+      "origin": "secondary",
+      "particle": "alpha",
+      "per_primary": 0.0003,
+      "quantity": "count"
+    },
+    {
+      "face": "back",
+      "origin": "secondary",
+      "particle": "alpha",
+      "per_primary": 0.002889069326520278,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "back",
+      "origin": "secondary",
+      "particle": "anti_nu_e",
+      "per_primary": 4.6666666666666665e-05,
+      "quantity": "count"
+    },
+    {
+      "face": "back",
+      "origin": "secondary",
+      "particle": "anti_nu_e",
+      "per_primary": 0.0003737722553294691,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "back",
+      "origin": "secondary",
+      "particle": "e+",
+      "per_primary": 4e-05,
+      "quantity": "count"
+    },
+    {
+      "face": "back",
+      "origin": "secondary",
+      "particle": "e+",
+      "per_primary": 0.00014872686162557247,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "back",
+      "origin": "secondary",
+      "particle": "e-",
+      "per_primary": 0.00018666666666666666,
+      "quantity": "count"
+    },
+    {
+      "face": "back",
+      "origin": "secondary",
+      "particle": "e-",
+      "per_primary": 0.0003029790283536408,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "back",
+      "origin": "secondary",
+      "particle": "gamma",
+      "per_primary": 0.015133333333333334,
+      "quantity": "count"
+    },
+    {
+      "face": "back",
+      "origin": "secondary",
+      "particle": "gamma",
+      "per_primary": 0.025630198343023356,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "back",
+      "origin": "secondary",
+      "particle": "neutron",
+      "per_primary": 0.022653333333333334,
+      "quantity": "count"
+    },
+    {
+      "face": "back",
+      "origin": "secondary",
+      "particle": "neutron",
+      "per_primary": 0.4938221734460075,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "back",
+      "origin": "secondary",
+      "particle": "nu_e",
+      "per_primary": 0.004113333333333333,
+      "quantity": "count"
+    },
+    {
+      "face": "back",
+      "origin": "secondary",
+      "particle": "nu_e",
+      "per_primary": 0.0029624687896275485,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "back",
+      "origin": "secondary",
+      "particle": "proton",
+      "per_primary": 0.0018466666666666666,
+      "quantity": "count"
+    },
+    {
+      "face": "back",
+      "origin": "secondary",
+      "particle": "proton",
+      "per_primary": 0.027727967089723624,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "front",
+      "origin": "secondary",
+      "particle": "He3",
+      "per_primary": 1.3333333333333333e-05,
+      "quantity": "count"
+    },
+    {
+      "face": "front",
+      "origin": "secondary",
+      "particle": "He3",
+      "per_primary": 0.00018758278684748977,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "front",
+      "origin": "secondary",
+      "particle": "alpha",
+      "per_primary": 6.666666666666667e-06,
+      "quantity": "count"
+    },
+    {
+      "face": "front",
+      "origin": "secondary",
+      "particle": "alpha",
+      "per_primary": 0.00018803177176644428,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "front",
+      "origin": "secondary",
+      "particle": "anti_nu_e",
+      "per_primary": 4.6666666666666665e-05,
+      "quantity": "count"
+    },
+    {
+      "face": "front",
+      "origin": "secondary",
+      "particle": "anti_nu_e",
+      "per_primary": 0.00020760145410778829,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "front",
+      "origin": "secondary",
+      "particle": "deuteron",
+      "per_primary": 4e-05,
+      "quantity": "count"
+    },
+    {
+      "face": "front",
+      "origin": "secondary",
+      "particle": "deuteron",
+      "per_primary": 0.0005738685479213844,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "front",
+      "origin": "secondary",
+      "particle": "e+",
+      "per_primary": 0.0001,
+      "quantity": "count"
+    },
+    {
+      "face": "front",
+      "origin": "secondary",
+      "particle": "e+",
+      "per_primary": 9.556788745472245e-05,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "front",
+      "origin": "secondary",
+      "particle": "e-",
+      "per_primary": 0.00014666666666666666,
+      "quantity": "count"
+    },
+    {
+      "face": "front",
+      "origin": "secondary",
+      "particle": "e-",
+      "per_primary": 0.00021798103591282527,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "front",
+      "origin": "secondary",
+      "particle": "gamma",
+      "per_primary": 0.016553333333333333,
+      "quantity": "count"
+    },
+    {
+      "face": "front",
+      "origin": "secondary",
+      "particle": "gamma",
+      "per_primary": 0.02558917630313947,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "front",
+      "origin": "secondary",
+      "particle": "neutron",
+      "per_primary": 0.0032133333333333332,
+      "quantity": "count"
+    },
+    {
+      "face": "front",
+      "origin": "secondary",
+      "particle": "neutron",
+      "per_primary": 0.022212327761868673,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "front",
+      "origin": "secondary",
+      "particle": "nu_e",
+      "per_primary": 0.0048133333333333335,
+      "quantity": "count"
+    },
+    {
+      "face": "front",
+      "origin": "secondary",
+      "particle": "nu_e",
+      "per_primary": 0.004175589776584648,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "front",
+      "origin": "secondary",
+      "particle": "proton",
+      "per_primary": 0.0004,
+      "quantity": "count"
+    },
+    {
+      "face": "front",
+      "origin": "secondary",
+      "particle": "proton",
+      "per_primary": 0.009702834609254574,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "side",
+      "origin": "primary",
+      "particle": "proton",
+      "per_primary": 0.03849333333333333,
+      "quantity": "count"
+    },
+    {
+      "face": "side",
+      "origin": "primary",
+      "particle": "proton",
+      "per_primary": 2.560591888748478,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "He3",
+      "per_primary": 2.6666666666666667e-05,
+      "quantity": "count"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "He3",
+      "per_primary": 0.0010021502071449562,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "Li6",
+      "per_primary": 6.666666666666667e-06,
+      "quantity": "count"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "Li6",
+      "per_primary": 1.383247692775995e-05,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "alpha",
+      "per_primary": 0.00018,
+      "quantity": "count"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "alpha",
+      "per_primary": 0.003515703909940426,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "anti_nu_e",
+      "per_primary": 0.00010666666666666667,
+      "quantity": "count"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "anti_nu_e",
+      "per_primary": 0.0005032186115380967,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "deuteron",
+      "per_primary": 5.333333333333333e-05,
+      "quantity": "count"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "deuteron",
+      "per_primary": 0.0006320403910365447,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "e+",
+      "per_primary": 0.00042,
+      "quantity": "count"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "e+",
+      "per_primary": 0.000765140555408128,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "e-",
+      "per_primary": 0.0006733333333333333,
+      "quantity": "count"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "e-",
+      "per_primary": 0.0014645841908268288,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "gamma",
+      "per_primary": 0.05824,
+      "quantity": "count"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "gamma",
+      "per_primary": 0.09436856690840514,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "neutron",
+      "per_primary": 0.03390666666666667,
+      "quantity": "count"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "neutron",
+      "per_primary": 0.5991006518504032,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "nu_e",
+      "per_primary": 0.016386666666666667,
+      "quantity": "count"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "nu_e",
+      "per_primary": 0.013525711323284598,
+      "quantity": "kinetic_mev"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "proton",
+      "per_primary": 0.008933333333333333,
+      "quantity": "count"
+    },
+    {
+      "face": "side",
+      "origin": "secondary",
+      "particle": "proton",
+      "per_primary": 0.2950522117454962,
+      "quantity": "kinetic_mev"
+    }
+  ],
+  "events": 150000,
+  "geant4": "$Name: geant4-11-04-patch-01 [MT]$",
+  "length_cm": 5.83,
+  "physics": "QGSP_BIC_HP",
+  "polar_half_angle_deg": 3.0,
+  "radius_cm": 3.65,
+  "scalars": {
+    "all_escaping_neutrons": {
+      "per_primary": 0.05977333333333333,
+      "sample_se": 0.0006725784596148032
+    },
+    "edep_mev": {
+      "per_primary": 77.729687164458,
+      "sample_se": 0.029504561732137224
+    },
+    "escaping_neutron_kinetic_mev": {
+      "per_primary": 1.1151351530582772,
+      "sample_se": 0.015991017255199115
+    },
+    "out_of_energy_grid": {
+      "per_primary": 0.0,
+      "sample_se": 0.0
+    }
+  },
+  "seed": 94812,
+  "source": "113 MeV monoenergetic, parallel proton beam; vacuum world",
+  "spectra": [
+    {
+      "high_mev": 0.65,
+      "low_mev": 0.0,
+      "neutrons": 1,
+      "sample_se_per_primary_sr_mev": 0.00011947792950341504,
+      "solid_angle_sr": 0.08584355536657585,
+      "theta_deg": 7.5,
+      "yield_per_primary_sr_mev": 0.00011947792950341504
+    },
+    {
+      "high_mev": 1.0,
+      "low_mev": 0.65,
+      "neutrons": 1,
+      "sample_se_per_primary_sr_mev": 0.00022188758336348508,
+      "solid_angle_sr": 0.08584355536657585,
+      "theta_deg": 7.5,
+      "yield_per_primary_sr_mev": 0.00022188758336348508
+    },
+    {
+      "high_mev": 2.0,
+      "low_mev": 1.0,
+      "neutrons": 6,
+      "sample_se_per_primary_sr_mev": 0.0001902258052944428,
+      "solid_angle_sr": 0.08584355536657585,
+      "theta_deg": 7.5,
+      "yield_per_primary_sr_mev": 0.0004659639250633187
+    },
+    {
+      "high_mev": 5.0,
+      "low_mev": 2.0,
+      "neutrons": 16,
+      "sample_se_per_primary_sr_mev": 0.00010354236136205586,
+      "solid_angle_sr": 0.08584355536657585,
+      "theta_deg": 7.5,
+      "yield_per_primary_sr_mev": 0.0004141901556118388
+    },
+    {
+      "high_mev": 10.0,
+      "low_mev": 5.0,
+      "neutrons": 38,
+      "sample_se_per_primary_sr_mev": 9.573467527779924e-05,
+      "solid_angle_sr": 0.08584355536657585,
+      "theta_deg": 7.5,
+      "yield_per_primary_sr_mev": 0.0005902209717468704
+    },
+    {
+      "high_mev": 20.0,
+      "low_mev": 10.0,
+      "neutrons": 54,
+      "sample_se_per_primary_sr_mev": 5.7058609653788114e-05,
+      "solid_angle_sr": 0.08584355536657585,
+      "theta_deg": 7.5,
+      "yield_per_primary_sr_mev": 0.00041936753255698687
+    },
+    {
+      "high_mev": 40.0,
+      "low_mev": 20.0,
+      "neutrons": 75,
+      "sample_se_per_primary_sr_mev": 3.3619753698464294e-05,
+      "solid_angle_sr": 0.08584355536657585,
+      "theta_deg": 7.5,
+      "yield_per_primary_sr_mev": 0.0002912274531645742
+    },
+    {
+      "high_mev": 60.0,
+      "low_mev": 40.0,
+      "neutrons": 56,
+      "sample_se_per_primary_sr_mev": 2.905262822050242e-05,
+      "solid_angle_sr": 0.08584355536657585,
+      "theta_deg": 7.5,
+      "yield_per_primary_sr_mev": 0.00021744983169621538
+    },
+    {
+      "high_mev": 80.0,
+      "low_mev": 60.0,
+      "neutrons": 29,
+      "sample_se_per_primary_sr_mev": 2.0908819312643104e-05,
+      "solid_angle_sr": 0.08584355536657585,
+      "theta_deg": 7.5,
+      "yield_per_primary_sr_mev": 0.00011260794855696869
+    },
+    {
+      "high_mev": 100.0,
+      "low_mev": 80.0,
+      "neutrons": 3,
+      "sample_se_per_primary_sr_mev": 6.725565101351068e-06,
+      "solid_angle_sr": 0.08584355536657585,
+      "theta_deg": 7.5,
+      "yield_per_primary_sr_mev": 1.1649098126582968e-05
+    },
+    {
+      "high_mev": 120.0,
+      "low_mev": 100.0,
+      "neutrons": 1,
+      "sample_se_per_primary_sr_mev": 3.883032708860989e-06,
+      "solid_angle_sr": 0.08584355536657585,
+      "theta_deg": 7.5,
+      "yield_per_primary_sr_mev": 3.883032708860989e-06
+    },
+    {
+      "high_mev": 150.0,
+      "low_mev": 120.0,
+      "neutrons": 0,
+      "sample_se_per_primary_sr_mev": 0.0,
+      "solid_angle_sr": 0.08584355536657585,
+      "theta_deg": 7.5,
+      "yield_per_primary_sr_mev": 0.0
+    },
+    {
+      "high_mev": 0.65,
+      "low_mev": 0.0,
+      "neutrons": 9,
+      "sample_se_per_primary_sr_mev": 9.356749990472259e-05,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 30.0,
+      "yield_per_primary_sr_mev": 0.0002807099854634965
+    },
+    {
+      "high_mev": 1.0,
+      "low_mev": 0.65,
+      "neutrons": 2,
+      "sample_se_per_primary_sr_mev": 8.191703314588484e-05,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 30.0,
+      "yield_per_primary_sr_mev": 0.00011584856542937951
+    },
+    {
+      "high_mev": 2.0,
+      "low_mev": 1.0,
+      "neutrons": 21,
+      "sample_se_per_primary_sr_mev": 9.289864963663168e-05,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 30.0,
+      "yield_per_primary_sr_mev": 0.0004257434779529696
+    },
+    {
+      "high_mev": 5.0,
+      "low_mev": 2.0,
+      "neutrons": 56,
+      "sample_se_per_primary_sr_mev": 5.056171914142641e-05,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 30.0,
+      "yield_per_primary_sr_mev": 0.0003784386470693063
+    },
+    {
+      "high_mev": 10.0,
+      "low_mev": 5.0,
+      "neutrons": 63,
+      "sample_se_per_primary_sr_mev": 3.217652993362243e-05,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 30.0,
+      "yield_per_primary_sr_mev": 0.0002554460867717818
+    },
+    {
+      "high_mev": 20.0,
+      "low_mev": 10.0,
+      "neutrons": 152,
+      "sample_se_per_primary_sr_mev": 2.5146249683295557e-05,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 30.0,
+      "yield_per_primary_sr_mev": 0.00030815718404214945
+    },
+    {
+      "high_mev": 40.0,
+      "low_mev": 20.0,
+      "neutrons": 198,
+      "sample_se_per_primary_sr_mev": 1.4254301230353833e-05,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 30.0,
+      "yield_per_primary_sr_mev": 0.00020070763960639996
+    },
+    {
+      "high_mev": 60.0,
+      "low_mev": 40.0,
+      "neutrons": 103,
+      "sample_se_per_primary_sr_mev": 1.0284178696120657e-05,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 30.0,
+      "yield_per_primary_sr_mev": 0.00010440851959322827
+    },
+    {
+      "high_mev": 80.0,
+      "low_mev": 60.0,
+      "neutrons": 34,
+      "sample_se_per_primary_sr_mev": 5.910039639940792e-06,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 30.0,
+      "yield_per_primary_sr_mev": 3.44649482152404e-05
+    },
+    {
+      "high_mev": 100.0,
+      "low_mev": 80.0,
+      "neutrons": 2,
+      "sample_se_per_primary_sr_mev": 1.4335480800529843e-06,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 30.0,
+      "yield_per_primary_sr_mev": 2.027349895014141e-06
+    },
+    {
+      "high_mev": 120.0,
+      "low_mev": 100.0,
+      "neutrons": 0,
+      "sample_se_per_primary_sr_mev": 0.0,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 30.0,
+      "yield_per_primary_sr_mev": 0.0
+    },
+    {
+      "high_mev": 150.0,
+      "low_mev": 120.0,
+      "neutrons": 0,
+      "sample_se_per_primary_sr_mev": 0.0,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 30.0,
+      "yield_per_primary_sr_mev": 0.0
+    },
+    {
+      "high_mev": 0.65,
+      "low_mev": 0.0,
+      "neutrons": 21,
+      "sample_se_per_primary_sr_mev": 8.251547750009546e-05,
+      "solid_angle_sr": 0.5695615449602481,
+      "theta_deg": 60.0,
+      "yield_per_primary_sr_mev": 0.0003781586332336532
+    },
+    {
+      "high_mev": 1.0,
+      "low_mev": 0.65,
+      "neutrons": 9,
+      "sample_se_per_primary_sr_mev": 0.00010032512519229922,
+      "solid_angle_sr": 0.5695615449602481,
+      "theta_deg": 60.0,
+      "yield_per_primary_sr_mev": 0.00030098340196147913
+    },
+    {
+      "high_mev": 2.0,
+      "low_mev": 1.0,
+      "neutrons": 26,
+      "sample_se_per_primary_sr_mev": 5.967859101297984e-05,
+      "solid_angle_sr": 0.5695615449602481,
+      "theta_deg": 60.0,
+      "yield_per_primary_sr_mev": 0.00030432766198327333
+    },
+    {
+      "high_mev": 5.0,
+      "low_mev": 2.0,
+      "neutrons": 80,
+      "sample_se_per_primary_sr_mev": 3.488810857435206e-05,
+      "solid_angle_sr": 0.5695615449602481,
+      "theta_deg": 60.0,
+      "yield_per_primary_sr_mev": 0.00031213093536745985
+    },
+    {
+      "high_mev": 10.0,
+      "low_mev": 5.0,
+      "neutrons": 93,
+      "sample_se_per_primary_sr_mev": 2.2568688696859146e-05,
+      "solid_angle_sr": 0.5695615449602481,
+      "theta_deg": 60.0,
+      "yield_per_primary_sr_mev": 0.00021771132741880321
+    },
+    {
+      "high_mev": 20.0,
+      "low_mev": 10.0,
+      "neutrons": 114,
+      "sample_se_per_primary_sr_mev": 1.2601907186399918e-05,
+      "solid_angle_sr": 0.5695615449602481,
+      "theta_deg": 60.0,
+      "yield_per_primary_sr_mev": 0.00013343597486958908
+    },
+    {
+      "high_mev": 40.0,
+      "low_mev": 20.0,
+      "neutrons": 128,
+      "sample_se_per_primary_sr_mev": 6.670043784357913e-06,
+      "solid_angle_sr": 0.5695615449602481,
+      "theta_deg": 60.0,
+      "yield_per_primary_sr_mev": 7.491142448819035e-05
+    },
+    {
+      "high_mev": 60.0,
+      "low_mev": 40.0,
+      "neutrons": 50,
+      "sample_se_per_primary_sr_mev": 4.1376346602698045e-06,
+      "solid_angle_sr": 0.5695615449602481,
+      "theta_deg": 60.0,
+      "yield_per_primary_sr_mev": 2.926227519069936e-05
+    },
+    {
+      "high_mev": 80.0,
+      "low_mev": 60.0,
+      "neutrons": 4,
+      "sample_se_per_primary_sr_mev": 1.170479302581339e-06,
+      "solid_angle_sr": 0.5695615449602481,
+      "theta_deg": 60.0,
+      "yield_per_primary_sr_mev": 2.3409820152559486e-06
+    },
+    {
+      "high_mev": 100.0,
+      "low_mev": 80.0,
+      "neutrons": 0,
+      "sample_se_per_primary_sr_mev": 0.0,
+      "solid_angle_sr": 0.5695615449602481,
+      "theta_deg": 60.0,
+      "yield_per_primary_sr_mev": 0.0
+    },
+    {
+      "high_mev": 120.0,
+      "low_mev": 100.0,
+      "neutrons": 0,
+      "sample_se_per_primary_sr_mev": 0.0,
+      "solid_angle_sr": 0.5695615449602481,
+      "theta_deg": 60.0,
+      "yield_per_primary_sr_mev": 0.0
+    },
+    {
+      "high_mev": 150.0,
+      "low_mev": 120.0,
+      "neutrons": 0,
+      "sample_se_per_primary_sr_mev": 0.0,
+      "solid_angle_sr": 0.5695615449602481,
+      "theta_deg": 60.0,
+      "yield_per_primary_sr_mev": 0.0
+    },
+    {
+      "high_mev": 0.65,
+      "low_mev": 0.0,
+      "neutrons": 9,
+      "sample_se_per_primary_sr_mev": 9.356749990472259e-05,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 150.0,
+      "yield_per_primary_sr_mev": 0.0002807099854634965
+    },
+    {
+      "high_mev": 1.0,
+      "low_mev": 0.65,
+      "neutrons": 6,
+      "sample_se_per_primary_sr_mev": 0.0001418825715832941,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 150.0,
+      "yield_per_primary_sr_mev": 0.0003475456962881386
+    },
+    {
+      "high_mev": 2.0,
+      "low_mev": 1.0,
+      "neutrons": 9,
+      "sample_se_per_primary_sr_mev": 6.081887493806968e-05,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 150.0,
+      "yield_per_primary_sr_mev": 0.00018246149055127273
+    },
+    {
+      "high_mev": 5.0,
+      "low_mev": 2.0,
+      "neutrons": 18,
+      "sample_se_per_primary_sr_mev": 2.866943242193938e-05,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 150.0,
+      "yield_per_primary_sr_mev": 0.00012164099370084847
+    },
+    {
+      "high_mev": 10.0,
+      "low_mev": 5.0,
+      "neutrons": 7,
+      "sample_se_per_primary_sr_mev": 1.0727512727318948e-05,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 150.0,
+      "yield_per_primary_sr_mev": 2.8382898530197973e-05
+    },
+    {
+      "high_mev": 20.0,
+      "low_mev": 10.0,
+      "neutrons": 9,
+      "sample_se_per_primary_sr_mev": 6.081887493806968e-06,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 150.0,
+      "yield_per_primary_sr_mev": 1.824614905512727e-05
+    },
+    {
+      "high_mev": 40.0,
+      "low_mev": 20.0,
+      "neutrons": 1,
+      "sample_se_per_primary_sr_mev": 1.0136749475070706e-06,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 150.0,
+      "yield_per_primary_sr_mev": 1.0136749475070706e-06
+    },
+    {
+      "high_mev": 60.0,
+      "low_mev": 40.0,
+      "neutrons": 0,
+      "sample_se_per_primary_sr_mev": 0.0,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 150.0,
+      "yield_per_primary_sr_mev": 0.0
+    },
+    {
+      "high_mev": 80.0,
+      "low_mev": 60.0,
+      "neutrons": 0,
+      "sample_se_per_primary_sr_mev": 0.0,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 150.0,
+      "yield_per_primary_sr_mev": 0.0
+    },
+    {
+      "high_mev": 100.0,
+      "low_mev": 80.0,
+      "neutrons": 0,
+      "sample_se_per_primary_sr_mev": 0.0,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 150.0,
+      "yield_per_primary_sr_mev": 0.0
+    },
+    {
+      "high_mev": 120.0,
+      "low_mev": 100.0,
+      "neutrons": 0,
+      "sample_se_per_primary_sr_mev": 0.0,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 150.0,
+      "yield_per_primary_sr_mev": 0.0
+    },
+    {
+      "high_mev": 150.0,
+      "low_mev": 120.0,
+      "neutrons": 0,
+      "sample_se_per_primary_sr_mev": 0.0,
+      "solid_angle_sr": 0.3288365113028585,
+      "theta_deg": 150.0,
+      "yield_per_primary_sr_mev": 0.0
+    }
+  ]
+}

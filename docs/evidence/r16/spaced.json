@@ -1,0 +1,96 @@
+{
+  "first_outcomes": {
+    "off": {
+      "front": 4080,
+      "magnet_hardware": 480,
+      "outside_at_payload_plane": 1440
+    },
+    "same": {
+      "catcher": 29,
+      "front": 3900,
+      "interceptor": 5,
+      "magnet_hardware": 257,
+      "outside_at_payload_plane": 1356,
+      "protected_plane_crossing": 29,
+      "support": 27,
+      "unresolved": 393,
+      "upstream": 4
+    }
+  },
+  "half_step": {
+    "off": {
+      "changed_objects": 0,
+      "changed_outcomes": 0,
+      "compared_rays": 422,
+      "matched_contacts": 223,
+      "max_chord_direction_delta_deg": 0.0,
+      "median_chord_direction_delta_deg": 0.0
+    },
+    "same": {
+      "changed_objects": 0,
+      "changed_outcomes": 0,
+      "compared_rays": 422,
+      "matched_contacts": 221,
+      "max_chord_direction_delta_deg": 2.2520587608768023,
+      "median_chord_direction_delta_deg": 0.03480282010246557
+    }
+  },
+  "incidence": {
+    "off": {
+      "front": {
+        "max_deg": 34.72098637133859,
+        "median_deg": 17.77801052847896,
+        "n": 4080
+      },
+      "magnet_hardware": {
+        "max_deg": 67.5037152940773,
+        "median_deg": 67.48925106569337,
+        "n": 480
+      }
+    },
+    "same": {
+      "catcher": {
+        "max_deg": 88.40921680555824,
+        "median_deg": 21.08727962602875,
+        "n": 29
+      },
+      "front": {
+        "max_deg": 89.14407333669645,
+        "median_deg": 24.059795174346018,
+        "n": 3900
+      },
+      "interceptor": {
+        "max_deg": 64.06029879870118,
+        "median_deg": 63.66435029650555,
+        "n": 5
+      },
+      "magnet_hardware": {
+        "max_deg": 88.7335253798944,
+        "median_deg": 47.4722443860602,
+        "n": 257
+      },
+      "support": {
+        "max_deg": 84.89174890436409,
+        "median_deg": 39.85642709264927,
+        "n": 27
+      }
+    }
+  },
+  "launch_x_m": -320.0,
+  "layout": "spaced",
+  "near_step_m": 0.25,
+  "paired": 6000,
+  "r12_replay": {
+    "off": {
+      "max_endpoint_delta_m": 0.0,
+      "object_disagreements": 0,
+      "outcome_disagreements": 0
+    },
+    "same": {
+      "max_endpoint_delta_m": 0.0,
+      "object_disagreements": 0,
+      "outcome_disagreements": 0
+    }
+  },
+  "scene_sha256": "e62659c046aef5c1be52ecd8c5b83f10230dd08d24c53515ece0f2d13c650be3"
+}
