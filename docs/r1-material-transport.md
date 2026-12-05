@@ -47,6 +47,25 @@ He0). Половинный ближний шаг не изменил исход 
 [компактная проверка](evidence/r16/compact.json) ·
 [три пары входов и исходов](evidence/r16/paired-example.jsonl).
 
+### Рендер Blender: один вход, два исхода
+
+![Рендер Orion: He⁺ с полем и без поля](evidence/r16/orion-r16-pair.webp)
+
+Компактная компоновка, He⁺ при 0,9c, пара A, исходный режим
+30 МА·виток. Без поля трасса заканчивается на подводе к блоку C;
+с полем она пересекает плоскость x = 22 м внутри радиуса 3 м.
+Один ракурс на оба режима. Цвет линии и маркер конца условны;
+это выбранный случай диагностики, не средний эффект поля и не
+модель каскада. Геометрия взята из сцены R0 с поправкой на
+компактный шаг R1.2.
+
+```sh
+blender -b models/shield-r0/Orion-Shield-R0.blend -t 4 --python-exit-code 1 \
+  -P tools/render_r16.py -- docs/evidence/r16/paired-example.jsonl runs-r16/render
+# Python с Pillow и шрифтом DejaVu Sans:
+python tools/render_r16.py --assemble runs-r16/render
+```
+
 ### Воспроизведение (Blender 4.3.2)
 
 ```sh
