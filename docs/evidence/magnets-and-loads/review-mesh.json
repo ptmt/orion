@@ -1,0 +1,24 @@
+{
+  "R0_cryostat_flange": {
+    "A": {
+      "max_radial_m": 6.363710869362322,
+      "width_y_m": 9.427738189697266
+    },
+    "B": {
+      "max_radial_m": 6.363710869362322,
+      "width_y_m": 9.427738189697266
+    },
+    "C": {
+      "max_radial_m": 6.363710869362322,
+      "width_y_m": 9.427738189697266
+    },
+    "D": {
+      "max_radial_m": 6.363710869362322,
+      "width_y_m": 9.427738189697266
+    }
+  },
+  "Layout_A_wing_max_at_1deg_required_disc_radius_m": {
+    "worst_azimuth": 4.592753751858298,
+    "tilt_in_plan": 4.592752798183977
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "compact": {
+    "off_to_on": {
+      "front → front": 273,
+      "front → magnet_hardware": 3,
+      "front → outside_at_payload_plane": 316,
+      "front → support": 4,
+      "front → unresolved": 82,
+      "front → upstream": 2,
+      "magnet_hardware → front": 5,
+      "magnet_hardware → outside_at_payload_plane": 8,
+      "magnet_hardware → unresolved": 67,
+      "outside_at_payload_plane → front": 79,
+      "outside_at_payload_plane → outside_at_payload_plane": 112,
+      "outside_at_payload_plane → unresolved": 49
+    },
+    "outcomes": {
+      "off": {
+        "front": 680,
+        "magnet_hardware": 80,
+        "outside_at_payload_plane": 240
+      },
+      "same": {
+        "front": 357,
+        "magnet_hardware": 3,
+        "outside_at_payload_plane": 436,
+        "support": 4,
+        "unresolved": 198,
+        "upstream": 2
+      }
+    },
+    "pairs": 1000,
+    "scene_sha256": "e62659c046aef5c1be52ecd8c5b83f10230dd08d24c53515ece0f2d13c650be3",
+    "unresolved_on_by_channel_and_nominal_MA_turn": {
+      "A": {
+        "100.0": 55,
+        "30.0": 10
+      },
+      "B": {
+        "100.0": 49,
+        "30.0": 10
+      },
+      "C": {
+        "100.0": 36,
+        "30.0": 10
+      },
+      "D": {
+        "100.0": 18,
+        "30.0": 10
+      }
+    }
+  },
+  "spaced": {
+    "off_to_on": {
+      "front → front": 298,
+      "front → magnet_hardware": 3,
+      "front → outside_at_payload_plane": 301,
+      "front → support": 4,
+      "front → unresolved": 72,
+      "front → upstream": 2,
+      "magnet_hardware → front": 5,
+      "magnet_hardware → magnet_hardware": 2,
+      "magnet_hardware → outside_at_payload_plane": 10,
+      "magnet_hardware → unresolved": 63,
+      "outside_at_payload_plane → front": 80,
+      "outside_at_payload_plane → outside_at_payload_plane": 112,
+      "outside_at_payload_plane → unresolved": 48
+    },
+    "outcomes": {
+      "off": {
+        "front": 680,
+        "magnet_hardware": 80,
+        "outside_at_payload_plane": 240
+      },
+      "same": {
+        "front": 383,
+        "magnet_hardware": 5,
+        "outside_at_payload_plane": 423,
+        "support": 4,
+        "unresolved": 183,
+        "upstream": 2
+      }
+    },
+    "pairs": 1000,
+    "scene_sha256": "e62659c046aef5c1be52ecd8c5b83f10230dd08d24c53515ece0f2d13c650be3",
+    "unresolved_on_by_channel_and_nominal_MA_turn": {
+      "A": {
+        "100.0": 55,
+        "30.0": 10
+      },
+      "B": {
+        "100.0": 48,
+        "30.0": 10
+      },
+      "C": {
+        "100.0": 34,
+        "30.0": 10
+      },
+      "D": {
+        "100.0": 8,
+        "30.0": 8
+      }
+    }
+  }
+}
