@@ -122,23 +122,23 @@ def assemble(output):
     def label(x,y,t,size,color="#eef4fa",strong=False):
         draw.text((x,y),t,font=ImageFont.truetype(bold if strong else normal,size),fill=color)
 
-    label(30,18,"ORION  /  R1.6                                      BLENDER · ТРАССИРОВКА",14,"#7da3bf",True)
-    label(30,40,"Один луч, два исхода",31,strong=True)
-    label(30,82,"He⁺ · 0,9c · компактная компоновка · пара A · 30 МА·виток при включении",17,"#9eb1c5")
+    label(30,18,"ORION  /  R1.6                                      BLENDER · TRACE",14,"#7da3bf",True)
+    label(30,40,"One ray, two outcomes",31,strong=True)
+    label(30,82,"He⁺ · 0.9c · compact layout · pair A · 30 MA-turns when on",17,"#9eb1c5")
 
     for mode,y,color,title,summary in (
-        ("off",122,"#ffab69","01   БЕЗ ПОЛЯ","Попадание в подвод к блоку C"),
-        ("same",517,"#79ddff","02   С ПОЛЕМ","Пересечение плоскости внутри защиты"),
+        ("off",122,"#ffab69","01   FIELD OFF","Hit on the feed to service block C"),
+        ("same",517,"#79ddff","02   FIELD ON","Plane crossing inside the protected zone"),
     ):
         draw.rounded_rectangle((18,y,W-19,y+380),radius=15,fill="#121f2b",outline="#263a4d")
         panel=Image.open(output/f"{mode}.png").convert("RGBA")
         canvas.paste(panel,(0,y+14),panel)
         label(34,y+10,title,15,color,True)
         label(35,y+348,summary,17,color,True)
-        label(W-226,y+348,"Плоскость x = 22 м",15,"#a5bace")
+        label(W-226,y+348,"Plane at x = 22 m",15,"#a5bace")
 
-    label(30,923,"Кольцо: радиус 3 м  ·  Линии показывают траектории до первого контакта или пересечения.",15,"#aabed0")
-    label(30,943,"Это геометрическая проверка, не расчёт прохождения материала или дозы.",13,"#8299af")
+    label(30,923,"Ring radius: 3 m  ·  Traces end at first contact or crossing.",15,"#aabed0")
+    label(30,943,"Geometry check only, not a material-transport or dose calculation.",13,"#8299af")
     canvas.save(output/"orion-r16-pair.webp",quality=88,method=6)
 
 

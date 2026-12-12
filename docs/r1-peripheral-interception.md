@@ -1,97 +1,36 @@
-# R1.3: что перехватывает кольцо за носовым щитом
+# R1.3: what a ring behind the nose screen intercepts
 
-**Вывод.** Периферийное кольцо перехватывает часть сфокусированных
-ионов, но не закрывает оставшиеся траектории и становится новой
-мишенью для частиц, которые прежде проходили мимо. Не добавляем
-кольцо в базовую компоновку: сначала стоит проверить, можно ли
-самим полем убрать фокусировку в сторону жилого объёма.
+**Conclusion.** A peripheral ring intercepts some focused ions but leaves other crossing trajectories and creates a new target for particles that would otherwise miss. Do not add a ring to the baseline layout; first test whether the field can stop focusing ions toward the habitat.
 
-| Поверхность без пересечений с исходной сеткой | Перехвачено из 533 проходов, R0 | Перехвачено из 527 проходов, компактная | Нейтральные контроли, раньше проходившие мимо, R0 / компактная |
+| Surface clear of the original mesh | Intercepted out of 533 crossings, R0 | Intercepted out of 527 crossings, compact | Previously missing neutral controls, R0 / compact |
 |---|---:|---:|---:|
-| x=15 м, радиусы 3,34–4,10 м | 150 | 176 | 42 / 48 |
-| x=15 м, радиусы 3,34–4,60 м | 265 | 203 | 141 / 147 |
-| Лучшая по числу попаданий пара из проверенных в каждой схеме | 397 | 204 | 150 / 147 |
+| x = 15 m, radii 3.34–4.10 m | 150 | 176 | 42 / 48 |
+| x = 15 m, radii 3.34–4.60 m | 265 | 203 | 141 / 147 |
+| Best tested pair by interception count in each layout | 397 | 204 | 150 / 147 |
 
-В первой строке кольцо пересекает контрольный He⁺ при r=3,356 м
-и нейтрального двойника при r=3,976 м. Ион без кольца прошёл бы
-внутрь защищаемого радиуса, нейтральный атом прошёл бы снаружи.
-Поэтому иллюстрация на одном луче не доказывает полезности кольца.
-Расширение наружного радиуса на 0,50 м увеличивает площадь
-кольца примерно на 13,7 м² и заметно наращивает число нейтральных
-контактов на этой сетке. Новая нагрузка в ваттах не рассчитана.
+The first ring intercepts the example He⁺ ray at r = 3.356 m and its neutral counterpart at r = 3.976 m. Without the ring, the ion crosses inside the protected radius and the neutral passes outside. The one-ray illustration therefore does not prove a benefit. Extending the outer radius by 0.50 m adds about 13.7 m² of ring area and noticeably increases neutral contacts on this grid. The added load in watts was not calculated.
 
-Для разнесённой схемы лучшая пара по этому критерию стоит в
-x=12 и 15 м, для компактной в x=15 и 18 м; в трёх случаях
-радиусы 3,34–4,60 м, исключение: заднее компактное кольцо 3,34–4,10 м.
-Это максимум геометрического перехвата среди перебранных пар,
-не оптимум по массе или дозе. Наружный край 4,60 м выходит
-за радиус 4,10 м заднего носового слоя. В компактной схеме
-кольцо на x=12 м с зазором 3,34 м пересекает сборку D. При
-x=15 м отверстия радиусом 3,00 и 3,30 м пересекают силовые рельсы.
+The best pair by this metric sits at x = 12 and 15 m in the spaced layout and x = 15 and 18 m in the compact one. The radii are 3.34–4.60 m except for the rear compact ring (3.34–4.10 m). This is maximum geometric interception among the tested pairs, not a mass or dose optimum. The 4.60 m outer edge extends beyond the aft nose layer's 4.10 m radius. In the compact layout, the ring at x = 12 m with inner radius 3.34 m intersects assembly D. At x = 15 m, openings with radii of 3.00 m and 3.30 m both intersect the structural rails.
 
-Сходимость: уменьшение шага вдвое и перенос запуска на −640 м
-не изменили категории, число проходов и факт контакта с каждым
-кольцом ни у одного луча. Несколько первых контактов меняют
-название детали; 2 / 4 траектории остаются неразрешёнными.
-Все случаи R1.2 на исходных углах воспроизведены по точным
-идентификаторам. Количество 533 / 527 относится к сетке,
-сгущённой возле известных проходов, а не сопоставимо напрямую
-с 29 / 36 на исходном наборе. В добавленных дальних контрольных
-азимутах проходов не обнаружено; непросканированные углы не исключены.
+Convergence: halving the step and starting at −640 m preserved categories, crossing counts, and each ring-contact flag for every ray. A few first contacts changed object labels; 2 / 4 traces remain unresolved. All original-angle R1.2 cases matched by exact ray ID. The 533 / 527 counts come from a grid refined near known crossings and do not compare directly with 29 / 36 on the original grid. No crossings appeared in the added distant control azimuths; unsampled angles are not ruled out.
 
-Следующая проверка: сравнить варианты поля на тех же лучах,
-не засчитывая попадание в магниты или фермы как решение.
-Для физического перехвата отдельно оценить сектора вместо
-кольца по всей окружности и проверить, куда уйдут вторичные
-частицы и тепло. Срезы переключения A → B из R1.2 остаются
-отдельной задачей.
+Next, compare field variants on the same rays without counting hits on magnets or trusses as a solution. For physical interception, consider sectors instead of a complete ring and account for secondary particles and heat. The R1.2 A → B switching snapshots remain a separate question.
 
-![Проекция двух траекторий и пробного кольца](evidence/r13/a-collector.svg)
+![Projection of two trajectories and the trial ring](evidence/r13/a-collector.svg)
 
-## Постановка
+## Setup
 
-Сравниваем неизменённые геометрии R1.2: разнесённые и компактные
-магниты, одинаковый носовой щит, защищаемый круг радиусом 3 м в
-плоскости x=22 м. Дальнее магнитное поле и интегратор те же.
-Данные старта определяют, где невозмущённая прямая пересекает x=0.
+The R1.2 geometries are unchanged: spaced and compact magnets, the same nose screen, and a 3 m radius protected disk at x = 22 m. The far-field correction and integrator are unchanged. Initial conditions describe where the unperturbed line crosses x = 0.
 
-Сетка задана вокруг **45 различных положительных случаев из
-R1.2** после объединения двух схем. Для каждого берём ±0,25 м по
-номинальному радиусу, ±7,5° по азимуту, ±0,5° по одной угловой
-координате (вариация по исходной оси, у осевого луча по y).
-Добавлены контрольные азимуты 90°, 135°, 180°, 225°, 270° при
-исходном радиусе и угле. Повторы удалены по полному ключу.
-В каждой схеме **1 764 луча**, из них 359 нейтральных
-контролей тех же прямых (по одному на уникальную комбинацию
-скорости и прицеливания). Это целевой диагностический набор
-для известных проблемных случаев, не представительная выборка
-межзвёздного потока и не оценка доли пробоя.
+The grid is centered on **45 distinct positive R1.2 cases** pooled across the layouts. Around each case, sample ±0.25 m in nominal radius, ±7.5° in azimuth, and ±0.5° in one angular coordinate (the original tilt axis, or y for an on-axis ray). Control azimuths of 90°, 135°, 180°, 225°, and 270° keep the original radius and angle. Duplicate full keys were removed. Each layout has **1,764 rays**, including 359 neutral controls on the same lines (one per unique speed and aim). This grid diagnoses known problems; it is not representative of interstellar flux or a penetration fraction.
 
-Каждая траектория трассируется до исходного первого контакта,
-достижения защищаемой плоскости, обратной контрольной плоскости
-или исчерпания длины пути. Опциональный наблюдатель отмечает
-пересечение каждой хорды с пробными плоскостями. Идеальное
-кольцо не меняет магнитную геометрию: за потенциальный первый
-контакт считается только пересечение кольца до исходного
-конца траектории. Двустороннее пересечение допустимо. Перебор:
-плоскости x=12, 15, 18 м; внутренние радиусы 3,00, 3,30, 3,34,
-3,55 м; наружные 4,10 и 4,60 м. Каждая поверхность оценивается
-отдельно, а для пары проверяется объединение попаданий.
-Проверка зазора строит сечения треугольников исходной модели;
-она не проверяет толщину, крепление, тепловой зазор и допуски.
-В частности, «нет пересечения поверхности сетки» не равно
-«есть место для детали».
+Each trace stops at the original first contact, protected plane, return plane, or path limit. An optional observer records where each step chord crosses the trial planes. The ideal ring does not change the magnetic geometry. A ring intersection counts as a potential first contact only if it occurs before the original endpoint. Crossings in either direction count. The sweep uses x = 12, 15, and 18 m; inner radii 3.00, 3.30, 3.34, and 3.55 m; outer radii 4.10 and 4.60 m. Each surface is evaluated separately; pairs use the union of their hits. Clearance checks slice the source mesh triangles but do not account for thickness, mounting, thermal clearance, or tolerances. No surface intersection does not mean there is room to install a part.
 
-Нет расчёта проникновения сквозь материал, нагрева, абляции,
-вторичных частиц, тока или отказа A. Кольцо не заменяет нос.
-Новый геометрический контакт лишь перемещает место воздействия;
-перехваченный нейтральный контроль, который раньше проходил мимо,
-означает новую нагрузку, а не новый выигрыш в защите.
+No material penetration, heating, ablation, secondaries, current dynamics, or channel-A failure is modeled. The ring does not replace the nose screen. A new geometric contact only relocates an impact; a neutral control that formerly missed is an added load, not a protection gain.
 
-## Воспроизведение
+## Reproduce
 
-Blender 4.3.2, из корня репозитория:
-
+Blender 4.3.2, from the repository root:
 ```sh
 mkdir -p runs-r13
 for layout in spaced compact; do
@@ -109,8 +48,4 @@ done
 python tools/summarize_r13.py runs-r13 docs/evidence/r12/checks.json
 ```
 
-Базовый шаг 0,25 м у корабля, запуск x=−320 м, предел длины
-пути |x запуска|+480 м. Проверяются точные идентификаторы прежних
-проходов, нейтральные контроли, интерполяция контрольного луча
-и чувствительность к шагу и дальности запуска.
-[Машиночитаемые результаты](evidence/r13/checks.json).
+Baseline: near-ship step 0.25 m, launch at x = −320 m, and path limit |x_launch| + 480 m. Checks include exact IDs of previous crossings, neutral controls, interpolation of the example ray, and sensitivity to step size and launch distance. [Machine-readable results](evidence/r13/checks.json).

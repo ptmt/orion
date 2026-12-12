@@ -1,58 +1,58 @@
-# ОРИОН · Носовой защитный модуль · R0
+# Orion · Fore shield module · R0
 
-**Статус:** требования и компоновка для проверки, не рабочий проект и не подтверждение возможности полёта на 0,9c. Предыдущий орбитальный корабль не считается базовой геометрией. На первом проходе моделируем защиту, а размеры остального корабля должны следовать из неё.
+**Status:** requirements and a layout to test, not a detailed design or proof that the ship can fly at 0.9c. The previous orbital craft is not the baseline geometry. In this pass, the protection concept comes first; it should set the dimensions of the rest of the ship.
 
-## 1. Исходные условия
+## 1. Design inputs
 
-- Проверяем режимы 0,2c, 0,5c и 0,9c относительно условно неподвижной межзвёздной среды; отдельно разгон, крейсерский ход, торможение и отказ. Максимум 0,9c пока задан для оценки, а не разрешён. Нужны маршрут, распределения газа и пыли по нему, доля нейтралов, длительность режимов и допустимые доза, температура и вероятность потери.
-- Ось +X в файле смотрит **в корму**. Входящий поток движется от носа к корме. Условный защищаемый объём: поперечный радиус 3 м в расчётной плоскости x = 22 м. Граница отклонения набегающего потока от продольной оси ±2°, допуск 0,30 м. Всё это входные параметры компоновки, не утверждённые допуски корабля. Без выступающих за контур окон, баков и радиаторов в крейсерской конфигурации, пока их защита не обоснована отдельно.
-- Геометрический радиус экрана в плоскости x = 0: 3 + 22 × tan(2°) + 0,30 = **4,07 м**. В модели 4,10 м. Это обратная проекция защищаемого сечения, а не результат расчёта прочности, толщины или эффективности. Передняя поверхность с коротким скруглённым профилем, сменными секциями и широкой кормовой кромкой. Профиль сравнить с плоским экраном по массе, нагреву, вторичным продуктам и нагрузке; выигрыш скругления при 0,9c не предполагается. Стыки слоёв разнести: прямой прострел через шов недопустим.
+- Evaluate 0.2c, 0.5c and 0.9c relative to a nominally stationary interstellar medium. Treat acceleration, cruise, braking and failures separately. The 0.9c upper case is for analysis, not an approved speed. Specify the route, gas and dust distributions, neutral fraction, time at each condition, and acceptable dose, temperature and probability of loss.
+- In the scene, +X points **aft**. Incoming particles travel from nose to stern. The nominal protected cross-section has a 3 m radius at x = 22 m. Flow can be tilted up to 2° from the axis, with 0.30 m of additional clearance. These are layout inputs, not qualified vehicle tolerances. Windows, tanks and radiators must not protrude outside the envelope in cruise unless their protection is justified separately.
+- The shield radius in the x = 0 plane is 3 + 22 × tan(2°) + 0.30 = **4.07 m**; the model uses 4.10 m. This is a geometric back-projection, not a calculation of strength, thickness or effectiveness. The front has a shallow rounded profile, replaceable sectors and a broad aft rim. Compare it to a flat disk for mass, heating, secondaries and loads; do not assume the rounded profile helps at 0.9c. Stagger layer joints so no seam provides a straight-through path.
 
-## 2. Разделение угроз
+## 2. Threats and checks
 
-| Угроза | Базовое требование | Чем проверять |
+| Threat | Baseline requirement | How to test |
 |---|---|---|
-| Заряженные лёгкие ионы и электроны | Создать поперечный импульс **до первого опасного контакта**, увести частицы обоих знаков мимо корпуса, собственной арматуры и соседних катушек. | 3D карта поля и релятивистская трассировка. Прогнать весь входной пучок, оба знака, углы, края апертуры и отказные конфигурации. Отдельно проверить радиацию от отклонённых электронов и вторичные частицы. |
-| Нейтральный газ | Не записывать в защищённый поток магнитного модуля. Рассчитать поглощение, каскады, нагрев и дозу для остаточного потока. Предварительная ионизация возможна только как отдельная гипотеза. | Модель транспорта частиц с нейтралами, фотонами и нейтронами; оценка эффективности, энергии и тепла отдельного ионизатора, если он понадобится. |
-| Мелкая пыль | Передняя расходуемая секция, зазор, вторая ступень и задняя ловушка как кандидаты. Предусмотреть измерение эрозии, датчики повреждённых секторов и тепловой путь в корму. | Спектр масс пыли и накопленный поток частиц за весь маршрут маршрута; отдельно расчёт локального удара, плазмы и вторичных каскадов. Определить массу предельно допустимого зерна и остаточную толщину в конце полёта, не назначать их из макета. |
-| Крупные нейтральные обломки | Не обещать, что экран остановит камень. Ограничивать риск маршрутом и скоростью; считать вероятности обнаружения, ложных тревог и пропусков, времени реакции и возможности уклонения. | Интеграл плотности по пути, поперечное сечение и распределение размеров; безопасный режим нужен, если риск не уложится в бюджет. При 0,9c даже после подтверждения цели в 1 млн км остаётся только 3,7 с при неизменном сближении. Это не утверждение о дальности радара. |
+| Light ions and electrons | Impart transverse momentum **before the first hazardous contact**. Clear the hull, nearby equipment and other coils for both charge signs. | A 3D field map and relativistic trajectory tracing across the whole aperture, including edges, off-axis flow and failures. Consider radiation from deflected electrons and secondary particles separately. |
+| Neutral gas | Do not count neutrals as magnetically shielded. Estimate absorption, cascades, heat and dose under the residual flux. Treat pre-ionization as a separate hypothesis. | Particle transport covering neutrals, photons and neutrons; estimate the efficacy, energy and heat of an ionizer if one is needed. |
+| Fine dust | Consider a sacrificial fore layer, stand-off gap, second layer and rear catcher. Instrument erosion and sector damage, and provide a heat path aft. | Use the dust mass spectrum and cumulative fluence along the route. Model local impact, plasma and cascades separately. Determine the largest permissible grain and remaining thickness at destination from analysis, not from the mock-up. |
+| Large neutral debris | Do not promise that the shield stops a rock. Limit risk with route and speed. Assess detection probability, false alarms, misses, response time and ability to steer away. | Integrate density along the route against cross-section and the size distribution. Define a safer mode if risk exceeds the budget. At 0.9c there are just 3.7 s left once a target is confirmed 1 million km away at constant closing speed; this is not a radar range claim. |
 
-Формула для оценки масштаба: γ = 1/√(1−β²), Eₖ = (γ−1)mc². При 0,9c: протон ≈ **1,21 ГэВ**, пылинка **1 нг ≈ 116 кДж**, зерно **1 мг ≈ 116 ГДж**. Это кинетическая энергия в системе корабля, не измеренная тепловая нагрузка экрана и не доля энергии, оставшаяся в нём. Исследования на 0,2c нельзя линейно переносить на 0,9c. Принцип разнесённых слоёв позаимствован у орбитальных экранов; кривые пробития Уиппла при скоростях порядка км/с здесь неприменимы.
+For scale, γ = 1/√(1−β²) and Eₖ = (γ−1)mc². At 0.9c, a proton has about **1.21 GeV**, a **1 ng** particle **116 kJ**, and a **1 mg** grain **116 GJ**. These are spacecraft-frame kinetic energies, not measured shield heating or deposited fractions. Do not extrapolate 0.2c studies linearly to 0.9c. Orbital shields inspired the use of spaced layers, but Whipple ballistic limits at km/s speeds do not apply here.
 
-## 3. Магнитная архитектура R0
+## 3. R0 magnetic architecture
 
-**A — основной, B/C/D — три резерва.** Четыре разнесённые вдоль оси полнопроходные пары встречных по расположению катушек, с намотками, создающими поперечное поле одной рабочей полярности. В Blender у каждой пары два замкнутых пакета типа racetrack, а не декоративный бублик: верхняя и нижняя плоские обмотки лежат в плоскостях XY, поэтому рабочее направление поля в проходе проверяем по Z. При продольном входе поперечное поле может отвести заряд вбок; осевое поле само по себе лобовой поток не отклоняет. В модели обмотки за физическим носом, вне внутренней апертуры; поэтому тест охвата **перед носом** обязателен. Если поле не уводит поток до носа либо переносит удар в собственную катушку, компоновку перемещаем или отвергаем.
+**A is primary; B, C and D are independent reserves.** Four full-aperture coil pairs are spaced along X. Each pair uses opposed physical positions and windings intended to produce a transverse field of one operating polarity. In Blender, each pair has two closed racetrack winding packs, not a decorative torus. The upper and lower planar windings lie in XY, so the field component of interest through the gap is along Z. A transverse field can deflect an axial charged flow; an axial field alone cannot deflect it head-on. The modeled windings sit behind the physical nose, outside the inner aperture, so coverage **ahead of the nose** must be tested. Move or reject a layout that cannot divert the flow before the nose or that redirects it into its own coils.
 
-Для протона при 0,9c магнитная жёсткость Bρ ≈ **6,46 Тл·м**. Оценка для условного изгиба 20°: ∫B⊥dl ≈ **2,25 Тл·м**, если считать поворот вдоль заданной траектории простым. Это проверка порядка величины, **не** номинал катушки, не требуемый для корабля угол и не подтверждение покрытия. Реальный критерий: куда выходит частица при данной стартовой координате, энергии и знаке. Сравнить не только максимальные теслы, а геометрию поля, массу, разрядные нагрузки, вторичную дозу и тепло.
+At 0.9c, proton rigidity Bρ is about **6.46 T·m**. For an illustrative 20° bend, ∫B⊥dl is about **2.25 T·m** in a simple prescribed-path estimate. This gives scale only: it is **not** a coil rating, a required bend angle, or evidence of coverage. The criterion is where particles go as a function of starting position, energy and sign. Compare field geometry, mass, discharge loads, secondary dose and heat, not just peak tesla.
 
-На уровне архитектуры потребовать по каналу независимые питание, холод, контроль поля, сегментацию и локальный отвод энергии при переходе из сверхпроводящего состояния (quench). Силовые и криогенные трассы разнести; сам экран и общий силовой каркас остаются общими причинами отказа. Резерв нельзя считать мгновенным: его скорость ввода и тепловой бюджет проверяются. Нельзя гарантировать «любой из четырёх держит 0,9c» по внешнему сходству. Проверить A, A+B+C+D и отдельно B, C, D, все сочетания двух и трёх остающихся каналов, а также полную потерю поля. Для каждой конфигурации назначить **проверенный** диапазон скорости; при потере защиты запретить дальнейший разгон и запускать только заранее проверенный профиль снижения скорости (это не мгновенная остановка). Если время переключения превышает допустимое время без защиты, сравнить горячее резервирование и постоянное распределение нагрузки.
+Require independent power, cooling, field monitoring, segmentation and local energy extraction during a quench for each channel. Route power and cryogenic lines separately. The screen and primary frame remain common failure points. Do not assume instant standby activation; verify ramp-up and its thermal budget. Appearance alone is not evidence that any one of the four channels can handle 0.9c. Test A, A+B+C+D, B/C/D individually, every pair and triple of remaining channels, and total field loss. Assign each configuration a **verified** speed range; on loss of protection, inhibit further acceleration and use only a previously verified deceleration profile, not an assumed instant stop. If switchover is too slow, compare hot standby with continuous load-sharing.
 
-## 4. Первая проверка геометрии поля
+## 4. First field geometry check
 
-Взял координаты контуров из Blender и просуммировал поле тонких токовых петель по Био–Савару в вакууме, нормируя на 1 А·виток **на каждую** из двух обмоток канала. Суммировал знаковый Bz вдоль прямой +X до передней точки носа x ≈ −4,62 м, от x = −80 м, шаг 0,02 м. Это диагностический зонд, не расчёт движения частицы. Знак зависит от направления тока; сравнение по модулю.
+The calculation takes Blender winding coordinates and sums the Biot–Savart field of thin current loops in vacuum, normalized to 1 A·turn **per winding** in each pair. The signed Bz is integrated along a straight +X probe from x = −80 m to the forward tip at x ≈ −4.62 m in 0.02 m steps. It is not a particle trajectory calculation. The sign follows the current direction; compare absolute magnitudes.
 
-| Канал | Bz у носа, нТл / (А·виток) | Интеграл до носа, нТл·м / (А·виток) | Относительно A по модулю |
+| Channel | Bz at the nose, nT/(A·turn) | Integral to the nose, nT·m/(A·turn) | Magnitude relative to A |
 |---|---:|---:|---:|
-| A | −1,50 | −13,02 | 100% |
-| B | −1,09 | −8,52 | 65% |
-| C | −0,65 | −5,66 | 43% |
-| D | −0,40 | −3,94 | 30% |
+| A | −1.50 | −13.02 | 100% |
+| B | −1.09 | −8.52 | 65% |
+| C | −0.65 | −5.66 | 43% |
+| D | −0.40 | −3.94 | 30% |
 
-**Результат:** одинаковые катушки, поставленные цепочкой всё дальше от носа, **не дают равноценного резерва**. У D в этом тесте до носа около 30% от A при одинаковых ампер-витках. Более того, у A на оси между носом и плоскостью x = 0 поле меняет знак: на одной оценке максимума поля защиту строить нельзя. Часть упаковки катушек выходит за радиус экрана, поэтому их собственная облучаемость и повреждаемость также открыты. Эту геометрию не утверждаю: R1 стоит начать со сравнения пространственно сближенных или перекрывающихся независимых секций около носа, не решая неравенство простым повышением тока. Для них нужен 3D прогон с краями апертуры и нагрузками; нормированный расчёт не задаёт рабочего тока, массу или возможность сброса энергии.
+**Result:** identical coils placed progressively farther aft **are not equivalent reserves**. At the same ampere-turns, D supplies about 30% of A's integral to the nose. A's axial probe also changes sign between the nose and x = 0, so a peak-field estimate cannot establish protection. Some coil packaging extends beyond the shield radius, leaving its own exposure and damage risk open. This layout is not selected. R1 should compare independent channels grouped more closely or overlapping near the nose, rather than compensating by simply raising current. That requires 3D runs across the aperture and checks on loads. This normalized calculation establishes neither operating current nor mass nor quench energy extraction.
 
-## 5. Ворота следующей итерации
+## 5. Next iteration gates
 
-1. **Геометрия.** Нос закрывает защищаемый объём во всём конусе, включая юстировку и переходы между режимами. Торможение не должно заставлять корабль разворачиваться незащищённой кормой против потока. Концепция торможения открыта.
-2. **Поле.** 3D поле для A/B/C/D независимо и в сочетаниях: карта при отказе любой одной, двух или трёх секций, входная апертура и карта мест попаданий. Сравнить, не хуже ли поле с общими опорами и корпусом. Посчитан только осевой зонд; траектории и 3D-покрытие ещё нет.
-3. **Доза и тепло.** Согласовать предельную дозу, локальные пики, тепловой поток и требуемую площадь радиаторов. Горячий контур экрана отделён от криогеники. Радиаторы крейсерского режима вписать в защищённую проекцию либо отдельно доказать их живучесть. Орбитальное развёртывание не равно крейсерскому.
-4. **Физический экран и маршрут.** Согласовать допустимую вероятность пробоя, определить максимальный допустимый удар, необходимую массу защиты и остаток после эрозии. Если бюджеты не сходятся, сначала снизить скорость или сузить защищаемое сечение, а не утолщать модель на глаз.
+1. **Geometry.** Cover the protected volume across the full design cone, including alignment and transitions. Braking must not turn an unprotected stern into the flow. The braking concept remains open.
+2. **Field.** Map A/B/C/D individually and together, including loss of any one, two or three channels; cover entry aperture and hit locations. Check whether the common supports and hull change the outcome. This iteration has just an axial probe, not trajectories or 3D coverage.
+3. **Dose and heat.** Agree on dose limits, local peaks, heat flux and radiator area. Isolate the hot shield loop from cryogenics. Keep cruise radiators inside the protected projection unless survivability is established separately; orbital deployment is not cruise deployment.
+4. **Physical shield and route.** Set an acceptable probability of penetration. Determine the largest tolerable impact, shield mass and residual thickness after erosion. If the budgets fail, first reduce speed or narrow the protected cross-section instead of arbitrarily thickening the model.
 
-В Blender коллекции A–D и пассивные ступени независимы; сцену можно раскрывать по частям. Никаких обозначенных силовых линий: поле пока не рассчитано. Цвет на схеме различает узлы и не означает свечение.
+The A–D collections and passive stages can be revealed independently in Blender. No field lines are drawn: there is no solved field map yet. Colors identify subsystems, not glow.
 
-## Источники и границы применимости
+## Sources and limits
 
-- [Hoang et al., взаимодействие релятивистского аппарата с газом и пылью, модель порядка 0,2c](https://arxiv.org/abs/1608.05284)
-- [Lubin et al., радиационная обстановка и взаимодействия в материале экрана](https://arxiv.org/abs/2201.02721)
-- [NASA NIAC, исследовательская магнитная защита от космических лучей; другая геометрия и другая задача](https://ntrs.nasa.gov/citations/20250005979)
-- [NASA JSC, гиперскоростные удары и орбитальные баллистические пределы](https://hvit.jsc.nasa.gov/hypervelocity-testing/impact-physics.html)
-- [NASA-STD-8719.29, принципы отказоустойчивости и общие причины отказов](https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/NASA-STD-871929-Baseline_3.pdf)
+- [Hoang et al., interaction of a relativistic craft with gas and dust, at about 0.2c](https://arxiv.org/abs/1608.05284)
+- [Lubin et al., radiation environment and interactions in shield materials](https://arxiv.org/abs/2201.02721)
+- [NASA NIAC, research on magnetic cosmic-ray shielding; different geometry and problem](https://ntrs.nasa.gov/citations/20250005979)
+- [NASA JSC, hypervelocity impacts and orbital ballistic limits](https://hvit.jsc.nasa.gov/hypervelocity-testing/impact-physics.html)
+- [NASA-STD-8719.29, fault tolerance and common causes of failure](https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/NASA-STD-871929-Baseline_3.pdf)

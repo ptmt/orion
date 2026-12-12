@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="370" viewBox="0 0 900 370" role="img">
-<title>Orion: точки прицеливания лучей, прошедших в защищаемую зону</title>
+<title>Orion: aim points of rays that cross the protected zone</title>
 <rect width="900" height="370" rx="14" fill="#121922"/>
 <g font-family="system-ui,sans-serif" fill="#e2edf6">
-<text x="36" y="38" font-size="21" font-weight="600">Поменять полярность ≠ убрать проходы</text>
-<text x="36" y="62" font-size="14">Разнесённые сборки · широкая сетка · внешнее кольцо прицеливания 4,5 м</text>
+<text x="36" y="38" font-size="21" font-weight="600">Reversing polarity does not eliminate crossings</text>
+<text x="36" y="62" font-size="14">Spaced assemblies · wide grid · outer aim ring at 4.5 m</text>
 <text x="150" y="106" text-anchor="middle" font-size="19" fill="#ecb969">+ / +</text>
 <circle cx="150" cy="203" r="62" fill="none" stroke="#435467"/>
 <path d="M88 203h124 M150 141v124" fill="none" stroke="#344354"/>
@@ -20,7 +20,7 @@
 <circle cx="150.00" cy="265.00" r="2.60" fill="#536375"/>
 <circle cx="193.84" cy="246.84" r="8.50" fill="#ecb969"/>
 <text x="206.57" y="263.57" text-anchor="middle" fill="#ecb969" font-size="14">12</text>
-<text x="150" y="315" text-anchor="middle" font-size="15">29 проходов</text>
+<text x="150" y="315" text-anchor="middle" font-size="15">29 crossings</text>
 <text x="450" y="106" text-anchor="middle" font-size="19" fill="#8cbbff">− / −</text>
 <circle cx="450" cy="203" r="62" fill="none" stroke="#435467"/>
 <path d="M388 203h124 M450 141v124" fill="none" stroke="#344354"/>
@@ -37,7 +37,7 @@
 <text x="393.43" y="263.57" text-anchor="middle" fill="#8cbbff" font-size="14">4</text>
 <circle cx="450.00" cy="265.00" r="2.60" fill="#536375"/>
 <circle cx="493.84" cy="246.84" r="2.60" fill="#536375"/>
-<text x="450" y="315" text-anchor="middle" font-size="15">29 проходов</text>
+<text x="450" y="315" text-anchor="middle" font-size="15">29 crossings</text>
 <text x="750" y="106" text-anchor="middle" font-size="19" fill="#73d3ba">+ / −</text>
 <circle cx="750" cy="203" r="62" fill="none" stroke="#435467"/>
 <path d="M688 203h124 M750 141v124" fill="none" stroke="#344354"/>
@@ -53,5 +53,5 @@
 <text x="693.43" y="263.57" text-anchor="middle" fill="#73d3ba" font-size="14">6</text>
 <circle cx="750.00" cy="265.00" r="2.60" fill="#536375"/>
 <circle cx="793.84" cy="246.84" r="2.60" fill="#536375"/>
-<text x="750" y="315" text-anchor="middle" font-size="15">12 проходов</text>
-<text x="36" y="347" font-size="12" fill="#9fb1c5">Вид в плоскости прицеливания x=0, не в плоскости корпуса. Числа относятся к тестовым лучам.</text></g></svg>
+<text x="750" y="315" text-anchor="middle" font-size="15">12 crossings</text>
+<text x="36" y="347" font-size="12" fill="#9fb1c5">Shown on the aim plane at x = 0, not the hull plane. Counts are test rays.</text></g></svg>

@@ -9,11 +9,11 @@ def main(inp, out):
     panels=(("same_baseline","+ / +","#ecb969"),("reversed","− / −","#8cbbff"),
             ("opposed","+ / −","#73d3ba"))
     svg=['''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="370" viewBox="0 0 900 370" role="img">
-<title>Orion: точки прицеливания лучей, прошедших в защищаемую зону</title>
+<title>Orion: aim points of rays that cross the protected zone</title>
 <rect width="900" height="370" rx="14" fill="#121922"/>
 <g font-family="system-ui,sans-serif" fill="#e2edf6">
-<text x="36" y="38" font-size="21" font-weight="600">Поменять полярность ≠ убрать проходы</text>
-<text x="36" y="62" font-size="14">Разнесённые сборки · широкая сетка · внешнее кольцо прицеливания 4,5 м</text>''']
+<text x="36" y="38" font-size="21" font-weight="600">Reversing polarity does not eliminate crossings</text>
+<text x="36" y="62" font-size="14">Spaced assemblies · wide grid · outer aim ring at 4.5 m</text>''']
     for i,(tag,label,color) in enumerate(panels):
         x,y=150+300*i,203
         by=checks[tag]["cross_by_azimuth"]
@@ -34,8 +34,8 @@ def main(inp, out):
             if n:
                 tx, ty=x+80*math.cos(a),y-80*math.sin(a)+4
                 svg.append(f'<text x="{tx:.2f}" y="{ty:.2f}" text-anchor="middle" fill="{color}" font-size="14">{n}</text>')
-        svg.append(f'<text x="{x}" y="315" text-anchor="middle" font-size="15">{total} проходов</text>')
-    svg += ['<text x="36" y="347" font-size="12" fill="#9fb1c5">Вид в плоскости прицеливания x=0, не в плоскости корпуса. Числа относятся к тестовым лучам.</text></g></svg>']
+        svg.append(f'<text x="{x}" y="315" text-anchor="middle" font-size="15">{total} crossings</text>')
+    svg += ['<text x="36" y="347" font-size="12" fill="#9fb1c5">Shown on the aim plane at x = 0, not the hull plane. Counts are test rays.</text></g></svg>']
     out.write_text("\n".join(svg)+"\n")
 
 if __name__=="__main__":

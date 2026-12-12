@@ -1,31 +1,31 @@
-# Orion: где разместить отдельный радиатор криогеники
+# Orion: where to put the dedicated cryocooler radiator
 
-![Сравнение двух положений радиатора и общий вид Orion](evidence/cryo-fins/Orion-Cryo-Fin-Study.webp)
+![Two radiator orientations and a whole-spacecraft view of Orion](evidence/cryo-fins/Orion-Cryo-Fin-Study.webp)
 
-[Сцена Blender с верхним и нижним радиаторами](../models/cryo-fins/Orion-Cryo-Fin-Study.blend). Это сухая примерка, не результат расчёта теплового равновесия или силовой конструкции.
+[Blender scene with the upper and lower radiator panels](../models/cryo-fins/Orion-Cryo-Fin-Study.blend). This is a geometric dry fit, not a thermal equilibrium or structural analysis.
 
-## Что проверили на одной модели
+## What was held constant
 
-На общем x = 0 совмещены [компоновка A](systems-layout.md) и исходные пары A/B/C/D с сервисными блоками и опорами R0. Заглушки катушек удалены. Нос, жилой объём и кормовые радиаторы оставлены из A. Это условная стыковка, не перепроектирование носового или магнитного модуля.
+[Layout A](systems-layout.md) and the original R0 pairs A/B/C/D, including service blocks and supports, share x = 0. The placeholder coils were removed. The nose, habitable volume, and aft radiators are from Layout A. This is a notional fit, not a redesign of the nose or magnetic module.
 
-У каждой пластины активна только внешняя поверхность: 6,2 × 1,3 м, x = 12–18,2 м. Две поверхности дают 16,12 м². Повернули только пластины, сами катушки и их крепления остались на месте.
+Only the outward face of each panel is active: 6.2 × 1.3 m, x = 12–18.2 m. The two faces total 16.12 m². Only the panels were rotated; the coils and mounts stayed in place.
 
-| Положение | Пересечения с деталями сцены | Тень идеального диска Ø 8,2 м |
+| Orientation | Intersections with scene geometry | Shadow of an ideal 8.2 m diameter disk |
 |---|---|---|
-| Сбоку, y = ±3,20 м, нормали ±Y | Каждая пластина пересекает один сервисный блок D | С запасом 0,396 м при 1° и 0,077 м при 2° |
-| Сверху и снизу, z = ±3,20 м, нормали ±Z | Нет пересечений треугольников, в том числе с габаритом пластин +0,10 м | Такой же запас |
+| Lateral, y = ±3.20 m, normals ±Y | Each panel intersects one D service block | 0.396 m margin at 1°; 0.077 m at 2° |
+| Top and bottom, z = ±3.20 m, normals ±Z | No triangle intersections, including with a 0.10 m expanded panel envelope | Same margin |
 
-Пересечения найдены отсечением треугольников вычисленной сетки по прямоугольному объёму. Отсутствие пересечений в этой проверке не распространяется на новые трубы, опоры и зазоры для демонтажа. Тень относится к пластинам, не к выступающим катушкам R0 и не к переносу частиц. Углы указаны для чувствительности, не как принятый допуск ориентации.
+The interference test clips triangles from the evaluated mesh against rectangular volumes. Passing this test says nothing about new pipes, mounts, or removal clearances. The shadow check applies to the panels, not the protruding R0 coils or particle transport. The angles are sensitivity cases, not an adopted pointing tolerance.
 
-## Механически разместить можно, но обзор ограничен
+## The panels fit, but hardware blocks part of their view
 
-Для каждой верхней и нижней поверхности выпущено по 60 000 лучей из равномерно распределённых точек. Направления выбраны с косинусным весом в наружной полусфере; считается первая деталь на пути. В текущей сетке **78,9%** суммарного углового обзора открывается напрямую в космос (47 233/60 000 снизу, 47 428/60 000 сверху). Лучи не попали в номинальные горячие панели; ближайшее существенное препятствие — фланцы канала D, давшие около 14,5% всех направлений. Доли относятся к смоделированному окружению, не к будущей сборке. [Сырые счётчики](evidence/cryo-fins/cryo-fin-diagnostics.json).
+Each outward face was sampled with 60,000 rays from uniformly distributed points, with cosine-weighted directions in its outward hemisphere. Each ray counts only the first object it hits. In the current mesh, **78.9%** of the combined view opens directly to space (47,233/60,000 bottom, 47,428/60,000 top). No rays reached the modeled hot panels. The main nearby obstruction is the D channel flanges, which account for around 14.5% of all sampled directions. These fractions apply to the modeled surroundings, not a future assembly. [Raw counts](evidence/cryo-fins/cryo-fin-diagnostics.json).
 
-При 275 К и ε = 0,9 идеальная отдача 16,12 м² в открытый космос — **4,70 кВт**. С измеренной долей обзора **3,71 кВт** уходят *напрямую* в космос. До условных **4,05 кВт** из [предыдущего примера](r1-magnets-and-loads.md) не хватает 0,34 кВт по этому пути. Это не расчёт чистого теплоотвода: часть тепла может принимать более холодная арматура, а более тёплая может дополнительно греть панели. Температуры деталей, зеркальные отражения, обратная сторона панелей и отвод тепла от холодильника не моделировались. См. [NASA о тепловом балансе и угловых коэффициентах](https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/).
+At 275 K and ε = 0.9, the ideal emission from 16.12 m² to unobstructed space is **4.70 kW**. With the measured view fraction, **3.71 kW** is radiated *directly* to space. That is 0.34 kW below the illustrative **4.05 kW** from the [previous study](r1-magnets-and-loads.md). This is not net heat rejection: cooler hardware could absorb some energy, while warmer hardware could heat the panels. The test did not model hardware temperatures, specular reflection, the backs of the panels, or heat transfer from the cryocooler. See [NASA on thermal balance and view factors](https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/).
 
-Если не рассчитывать на охлаждение соседней арматурой, при тех же площади и температуре нужен обзор в холодный космос **не менее 86%**. Я бы использовал этот ориентир для перепаковки D и размещения пластин: больше осевого зазора до фланцев либо более чистый обзор вместо простого увеличения ширины. После этого отдельно проверить полный теплообмен, криогенные подводы, крепления на 1 g и магнитное поле. Ничего из этого текущая примерка не подтверждает.
+At the same area and temperature, without crediting heat exchange with nearby hardware, the panels need at least **86%** direct view to cold space. Use this as a target for repackaging D and siting the panels: try more axial clearance or a clearer view rather than only adding width. Then check full heat exchange, cryogenic feeds, the 1 g mounts, and the magnetic field separately. The dry fit validates none of these.
 
-## Повторить
+## Reproduce
 
 ```sh
 blender -b -t 10 --python-exit-code 1 --python tools/check_cryo_fins.py -- \
@@ -33,4 +33,3 @@ blender -b -t 10 --python-exit-code 1 --python tools/check_cryo_fins.py -- \
   models/systems-layout/Orion-Systems-Layout.blend /tmp/orion-cryo-fins
 python tools/assemble_cryo_fins.py /tmp/orion-cryo-fins
 ```
-

@@ -1,33 +1,32 @@
-# Орион: компоновка A, весь корабль
+# Orion: Layout A, the whole spacecraft
 
-![Общий вид и вид сверху: щит, катушки, защищаемый отсек, радиаторы и хвостовой блок](evidence/systems-layout/Orion-Systems-Layout.webp)
+![Overview and plan: screen, coils, protected section, radiator wings, and aft propulsion bay](evidence/systems-layout/Orion-Systems-Layout.webp)
 
-[Сцена Blender с двумя камерами](../models/systems-layout/Orion-Systems-Layout.blend). Это габаритная компоновка крейсерского режима, не проект двигателя и не демонстрация работоспособной защиты. Условное освещение показывает форму; оно не моделирует вид неба на субсветовой скорости.
+[Blender scene with two cameras](../models/systems-layout/Orion-Systems-Layout.blend). This is an envelope study for cruise, not an engine design or a demonstration of working shielding. Illustrative lighting shows the spacecraft's form, not the appearance of the sky at relativistic speed.
 
-## Что определило форму
+## What shaped the layout
 
-- **Спереди физический экран Ø 8,2 м.** Сохраняем диаметр из R0. Экран должен работать и против нейтрального газа и пыли, на которые непосредственно не действует магнитное поле. Сегменты на рендере обозначают предполагаемые сменные участки, не рассчитанную толщину или технологию ремонта. Редкие крупные частицы и вторичные частицы требуют отдельных проверок. См. [Hoang et al., газ и пыль на релятивистской скорости](https://arxiv.org/abs/1608.05284).
-- **За экраном четыре объёма под криостаты A/B/C/D** и место под вторичный барьер. Это условные внешние габариты, а не перенесённые обмотки R1. Поле на них не решалось; нейтралы в этом варианте магнитами не отводятся, прежние ионные проходы не считаются устранёнными.
-- **Защищаемый отсек** с радиусом 3 м в сечении x = 22 м. Сохраняем опорную точку R0, не выдавая оболочку за разработанный жилой модуль.
-- **Два продольных радиатора** тянутся от x = 28 до 50 м. Пластины лежат вдоль оси: малая проекция навстречу потоку, большие излучающие поверхности смотрят в стороны от оси. Это вариант для строго носового крейсерского положения. Боковое раскрытие увеличило бы площадь, но вывело бы панели из-за носового экрана.
-- **Энергетический и двигательный отсеки в корме.** На рендере показаны зарезервированные места и путь усилия по ферме. Хранение антиматерии, преобразователь, тяга, рабочее тело и форма выхлопа не выбраны; сопло обозначает габарит, а не принцип работы. Простое обращение корабля кормой вперёд для торможения выводит корму и радиаторы из защиты носа. Поэтому эта схема пока только для крейса и осевой тяги в одном направлении, не для всего рейса.
+- **An 8.2 m diameter physical screen at the nose.** The diameter carries over from R0. The screen must also handle neutral gas and dust, which the magnetic field does not directly deflect. The segments in the render suggest replaceable sections, not a calculated thickness or a repair process. Rare large grains and secondary particles require separate checks. See [Hoang et al. on gas and dust at relativistic speed](https://arxiv.org/abs/1608.05284).
+- **Four cryostat envelopes behind the screen (A/B/C/D)** and space for a secondary barrier. These are placeholder volumes, not the R1 windings. Their field was not solved. In this concept, magnets do not directly divert neutrals, and the earlier ion crossings have not been eliminated.
+- **A protected section** with radius 3 m at x = 22 m. This preserves the R0 reference plane; the surrounding shell is not a designed habitation module.
+- **Two longitudinal radiator wings** span x = 28–50 m. The panels lie along the axis, minimizing area facing the flow while keeping broad radiating faces to either side. This configuration is for nose-first cruise. Deploying laterally would increase area but move the panels outside the screen's shadow.
+- **Aft power and propulsion bays.** The render shows reserved space and a notional load path through the truss. Antimatter storage, energy conversion, thrust, propellant, and plume geometry are not selected. The nozzle is only an envelope. Turning tail-first for braking would leave the aft section and radiators outside the nose screen's protection. This layout therefore covers cruise and axial thrust in one direction, not the whole trip.
 
-## Две проверки первого порядка
+## Two first-order checks
 
-**Геометрическая тень.** Если считать экран диском радиуса 4,10 м при x ≈ 0, то за ним прямые осевые лучи не видят панели: внешние детали радиаторного узла укладываются в r ≤ 3,73 м. Радиальный запас около 0,37 м. На кормовом конце панелей (x ≈ 50 м) условие r + x·tan(α) ≤ 4,10 м даёт консервативный полуугол около **0,42°** для обоих крыльев. Это не допуск управления и не расчёт среды: частицы могут прийти не по оси, пролететь через материал или породить вторичные частицы. Отдельно нужна проверка транспорта на 0,5c с одинаковым физическим экраном и полем OFF/ON.
+**Geometric shadow.** Treating the screen as a 4.10 m radius disk at x ≈ 0, direct axial rays cannot see the radiators: their outer geometry fits within r ≤ 3.73 m. Radial margin is about 0.37 m. At the aft end (x ≈ 50 m), r + x·tan(α) ≤ 4.10 m gives a conservative half-angle of about **0.42°** for both wings. This is not a pointing tolerance or an environment model. Particles may arrive off-axis, traverse the material, or generate secondaries. A separate 0.5c transport test is needed with the same physical screen and the field OFF/ON.
 
-**Тепло.** Два крыла по 11 секций 1,95 × 1,65 м, излучение с обеих сторон: 141,57 м² номинальной площади без рам и зазоров. При ε = 0,9 и свободном обзоре холодного космоса P = εσAT⁴ даёт **0,30 МВт при 450 К** или **0,94 МВт при 600 К**. Это идеализированный потолок для заданной площади и температуры: без взаимного облучения, ограничений теплоносителя и внешнего нагрева. Условные 600 К относятся к горячему контуру, не к жилому отсеку и не к криостатам. См. [NASA, тепловой баланс и радиаторы](https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/).
+**Heat.** Two wings of eleven 1.95 × 1.65 m sections, radiating on both faces, give 141.57 m² of nominal area excluding frames and gaps. With ε = 0.9 and an unobstructed view to cold space, P = εσAT⁴ gives **0.30 MW at 450 K** or **0.94 MW at 600 K**. These are idealized ceilings at the stated area and temperature, neglecting mutual irradiation, coolant limits, and external heating. The illustrative 600 K refers to the hot loop, not the habitat or cryostats. See [NASA on thermal balance and radiators](https://www.nasa.gov/smallsat-institute/sst-soa/thermal-control/).
 
-Если антиматерия источник энергии, E = mc² относится к сумме аннигилирующих масс вещества и антивещества. Это не задаёт ни тягу, ни потери. Мощность, которую радиаторы должны рассеивать, надо считать из доли энергии, **фактически оседающей теплом на борту**, плюс тепловые нагрузки защиты и служб. Уносимая выхлопом или уходящим излучением энергия не греет радиаторы напрямую. Поэтому три отсека (энергия, тяга, теплоотвод) нельзя утвердить по виду рендера.
+If antimatter supplies energy, E = mc² applies to the combined annihilating mass of matter and antimatter. It does not specify thrust or losses. Size the radiators from the share of energy **actually deposited as heat aboard**, plus thermal loads from shielding and other services. Energy leaving as exhaust or escaping radiation does not directly heat the radiators. The render alone cannot validate the power, thrust, or heat-rejection compartments.
 
-**Что проверять дальше:** сначала задать целевую тягу и несколько сценариев бортового тепла, затем проверить, влезает ли радиатор в носовую тень при этих сценариях. Если нет, сравнивать геометрию: более широкий/вынесенный щит против большей боковой экспозиции радиаторов. Крупные столкновения и торможение остаются отдельными задачами.
+**Next checks:** set a target thrust and bracket onboard heat loads, then see whether the necessary radiator fits in the nose shadow. If not, compare a wider or forward-offset screen against greater lateral radiator exposure. Large impacts and braking remain separate problems.
 
-## Повтор рендера
+## Reproduce the render
 
-Blender 4.3 / Cycles и Pillow с DejaVu Sans. Размеры условной модели в метрах; две камеры используют одну геометрию.
+Blender 4.3 / Cycles and Pillow with DejaVu Sans. Dimensions are meters; both cameras use the same geometry.
 
 ```sh
 blender -b -t 10 --python tools/build_systems_layout.py -- /tmp/orion-systems
 python tools/assemble_systems_layout.py /tmp/orion-systems
 ```
-

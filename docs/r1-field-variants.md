@@ -1,90 +1,41 @@
-# R1.4: менять направление поля, а не добавлять кольцо
+# R1.4: changing field polarity instead of adding a ring
 
-**Вывод.** Разворот поля целиком переносит проходы на другую
-сторону корабля, а не убирает их. Встречное включение
-заметно уменьшает проходы на обеих сетках, но на широкой
-сетке более чем удваивает первые попадания в магниты и фермы.
-Это повод проверить форму поля дальше, а не выбрать встречную
-пару для корабля.
+**Conclusion.** Reversing the entire field moves crossings to the opposite side of the spacecraft rather than eliminating them. Opposing currents substantially reduce crossings on both grids, but more than double first hits on magnets and trusses on the wide grid. That warrants further study of field shape, not selecting opposing currents for the spacecraft.
 
-### Широкая сетка R1.2
+### Wide R1.2 grid
 
-| Компоновка | Токи верх/низ | Проходы внутрь r=3 м | Новые проходы к исходной схеме | Первые попадания в магниты и фермы |
+| Layout | Upper/lower currents | Crossings within r = 3 m | New crossings vs. baseline | First hits on magnets and trusses |
 |---|---|---:|---:|---:|
-| Разнесённая | +/+ | 29 | 0 | 284 |
-| Разнесённая | −/− | 29 | 29 | 284 |
-| Разнесённая | +/− | 12 | 12 | 656 |
-| Компактная | +/+ | 36 | 0 | 257 |
-| Компактная | −/− | 36 | 36 | 257 |
-| Компактная | +/− | 4 | 3 | 620 |
+| Spaced | +/+ | 29 | 0 | 284 |
+| Spaced | −/− | 29 | 29 | 284 |
+| Spaced | +/− | 12 | 12 | 656 |
+| Compact | +/+ | 36 | 0 | 257 |
+| Compact | −/− | 36 | 36 | 257 |
+| Compact | +/− | 4 | 3 | 620 |
 
-При развороте сохраняется число исходов каждой категории
-в обеих схемах, но это уже не те же лучи. На внешнем кольце
-проходы с азимутов −45°, 0°, +45° переходят на 135°, 180°, 225°.
-Два внутренних компактных прохода также меняют сторону.
-Локальная сетка, настроенная на старую сторону, дала бы ложное
-впечатление, что разворот убрал проблему: там остаются всего
-18 и 20 проходов вместо 533 и 527.
+Reversing the field preserves the category totals in both layouts, but not the rays that make up those totals. Outer-ring crossings move from −45°, 0°, and +45° to 135°, 180°, and 225°. Two inner compact crossings also change sides. The local grid is centered on the original side; its drop from 533 and 527 crossings to 18 and 20 would falsely suggest that reversal solved the problem.
 
-![Азимуты проходов у разнесённой схемы](evidence/r14/outer-ring.svg)
+![Crossing azimuths in the spaced layout](evidence/r14/outer-ring.svg)
 
-Встречное включение снижает эти локальные числа до 44 и 53.
-Но на широкой сетке у разнесённой схемы впервые попадают в
-магниты или фермы 482 луча, у компактной 447. За вычетом лучей,
-ушедших из этой категории, это **+372 / +363**. Например,
-показанные в модели крайние витки A получили 120 / 118 таких
-новых геометрических попаданий, считая верхнюю и нижнюю стороны
-вместе. Это места контакта в модели, не измерения дозы
-обмотки или мощности. Осталось 156 / 174 неразрешённых
-траекторий при прежнем ограничении длины пути.
+Opposing currents drop the local counts to 44 and 53. On the wide grid, however, 482 spaced rays and 447 compact rays move into the category of first hits on magnets or trusses. Subtracting rays that moved out gives net increases of **372 / 363**. For example, the outermost modeled windings of A receive 120 / 118 new geometric first hits across upper and lower sides. These are geometric contacts, not measured winding dose or power deposition. The same path limit leaves 156 / 174 unresolved trajectories.
 
-Я бы оставил оба варианта только диагностикой. Следующий
-критерий для формы поля: уменьшать **одновременно** проходы
-и первые контакты с критическим оборудованием. Для сравнения
-с корпусом полезно выделить обмотки, криогенные подводы,
-силовые связи и материал отдельного ловителя, а не объединять
-их в условное «частица остановлена».
+Keep both variants as diagnostic cases. Future field shapes need to reduce **both** protected-zone crossings and first contacts on critical hardware. Separate windings, cryogenic feeds, structural connections, and dedicated catcher material rather than lumping all hardware hits under “particle stopped.”
 
-## Эксперимент
+## Experiment
 
-Две прежние геометрии, разнесённая и компактная. Ни экран,
-ни магниты, ни фермы не перенесены. Добавочных колец R1.3 нет.
-Работает только одна пара A, B, C или D. Модуль тока в каждой
-нити остаётся 30 или 100 МА·виток по прежнему тесту, меняются
-знаки верхней и нижней нитей:
+Both previous layouts, spaced and compact, retain the same screen, magnets, and trusses. There are no added R1.3 rings. Only one pair A/B/C/D is active. Each filament keeps the earlier magnitude of 30 or 100 MA-turns; only the signs of the upper and lower filaments change:
 
-- `same` (+/+): исходная модель R1.2–R1.3;
-- `reversed` (−/−): разворот всего магнитного поля пары;
-- `opposed` (+/−): нити включены встречно. Проверено, что
-  поперечные компоненты на оси компенсируются; продольная
-  компонента не обязана исчезать. Это не свойство всего объёма.
+- `same` (+/+): R1.2–R1.3 baseline.
+- `reversed` (−/−): reverse the pair's entire field.
+- `opposed` (+/−): oppose the filament currents. Transverse components cancel on-axis, as checked; the longitudinal component need not vanish. This does not hold throughout the volume.
 
-Сопоставление на одних и тех же входных лучах. Широкая сетка
-R1.2 содержит 6 000 заряженных лучей на схему, локальная R1.3
-содержит 1 405. Локальная сетка заранее сгущена вокруг проходов
-исходной схемы, поэтому по ней одной нельзя выбрать поле.
-Группы перекрываются, их результаты нельзя складывать
-как независимые. Нейтральные траектории не пересчитывались
-для новых знаков: при q=0 и той же сетке Blender они
-баллистические и не зависят от знака тока.
+Use identical incoming rays: 6,000 charged rays per layout on the wide R1.2 grid and 1,405 on the local R1.3 grid. The local grid is denser near baseline crossings, so it cannot select a field on its own. The grids overlap; do not sum them as independent samples. Neutral trajectories were not recalculated: with q = 0 and the same Blender mesh, they remain ballistic regardless of current sign.
 
-Применены прежние модели входного дальнего поля и первого
-пересечения сетки. Проход внутри радиуса 3 м в плоскости x=22 м
-отличаем от попаданий в корпус магнита или силовую конструкцию.
-Последние объединены в столбце «магниты и фермы». Ни попадание
-в щит, ни выход за r=3, ни обратное пересечение x=−120 м не
-считаются доказательством безопасности. Остаются неразрешённые
-случаи при ограничении длины пути. Одинаковые абсолютные
-ампер-витки не означают одинаковую запасённую энергию,
-силы между обмотками, охлаждение или осуществимость.
-Тепло, вторичные частицы и аварийные токи не моделируются.
+The far-field correction and first-mesh-intersection method are unchanged. A plane crossing within radius 3 m at x = 22 m is distinct from a hit on a magnet case or structure; the latter are grouped as “magnets and trusses.” Hitting the screen, crossing outside r = 3 m, or crossing back at x = −120 m does not prove safety. The path limit leaves unresolved traces. Equal absolute ampere-turns do not imply equal stored energy, winding forces, cooling, or feasibility. Heating, secondaries, and failure currents are not modeled.
 
-## Воспроизведение
+## Reproduce
 
-Blender 4.3.2. Сначала получить базовые CSV, описанные в
-[R1.2](r1-layout-comparison.md) и [R1.3](r1-peripheral-interception.md);
-каталоги ниже обозначены `runs-r12` и `runs-r13`. Из корня:
-
+Blender 4.3.2. First generate the baseline CSVs from [R1.2](r1-layout-comparison.md) and [R1.3](r1-peripheral-interception.md). The commands below refer to them as `runs-r12` and `runs-r13`. Run from the repository root:
 ```sh
 mkdir -p runs-r14
 run() {
@@ -118,22 +69,9 @@ done
 python tools/summarize_r14.py runs-r14 runs-r12 runs-r13
 ```
 
-Сравнение категорий — по полному ключу луча. Варианты half и far
-меняют шаг 0,25→0,125 м вблизи корабля либо вход x=−320→−640 м.
-Проверка на широкой сетке повторяет все случаи проходов в
-любой из трёх схем поля плюс по одному изменившему исход лучу
-в каждой наблюдавшейся группе (пара, скорость, ион,
-ампервитки, исход до/после). Всю локальную сетку проверяем повторно.
-[Исходы и попарные переходы](evidence/r14/checks.json).
+Compare by full ray key. The half and far variants change the near-ship step from 0.25 to 0.125 m or the entrance from x = −320 to −640 m. The wide-grid repeats cover all crossings in any of the three polarity modes and one changed ray for each observed group (pair, speed, ion, ampere-turns, before/after outcome). The entire local grid is repeated. [Outcomes and paired transitions](evidence/r14/checks.json).
 
-Множество проходов не изменилось ни в одном численном повторе.
-На широкой сетке повторно проверены 528 разнесённых и 514
-компактных случаев на вариант. У встречной пары среди них
-менялись до двух категорий за повтор (не проходы), а несколько
-случаев меняли название первой детали. Исходная полярность
-в обеих широких подвыборках воспроизвела все сохранённые
-координаты и первые контакты точно. На всей локальной сетке
-категории сохранились.
+The set of crossings was unchanged in all numerical repeats. The wide-grid subsets cover 528 spaced and 514 compact cases per variant. Up to two non-crossing categories changed per repeat with opposing currents, and a few first-object labels changed. Baseline polarity reproduced saved coordinates and first contacts exactly in both wide subsets. All local outcome categories were unchanged.
 
 ```sh
 python tools/plot_r14.py docs/evidence/r14/checks.json docs/evidence/r14/outer-ring.svg

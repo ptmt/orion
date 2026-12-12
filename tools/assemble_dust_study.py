@@ -46,20 +46,20 @@ def monitor():
     return im
 
 im=Image.new('RGB',(W,H),bg); d=ImageDraw.Draw(im)
-label(d,(34,22),'ORION / ВИЗУАЛЬНЫЙ ЭКСПЕРИМЕНТ',cyan,16)
-label(d,(33,48),'След, которого не видно',fg,48,bold)
-label(d,(35,106),'Три момента: взгляд экипажа, сигнал прибора и осмотр поверхности.',muted,20,font)
+label(d,(34,22),'ORION / VISUAL STUDY',cyan,16)
+label(d,(33,48),'An impact you can\'t see',fg,48,bold)
+label(d,(35,106),'Three beats: a crew view, an instrument signal, and a surface inspection.',muted,20,font)
 d.line((34,145,1406,145),fill=grid,width=1)
 for name,x,y,title,desc,c in [
-    ('eye',34,164,'01   ИЛЛЮМИНАТОР','Ни видимого зерна, ни постановочной вспышки.',cyan),
-    ('sensor',736,164,'02   ДАТЧИК','Импульс замечен; причина ещё не установлена.',amber),
-    ('before',34,596,'03A  ДО / ОПОРНЫЙ КАДР','Одна и та же камера и скользящий свет.',cyan),
-    ('after',736,596,'03B  ПОСЛЕ / ОСМОТР','Изменился только локальный рельеф панели.',amber),
+    ('eye',34,164,'01   WINDOW','No visible grain or staged flash.',cyan),
+    ('sensor',736,164,'02   SENSOR','A transient is logged; the cause is unconfirmed.',amber),
+    ('before',34,596,'03A  BEFORE / REFERENCE FRAME','Same camera and grazing light.',cyan),
+    ('after',736,596,'03B  AFTER / INSPECTION','Only the panel\'s local surface relief changed.',amber),
 ]:
     label(d,(x,y),title,c,17)
     img=monitor() if name=='sensor' else ImageOps.fit(Image.open(p/(name+'.png')).convert('RGB'),(panelw,panelh))
     im.paste(img,(x,y+28)); d.rectangle((x,y+28,x+panelw-1,y+28+panelh-1),outline=grid,width=1)
     label(d,(x,y+412),desc,muted,16,font)
-label(d,(34,1040),'BLENDER / CYCLES     ·     СИГНАЛ И СЛЕД УСЛОВНЫЕ     ·     НЕ РАСЧЁТ ЩИТА',muted,13)
+label(d,(34,1040),'BLENDER / CYCLES     ·     SYNTHETIC SIGNAL AND MARK     ·     NOT A SHIELD ANALYSIS',muted,13)
 im.save(p/'Orion-Dust-Study.webp',quality=90,method=6)
 im.save(p/'Orion-Dust-Study.png',optimize=True)

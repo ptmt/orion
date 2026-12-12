@@ -1,41 +1,23 @@
-# R1: открытые проверки
+# R1: open checks
 
-Для экспериментов с геометрией или траекториями по возможности прикладываем подписанный рендер Blender к отчёту. Сравнения показываем в одном ракурсе; рендер не заменяет численные результаты.
+For geometry and trajectory studies, attach a labeled Blender render where practical. Show comparisons from the same camera. A render does not replace numerical evidence.
 
-- [ ] **Профиль полёта.** Сравнить 0,5c и 0,9c, включая разгон, крейсерский участок и торможение. Привязать нейтральный газ к выбранной линии зрения; пыль и редкие крупные зерна оценивать отдельно. Маршрут и скорость не выбраны.
-- [ ] **Экран 22 / 100 м.** Сравнить при одном допуске ориентации и механической юстировки; посчитать нагрузку на задний экран, а не только площадь переднего. 22 м в R0 — до защищаемой плоскости, не зазор между слоями. Чувствительность площади: 52/145 м² при ±2°, 38/55 м² при ±0,5°, 35/38 м² при ±0,1°.
-- [ ] **Резерв A + 3.** R1.5 не нашёл улучшения по двум критериям. Приостановить перебор токов в прежней геометрии; сначала сравнить материальный эталон без поля с типовыми первыми контактами по нагреву и вторичным частицам. Секционный перехват пока не выбран. Не фиксировать компоновку: оба варианта показали магнитную фокусировку в защищаемую зону. Рассчитать динамику переключения с взаимной индукцией, quench и отказами общих систем; проверенных неподвижных срезов A → B недостаточно.
-- [ ] **Тепло и поворот.** Разделить входящую энергию, локально выделившееся тепло и вторичное излучение. Проверить тень экрана и открытость радиаторов небу на крейсерском режиме и при начале торможения.
-- [ ] **Пассивная оптика.** Проверить чувствительность к редким крупным целям и фон от тёплых частей корабля. Для непрерывной защиты на неё не рассчитывать.
+- [ ] **Mission profile.** Compare 0.5c and 0.9c through acceleration, cruise, and braking. Constrain neutral gas along the selected line of sight; study dust and rare large grains separately. Neither route nor speed is selected.
+- [ ] **22 m versus 100 m screen spacing.** Compare at identical pointing and mechanical alignment tolerances, including load on the aft screen, not just the forward area. R0's 22 m is the distance to the protected plane, not the gap between layers. Projected area sensitivity: 52/145 m² at ±2°, 38/55 m² at ±0.5°, 35/38 m² at ±0.1°.
+- [ ] **A plus three backups.** R1.5 did not improve both criteria. Pause current sweeps in the old geometry; first compare a field-OFF material control with representative first contacts for heating and secondaries. A sectional interceptor has not been selected. Do not lock down either layout: both showed magnetic focusing into the protected zone. Analyze switching dynamics, mutual induction, quenches, and common-mode failures; static A → B snapshots are insufficient.
+- [ ] **Heat and turn-around.** Separate incident energy, local heat deposition, and secondary radiation. Check the screen shadow and radiator view during cruise and the start of braking.
+- [ ] **Passive optics.** Test sensitivity to rare large targets and background from warm parts of the spacecraft. Do not rely on optics for continuous protection.
 
-## Текущая проверка компоновки
+## Current packaging studies
 
-- [Форма катушек, криогенная мощность и нагрузка 1 g](r1-magnets-and-loads.md). Криостаты R0 выступают за экран; силовая схема ещё не проверена. Магнитная ветвь открыта. Для поднабора протонов 0,5c отдельно учтены незавершённые трассы; следующий физический тест сравнивает перенос частиц при ON/OFF на одной материальной геометрии.
+- [Coil shape, cryogenic power, and the 1 g load case](r1-magnets-and-loads.md). R0 cryostats protrude beyond the screen; no verified load path. Magnetic design remains open. Unfinished traces are reported separately for the 0.5c proton subset; the next physical test compares transport with field ON/OFF using identical material geometry.
+- [Cryocooler radiator dry fit](cryo-fin-study.md): rotating the panels cleared the D service blocks, but flanges block part of the view.
 
-- [Примерка радиатора криогеники](cryo-fin-study.md): поворот устранил пересечение с блоками D, но часть холодного обзора закрывают фланцы.
+## Completed studies
 
-## Выполнено в R1.1
-
-- [Статическая трассировка геометрии R0](r1-magnetic-trace.md): четыре пары по отдельности, тепловой и аварийный сценарии остаются открыты.
-
-## Выполнено в R1.2
-
-- [Сравнение шага резервов на наклонной сетке и первые статические срезы A → B](r1-layout-comparison.md).
-
-## Выполнено в R1.3
-
-- [Локальная сетка и 24 идеальных периферийных кольца](r1-peripheral-interception.md): кольца не меняют физическую модель; это проверка первого контакта и пересечений с компоновкой.
-
-## Выполнено в R1.4
-
-- [Две вариации знаков поля на локальной и широкой сетках](r1-field-variants.md): разворот переносит проходы, встречное включение перераспределяет нагрузку на оборудование.
-
-## Выполнено в R1.5
-
-- [Четыре промежуточных тока и контроль без поля](r1-current-sweep.md). Ни один профиль не уменьшил оба счёта на обеих сетках.
-
-## Выполнено в R1.6
-
-- [Согласованный экспорт контактов и первый прогон графитового эталона](r1-material-transport.md).
-  Следующий шаг: уточнить модель экспериментального пучка и угловой отклик,
-  затем задать материалы корпуса и связать перенос с парами контактов.
+- **R1.1:** [Static tracing on R0 geometry](r1-magnetic-trace.md): four pairs tested separately; thermal and failure cases remain open.
+- **R1.2:** [Backup-spacing comparison on a tilted grid and first static A → B snapshots](r1-layout-comparison.md).
+- **R1.3:** [Local grid and 24 ideal peripheral rings](r1-peripheral-interception.md). The rings change neither the field model nor the underlying traces; this is a first-contact and packaging check.
+- **R1.4:** [Two polarity variants on local and wide grids](r1-field-variants.md). Reversal relocates crossings; opposing energization redistributes equipment hits.
+- **R1.5:** [Four intermediate currents and a field-OFF control](r1-current-sweep.md). No profile reduced both counts on both grids.
+- **R1.6:** [Paired first-contact export and first graphite benchmark run](r1-material-transport.md). Next, refine the experimental beam and angular response, assign spacecraft materials, and connect transport to the paired contacts.

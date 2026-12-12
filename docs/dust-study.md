@@ -1,18 +1,18 @@
-# Кадровая проба: как заметить удар пыли
+# Shot study: noticing a dust impact
 
-![Orion: иллюминатор, сигнал, панель до и после](evidence/dust-study/Orion-Dust-Study.webp)
+![Orion: window, instrument signal, and panel before and after the event](evidence/dust-study/Orion-Dust-Study.webp)
 
-1. **Иллюминатор.** Тёмная кабина, слабая подсветка приборов, без видимого зерна и без нарисованной вспышки. Звёздное поле здесь условное, не расчёт аберрации. Ракурс продолжает кабину Lighting V2, но кадр перенесён с околоземного участка на крейсерский.
-2. **Прибор.** Носовой датчик регистрирует короткий импульс. Локализация, временная кривая и интерфейс поставлены вручную: это синтетическая экранная графика без физических единиц. По одному сигналу экипаж ещё не знает причину.
-3. **Осмотр (до и после).** Blender 4.3.2, Cycles. Камера, материал, экспозиция и скользящий свет фиксированы. Меняется только локальный рельеф условной наружной контрольной панели, кадры 1 и 2 в сцене осмотра. Свет выявляет след, а не имитирует энергию удара.
+1. **Window.** The cabin is dark, with dim instruments, no visible grain, and no staged flash. The star field is illustrative, not an aberration calculation. The camera follows the Lighting V2 cockpit study, but the shot moves from Earth orbit to cruise.
+2. **Instrument.** A nose sensor registers a short transient. Its location, time trace, and interface are hand-designed screen graphics with synthetic data and no physical units. The crew cannot identify the cause from a single signal.
+3. **Inspection (before and after).** Blender 4.3.2, Cycles. Camera, material, exposure, and grazing light stay fixed. Only the local surface relief on a notional external inspection panel changes, between frames 1 and 2 of the inspection scene. The light reveals the mark; it does not simulate impact energy.
 
-Предпочтительный монтаж: не показывать попадание. Дать приборному сигналу изменить внимание экипажа, а уверенность оставить на потом, до сравнения с опорным кадром. Это раскадровка из статических кадров, не смонтированный ролик.
+Preferred edit: don't show the impact. Let the signal redirect the crew's attention, and let the comparison with the reference frame establish what changed. This is a storyboard made from stills, not an edited video.
 
-Масштаб следа и его форма выбраны для читаемости. Здесь нет модели разрушения материала, частоты попаданий, тепла, работы магнитов или доказанной защиты экипажа. Инженерный статус остаётся в [R1.6](r1-material-transport.md).
+The mark's size and shape were chosen for legibility. There is no model here for material failure, impact rates, heating, magnetic performance, or crew protection. See [R1.6](r1-material-transport.md) for the engineering status.
 
-## Файлы и повтор рендера
+## Files and render replay
 
-[Редактируемая сцена Blender](../models/dust-study/Orion-Dust-Study.blend) содержит кабину и осмотр. При переключении кадра 1 на 2 в сцене осмотра меняется форма панели.
+The [editable Blender scene](../models/dust-study/Orion-Dust-Study.blend) contains the cabin and inspection. Switch from frame 1 to 2 in the inspection scene to change the panel's shape.
 
 ```sh
 blender -b models/dust-study/Orion-Dust-Study.blend -t 8 --python-exit-code 1 \
@@ -20,4 +20,4 @@ blender -b models/dust-study/Orion-Dust-Study.blend -t 8 --python-exit-code 1 \
 python tools/assemble_dust_study.py runs-dust
 ```
 
-Сборка листа требует Pillow и DejaVu Sans. Телеметрия рисуется при сборке листа и не входит в файл Blender.
+Board assembly requires Pillow and DejaVu Sans. The telemetry is drawn in the assembly step; it is not embedded in the Blender file.

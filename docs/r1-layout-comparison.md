@@ -1,84 +1,31 @@
-# R1.2: разнесённые и компактные резервы
+# R1.2: spaced and compact backups
 
-**Вывод.** Сближение резервов не устраняет проникновения: на этой
-сетке 29 проверенных траекторий пересекли защищаемую зону у R0,
-36 у компактного варианта. Поле может направлять внутрь ионы, которые
-без поля прошли бы мимо корабля. Пока не фиксируем шаг магнитов и не
-считаем R0 готовой схемой защиты.
+**Conclusion.** Moving the backups closer together does not eliminate penetration: on this grid, 29 test trajectories entered the protected zone in R0 and 36 in the compact layout. The field can draw in ions that would pass the spacecraft with the field off. Do not freeze magnet spacing or treat R0 as a finished shielding design.
 
-| Проходы внутрь радиуса 3 м в плоскости x=22 | A | B | C | D | Всего |
+| Crossings within radius 3 m at x = 22 m | A | B | C | D | Total |
 |---|---:|---:|---:|---:|---:|
-| Разнесённые сборки R0 | 8 | 4 | 9 | 8 | 29 |
-| Компактные сборки | 10 | 6 | 9 | 11 | 36 |
+| Spaced R0 assemblies | 8 | 4 | 9 | 8 | 29 |
+| Compact assemblies | 10 | 6 | 9 | 11 | 36 |
 
-В каждой строке 8 000 траекторий, включая 2 000 нейтральных
-контролей. Среди проникновений 27/30 при 0,9c; **все** они с
-внешнего кольца 4,5 м. При 0,5c проникновений 2/6; два компактных
-случая начались на кольце 2,95 м. Все 65 проходов сохраняются
-при шаге вдвое меньше, при сдвиге запуска с −320 до −640 м
-и при дополнительном бюджете пути 240 м. Без поправки дальнего поля
-сменили категорию 273/269 лучей; с поправкой при переносе запуска
-ни одна категория не поменялась. Увеличение бюджета разрешило
-182/194 случая, но осталось 211/222 незавершённых траекторий.
-Поведение вне выбранной сетки неизвестно.
+Each row covers 8,000 trajectories, including 2,000 neutral controls. The 0.9c cases account for 27/30 crossings, **all** from the outer 4.5 m ring. At 0.5c the counts are 2/6; two compact cases started on the 2.95 m ring. All 65 crossings persist with half the step, shifting the launch plane from −320 to −640 m, or allowing an additional 240 m of path. Without the far-field correction, 273/269 rays changed category when moved farther back; with the correction, no categories changed. The longer path resolved 182/194 cases, but 211/222 trajectories remained unfinished. Behavior outside this grid is unknown.
 
-[Траектория He⁺ и нейтральный контроль](evidence/r12/a-helium-example.svg)
-показывают механизм. Луч стартует с одной и той же асимптотической
-прямой (+4,5 м на x=0, наклон −2° по y). При 0,9c поле A на
-30 МА·виток заводит He⁺ за экран до радиуса 2,62 м вместо
-баллистических 3,73 м. Ни тот, ни другой луч не встречает экран или
-другую сетку до контрольной плоскости. Первое попадание в кронштейн
-или корпус магнита в других случаях не засчитываем как защиту:
-геометрия не измеряет вторичную радиацию. Пассивный экран нужен для
-нейтральной компоненты и пыли, но и его существующая геометрическая
-тень недостаточна как критерий для заряженной компоненты.
+[An He⁺ trajectory and its neutral control](evidence/r12/a-helium-example.svg) show the mechanism. Both share the same asymptotic line (aim at +4.5 m when x = 0; −2° tilt in y). At 0.9c, channel A at 30 MA-turns brings He⁺ behind the nose screen to radius 2.62 m instead of the ballistic 3.73 m. Neither ray hits a screen or other mesh before the reference plane. A first hit on a bracket or magnet case in another run does not count as protection: geometry does not estimate secondary radiation. A passive screen remains necessary for neutrals and dust, but its current geometric shadow is not enough to judge protection against the charged component.
 
-## Что сравниваем
+## What was compared
 
-Носовой экран, перехватчик, ловушка, силовые фермы и защищаемая
-плоскость R0 одинаковы. В компактном варианте целиком сдвинуты
-три резервные сборки, включая местные сервисные блоки; A остаётся
-при x = 3,26 м. Координаты центров A/B/C/D: 3,26/6,63/10,00/13,37 м
-в R0 и 3,26/5,86/8,46/11,06 м в компактном варианте. Шаг вдоль оси
-3,37 → 2,60 м; последний резерв ближе к носу на 2,31 м. Это
-параметрический эксперимент, не монтажная компоновка. Фермы и
-подводы не перекомпонованы, зазоры, силовые нагрузки, взаимная
-индукция и распространение отказов не верифицированы.
+The nose screen, interceptor, catcher, trusses, and R0 protected plane stay fixed. In the compact variant, the three backup assemblies move as units, including their local service blocks. A stays at x = 3.26 m. The A/B/C/D centers are 3.26/6.63/10.00/13.37 m in R0 and 3.26/5.86/8.46/11.06 m in the compact layout. The axial pitch drops from 3.37 to 2.60 m; the last backup moves 2.31 m toward the nose. This is a parametric experiment, not an installation layout. Trusses and feeds were not repackaged; clearances, loads, mutual induction, and failure propagation remain unverified.
 
-Включается ровно одна пара. У обеих токовых нитей этой пары по
-30 или 100 МА·виток, только как численные значения. H⁺, He⁺,
-He²⁺ при 0,5c и 0,9c; нейтральные H и He с той же геометрией
-полёта служат контролем баллистики. Пять направлений: по оси
-и отклонения на 2° в обе стороны по y и z. 25 прицельных лучей на
-направление: центр и три кольца (1,5; 2,95; 4,5 м, по восемь лучей
-на кольцо). Координаты определены пересечением невозмущённой
-прямой с x=0, а не с плоскостью запуска. Лучи не взвешены по площади
-и не дают вероятности или доли потока.
+Only one pair is energized at a time. Both filaments in that pair carry 30 or 100 MA-turns as numerical test values. The test uses H⁺, He⁺, and He²⁺ at 0.5c and 0.9c, with neutral H and He on the same geometry as ballistic controls. Five directions: axial and ±2° in y or z. There are 25 aim points per direction: the center and three rings at 1.5, 2.95, and 4.5 m, eight rays each. The aim point is the unperturbed line's crossing at x = 0, not its launch-plane position. Rays are not area-weighted and do not give probabilities or flux fractions.
 
-Начальные точка и направление учитывают дальнее поле до плоскости
-запуска в первом порядке: интеграл магнитного отклонения вдоль
-невозмущённой траектории и его первый момент. Заменой переменной
-полубесконечный интеграл сводится к конечному интервалу; встроенный
-тест проверяет оба момента на аналитической зависимости 1/|x|³.
-Тест угловой сетки проверяет баллистическую точку прицеливания.
+The starting point and direction include a first-order far-field correction: integrated magnetic deflection along the unperturbed trajectory and its first moment. A change of variable maps the semi-infinite integral to a finite interval. The self-test checks both moments against an analytic 1/|x|³ profile. The angular-grid test checks the ballistic aim point.
 
-Первое пересечение с сеткой Blender прекращает расчёт. Проход через
-радиус 3 м в плоскости x=22 считается проникновением в расчётную
-зону, а не измеренной дозой. Проход вне радиуса не равен безопасному
-отводу, пересечение обратной контрольной плоскости x=−120 м не
-доказывает ухода на бесконечность, а исчерпание бюджета пути помечено
-как «не разрешено». Коллизии работают по хорде шага. Нет рассеяния,
-вторичных частиц, нагрева, динамики тока или защиты от цельной пыли.
+The first Blender mesh intersection stops each trace. Crossing within radius 3 m at x = 22 m counts as penetration of the modeled zone, not measured dose. Crossing outside the radius does not mean safe deflection. Crossing back at x = −120 m does not prove escape to infinity. An exhausted path budget is reported as unresolved. Collision checks use the step chord. This study does not include scattering, secondaries, heating, current dynamics, or whole dust grains.
 
-## Переключение A → B: неподвижные срезы поля
+## Switching A → B: static field snapshots
 
-Для R0 отдельно проверены состояния A/B 100/0, 75/25, 50/50,
-25/75 и 0/100 МА·виток на нить, а также обе пары выключены.
-На состояние 375 лучей при 0,9c. Складываются поля идеальных
-токовых нитей; включение обеих пар не означает, что такая схема
-питания реализуема.
+Separate R0 cases use A/B at 100/0, 75/25, 50/50, 25/75, and 0/100 MA-turns per filament, plus both off. Each state has 375 rays at 0.9c. The ideal filament fields are superposed; energizing both pairs in the model does not establish a realizable power architecture.
 
-| Токи A/B, МА·виток на нить | Проходы | Из них отсутствовали при обоих одиночных состояниях |
+| A/B, MA-turns per filament | Crossings | Absent in both single-channel states |
 |---|---:|---:|
 | 100/0 | 1 | 0 |
 | 75/25 | 3 | 2 |
@@ -87,26 +34,13 @@ He²⁺ при 0,5c и 0,9c; нейтральные H и He с той же ге�
 | 0/100 | 1 | 0 |
 | 0/0 | 0 | 0 |
 
-Дополнительные случаи относятся к He⁺ с внешнего кольца; при
-половинном шаге ни один из этих исходов не изменился. При 0/0 эти
-баллистические лучи либо встречают геометрию, либо проходят мимо
-радиуса 3 м. Ноль на сетке при 0/0 **не** означает безопасного
-обесточивания: нет транспорта через материалы, вторичных частиц
-и дозиметрии. Здесь нет модели снятия и набора тока, индуцированных
-полей, нагрева или quench. Вывод узкий: хороших стационарных
-концов недостаточно для обоснования перехода. Проверять нужно
-и промежуточные комбинации токов, а не только время без поля.
+The extra crossings are He⁺ from the outer ring; none changed at half step. At 0/0 these ballistic rays hit geometry or miss the 3 m radius. Zero grid crossings at 0/0 **do not** mean a safe power-down: material transport, secondary particles, and dosimetry are absent. The model omits current ramps, induced fields, heating, and quenches. The narrow takeaway: good static endpoints do not validate a transition. Test intermediate combinations, not just time with no field.
 
-**Что поправить перед моделью отказа.** Расширить сетку лучей
-вокруг найденных проходов по азимуту, радиусу и углу; отдельно
-оценить геометрию периферийного перехвата и попадания по корпусу.
-Затем сравнивать аварийные профили токов на вариантах, которые
-не фокусируют внешний поток в защищаемый объём.
+**Before failure modeling:** refine the ray grid in azimuth, radius, and angle near the crossings; separately examine space for peripheral interception and impacts on the hull. Then compare emergency current profiles on layouts that do not focus the outer flow into the protected volume.
 
-## Воспроизведение
+## Reproduce
 
-Blender 4.3.2, из корня репозитория:
-
+Blender 4.3.2, from the repository root:
 ```sh
 mkdir -p runs
 for layout in spaced compact; do
@@ -136,11 +70,6 @@ done
 python tools/summarize_r12.py runs
 ```
 
-Базовый запуск x=−320 м, шаг 0,25 м вблизи корабля, бюджет длины
-пути |x запуска|+240 м. На дальних участках шаг увеличивается до
-4 м. Изменения сравниваются попарно по идентификаторам лучей.
+Baseline: x = −320 m launch, 0.25 m near-ship step, and path budget |x_launch| + 240 m. Far from the spacecraft the step grows to 4 m. Runs are compared pairwise by ray ID.
 
-Проверка совместимости: 476 записей R1.1 для A при исходных
-параметрах совпали побайтно с опубликованными. См.
-[машиночитаемые результаты](evidence/r12/checks.json) и
-[координаты примера](evidence/r12/a-helium-example.csv).
+Compatibility check: 476 R1.1 channel-A records at the original settings matched the published records byte for byte. See [machine-readable results](evidence/r12/checks.json) and [example coordinates](evidence/r12/a-helium-example.csv).

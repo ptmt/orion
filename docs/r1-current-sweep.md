@@ -1,94 +1,42 @@
-# R1.5: промежуточные токи двух обмоток
+# R1.5: intermediate currents in the two windings
 
-**Решение: остановить перебор токов на этой геометрии.**
-Ни один из четырёх вариантов не улучшил одновременно проходы
-и первые попадания в оборудование на обеих сетках. На широкой
-сетке каждый дал больше попаданий по магнитам и фермам, чем
-исходный режим. Это практический тупик для текущего способа
-поиска, а не доказательство, что никакое поле не поможет.
+**Decision: stop sweeping currents in this geometry.** None of the four variants reduced protected-zone crossings and first hits on equipment on both grids. On the wide grid, each raised magnet and truss hits relative to baseline. This is a practical dead end for the current search strategy, not proof that no field can help.
 
-| Ток верх / низ | Разнесённая: проходы / оборудование | Компактная: проходы / оборудование |
+| Upper/lower current | Spaced: crossings / equipment | Compact: crossings / equipment |
 |---|---:|---:|
-| +1 / +1, исходная | 29 / 284 | 36 / 257 |
-| +1 / +0,50 | 37 / 360 | 33 / 350 |
+| +1 / +1, baseline | 29 / 284 | 36 / 257 |
+| +1 / +0.50 | 37 / 360 | 33 / 350 |
 | +1 / 0 | 4 / 536 | 3 / 512 |
-| +1 / −0,50 | 10 / 648 | 13 / 612 |
-| +0,75 / +0,75 | 66 / 389 | 53 / 380 |
-| 0 / 0, прямолинейный контроль | 0 / 480 | 0 / 480 |
+| +1 / −0.50 | 10 / 648 | 13 / 612 |
+| +0.75 / +0.75 | 66 / 389 | 53 / 380 |
+| 0 / 0, ballistic control | 0 / 480 | 0 / 480 |
 
-Здесь 6 000 заряженных тестов на компоновку, при 0,5c и 0,9c.
-У варианта +1 / 0 прошли 4 и 3 луча, но два и один из них
-соответственно **новые** относительно исходного поля.
-Из лучей, которые исходно вышли мимо защищаемого радиуса,
-221 / 208 перенаправлены в магниты или фермы. На локальной
-сетке тот же вариант улучшил **оба** счёта: 533/520 → 55/343
-и 527/535 → 57/316. Это ещё один прямой пример того,
-почему нельзя выбирать поле только возле известных проходов.
+There are 6,000 charged test rays per layout at 0.5c and 0.9c. The +1 / 0 variant yields four and three crossings, respectively, including two and one **new** relative to baseline. Of rays that originally passed outside the protected radius, 221 / 208 move into magnets or trusses. The same variant improves **both** counts on the local grid: 533/520 → 55/343 and 527/535 → 57/316. This is another example of why a field cannot be selected just around known crossings.
 
-В контроле без поля из 6 000 лучей на каждой компоновке
-4 080 первым делом встречают нос, 480 встречают оборудование,
-1 440 проходят мимо защищаемого радиуса. Ноль прямых проходов
-в этом тесте **не** означает, что достаточно пассивного щита:
-геометрический решатель прекращает трассировку на первом
-контакте и не видит прошедшие первичные частицы и вторичный
-каскад.
+In the field-OFF control, 4,080 of 6,000 rays per layout hit the nose first, 480 hit equipment, and 1,440 pass outside the protected radius. Zero direct crossings in this test **do not** show that passive shielding is sufficient. The geometric solver stops at the first contact and cannot see transmitted primaries or a secondary cascade.
 
-### Что проверять вместо новых токов
+### What to check instead of more current profiles
 
-Начать с материального эталона «щит без поля» и одинакового
-набора входов при 0,5c и 0,9c: носовой контакт и периферийные
-контакты, в том числе с криостатом, силовой связью и обмоткой.
-Зафиксировать материал, его поверхностную плотность, углы
-падения и направление на жилой объём. Считать отдельно
-энергию, выделившуюся в детали, и спектр/энергию первичных
-и вторичных частиц, дошедших за неё. Сначала проверить
-транспорт на простом эталоне с опубликованными измерениями.
-Дальше уже можно сравнивать вариант с полем и без поля
-по полезному показателю, а не по тому, в какую сетку вошёл луч.
-Для мотивировки, а не переноса чисел: в
-[исследовании NASA MAARSS, §13](https://www.nasa.gov/wp-content/uploads/2017/07/niac_2012_phaseii_westover_radiationprotectionandarchitecture_tagged.pdf#page=60)
-поле возвращало часть частиц после взаимодействия с деталями
-в сторону жилых модулей. Спектр и геометрия там другие;
-расчёта дозы Orion это не заменяет.
+Start with a material benchmark for the screen without a field and identical inputs at 0.5c and 0.9c: nose and peripheral contacts, including a cryostat, structural connection, and winding. Specify the material, areal density, incidence angles, and direction toward the habitat. Tally energy deposited in each part separately from the spectrum and energy of primaries and secondaries that emerge downstream. Validate transport against a simple benchmark with published measurements before comparing field-ON and field-OFF using a physical metric rather than the identity of the first mesh hit. For motivation, not numerical transfer, [NASA's MAARSS study, §13](https://www.nasa.gov/wp-content/uploads/2017/07/niac_2012_phaseii_westover_radiationprotectionandarchitecture_tagged.pdf#page=60) found that a field can redirect particles toward habitation modules after interactions with components. Its spectrum and geometry differ; it is not an Orion dose calculation.
 
-## Что сравниваем
+## What was compared
 
-Геометрия, обе компоновки и отдельное включение пар A/B/C/D
-те же, что в [R1.4](r1-field-variants.md). Добавочных колец нет.
-В каждой активной паре коэффициенты умножают прежние точки
-30 и 100 МА·виток на нить:
+Geometry, both layouts, and individual channel activation are unchanged from [R1.4](r1-field-variants.md). No rings were added. In each active pair, multiply the earlier 30 and 100 MA-turns per filament by these factors:
 
-| Профиль | Верх / низ | Роль |
+| Profile | Upper/lower | Role |
 |---|---:|---|
-| `trim_plus` | +1 / +0,50 | слабее нижняя, направление прежнее |
-| `upper_only` | +1 / 0 | нижняя без тока, её корпус на месте |
-| `trim_minus` | +1 / −0,50 | слабее нижняя, направление встречное |
-| `matched_same` | +0,75 / +0,75 | симметричный контроль с той же суммой модулей, что у ±0,50 |
+| `trim_plus` | +1 / +0.50 | Weaker lower winding, original direction |
+| `upper_only` | +1 / 0 | Lower winding off; housing left in place |
+| `trim_minus` | +1 / −0.50 | Weaker lower winding, opposing direction |
+| `matched_same` | +0.75 / +0.75 | Symmetric control with the same sum of magnitudes as either half-strength trim |
 
-Это варианты заданных токов, а не схема питания, quench или
-модель запасённой энергии. Ограничение по току то же, но сравнение
-не нормировано по мощности, массе или усилиям в обмотках.
-Оценка та же: проходы через защищаемую плоскость и первые
-попадания по магнитам/фермам. Числа описывают сетку, а не
-естественное распределение частиц. Успех предварительного
-скрининга требует уменьшить оба счёта на **обеих** сетках
-отдельно для одной компоновки. Даже такой результат
-не даёт допуска к проектированию, если остаются проходы,
-неразрешённые лучи или новые попадания в оборудование.
+These are prescribed currents, not a power architecture, quench model, or stored-energy calculation. The current limit is the same, but the comparison is not normalized by power, mass, or winding forces. The metrics remain crossings of the protected section and first hits on magnets or trusses. Counts describe the test grid, not the natural distribution of particles. To pass this preliminary screen, a configuration must reduce both counts on **both** grids for one layout. Even that does not establish a viable design if crossings, unresolved rays, or new equipment hits remain.
 
-Контроль «без поля» получен из существующих нейтральных
-лучей с теми же входными координатами и скоростями.
-Кратности исходных заряженных тестов сохранены. Так получаем
-прямолинейный первый контакт в тех же координатах, без
-предположения, что поверхность поглощает частицу или что
-после неё не будет вторичного излучения.
+The field-OFF control reuses neutral rays with identical incoming coordinates and speeds. The multiplicities of the original charged tests are preserved. This gives straight-line first contacts at matching coordinates without assuming the surface absorbs the particle or emits no secondaries.
 
-## Воспроизведение
+## Reproduce
 
-Blender 4.3.2. Сначала получить базовые CSV, описанные в
-[R1.2](r1-layout-comparison.md) и [R1.3](r1-peripheral-interception.md).
-Каталоги ниже обозначены `runs-r12` и `runs-r13`. Из корня:
-
+Blender 4.3.2. First generate the baseline CSVs from [R1.2](r1-layout-comparison.md) and [R1.3](r1-peripheral-interception.md), referred to below as `runs-r12` and `runs-r13`. Run from the repository root:
 ```sh
 mkdir -p runs-r15
 run() {
@@ -122,23 +70,6 @@ done
 python tools/summarize_r15.py runs-r15 runs-r12 runs-r13
 ```
 
-Базовый шаг 0,25 м в ближней зоне и вход x=−320 м;
-повторы меняют один параметр. Проверка охватывает всю локальную
-сетку и выбранные широкие случаи: все проходы в исходном
-режиме или любом из четырёх вариантов плюс детерминированные
-примеры изменившихся категорий, включая переадресацию
-в оборудование. Сравнение точного поля по сегментам проверено
-на прежней реализации, в том числе вблизи нитей и далеко перед
-кораблём; ускорение вычислений не меняет модель поля.
-[Машиночитаемые результаты](evidence/r15/checks.json).
+The baseline near-ship step is 0.25 m and the entrance is x = −320 m. Each repeat varies one parameter. Checks cover the entire local grid and selected wide-grid cases: all crossings in baseline or any variant, plus deterministic examples of changed categories, including new equipment hits. Exact segment fields were checked against the previous implementation both near the filaments and far ahead of the spacecraft. The speedup does not change the field model. [Machine-readable results](evidence/r15/checks.json).
 
-На широкой сетке повторно проверены 625 разнесённых
-и 635 компактных лучей на профиль. Ни один проход на
-этих подвыборках не изменился. При половинном шаге меняются
-до четырёх исходов на широкую подвыборку. На полной локальной
-сетке половинный шаг меняет принадлежность к проходам у двух
-лучей в двух отдельных сравнениях; перенос входа не меняет
-локальных проходов. Исходная полярность воспроизвела все
-координаты до сохранённой точности и те же первые контакты
-в обеих широких подвыборках. Это проверяет численную
-устойчивость вывода, а не физическую полноту модели.
+The wide-grid repeats use 625 spaced and 635 compact rays per profile. No crossing changed in these subsets. Up to four outcomes per wide subset changed at half step. On the full local grid, half-step repeats changed crossing status for two rays in two separate comparisons; changing the entrance did not change local crossings. Baseline polarity reproduced all coordinates to saved precision and all first contacts in both wide subsets. This tests numerical stability, not the physical completeness of the model.
