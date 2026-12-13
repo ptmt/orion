@@ -1,0 +1,36 @@
+# Orion exterior: a render candidate, not an engineering freeze
+
+![Three views of the Orion exterior](evidence/exterior/Orion-Exterior.webp)
+
+[Editable Blender scene](../models/exterior/Orion-Exterior.blend) · [Fore quarter](evidence/exterior/fore.webp) · [Side elevation](evidence/exterior/side.webp) · [Aft quarter](evidence/exterior/aft.webp)
+
+Use this one silhouette for the next set of shots. It is the approximately 56 m Layout A ship with the four visible racetrack coil channels from R0 and the shorter, wider cryocooler panels. A blunt segmented shield reads from the front; the exposed coils, pale cabin and long low radiator wings read in profile; the aft end is a dark propulsion envelope, not a designed nozzle. No exhaust or invented magnetic glow. Keep the existing component datums rather than resizing the ship separately for each shot.
+
+**What is locked for the shots:** the Ø8.2 m nominal nose disk, four coil groups, central cabin, short top/bottom cryocooler panels, long aft radiator wings and aft machinery envelope. These are editorial dimensions. They are not certified for flight. The combined geometry retains the Layout A nose at x = 0, not the standalone R0 nose or catcher. The unconnected legacy R0 hot-return guides and schematic witness hoop are hidden for the shots, not removed from the underlying studies. The extension strips use the same material as the rest of each cool radiator.
+
+**What stays deliberately unresolved:** the cabin's load path, the radiators' survivability, real magnetic performance, braking, propulsion, and the energy store. The aft area contains an unallocated systems bay. Antimatter is an optional story premise, not a settled fuel architecture; no trapping or reservoir hardware is implied by any exterior detail.
+
+## Production backlog
+
+| Priority | System | Already touched | Open next step / what counts as done |
+|---|---|---|---|
+| P0, before engineering freeze | Frame, mounts and mass | The cabin interrupts the drawn longerons over 7.7 m. The [tube comparison](cabin-bridge-sizing.md) used 100 t as an illustration, not a mass estimate. | Compare an inboard spine with cabin ring pickups. Draw both end adapters, the R0-to-Layout-A pickup and aft thrust-frame joint. Build a station-by-station component mass and transverse center table. Check paired acceleration/braking load cases at 0.5 g, with 1 g as comparison; include eccentricity and restraint in two axes. |
+| P0 | Passive shield and neutral debris | R0 sized an ideal disk and drew passive layers. This gives geometric shadow, not dust protection. | Define route and loss budget; separate gas and dust erosion from rare large grains. Compare candidate passive layers for deposited heat, transmitted secondaries and material loss through arrival. Establish a braking/attitude envelope before deciding which faces need protection. |
+| P0 | Active ion shield and reserves | A/B/C/D racetracks exist in Blender. In prior tests fewer hardware hits did not mean fewer protected-section crossings. | Compare field-off and field-on against the same physical aperture and geometry. Report crossings, hits, unresolved rays and secondaries, including loss of a channel; do not treat neutral grains as deflected. Establish whether three reserve channels are useful before committing to their mass or standby draw. |
+| P0 | Cooling and radiator deployment | The wider cool panels give about 4.28 kW directly to space at 275 K against an illustrative 4.05 kW rejection load; the long hot wings are separate. | Specify the hot shield/drive loop, warm reject loop and 20 K cold stage separately. Install candidate supports and headers in the geometry and rerun interference and paired view checks; then model net exchange and cold feedback. Test wing shadow during cruise and braking. Estimate steady, ramp and fault heat independently. |
+| P0 | Propulsion and braking | [Flight profiles](flight-acceleration.md) describe kinematics only. At 0.5 g the 4.37 ly profile reaches 0.883c and immediately brakes. | Define thrust direction in both halves, plausible power and reaction mass, mass vs. time, waste heat, and how the leading end stays protected while braking. Choose the propulsion architecture only when these budgets close at concept level. |
+| P1, after power and thrust envelope | Energy store / optional antimatter premise | No containment, life, inventory, or power conversion design. A bay is reserved, not allocated. | Keep an opaque, replaceable story envelope for now. Decide how much fictional license is acceptable; give the bay only external requirements (volume, mass, heat interface, isolation and failure behavior). If the story needs magnets here, distinguish the speculative energy-store system from the forward ion-deflection coils. Do not design exterior detail around unverified containment. |
+| P1 | Cabin and operations | An exterior volume and a [dust inspection scene](dust-study.md), not a final pressure vessel or cockpit. | Choose which instruments and inspections carry the story; keep window placement consistent with forward protection. Reserve volume for crew, supplies and redundancy after the structural cutaway. |
+| P2, shot work | Finishes and lighting | Three cameras shared by one editable scene, with no geometry swaps. | Pick the hero composition, then add paint wear, credible servicing seams, controlled highlights and a scale cue only where visible in frame. Keep the exact exported board, stills, and scene. |
+
+For the next modeling pass, start with the cabin joint and engine/thrust interfaces. Those can move real geometry; cosmetic detailing can safely follow without turning every study into a re-render.
+
+## Reproduce the plates
+
+The three camera markers are at frames 1, 101 and 201. Cycles uses a hard key plus deliberate film fill and no planetary background. Run from the repository root with Blender 4.3 and Pillow. Use the same verified DejaVu Sans regular/bold faces; set `ORION_FONT_DIR` if they are installed elsewhere.
+
+```sh
+blender -b -t 10 --python-exit-code 1 --python tools/render_exterior.py -- \
+  models/cryo-fin-area/Orion-Cryo-Fin-Area.blend /tmp/orion-exterior
+python tools/assemble_exterior.py /tmp/orion-exterior
+```

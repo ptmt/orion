@@ -9,6 +9,7 @@ Orion is a sublight spacecraft study and a concept for a short film. The models 
 - [R0 on-axis field data](tools/field-probe.json). The on-axis integral does not establish coverage across the aperture.
 - [R1 roadmap](docs/roadmap.md): analyses to run before locking down the geometry.
 - [An impact you can't see](docs/dust-study.md): a window, an instrument signal, and a panel inspection in Blender.
+- [Exterior render candidate and system TODO](docs/exterior-design.md): three cameras, one editable ship, and what is not designed yet.
 - [Whole spacecraft: Layout A](docs/systems-layout.md): screen shadow, radiators, and propulsion bay, with a render and Blender scene.
 - [Flight profiles at 0.50–1.00 g](docs/flight-acceleration.md): travel times and axial loads over 4.37 light-years.
 - [Cabin bridge sizing example](docs/cabin-bridge-sizing.md): estimated steel tube walls and mass under axial compression.
