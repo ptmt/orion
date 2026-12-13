@@ -2,7 +2,7 @@
 
 ![Three views of the Orion exterior](evidence/exterior/Orion-Exterior.webp)
 
-[Editable Blender scene](../models/exterior/Orion-Exterior.blend) · [Fore quarter](evidence/exterior/fore.webp) · [Side elevation](evidence/exterior/side.webp) · [Aft quarter](evidence/exterior/aft.webp)
+[Editable Blender scene](../models/exterior/Orion-Exterior.blend) · [Fore quarter](evidence/exterior/fore.webp) · [Side profile](evidence/exterior/side.webp) · [Aft quarter](evidence/exterior/aft.webp)
 
 Use this one silhouette for the next set of shots. It is the approximately 56 m Layout A ship with the four visible racetrack coil channels from R0 and the shorter, wider cryocooler panels. A blunt segmented shield reads from the front; the exposed coils, pale cabin and long low radiator wings read in profile; the aft end is a dark propulsion envelope, not a designed nozzle. No exhaust or invented magnetic glow. Keep the existing component datums rather than resizing the ship separately for each shot.
 
@@ -25,9 +25,25 @@ Use this one silhouette for the next set of shots. It is the approximately 56 m 
 
 For the next modeling pass, start with the cabin joint and engine/thrust interfaces. Those can move real geometry; cosmetic detailing can safely follow without turning every study into a re-render.
 
-## Reproduce the plates
+## Render from the saved scene
 
-The three camera markers are at frames 1, 101 and 201. Cycles uses a hard key plus deliberate film fill and no planetary background. Run from the repository root with Blender 4.3 and Pillow. Use the same verified DejaVu Sans regular/bold faces; set `ORION_FONT_DIR` if they are installed elsewhere.
+Open [Orion-Exterior.blend](../models/exterior/Orion-Exterior.blend). Set the frame first, then set **Output Properties → Format → Resolution** to the selected dimensions at **100%**. The frame markers switch cameras, but not output dimensions. The file opens at frame 1 in the quarter-view format.
+
+| Shot | Frame | Published raster | 2× raster, same framing |
+|---|---:|---:|---:|
+| Fore quarter | 1 | 1920 × 1080 | 3840 × 2160 |
+| Side profile | 101 | 1920 × 740 | 3840 × 1480 |
+| Aft quarter | 201 | 1920 × 1080 | 3840 × 2160 |
+
+The side camera is orthographic with a slight downward pitch (4.9°). Use it for film composition, not for engineering measurements. For a new angle, duplicate a camera in your working copy and check the full ship in the camera frame before rendering. Keep any structural cutaway separate from these film shots.
+
+For a quick quality check, render two copies of the same small region of the fore shot at the intended output resolution. Pick a region that includes a shield panel, a coil edge and thin truss. Compare the published settings (64 Cycles samples, adaptive noise threshold 0.026, denoising off) against an initial trial of 256 samples and threshold 0.01 with denoising still off. Keep the camera, lighting and exposure fixed. Clear the region before rendering the full frame. The trial is a starting point, not a measured improvement.
+
+Save a transparent RGBA PNG for compositing. The published WebPs use a dark blue background; the board also crops and rescales the shots.
+
+## Rebuild the published plates
+
+The builder takes the wider-fin dry-fit as input and creates the film lighting, materials and cameras. To render a variation of the saved exterior, use the steps above instead of running the builder on it. Run the following from the repository root with Blender 4.3 and Pillow. Use the same verified DejaVu Sans regular/bold faces; set `ORION_FONT_DIR` if they are installed elsewhere.
 
 ```sh
 blender -b -t 10 --python-exit-code 1 --python tools/render_exterior.py -- \
