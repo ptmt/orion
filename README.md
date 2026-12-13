@@ -11,6 +11,7 @@ Orion is a sublight spacecraft study and a concept for a short film. The models 
 - [An impact you can't see](docs/dust-study.md): a window, an instrument signal, and a panel inspection in Blender.
 - [Whole spacecraft: Layout A](docs/systems-layout.md): screen shadow, radiators, and propulsion bay, with a render and Blender scene.
 - [Flight profiles at 0.50–1.00 g](docs/flight-acceleration.md): travel times and axial loads over 4.37 light-years.
+- [Cabin bridge sizing example](docs/cabin-bridge-sizing.md): estimated steel tube walls and mass under axial compression.
 - [Coils, cryogenic power, and the 1 g load case](docs/r1-magnets-and-loads.md).
 - [Cryocooler radiator dry fit](docs/cryo-fin-study.md).
 - [Cryocooler radiator area trade](docs/cryo-fin-area.md).
