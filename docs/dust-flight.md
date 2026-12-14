@@ -29,6 +29,8 @@ For an interval ds of the path in the ambient rest frame, the column addition is
 
 [Hoang et al.](https://arxiv.org/abs/1608.05284) distinguish dust erosion and gas interaction and provide a literature benchmark at 0.2c; the published erosion depth is not extrapolated to 0.883c here. The Blender scene animates a **procedural wear illustration** driven by relative cumulative dust energy, preserving the underlying hull and camera. Its spots, depth and color are art direction. No lost hardware or crater size is inferred. Frames 1/121/241 show the three stages; the animation is set up, with only the three stills rendered. The original hero scene is unchanged.
 
+See the [equal-column patch sensitivity](dust-patch-exposure.md) for a matched fore/aft comparison and face-specific incident spectra.
+
 ## Hull arrival and ten-person crew
 
 Physical hull arrival, dose, dose equivalent and crew survival remain null in the data. A real outcome model needs route column and grain-size distributions, empirical or modeled material loss and penetration, a transport calculation for transmitted primaries and secondaries through geometry into occupied compartments, and dose-rate and occupancy history. See [NASA's description of space-radiation dose and secondary production](https://ntrs.nasa.gov/api/citations/20230015089/downloads/GCR%20Simulator%20v14a.pdf#page=3). Treat pressure or thermal failure as shared events, not ten independent coin flips. Calibrate those hazards before claiming survival odds.

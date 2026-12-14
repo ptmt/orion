@@ -1,0 +1,1385 @@
+{
+  "uniform": {
+    "profile": "uniform",
+    "density_intervals": [
+      [
+        0,
+        1,
+        0.2
+      ]
+    ],
+    "whole": {
+      "H_nuclei_m2": 8.26867843303562e+21,
+      "dust_kg_m2": 1.9362521957853273e-07,
+      "gas_incident_J_m2": 981293040679.2097,
+      "dust_incident_J_m2": 9812930406.792097,
+      "incoming_H_bins": [
+        {
+          "lo_MeV": 0,
+          "hi_MeV": 10,
+          "H_nuclei_m2": 7.814153176420906e+19
+        },
+        {
+          "lo_MeV": 10,
+          "hi_MeV": 100,
+          "H_nuclei_m2": 7.032737858778927e+20
+        },
+        {
+          "lo_MeV": 100,
+          "hi_MeV": 300,
+          "H_nuclei_m2": 1.5628306352842012e+21
+        },
+        {
+          "lo_MeV": 300,
+          "hi_MeV": 600,
+          "H_nuclei_m2": 2.344245952926304e+21
+        },
+        {
+          "lo_MeV": 600,
+          "hi_MeV": 1200,
+          "H_nuclei_m2": 3.5801865271830124e+21
+        }
+      ]
+    },
+    "flip": {
+      "fore": {
+        "H_nuclei_m2": 4.13433921651781e+21,
+        "dust_kg_m2": 9.681260978926636e-08,
+        "gas_incident_J_m2": 490646520339.60486,
+        "dust_incident_J_m2": 4906465203.396049,
+        "incoming_H_bins": [
+          {
+            "lo_MeV": 0,
+            "hi_MeV": 10,
+            "H_nuclei_m2": 3.907076588210505e+19
+          },
+          {
+            "lo_MeV": 10,
+            "hi_MeV": 100,
+            "H_nuclei_m2": 3.516368929389455e+20
+          },
+          {
+            "lo_MeV": 100,
+            "hi_MeV": 300,
+            "H_nuclei_m2": 7.814153176421013e+20
+          },
+          {
+            "lo_MeV": 300,
+            "hi_MeV": 600,
+            "H_nuclei_m2": 1.1721229764631517e+21
+          },
+          {
+            "lo_MeV": 600,
+            "hi_MeV": 1200,
+            "H_nuclei_m2": 1.790093263591506e+21
+          }
+        ]
+      },
+      "aft": {
+        "H_nuclei_m2": 4.13433921651781e+21,
+        "dust_kg_m2": 9.681260978926636e-08,
+        "gas_incident_J_m2": 490646520339.60486,
+        "dust_incident_J_m2": 4906465203.396049,
+        "incoming_H_bins": [
+          {
+            "lo_MeV": 0,
+            "hi_MeV": 10,
+            "H_nuclei_m2": 3.9070765882104e+19
+          },
+          {
+            "lo_MeV": 10,
+            "hi_MeV": 100,
+            "H_nuclei_m2": 3.5163689293894726e+20
+          },
+          {
+            "lo_MeV": 100,
+            "hi_MeV": 300,
+            "H_nuclei_m2": 7.814153176421e+20
+          },
+          {
+            "lo_MeV": 300,
+            "hi_MeV": 600,
+            "H_nuclei_m2": 1.172122976463152e+21
+          },
+          {
+            "lo_MeV": 600,
+            "hi_MeV": 1200,
+            "H_nuclei_m2": 1.7900932635915064e+21
+          }
+        ]
+      }
+    },
+    "nose_forward": {
+      "fore": {
+        "H_nuclei_m2": 8.26867843303562e+21,
+        "dust_kg_m2": 1.9362521957853273e-07,
+        "gas_incident_J_m2": 981293040679.2097,
+        "dust_incident_J_m2": 9812930406.792097,
+        "incoming_H_bins": [
+          {
+            "lo_MeV": 0,
+            "hi_MeV": 10,
+            "H_nuclei_m2": 7.814153176420906e+19
+          },
+          {
+            "lo_MeV": 10,
+            "hi_MeV": 100,
+            "H_nuclei_m2": 7.032737858778927e+20
+          },
+          {
+            "lo_MeV": 100,
+            "hi_MeV": 300,
+            "H_nuclei_m2": 1.5628306352842012e+21
+          },
+          {
+            "lo_MeV": 300,
+            "hi_MeV": 600,
+            "H_nuclei_m2": 2.344245952926304e+21
+          },
+          {
+            "lo_MeV": 600,
+            "hi_MeV": 1200,
+            "H_nuclei_m2": 3.5801865271830124e+21
+          }
+        ]
+      },
+      "aft": {
+        "H_nuclei_m2": 0.0,
+        "dust_kg_m2": 0.0,
+        "gas_incident_J_m2": 0.0,
+        "dust_incident_J_m2": 0.0,
+        "incoming_H_bins": [
+          {
+            "lo_MeV": 0,
+            "hi_MeV": 10,
+            "H_nuclei_m2": 0.0
+          },
+          {
+            "lo_MeV": 10,
+            "hi_MeV": 100,
+            "H_nuclei_m2": 0.0
+          },
+          {
+            "lo_MeV": 100,
+            "hi_MeV": 300,
+            "H_nuclei_m2": 0.0
+          },
+          {
+            "lo_MeV": 300,
+            "hi_MeV": 600,
+            "H_nuclei_m2": 0.0
+          },
+          {
+            "lo_MeV": 600,
+            "hi_MeV": 1200,
+            "H_nuclei_m2": 0.0
+          }
+        ]
+      }
+    },
+    "aft_dust_energy_share": 0.5,
+    "aft_H_above_600_MeV_share": 0.5000000000000001,
+    "snapshots": [
+      {
+        "profile": "uniform",
+        "ship_years": 0.0,
+        "distance_fraction": 0.0,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 0.0,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 0.0,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 0.25,
+        "distance_fraction": 0.0036961113613542913,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 268113.5789925973,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 268113.5789925973,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 0.5,
+        "distance_fraction": 0.014846073076227552,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 4325655.236905034,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 4325655.236905034,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 0.75,
+        "distance_fraction": 0.033635795593991206,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 22204046.271212887,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 22204046.271212887,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 1.0,
+        "distance_fraction": 0.06037857198651114,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 71547487.77729343,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 71547487.77729343,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 1.25,
+        "distance_fraction": 0.09552030168409098,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 179068866.8370681,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 179068866.8370681,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 1.5,
+        "distance_fraction": 0.13964692524211827,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 382729087.6456911,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 382729087.6456911,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 1.75,
+        "distance_fraction": 0.19349419410303664,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 734792290.7131338,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 734792290.7131338,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 2.0,
+        "distance_fraction": 0.2579599382511411,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 1305970127.5993807,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 1305970127.5993807,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 2.25,
+        "distance_fraction": 0.33411903630665507,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 2190943381.922392,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 2190943381.922392,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 2.5,
+        "distance_fraction": 0.4232413376650547,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 3515643837.272093,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 3515643837.272093,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 2.688721327578907,
+        "distance_fraction": 0.5000000000000002,
+        "patch_boundary": false,
+        "brake_start": true,
+        "flip_fore_dust_J_m2": 4906465203.396049,
+        "flip_aft_dust_J_m2": 3.3673418598066814e-06,
+        "nose_forward_fore_dust_J_m2": 4906465203.396051,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 2.75,
+        "distance_fraction": 0.5258690470583091,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 4906465203.396049,
+        "flip_aft_dust_J_m2": 494568541.81773365,
+        "nose_forward_fore_dust_J_m2": 5401033745.213782,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 3.0,
+        "distance_fraction": 0.6221569217502082,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 4906465203.396049,
+        "flip_aft_dust_J_m2": 2104571495.2998636,
+        "nose_forward_fore_dust_J_m2": 7011036698.695912,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 3.25,
+        "distance_fraction": 0.7047525541977573,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 4906465203.396049,
+        "flip_aft_dust_J_m2": 3195658225.6582155,
+        "nose_forward_fore_dust_J_m2": 8102123429.054264,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 3.5,
+        "distance_fraction": 0.7750331142547281,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 4906465203.396049,
+        "flip_aft_dust_J_m2": 3913198431.2769427,
+        "nose_forward_fore_dust_J_m2": 8819663634.67299,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 3.75,
+        "distance_fraction": 0.8341704346893737,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 4906465203.396049,
+        "flip_aft_dust_J_m2": 4366764928.652407,
+        "nose_forward_fore_dust_J_m2": 9273230132.048456,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 4.0,
+        "distance_fraction": 0.8831505499023286,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 4906465203.396049,
+        "flip_aft_dust_J_m2": 4638497743.007691,
+        "nose_forward_fore_dust_J_m2": 9544962946.40374,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 4.25,
+        "distance_fraction": 0.9227901367093839,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 4906465203.396049,
+        "flip_aft_dust_J_m2": 4789468323.107703,
+        "nose_forward_fore_dust_J_m2": 9695933526.503752,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 4.5,
+        "distance_fraction": 0.9537501313168375,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 4906465203.396049,
+        "flip_aft_dust_J_m2": 4864484498.890706,
+        "nose_forward_fore_dust_J_m2": 9770949702.286757,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 4.75,
+        "distance_fraction": 0.9765467495339625,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 4906465203.396049,
+        "flip_aft_dust_J_m2": 4895669901.36185,
+        "nose_forward_fore_dust_J_m2": 9802135104.757898,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 5.0,
+        "distance_fraction": 0.9915600939696524,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 4906465203.396049,
+        "flip_aft_dust_J_m2": 4905067213.807717,
+        "nose_forward_fore_dust_J_m2": 9811532417.203764,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 5.25,
+        "distance_fraction": 0.9990404917265454,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 4906465203.396049,
+        "flip_aft_dust_J_m2": 4906447134.727046,
+        "nose_forward_fore_dust_J_m2": 9812912338.123096,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "uniform",
+        "ship_years": 5.377442655157814,
+        "distance_fraction": 1.0,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 4906465203.396049,
+        "flip_aft_dust_J_m2": 4906465203.396049,
+        "nose_forward_fore_dust_J_m2": 9812930406.792097,
+        "nose_forward_aft_dust_J_m2": 0
+      }
+    ]
+  },
+  "before_braking": {
+    "profile": "before_braking",
+    "density_intervals": [
+      [
+        0,
+        0.3,
+        0.15
+      ],
+      [
+        0.3,
+        0.5,
+        0.4
+      ],
+      [
+        0.5,
+        1,
+        0.15
+      ]
+    ],
+    "whole": {
+      "H_nuclei_m2": 8.268678433035619e+21,
+      "dust_kg_m2": 1.9362521957853273e-07,
+      "gas_incident_J_m2": 1128486996781.091,
+      "dust_incident_J_m2": 11284869967.810911,
+      "incoming_H_bins": [
+        {
+          "lo_MeV": 0,
+          "hi_MeV": 10,
+          "H_nuclei_m2": 5.860614882315679e+19
+        },
+        {
+          "lo_MeV": 10,
+          "hi_MeV": 100,
+          "H_nuclei_m2": 5.274553394084195e+20
+        },
+        {
+          "lo_MeV": 100,
+          "hi_MeV": 300,
+          "H_nuclei_m2": 1.172122976463151e+21
+        },
+        {
+          "lo_MeV": 300,
+          "hi_MeV": 600,
+          "H_nuclei_m2": 1.758184464694728e+21
+        },
+        {
+          "lo_MeV": 600,
+          "hi_MeV": 1200,
+          "H_nuclei_m2": 4.752309503646164e+21
+        }
+      ]
+    },
+    "flip": {
+      "fore": {
+        "H_nuclei_m2": 5.167924020647262e+21,
+        "dust_kg_m2": 1.2101576223658296e-07,
+        "gas_incident_J_m2": 760502106526.3875,
+        "dust_incident_J_m2": 7605021065.263875,
+        "incoming_H_bins": [
+          {
+            "lo_MeV": 0,
+            "hi_MeV": 10,
+            "H_nuclei_m2": 2.9303074411578794e+19
+          },
+          {
+            "lo_MeV": 10,
+            "hi_MeV": 100,
+            "H_nuclei_m2": 2.6372766970420914e+20
+          },
+          {
+            "lo_MeV": 100,
+            "hi_MeV": 300,
+            "H_nuclei_m2": 5.8606148823157585e+20
+          },
+          {
+            "lo_MeV": 300,
+            "hi_MeV": 600,
+            "H_nuclei_m2": 8.790922323473638e+20
+          },
+          {
+            "lo_MeV": 600,
+            "hi_MeV": 1200,
+            "H_nuclei_m2": 3.409739555952535e+21
+          }
+        ]
+      },
+      "aft": {
+        "H_nuclei_m2": 3.100754412388357e+21,
+        "dust_kg_m2": 7.260945734194978e-08,
+        "gas_incident_J_m2": 367984890254.7036,
+        "dust_incident_J_m2": 3679848902.547036,
+        "incoming_H_bins": [
+          {
+            "lo_MeV": 0,
+            "hi_MeV": 10,
+            "H_nuclei_m2": 2.9303074411578e+19
+          },
+          {
+            "lo_MeV": 10,
+            "hi_MeV": 100,
+            "H_nuclei_m2": 2.6372766970421038e+20
+          },
+          {
+            "lo_MeV": 100,
+            "hi_MeV": 300,
+            "H_nuclei_m2": 5.86061488231575e+20
+          },
+          {
+            "lo_MeV": 300,
+            "hi_MeV": 600,
+            "H_nuclei_m2": 8.79092232347364e+20
+          },
+          {
+            "lo_MeV": 600,
+            "hi_MeV": 1200,
+            "H_nuclei_m2": 1.3425699476936298e+21
+          }
+        ]
+      }
+    },
+    "nose_forward": {
+      "fore": {
+        "H_nuclei_m2": 8.268678433035619e+21,
+        "dust_kg_m2": 1.9362521957853273e-07,
+        "gas_incident_J_m2": 1128486996781.091,
+        "dust_incident_J_m2": 11284869967.810911,
+        "incoming_H_bins": [
+          {
+            "lo_MeV": 0,
+            "hi_MeV": 10,
+            "H_nuclei_m2": 5.860614882315679e+19
+          },
+          {
+            "lo_MeV": 10,
+            "hi_MeV": 100,
+            "H_nuclei_m2": 5.274553394084195e+20
+          },
+          {
+            "lo_MeV": 100,
+            "hi_MeV": 300,
+            "H_nuclei_m2": 1.172122976463151e+21
+          },
+          {
+            "lo_MeV": 300,
+            "hi_MeV": 600,
+            "H_nuclei_m2": 1.758184464694728e+21
+          },
+          {
+            "lo_MeV": 600,
+            "hi_MeV": 1200,
+            "H_nuclei_m2": 4.752309503646164e+21
+          }
+        ]
+      },
+      "aft": {
+        "H_nuclei_m2": 0.0,
+        "dust_kg_m2": 0.0,
+        "gas_incident_J_m2": 0.0,
+        "dust_incident_J_m2": 0.0,
+        "incoming_H_bins": [
+          {
+            "lo_MeV": 0,
+            "hi_MeV": 10,
+            "H_nuclei_m2": 0.0
+          },
+          {
+            "lo_MeV": 10,
+            "hi_MeV": 100,
+            "H_nuclei_m2": 0.0
+          },
+          {
+            "lo_MeV": 100,
+            "hi_MeV": 300,
+            "H_nuclei_m2": 0.0
+          },
+          {
+            "lo_MeV": 300,
+            "hi_MeV": 600,
+            "H_nuclei_m2": 0.0
+          },
+          {
+            "lo_MeV": 600,
+            "hi_MeV": 1200,
+            "H_nuclei_m2": 0.0
+          }
+        ]
+      }
+    },
+    "aft_dust_energy_share": 0.32608695652173914,
+    "aft_H_above_600_MeV_share": 0.28250894573755264,
+    "snapshots": [
+      {
+        "profile": "before_braking",
+        "ship_years": 0.0,
+        "distance_fraction": 0.0,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 0.0,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 0.0,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 0.25,
+        "distance_fraction": 0.0036961113613542913,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 201085.18424444794,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 201085.18424444794,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 0.5,
+        "distance_fraction": 0.014846073076227552,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 3244241.427678775,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 3244241.427678775,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 0.75,
+        "distance_fraction": 0.033635795593991206,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 16653034.703409668,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 16653034.703409668,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 1.0,
+        "distance_fraction": 0.06037857198651114,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 53660615.832970075,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 53660615.832970075,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 1.25,
+        "distance_fraction": 0.09552030168409098,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 134301650.12780106,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 134301650.12780106,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 1.5,
+        "distance_fraction": 0.13964692524211827,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 287046815.7342683,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 287046815.7342683,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 1.75,
+        "distance_fraction": 0.19349419410303664,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 551094218.0348502,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 551094218.0348502,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 2.0,
+        "distance_fraction": 0.2579599382511411,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 979477595.6995355,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 979477595.6995355,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 2.142951847793778,
+        "distance_fraction": 0.3,
+        "patch_boundary": true,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 1324745604.916933,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 1324745604.916933,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 2.25,
+        "distance_fraction": 0.33411903630665507,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 2173977422.316561,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 2173977422.316561,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 2.5,
+        "distance_fraction": 0.4232413376650547,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 4823378333.015964,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 4823378333.015964,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 2.688721327578907,
+        "distance_fraction": 0.5000000000000002,
+        "patch_boundary": true,
+        "brake_start": true,
+        "flip_fore_dust_J_m2": 7605021065.263875,
+        "flip_aft_dust_J_m2": 2.525506394855011e-06,
+        "nose_forward_fore_dust_J_m2": 7605021065.263877,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 2.75,
+        "distance_fraction": 0.5258690470583091,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 7605021065.263875,
+        "flip_aft_dust_J_m2": 370926406.3633002,
+        "nose_forward_fore_dust_J_m2": 7975947471.627174,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 3.0,
+        "distance_fraction": 0.6221569217502082,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 7605021065.263875,
+        "flip_aft_dust_J_m2": 1578428621.4748979,
+        "nose_forward_fore_dust_J_m2": 9183449686.738771,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 3.25,
+        "distance_fraction": 0.7047525541977573,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 7605021065.263875,
+        "flip_aft_dust_J_m2": 2396743669.2436614,
+        "nose_forward_fore_dust_J_m2": 10001764734.507536,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 3.5,
+        "distance_fraction": 0.7750331142547281,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 7605021065.263875,
+        "flip_aft_dust_J_m2": 2934898823.457707,
+        "nose_forward_fore_dust_J_m2": 10539919888.72158,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 3.75,
+        "distance_fraction": 0.8341704346893737,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 7605021065.263875,
+        "flip_aft_dust_J_m2": 3275073696.489304,
+        "nose_forward_fore_dust_J_m2": 10880094761.75318,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 4.0,
+        "distance_fraction": 0.8831505499023286,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 7605021065.263875,
+        "flip_aft_dust_J_m2": 3478873307.255768,
+        "nose_forward_fore_dust_J_m2": 11083894372.519642,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 4.25,
+        "distance_fraction": 0.9227901367093839,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 7605021065.263875,
+        "flip_aft_dust_J_m2": 3592101242.330776,
+        "nose_forward_fore_dust_J_m2": 11197122307.59465,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 4.5,
+        "distance_fraction": 0.9537501313168375,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 7605021065.263875,
+        "flip_aft_dust_J_m2": 3648363374.1680293,
+        "nose_forward_fore_dust_J_m2": 11253384439.431902,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 4.75,
+        "distance_fraction": 0.9765467495339625,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 7605021065.263875,
+        "flip_aft_dust_J_m2": 3671752426.021386,
+        "nose_forward_fore_dust_J_m2": 11276773491.285261,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 5.0,
+        "distance_fraction": 0.9915600939696524,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 7605021065.263875,
+        "flip_aft_dust_J_m2": 3678800410.3557873,
+        "nose_forward_fore_dust_J_m2": 11283821475.619663,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 5.25,
+        "distance_fraction": 0.9990404917265454,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 7605021065.263875,
+        "flip_aft_dust_J_m2": 3679835351.0452843,
+        "nose_forward_fore_dust_J_m2": 11284856416.30916,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "before_braking",
+        "ship_years": 5.377442655157814,
+        "distance_fraction": 1.0,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 7605021065.263875,
+        "flip_aft_dust_J_m2": 3679848902.547036,
+        "nose_forward_fore_dust_J_m2": 11284869967.810911,
+        "nose_forward_aft_dust_J_m2": 0
+      }
+    ]
+  },
+  "after_braking": {
+    "profile": "after_braking",
+    "density_intervals": [
+      [
+        0,
+        0.5,
+        0.15
+      ],
+      [
+        0.5,
+        0.7,
+        0.4
+      ],
+      [
+        0.7,
+        1,
+        0.15
+      ]
+    ],
+    "whole": {
+      "H_nuclei_m2": 8.268678433035619e+21,
+      "dust_kg_m2": 1.9362521957853273e-07,
+      "gas_incident_J_m2": 1128486996781.091,
+      "dust_incident_J_m2": 11284869967.810911,
+      "incoming_H_bins": [
+        {
+          "lo_MeV": 0,
+          "hi_MeV": 10,
+          "H_nuclei_m2": 5.860614882315679e+19
+        },
+        {
+          "lo_MeV": 10,
+          "hi_MeV": 100,
+          "H_nuclei_m2": 5.274553394084195e+20
+        },
+        {
+          "lo_MeV": 100,
+          "hi_MeV": 300,
+          "H_nuclei_m2": 1.172122976463151e+21
+        },
+        {
+          "lo_MeV": 300,
+          "hi_MeV": 600,
+          "H_nuclei_m2": 1.758184464694728e+21
+        },
+        {
+          "lo_MeV": 600,
+          "hi_MeV": 1200,
+          "H_nuclei_m2": 4.752309503646164e+21
+        }
+      ]
+    },
+    "flip": {
+      "fore": {
+        "H_nuclei_m2": 3.100754412388357e+21,
+        "dust_kg_m2": 7.260945734194978e-08,
+        "gas_incident_J_m2": 367984890254.7036,
+        "dust_incident_J_m2": 3679848902.547036,
+        "incoming_H_bins": [
+          {
+            "lo_MeV": 0,
+            "hi_MeV": 10,
+            "H_nuclei_m2": 2.9303074411578794e+19
+          },
+          {
+            "lo_MeV": 10,
+            "hi_MeV": 100,
+            "H_nuclei_m2": 2.6372766970420914e+20
+          },
+          {
+            "lo_MeV": 100,
+            "hi_MeV": 300,
+            "H_nuclei_m2": 5.8606148823157585e+20
+          },
+          {
+            "lo_MeV": 300,
+            "hi_MeV": 600,
+            "H_nuclei_m2": 8.790922323473638e+20
+          },
+          {
+            "lo_MeV": 600,
+            "hi_MeV": 1200,
+            "H_nuclei_m2": 1.3425699476936296e+21
+          }
+        ]
+      },
+      "aft": {
+        "H_nuclei_m2": 5.167924020647261e+21,
+        "dust_kg_m2": 1.2101576223658296e-07,
+        "gas_incident_J_m2": 760502106526.3875,
+        "dust_incident_J_m2": 7605021065.263875,
+        "incoming_H_bins": [
+          {
+            "lo_MeV": 0,
+            "hi_MeV": 10,
+            "H_nuclei_m2": 2.9303074411578e+19
+          },
+          {
+            "lo_MeV": 10,
+            "hi_MeV": 100,
+            "H_nuclei_m2": 2.6372766970421038e+20
+          },
+          {
+            "lo_MeV": 100,
+            "hi_MeV": 300,
+            "H_nuclei_m2": 5.86061488231575e+20
+          },
+          {
+            "lo_MeV": 300,
+            "hi_MeV": 600,
+            "H_nuclei_m2": 8.79092232347364e+20
+          },
+          {
+            "lo_MeV": 600,
+            "hi_MeV": 1200,
+            "H_nuclei_m2": 3.409739555952534e+21
+          }
+        ]
+      }
+    },
+    "nose_forward": {
+      "fore": {
+        "H_nuclei_m2": 8.268678433035619e+21,
+        "dust_kg_m2": 1.9362521957853273e-07,
+        "gas_incident_J_m2": 1128486996781.091,
+        "dust_incident_J_m2": 11284869967.810911,
+        "incoming_H_bins": [
+          {
+            "lo_MeV": 0,
+            "hi_MeV": 10,
+            "H_nuclei_m2": 5.860614882315679e+19
+          },
+          {
+            "lo_MeV": 10,
+            "hi_MeV": 100,
+            "H_nuclei_m2": 5.274553394084195e+20
+          },
+          {
+            "lo_MeV": 100,
+            "hi_MeV": 300,
+            "H_nuclei_m2": 1.172122976463151e+21
+          },
+          {
+            "lo_MeV": 300,
+            "hi_MeV": 600,
+            "H_nuclei_m2": 1.758184464694728e+21
+          },
+          {
+            "lo_MeV": 600,
+            "hi_MeV": 1200,
+            "H_nuclei_m2": 4.752309503646164e+21
+          }
+        ]
+      },
+      "aft": {
+        "H_nuclei_m2": 0.0,
+        "dust_kg_m2": 0.0,
+        "gas_incident_J_m2": 0.0,
+        "dust_incident_J_m2": 0.0,
+        "incoming_H_bins": [
+          {
+            "lo_MeV": 0,
+            "hi_MeV": 10,
+            "H_nuclei_m2": 0.0
+          },
+          {
+            "lo_MeV": 10,
+            "hi_MeV": 100,
+            "H_nuclei_m2": 0.0
+          },
+          {
+            "lo_MeV": 100,
+            "hi_MeV": 300,
+            "H_nuclei_m2": 0.0
+          },
+          {
+            "lo_MeV": 300,
+            "hi_MeV": 600,
+            "H_nuclei_m2": 0.0
+          },
+          {
+            "lo_MeV": 600,
+            "hi_MeV": 1200,
+            "H_nuclei_m2": 0.0
+          }
+        ]
+      }
+    },
+    "aft_dust_energy_share": 0.6739130434782609,
+    "aft_H_above_600_MeV_share": 0.7174910542624473,
+    "snapshots": [
+      {
+        "profile": "after_braking",
+        "ship_years": 0.0,
+        "distance_fraction": 0.0,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 0.0,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 0.0,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 0.25,
+        "distance_fraction": 0.0036961113613542913,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 201085.18424444794,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 201085.18424444794,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 0.5,
+        "distance_fraction": 0.014846073076227552,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 3244241.427678775,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 3244241.427678775,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 0.75,
+        "distance_fraction": 0.033635795593991206,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 16653034.703409668,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 16653034.703409668,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 1.0,
+        "distance_fraction": 0.06037857198651114,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 53660615.832970075,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 53660615.832970075,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 1.25,
+        "distance_fraction": 0.09552030168409098,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 134301650.12780106,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 134301650.12780106,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 1.5,
+        "distance_fraction": 0.13964692524211827,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 287046815.7342683,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 287046815.7342683,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 1.75,
+        "distance_fraction": 0.19349419410303664,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 551094218.0348502,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 551094218.0348502,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 2.0,
+        "distance_fraction": 0.2579599382511411,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 979477595.6995355,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 979477595.6995355,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 2.25,
+        "distance_fraction": 0.33411903630665507,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 1643207536.4417934,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 1643207536.4417934,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 2.5,
+        "distance_fraction": 0.4232413376650547,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 2636732877.9540696,
+        "flip_aft_dust_J_m2": 0.0,
+        "nose_forward_fore_dust_J_m2": 2636732877.9540696,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 2.688721327578907,
+        "distance_fraction": 0.5000000000000002,
+        "patch_boundary": true,
+        "brake_start": true,
+        "flip_fore_dust_J_m2": 3679848902.547036,
+        "flip_aft_dust_J_m2": 6.734683719613363e-06,
+        "nose_forward_fore_dust_J_m2": 3679848902.547043,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 2.75,
+        "distance_fraction": 0.5258690470583091,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 3679848902.547036,
+        "flip_aft_dust_J_m2": 989137083.6354673,
+        "nose_forward_fore_dust_J_m2": 4668985986.182503,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 3.0,
+        "distance_fraction": 0.6221569217502082,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 3679848902.547036,
+        "flip_aft_dust_J_m2": 4209142990.599727,
+        "nose_forward_fore_dust_J_m2": 7888991893.146763,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 3.2344908073640353,
+        "distance_fraction": 0.7000000000000001,
+        "patch_boundary": true,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 3679848902.547036,
+        "flip_aft_dust_J_m2": 6280275460.346941,
+        "nose_forward_fore_dust_J_m2": 9960124362.893978,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 3.25,
+        "distance_fraction": 0.7047525541977573,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 3679848902.547036,
+        "flip_aft_dust_J_m2": 6321915831.9605,
+        "nose_forward_fore_dust_J_m2": 10001764734.507536,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 3.5,
+        "distance_fraction": 0.7750331142547281,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 3679848902.547036,
+        "flip_aft_dust_J_m2": 6860070986.174546,
+        "nose_forward_fore_dust_J_m2": 10539919888.72158,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 3.75,
+        "distance_fraction": 0.8341704346893737,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 3679848902.547036,
+        "flip_aft_dust_J_m2": 7200245859.206142,
+        "nose_forward_fore_dust_J_m2": 10880094761.75318,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 4.0,
+        "distance_fraction": 0.8831505499023286,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 3679848902.547036,
+        "flip_aft_dust_J_m2": 7404045469.972607,
+        "nose_forward_fore_dust_J_m2": 11083894372.519642,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 4.25,
+        "distance_fraction": 0.9227901367093839,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 3679848902.547036,
+        "flip_aft_dust_J_m2": 7517273405.047615,
+        "nose_forward_fore_dust_J_m2": 11197122307.59465,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 4.5,
+        "distance_fraction": 0.9537501313168375,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 3679848902.547036,
+        "flip_aft_dust_J_m2": 7573535536.884867,
+        "nose_forward_fore_dust_J_m2": 11253384439.431904,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 4.75,
+        "distance_fraction": 0.9765467495339625,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 3679848902.547036,
+        "flip_aft_dust_J_m2": 7596924588.738225,
+        "nose_forward_fore_dust_J_m2": 11276773491.285261,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 5.0,
+        "distance_fraction": 0.9915600939696524,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 3679848902.547036,
+        "flip_aft_dust_J_m2": 7603972573.072626,
+        "nose_forward_fore_dust_J_m2": 11283821475.619663,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 5.25,
+        "distance_fraction": 0.9990404917265454,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 3679848902.547036,
+        "flip_aft_dust_J_m2": 7605007513.762123,
+        "nose_forward_fore_dust_J_m2": 11284856416.30916,
+        "nose_forward_aft_dust_J_m2": 0
+      },
+      {
+        "profile": "after_braking",
+        "ship_years": 5.377442655157814,
+        "distance_fraction": 1.0,
+        "patch_boundary": false,
+        "brake_start": false,
+        "flip_fore_dust_J_m2": 3679848902.547036,
+        "flip_aft_dust_J_m2": 7605021065.263875,
+        "nose_forward_fore_dust_J_m2": 11284869967.810911,
+        "nose_forward_aft_dust_J_m2": 0
+      }
+    ]
+  }
+}
