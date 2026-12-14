@@ -23,7 +23,7 @@ Use this one silhouette for the next set of shots. It is the approximately 56 m 
 | P1 | Cabin and operations | An exterior volume and a [dust inspection scene](dust-study.md), not a final pressure vessel or cockpit. | Choose which instruments and inspections carry the story; keep window placement consistent with forward protection. Reserve volume for crew, supplies and redundancy after the structural cutaway. |
 | P2, shot work | Finishes and lighting | Three cameras shared by one editable scene, with no geometry swaps. | Pick the hero composition, then add paint wear, credible servicing seams, controlled highlights and a scale cue only where visible in frame. Keep the exact exported board, stills, and scene. |
 
-For the next modeling pass, start with the cabin joint and engine/thrust interfaces. Those can move real geometry; cosmetic detailing can safely follow without turning every study into a re-render.
+The [cabin bridge cutaway](cabin-bridge-cutaway.md) compares a continuous inboard route with optional lateral ring pickups, without changing this film scene. Service routing, the aft adapter and thrust interfaces still need work; they can move real geometry.
 
 ## Render from the saved scene
 
