@@ -26,6 +26,8 @@ For the offset case, the resultant points toward one tube in the transverse plan
 
 **Next decision:** keep A as the reference for blockout, not as the selected flight frame. Lay out a service route and a real aft adapter before adding film detail. Then estimate masses and transverse centers on both sides of the cut (including full and depleted scenarios) and check how the receiving ring and adapters transfer load in acceleration and braking. The separate R0-to-Layout-A pickup and aft thrust-frame joint are outside this cutaway.
 
+The [aft transfer dry-fit](aft-transfer.md) follows up with a tapered transition behind the cabin neck, a replacement service route and a first shadow check.
+
 ## Reproduce the review
 
 Run from the root of the repository with Blender 4.3 and Pillow. The command creates a new review file and does not save over the exterior. The review file opens with option B visible; hide the cyan option and unhide the original clipped rib to inspect option A. Set `ORION_FONT_DIR` if DejaVu Sans is installed in a different location.
