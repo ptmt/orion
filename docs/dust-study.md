@@ -10,6 +10,8 @@ Preferred edit: don't show the impact. Let the signal redirect the crew's attent
 
 The mark's size and shape were chosen for legibility. There is no model here for material failure, impact rates, heating, magnetic performance, or crew protection. See [R1.6](r1-material-transport.md) for the engineering status.
 
+See also the [whole-flight dust run](dust-flight.md) for staged outside views and accumulated exposure.
+
 ## Files and render replay
 
 The [editable Blender scene](../models/dust-study/Orion-Dust-Study.blend) contains the cabin and inspection. Switch from frame 1 to 2 in the inspection scene to change the panel's shape.
