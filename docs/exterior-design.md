@@ -28,6 +28,8 @@ The [cabin bridge cutaway](cabin-bridge-cutaway.md) compares a continuous inboar
 
 ## Nose-forward braking: first clearance check
 
+The [Blender fit check](brake-fit.md) compares both placements on the unchanged exterior and records which mock-ups to carry forward.
+
 | Placement | What it buys | What to check in the cutaway |
 |---|---|---|
 | Forward-facing outlets on the nose | Exhaust can leave directly forward, with no geometric cant required by the shield. | Show the shield opening and the outlet in both closed and firing states. An exposed firing outlet faces the incoming dust at the start of braking. |
