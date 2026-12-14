@@ -37,9 +37,24 @@ Open [Orion-Exterior.blend](../models/exterior/Orion-Exterior.blend). Set the fr
 
 The side camera is orthographic with a slight downward pitch (4.9°). Use it for film composition, not for engineering measurements. For a new angle, duplicate a camera in your working copy and check the full ship in the camera frame before rendering. Keep any structural cutaway separate from these film shots.
 
-For a quick quality check, render two copies of the same small region of the fore shot at the intended output resolution. Pick a region that includes a shield panel, a coil edge and thin truss. Compare the published settings (64 Cycles samples, adaptive noise threshold 0.026, denoising off) against an initial trial of 256 samples and threshold 0.01 with denoising still off. Keep the camera, lighting and exposure fixed. Clear the region before rendering the full frame. The trial is a starting point, not a measured improvement.
+For a quick quality check, render two copies of the same small region of the fore shot at the intended output resolution. Pick a region that includes a shield panel, a coil edge and thin truss. Compare the published settings (64 Cycles samples, adaptive noise threshold 0.026, denoising off) against an initial trial of 256 samples and threshold 0.01 with denoising still off. Keep the camera, lighting and exposure fixed. Clear the region before rendering the full frame. The native proof below uses exactly these two settings.
 
-Save a transparent RGBA PNG for compositing. The published WebPs use a dark blue background; the board also crops and rescales the shots.
+Save a transparent RGBA PNG for display review. Keep scene-linear RGBA OpenEXR for a grade or background swap, and test the alpha interpretation against the destination background. The published WebPs use a dark blue background; the contact sheet alpha-trims, independently rescales and encodes each view as a small visual index. It is not a 4K detail benchmark.
+
+For a 16:9 edit, center the unscaled 3840 × 1480 side plate in a 3840 × 2160 canvas (340 pixels of padding above and below). At 1920 × 1080 the equivalent padding is 170 pixels per side. This preserves the original composition; it does not make the side camera a 16:9 camera.
+
+### Compare native hero crops
+
+[Current: 64 samples, 0.026](evidence/hero-proof/current.png) · [Trial: 256 samples, 0.010](evidence/hero-proof/trial.png)
+
+These are matching 768 × 432 RGBA PNGs from the actual 3840 × 2160 frame, viewed at 100%, with denoising off. The crop covers the shield edge, the front coil and the dark truss. The higher setting reduces visible grain on the dark supports while leaving the geometry unchanged; this is one still comparison, not a temporal test. The crop took about 8 s and 16 s, respectively, in one CPU run; this is not a full-frame runtime prediction.
+
+To regenerate just these PNGs without saving over the scene:
+
+```sh
+blender -b models/exterior/Orion-Exterior.blend -t 8 --python-exit-code 1 \
+  --python tools/render_hero_proof.py -- /tmp/orion-hero-proof
+```
 
 ## Rebuild the published plates
 
