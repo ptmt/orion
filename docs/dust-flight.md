@@ -23,6 +23,31 @@ These energies are measured in the ship frame at encounter and summed over the r
 
 **75% of the incident energy falls in the middle half of the distance** (1.97–3.41 years onboard). Brake onset is the peak, not a quiet interval. With nose-forward braking, the reference flow still comes from the nose. A conventional instantaneous 180° flip puts the nominal **second half of the incident-energy integral on the aft-facing side per unit projected area**. The flip row is an attitude sensitivity, not a fitted aft area or survivable maneuver; it excludes the broadside transient and does not specify how nose-forward braking works.
 
+## Compare profiles at the same dust column
+
+![Stacked incident dust energy by acceleration, coast and braking, on one scale](evidence/dust-profiles/Orion-Dust-Profile-Comparison.svg)
+
+Four profiles cross the same medium and sweep the same ~10.2 mg through the same reference disk. The ship clock can be shorter while each encounter is more energetic. Values below are incident kinetic energy, not deposited heat; phases in the chart are rounded independently.
+
+| Acceleration / braking | Onboard years | Peak H energy | Peak dust flux | Total incident dust energy |
+|---|---:|---:|---:|---:|
+| 0.50 / 0.50 g | 5.377 | 1,058 MeV | 267 W/m² | 9.81 GJ/m² |
+| Planned 0.50 / 0.25 g | 6.743 | 705 MeV | 136 W/m² | 6.54 GJ/m² |
+| Capped 0.60 / 0.60 g | 4.846 | 1,214 MeV | 337 W/m² | 11.75 GJ/m² |
+| Capped 1.00 / 1.00 g | 3.754 | 1,214 MeV | 337 W/m² | 16.06 GJ/m² |
+
+- **1.00 g:** 9.60 GJ/m² lands during coast (59.8% of the total). A flip after coast puts 3.23 GJ/m² on the aft-facing reference area; a flip before coast puts 12.83 GJ/m² there. Nose-forward braking leaves the axial exposure at the nose. These instantaneous-flip cases omit the turn and differ in attitude only.
+- **Planned weaker brake:** total energy falls by one-third, but the longer brake phase still receives 4.36 GJ/m², versus 4.91 at the nominal 0.50 g. This is the [planned early switch](flight-acceleration.md#reduced-braking-capacity), not the midpoint failure scenario.
+- **Spectrum:** the capped profiles encounter H at 1,214.27 MeV during coast. The whole coast column occupies the same half-open 1,200–1,250 MeV bin. Including the powered segments, 5.50% (0.60 g) and 43.30% (1.00 g) of total H are at or above 1,200 MeV. The comparison keeps an explicit overflow bin and checks that every phase's spectrum recovers its column.
+
+Run [the profile comparison](../tools/compare_dust_profiles.py) from the repository root:
+
+```sh
+python3 tools/compare_dust_profiles.py > /tmp/orion-dust-profiles.json
+```
+
+The JSON contains three-onboard-month snapshots, exact phase boundary snapshots, instantaneous reference flux, integrated phase energies and H spectra, and the two idealized aft assignments. The existing Run 01 Blender animation and its wear driver are unchanged. Use absolute flux or cumulative energy on a common scale for a future side-by-side animation; none of these quantities establishes material wear, crew dose, or arrival.
+
 ## What was calculated
 
 For an interval ds of the path in the ambient rest frame, the column addition is n_H ds and the incoming dust mass per area is rho_d ds. The kinetic energy per unit encountered mass is (gamma−1)c². For the symmetric flight gamma−1 = a min(s,D−s)/c², so the exact distance integral is triangular; this gives the central-half result in a uniform medium. For instantaneous incident flux in ship time use ds/dτ = c sqrt(gamma²−1). Neither the location of clouds nor the large-grain tail is known at this fidelity. Setting density to 0.05 or 1.0 instead scales column, mass and incident energy to 0.25× or 5× without changing the assumed kinematics. These are scenario multipliers, not a measured confidence interval.
