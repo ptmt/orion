@@ -91,3 +91,34 @@ python tools/compare_graphite_r16.py runs-r16/C0171.x4 runs-r16/graphite-*.json
 ```
 
 **Next.** Clarify measurement bin boundaries, detector geometry and target properties; check a second hadronic model. Then set ranges of areal density for candidate materials in the nose and equipment. Use matched entries and measure not just the cascade behind an individual part, but also what reaches the protected plane. Do not extrapolate 113 MeV results to protons and helium nuclei at 0.5c or 0.9c without a separate check.
+
+
+## Forward graphite control for the flight ledger
+
+**Planned benchmark, not a transport result.** Keep the 113 MeV run as a regression. The next comparison needs the forward direction, toward the protected volume, rather than total neutron yield around the target.
+
+| Incident proton energy | RCNP graphite block, cm | Density | Measured observable |
+|---:|---|---:|---|
+| 250 MeV | 6.0 × 6.0 × 27.5 | 1.76 g/cm³ | Neutron spectrum at 0°, above 10 MeV |
+| 350 MeV | 6.0 × 6.0 × 46.0 | 1.76 g/cm³ | Neutron spectrum at 0°, above 10 MeV |
+
+[RCNP experiment and target table](https://www.oecd-nea.org/upload/docs/application/pdf/2020-01/nsc-doc2010-6.pdf#page=197) · [Measured spectra, Figure 8](https://www.oecd-nea.org/upload/docs/application/pdf/2020-01/nsc-doc2010-6.pdf#page=201) · [Journal paper, including 140 MeV](https://doi.org/10.1016/j.nima.2008.05.013).
+
+Start at **250 MeV**. Use the actual graphite block and report forward counts per incident proton, steradian and MeV. The paper's small forward acceptance for its target-only calculation is distinct from the original measurement apparatus. Do not copy the wider R1.6 angle band, and check acceptance sensitivity and statistical uncertainty. The report combines short and long time-of-flight paths; the detector result is not a measurement of escaping protons or photons. Until numerical data and measurement bins are secured, comparisons digitized from Figure 8 are exploratory. Use the 350 MeV case as a second check rather than tuning material density or the angular cut to match the first. The authors report that the compared models can underpredict forward yields, particularly for graphite at 350 MeV.
+
+For a separate higher-energy check, [Amian et al.](https://doi.org/10.13182/NSE92-A23953) measured the neutron production cross section at 30°, 60°, 120° and 150° for 800 MeV protons on thin natural carbon. It checks production, not transmission through a thick block, and provides no 0° point. Obtain the numeric data before fitting or reporting agreement.
+
+### Why use more than the low-energy point?
+
+Using the [uniform profile comparison](dust-flight.md#compare-profiles-at-the-same-dust-column), these are fractions of **incoming** H kinetic energy carried by encounters above each threshold, before any shield:
+
+| Profile | Above 113 MeV | Above 350 MeV | Above 800 MeV |
+|---|---:|---:|---:|
+| Nominal 0.50 / 0.50 g | 98.9% | 89.1% | 42.8% |
+| Planned 0.50 / 0.25 g | 97.4% | 75.4% | 0% |
+| Capped 0.60 / 0.60 g | 99.2% | 92.4% | 60.2% |
+| Capped 1.00 / 1.00 g | 99.7% | 96.7% | 82.5% |
+
+In each powered leg, the encounter column is uniform in incident energy from zero to the peak E, so the energy fraction above threshold T is max(0, 1 − (T/E)²). Weight by phase energy. The coast is a point at cap energy, not a flat distribution. These fractions do not validate the energy range below any row's thresholds and do not estimate absorbed dose.
+
+For a prototype downstream readout, score escaping primary protons, neutrons and photons separately on a fixed plane behind an idealized solid stack; track side leakage separately. First run a proton-only, coil-off input and tabulate response per incident proton with uncertainty. Fold it into the phase-resolved incident column, refining the high-energy nodes to check convergence and keeping a dedicated 1,214.27 MeV point for a capped coast. Compare outputs on fixed exposure scales next to the Blender wear view without changing the existing wear driver. The plane is not a crew dose model; apertures, neutral fractions, actual fields, helium, solid grains, background radiation, and tissue geometry are still missing.
