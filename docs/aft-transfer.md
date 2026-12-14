@@ -35,6 +35,8 @@ A first recheck from the evaluated scene meshes uses an ideal solid Ø8.2 m disk
 
 For these groups, the aft adapter is not what drives shield size. At a 1° geometric test angle the same hot wings would need an ideal **Ø9.19 m** disk (about 25% more projected disk area), or a revised wing layout with the current shield. This is a comparison angle, not a flight attitude requirement or a selected shield. Compare the larger disk with the inward wing option at equal heat-rejection requirements before changing the film silhouette. Then run charged particles with field off/on over the **same** physical geometry and score protected-plane crossings as well as hardware hits; treat neutral dust, heat and erosion separately. Braking attitude remains open. See [Layout A](systems-layout.md) and [the exterior backlog](exterior-design.md).
 
+The [hot-wing shadow trade](hot-wing-shadow.md) now compares those options with a fixed cant and a direct sky-view check.
+
 ## Reproduce
 
 From the repository root with Blender 4.3 and Pillow. Use the existing cabin bridge review as input, not the film file. Set `ORION_FONT_DIR` if DejaVu Sans is installed elsewhere.
