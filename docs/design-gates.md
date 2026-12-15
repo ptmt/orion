@@ -26,6 +26,26 @@ Power and area in this table are **per instantaneous tonne**; mass ratios are wh
 
 **Decision needed before detailed hardware:** for each flight, set a dry/wet mass range, thrust versus time, acceptable onboard dissipation, hot-loop temperature and available emitting area. If the fast case remains open only with an advanced, mostly exhaust-carried energy assumption, label that assumption explicitly rather than hiding it in the radiator shapes. Do not equate taking a smaller engine or lengthening the burn with a solved trajectory.
 
+### Compare duty cycles before selecting the habitat
+
+Both references above provide thrust gravity throughout the flight except during reversal. Add a controlled coast comparison on the same 4.37 light-year route, with symmetric powered legs, a uniform dust column and arrival at rest:
+
+| Profile | Peak speed | Departure / onboard years | Onboard coast | Incoming dust energy | Ideal start/end mass ratio at 0.50c exhaust |
+|---|---:|---:|---:|---:|---:|
+| 0.10 g continuous | 0.5781c | 13.73 / 12.78 | 0 yr | 1.96 GJ/m² | 13.99 |
+| 0.50 g burns, matched onboard time | 0.3400c | 13.53 / 12.78 | 11.41 yr | 1.07 GJ/m² | 4.12 |
+| 0.50 g burns, matched peak speed | 0.5781c | 8.79 / 7.49 | 4.93 yr | 3.53 GJ/m² | 13.99 |
+
+At matched onboard time, the long coast cuts incoming dust energy by 45% and reduces the ideal start/end mass ratio. It requires two burns of about 8.2 onboard months each, with 11.41 years between them without thrust gravity. At matched peak speed, coasting instead increases incident dust energy by 80%: more of the route is spent at top speed. These are incoming kinetic energies, not predictions of grain damage, dose or crew survival.
+
+During either 0.50 g burn the jet kinetic power per **instantaneous tonne** is five times the 0.10 g value for the same exhaust assumption. At equal **arrival mass**, the matched-clock case instead starts with 1.47 times the total jet power because its ideal departure mass is lower. At the same proportional loss that also raises initial heat rejection by 47%; the long coast does not size away peak rejection during months of burn. These ideal mass ratios exclude reserves and a closed hardware mass budget.
+
+In the matched-clock case, 97.1% of incident dust energy arrives during coast. In an idealized flip comparison with the same projected reference area at both ends and no turn duration, keeping the nose forward until braking puts 1.45% of total energy on the aft-facing reference area; flipping just after acceleration puts 98.55% there. This does not resolve aft shield performance. It favors testing nose-forward coast first and reserving aft protection for the braking leg unless a nose-forward brake is feasible.
+
+**Habitat gate:** keep the coast case in the comparison without selecting it. It only remains viable as an inhabited design if there is an explicit plan for long-duration operation without thrust gravity or a separate artificial-gravity system, with its mass, power and protected envelope included. Persistent thrust gravity would rule out this profile as drawn.
+
+To reproduce the coast rows, use the constants from `tools/compare_design_gates.py`. For proper acceleration `a` and peak rapidity `η`, each powered leg spans `d = c²(cosh(η) − 1)/a`, with coast distance `L = D − 2d`. The two clocks read `2cη/a + L/(c sinh(η))` onboard and `2c sinh(η)/a + L/(c tanh(η))` at departure. Solve the onboard clock for `η` at 12.779786 years or reuse the continuous case's peak rapidity. The uniform-medium incident dust energy is `ρdust c²(cosh(η) − 1)(d + L)`, apportioned in the ratio `d/2 : L : d/2`. These coast cases are separate from the no-coast command below.
+
 ## 2. In parallel, bound the protection envelope
 
 Keep the nose screen, neutral-dust layer and secondary shielding volumes reserved. Compare nose-forward braking with a flip before choosing the protected faces and the radiator attitude. Use the existing [incident particle ledger and fixed-stack checks](r1-material-transport.md#forward-graphite-control-for-the-flight-ledger) to bound what is intercepted and what can reach the cabin. Keep neutral grains, charged particles, deposited heat and downstream secondaries distinct. Neither the magnet geometry nor the shadow explains all four. Keep hot shield and drive, habitat and service rejection, and cold magnet refrigeration as different temperature loops.
