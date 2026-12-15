@@ -8,6 +8,8 @@ Orion is a sublight spacecraft study and a concept for a short film. The baselin
 
 Four long radiator panels sit in the ideal shadow of the Ø8.2 m nose screen. The prototype keeps the nose forward during braking and reserves separate forward braking hardware. It compares a larger nose screen and a flip with an aft screen rather than treating either as selected. [Design and calculations](docs/integrated-layout-r0.md) · [Editable Blender scene](models/integrated-r0/Orion-Balance-R0.blend) · [Previous film exterior](docs/exterior-design.md).
 
+**Latest check:** [full-hull fit](docs/full-hull-integration.md) narrows the radiator area and identifies the protruding coil ends. The blockout above is kept as the starting sketch, not the checked fit.
+
 ## Research tree
 
 - **Mission and visuals**

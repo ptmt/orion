@@ -2,7 +2,7 @@
 
 ![Independent Blender blockout, in forward quarter and aft views](../models/integrated-r0/Orion-Balance-R0.png)
 
-This independent blockout leaves the film scene untouched. Keep the [0.10 g / 0.50c baseline](cruise-and-aberration.md). Ask whether a hot radiator arrangement can fit behind the screen **and** leave a plausible heat allocation for an unspecified drive. Nothing here sizes the engine, proves a shield, or qualifies a radiator.
+This independent blockout leaves the film scene untouched. The [full-hull fit follow-up](full-hull-integration.md) supersedes this proxy geometry for installed clearance and radiator area. Keep the [0.10 g / 0.50c baseline](cruise-and-aberration.md). Ask whether a hot radiator arrangement can fit behind the screen **and** leave a plausible heat allocation for an unspecified drive. Nothing here sizes the engine, proves a shield, or qualifies a radiator.
 
 ## Geometry and direct radiation
 
