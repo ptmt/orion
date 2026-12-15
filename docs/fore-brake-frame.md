@@ -17,6 +17,21 @@ At 0.50 g on **one balanced pair**, each mount transmits 2.45 kN/t aft and 1.72 
 
 [Full geometry flags and forces](evidence/fore-brake-frame/frame-fit.json).
 
+## Compare one and two frame bays
+
+The x = 13.00 m route ends 325 mm ahead of the first pickup considered here. Transfer it to the cross-member at **x = 13.325 m** and compare an aft pickup one bay away (x = 15.050 m) or two bays away (x = 16.775 m). At 0.50 g on one balanced pair, the 30° outlet feeding the 45° rail applies F = (+2.452, −1.487, −0.858) kN/t. Referred to the new forward pickup, M = (−0.631, −7.432, +11.071) kN·m/t. Units are per tonne of current whole-ship mass.
+
+| Pickup spacing | Forward transverse, two collinear nodes | Aft transverse | Forward transverse with torsion closure |
+|---|---:|---:|---:|
+| One bay, 1.725 m | 9.44 kN/t | 7.73 kN/t | 9.62 kN/t |
+| Two bays, 3.450 m | 5.58 kN/t | 3.86 kN/t | 5.75 kN/t |
+
+For the two-node equivalent, the aft transverse vector is `(Mz/L, −My/L)`; the forward node takes the remaining force. That model does not react `Mx`. For one complete **static equivalent**, add a third contact on the forward cross-member, 2.008 m toward −y at the same x and z. An upward 0.314 kN/t force there and a downward 0.314 kN/t at the forward rail close the local torsion. The table puts the 2.452 kN/t axial force at the forward node for bookkeeping; the real split depends on stiffness and joint details. Checking both sides about a common datum recovers zero net moment in the symmetric pair. That does not remove either mount's local torsion.
+
+**Blender branch probes.** From (x, r) = (11.8 m, 2.65 m), test radius-80 mm cylindrical proxies on all four rail azimuths. A direct run to each pickup and a late turn-in via (x_node − 0.35 m, 2.65 m) both reach the same node area. For the late turn-in, no envelope hits were detected on the outer segments; the last segments overlap the target longeron, its two frame cross-members and adjacent diagonals. The branches start aft of the reserved shield extent; the earliest possible x on the capsule envelopes is 11.72 m. Treat the node overlaps as space for a designed junction, **not** authorized interpenetration. This is a fixed-hull probe, not a simultaneous joint, containment guarantee, or proof that the third contact can carry load.
+
+Use the **two-bay pickup** for the next structural mock-up: it reduces the peak idealized transverse nodal load by about 40% after torsion closure. That does not size the members, establish a lighter structure, or account for buckling and stiffness across the longer span. Design the junction around the existing diagonals and verify the torsion path and cabin connection before changing the film geometry.
+
 ## Reproduce
 
 ```sh
