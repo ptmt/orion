@@ -4,6 +4,8 @@ Keep Layout A as a film baseline, not a closed ship design. Pause detailed nose-
 
 **Baseline decision:** use **0.10 g proper acceleration** during both burns. Use **0.50c as the cruise reference** for the [trajectory and optical test](cruise-and-aberration.md). The earlier no-coast and matched-clock rows remain comparisons, not alternate baselines.
 
+The [latest integrated prototype](integrated-layout-r0.md) compares four longitudinal radiator layouts on the capped baseline, including the cost of retaining or reversing the protected face.
+
 ## 1. Propulsion and heat rejection are one decision
 
 The [4.37 light-year mission](flight-acceleration.md) requires thrust proportional to **instantaneous whole-ship mass**. Use 0.50 g as a fast reference and add 0.10 g as a slower reference, both with symmetric proper acceleration, no coast and arrival at rest. These no-coast rows are separate from the adopted capped cruise reference.

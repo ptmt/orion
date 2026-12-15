@@ -1,38 +1,42 @@
 # Orion
 
-Orion is a sublight spacecraft study and a concept for a short film. The models illustrate design hypotheses; neither flight at 0.9c nor the effectiveness of the proposed shielding has been demonstrated.
+Orion is a sublight spacecraft study and a concept for a short film. The baseline uses **0.10 g** during powered legs and **0.50c** as a cruise reference. The models test design hypotheses; neither propulsion nor shielding is proven.
 
-![R0 nose module](models/shield-r0/Orion-Shield-R0.png)
+## Latest prototype: Integrated Layout R0
 
-- [R0 requirements and calculations](docs/shield-r0.md): a physical screen, a primary magnetic channel, and three candidate backup channels.
-- [Editable R0 Blender scene](models/shield-r0/Orion-Shield-R0.blend).
-- [R0 on-axis field data](tools/field-probe.json). The on-axis integral does not establish coverage across the aperture.
-- [R1 roadmap](docs/roadmap.md): analyses to run before locking down the geometry.
-- [An impact you can't see](docs/dust-study.md): a window, an instrument signal, and a panel inspection in Blender.
-- [Exterior render candidate and system TODO](docs/exterior-design.md): three cameras, one editable ship, and what is not designed yet.
-- [Whole spacecraft: Layout A](docs/systems-layout.md): screen shadow, radiators, and propulsion bay, with a render and Blender scene.
-- [Flight profiles at 0.50–1.00 g](docs/flight-acceleration.md): travel times and axial loads over 4.37 light-years.
-- [Cabin bridge sizing example](docs/cabin-bridge-sizing.md): estimated steel tube walls and mass under axial compression.
-- [Coils, cryogenic power, and the 1 g load case](docs/r1-magnets-and-loads.md).
-- [Cryocooler radiator dry fit](docs/cryo-fin-study.md).
-- [Cryocooler radiator area trade](docs/cryo-fin-area.md).
-- [Orbital reference render](references/Orion-Orbit-LEO.png): an earlier spacecraft design, not an R1 drawing.
+![Blender review of Orion's Ø8.2 m nose screen, cabin, drive placeholders, and four heat-rejection panels](models/integrated-r0/Orion-Balance-R0.jpg)
 
-Use English for documentation, captions, and labels on new render boards. For geometry and trajectory comparisons, keep the same camera setup where practical and report the numerical results separately.
+Four long radiator panels sit in the ideal shadow of the Ø8.2 m nose screen. The prototype keeps the nose forward during braking and reserves separate forward braking hardware. It compares a larger nose screen and a flip with an aft screen rather than treating either as selected. [Design and calculations](docs/integrated-layout-r0.md) · [Editable Blender scene](models/integrated-r0/Orion-Balance-R0.blend) · [Previous film exterior](docs/exterior-design.md).
 
-## Reproduce the on-axis check
+## Research tree
 
-From the repository root, using Blender 4.3:
+- **Mission and visuals**
+  - **Baseline:** [0.10 g / 0.50c flight and starfield aberration](docs/cruise-and-aberration.md). The reference 4.37 light-year mission takes 13.02 years onboard. The fixed-window Blender shot is specified, not yet rendered.
+  - **Comparisons:** [flight equations and alternate profiles](docs/flight-acceleration.md) · [whole-ship priorities](docs/design-gates.md).
+- **Propulsion and heat**
+  - **Tested as bounds:** [baseline load inputs](docs/capped-baseline-loads.md) · [radiator mass feedback](docs/radiator-mass-closure.md) · [panel shadow and sky view](docs/hot-wing-shadow.md).
+  - **Open:** a drive that meets the heat allowance at the required thrust, forward brake plume and fault handling, hot-loop hardware. [Brake geometry and load path](docs/fore-brake-frame.md) are a separate preliminary check.
+- **Protection**
+  - **Compared:** [nose screen requirements](docs/shield-r0.md) · [magnet variants](docs/r1-field-variants.md) · [coil packaging and refrigeration](docs/r1-magnets-and-loads.md) · [cryo fin area](docs/cryo-fin-area.md).
+  - **Simulated input:** [flight dust ledger and Blender shots](docs/dust-flight.md) · [density patches](docs/dust-patch-exposure.md). The [material-transport branch](docs/r1-material-transport.md) still needs a validated 140 MeV forward benchmark and a separate 145.15 MeV cruise evaluation. No crew dose or survival claim.
+- **Habitat, loads and stores**
+  - **Reserved:** [cabin envelope and load bridge](docs/cabin-bridge-cutaway.md) · [mass and stowage ledger](docs/mass-and-stowage.md) · [orientation under different braking modes](docs/design-gates.md#cabin-orientation-follows-the-braking-choice).
+  - **Open:** protected cargo volume, actual pressure-shell and structural mass, life support and prolonged coast operation.
+- **Archive and backlog:** [Layout A systems](docs/systems-layout.md) · [production backlog](docs/exterior-design.md#production-backlog) · [R1 roadmap](docs/roadmap.md) · [orbital render reference](references/Orion-Orbit-LEO.png).
+
+Update the latest prototype and research status here when a new layout lands. Use English for documentation, captions and render labels. Keep visual hypotheses separate from verified geometry and numerical results.
+
+## Reproduce
+
+See [Integrated Layout R0](docs/integrated-layout-r0.md#reproduce) for the current study. For the original R0 on-axis field check with Blender 4.3:
 
 ```sh
 blender -b models/shield-r0/Orion-Shield-R0.blend -P tools/probe.py -- /tmp/orion-field-probe.json
 ```
 
-The Blender file also contains a copy of the requirements. To regenerate the original R0 camera plates and the English comparison board (Pillow with DejaVu Sans):
+The [on-axis integral](tools/field-probe.json) is not aperture coverage. To regenerate the original R0 camera plates and comparison board (Pillow with DejaVu Sans):
 
 ```sh
 blender -b -t 10 --python-exit-code 1 -P tools/build_r0.py
 python tools/assemble_r0.py renders
 ```
-
-The commands write working files to `renders/`. Large orbital scenes are not part of the repository baseline.
