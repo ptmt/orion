@@ -12,6 +12,8 @@ Use this one silhouette for the next set of shots. It is the approximately 56 m 
 
 ## Production backlog
 
+**Current priority:** close the [mission, thrust and heat trade](design-gates.md) before freezing the localized hardware below. Keep the existing exterior as a film baseline.
+
 | Priority | System | Already touched | Open next step / what counts as done |
 |---|---|---|---|
 | P0, before engineering freeze | Frame, mounts and mass | The cabin interrupts the drawn longerons over 7.7 m. The [tube comparison](cabin-bridge-sizing.md) used 100 t as an illustration, not a mass estimate. | Compare an inboard spine with cabin ring pickups. Draw both end adapters, the R0-to-Layout-A pickup and aft thrust-frame joint. Build a station-by-station component mass and transverse center table. Check paired acceleration/braking load cases at 0.5 g, with 1 g as comparison; include eccentricity and restraint in two axes. |
