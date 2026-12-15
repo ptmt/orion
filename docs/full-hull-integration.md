@@ -24,6 +24,8 @@ In the 275 m² case the remaining ideal nose-disk shadow at 1° is **143 mm for 
 - **Brake packaging:** all four existing tucked housing and 100 mm guarded plume proxies at 30°, 120°, 210° and 300° stay clear with the trial wings installed. All 3,201 incident rays at each aperture are intercepted by the existing nose absorber in the sampled test. No backflow, deposition, steering tolerance, failure mode or true shielding follows.
 - **Cryostat packaging:** all eight legacy flanges are outside an 8.20 m disk even on-axis. The farthest reaches radius **6.364 m** on-axis and **6.602 m** in the worst 1° projection. Covering the unmodified flange set by disk diameter alone would take **13.20 m** at 1° without margin, versus 9.39 m in the earlier wing contingency. Enlarging from 8.20 to 13.20 m would multiply the projected disk area by roughly 2.6. A uniform disk is not the selected protection design. The actionable next step is to repackage the legacy coil ends within a specified swept envelope and recheck field coverage with the brake geometry retained; do not move a single flange mesh and count that as a magnetic redesign.
 
+The [D-only dry-fit](compact-d-dry-fit.md) is the next check: two rebuilt winding envelopes clear the retained geometry, with the old D service hardware removed. No full magnetic assembly is yet packaged.
+
 Keep the 275 m² candidate for the next packaging/thermal comparison and the 255 m² version as a standoff-versus-heat control. Neither is ready to replace the film model. [Numerical sweep summary](evidence/full-integration/summary.json).
 
 ## Reproduce

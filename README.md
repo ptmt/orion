@@ -4,6 +4,8 @@ Orion is a sublight spacecraft study and a concept for a short film. The baselin
 
 ## Latest prototype: Integrated Layout R0
 
+**Current sizing check:** the pictured **345 m²** blockout intersects the film hull. The **275 m²** trial passed the +20 mm plate envelope check and gives **24.0 MW** of modeled direct radiation at 1200 K. The magnetic hardware is not fitted.
+
 ![Blender review of Orion's Ø8.2 m nose screen, cabin, drive placeholders, and four heat-rejection panels](models/integrated-r0/Orion-Balance-R0.png)
 
 Four long radiator panels sit in the ideal shadow of the Ø8.2 m nose screen. The prototype keeps the nose forward during braking and reserves separate forward braking hardware. It compares a larger nose screen and a flip with an aft screen rather than treating either as selected. [Design and calculations](docs/integrated-layout-r0.md) · [Editable Blender scene](models/integrated-r0/Orion-Balance-R0.blend) · [Previous film exterior](docs/exterior-design.md).
@@ -19,7 +21,7 @@ Four long radiator panels sit in the ideal shadow of the Ø8.2 m nose screen. Th
   - **Tested as bounds:** [baseline load inputs](docs/capped-baseline-loads.md) · [radiator mass feedback](docs/radiator-mass-closure.md) · [panel shadow and sky view](docs/hot-wing-shadow.md).
   - **Open:** a drive that meets the heat allowance at the required thrust, forward brake plume and fault handling, hot-loop hardware. [Brake geometry and load path](docs/fore-brake-frame.md) are a separate preliminary check.
 - **Protection**
-  - **Compared:** [nose screen requirements](docs/shield-r0.md) · [magnet variants](docs/r1-field-variants.md) · [coil packaging and refrigeration](docs/r1-magnets-and-loads.md) · [cryo fin area](docs/cryo-fin-area.md).
+  - **Compared:** [nose screen requirements](docs/shield-r0.md) · [magnet variants](docs/r1-field-variants.md) · [coil packaging and refrigeration](docs/r1-magnets-and-loads.md) · [D coil dry-fit: bare windings only](docs/compact-d-dry-fit.md) · [cryo fin area](docs/cryo-fin-area.md).
   - **Simulated input:** [flight dust ledger and Blender shots](docs/dust-flight.md) · [density patches](docs/dust-patch-exposure.md). The [material-transport branch](docs/r1-material-transport.md) still needs a validated 140 MeV forward benchmark and a separate 145.15 MeV cruise evaluation. No crew dose or survival claim.
 - **Habitat, loads and stores**
   - **Reserved:** [cabin envelope and load bridge](docs/cabin-bridge-cutaway.md) · [mass and stowage ledger](docs/mass-and-stowage.md) · [orientation under different braking modes](docs/design-gates.md#cabin-orientation-follows-the-braking-choice).
