@@ -2,9 +2,11 @@
 
 Keep Layout A as a film baseline, not a closed ship design. Pause detailed nose-brake brackets until the mission, propulsion and heat budgets can be compared on the same mass assumptions. The [two-bay result](fore-brake-frame.md#compare-one-and-two-frame-bays) is still useful if that geometry survives: it reduces peak idealized transverse nodal reaction from 9.62 to 5.75 kN/t after local torsion closure. That does not validate strength or justify freezing the joint.
 
+**Baseline decision:** use **0.10 g proper acceleration** during both burns. Use **0.50c as the cruise reference** for the [trajectory and optical test](cruise-and-aberration.md). The earlier no-coast and matched-clock rows remain comparisons, not alternate baselines.
+
 ## 1. Propulsion and heat rejection are one decision
 
-The [4.37 light-year mission](flight-acceleration.md) requires thrust proportional to **instantaneous whole-ship mass**. Use 0.50 g as a fast reference and add 0.10 g as a slower reference, both with symmetric proper acceleration, no coast and arrival at rest. Neither is selected.
+The [4.37 light-year mission](flight-acceleration.md) requires thrust proportional to **instantaneous whole-ship mass**. Use 0.50 g as a fast reference and add 0.10 g as a slower reference, both with symmetric proper acceleration, no coast and arrival at rest. These no-coast rows are separate from the adopted capped cruise reference.
 
 | Reference | Axial thrust per tonne | Peak speed | Departure / onboard years | Total incoming dust energy | Peak incoming gas power on Ø8.2 m disk |
 |---|---:|---:|---:|---:|---:|
