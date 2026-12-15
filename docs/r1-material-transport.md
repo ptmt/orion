@@ -122,3 +122,16 @@ Using the [uniform profile comparison](dust-flight.md#compare-profiles-at-the-sa
 In each powered leg, the encounter column is uniform in incident energy from zero to the peak E, so the energy fraction above threshold T is max(0, 1 − (T/E)²). Weight by phase energy. The coast is a point at cap energy, not a flat distribution. These fractions do not validate the energy range below any row's thresholds and do not estimate absorbed dose.
 
 For a prototype downstream readout, score escaping primary protons, neutrons and photons separately on a fixed plane behind an idealized solid stack; track side leakage separately. First run a proton-only, coil-off input and tabulate response per incident proton with uncertainty. Fold it into the phase-resolved incident column, refining the high-energy nodes to check convergence and keeping a dedicated 1,214.27 MeV point for a capped coast. Compare outputs on fixed exposure scales next to the Blender wear view without changing the existing wear driver. The plane is not a crew dose model; apertures, neutral fractions, actual fields, helium, solid grains, background radiation, and tissue geometry are still missing.
+
+
+### Source weighting is independent of render cadence
+
+The existing flight ledger integrates incident energy exactly. Its Run 01 snapshot field `incident_H_MeV`, however, is the energy **at the endpoint**, not the mean energy of the interval. Assigning the whole interval's column to that value would shift incident H kinetic energy by **+12.07% during acceleration** and **−11.47% during braking** in the nominal profile. The arrival total would be only **+0.30%** high, masking both errors. Nominal histogram centers also misrepresent partially occupied bins; for example, the 600–1,200 MeV bin tops out at 1,058.17 MeV at 0.50 g and has an occupied mean of 829.08 MeV.
+
+[The source adapter](../tools/transport_source.py) splits the path at phase and medium boundaries, with optional display cuts. For a powered, fixed-density segment the incident column is uniform between the **actual** endpoint energies. The coast is evaluated at one energy, not spread across a bin. The adapter integrates a piecewise-linear response on that occupied interval and rejects grids that do not cover it. It reports H nuclei per projected square metre and H-only kinetic energy; do not apply the bulk gas helium correction to these proton-only source weights.
+
+```sh
+python3 tools/transport_source.py --self-check
+```
+
+This checks count and energy conservation per phase and leading face across all four flight profiles, the capped coast, and invariance at common timestamps under quarterly versus semiannual display cuts with a synthetic response. It also checks that mirrored density patches swap the fore/aft response under an instantaneous flip and give the same total at the nose without a flip when the test response is the same. No material response is computed. A later transport run still needs empty-geometry closure, measured-benchmark comparisons, and response-grid convergence; wear and crew outcomes stay separate.
