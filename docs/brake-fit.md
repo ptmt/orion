@@ -4,6 +4,8 @@
 
 **Carry the diagonal rim pair into the next mock-up.** The openings sit behind the shield in the sampled directions, without cutting the absorber. The open face pair is a useful comparison: it clears the hull with straight exhaust but has no shield in front of its openings. Neither proxy is attached to a verified thrust frame.
 
+> **Geometry update:** the original checks below used mesh objects only. The [full-geometry review](fore-brake-frame.md) includes converted Blender curves, finds a housing overlap at 45°, and replaces that placement with a rotated pair. The original renders remain as comparison evidence.
+
 ## What fit
 
 The check used the evaluated visible meshes in [Orion-Exterior.blend](../models/exterior/Orion-Exterior.blend) (451 mesh objects). The rim pair is placed opposite itself on the cross-section, with 35° outward cant. Its outlet centers are 3.70 m from the axis. The check uses a 0.15 m aperture radius, a 10° plume half-angle, and a deliberately generic 0.26 m radius × 0.75 m housing. These are geometry stand-ins, not sized engines. For the clearance test, a second envelope is enlarged radially by 100 mm in planes normal to the exhaust axis. This is a separate, three-dimensional check from the radial-at-fixed-x distance in the [earlier sketch](exterior-design.md#nose-forward-braking-first-clearance-check).

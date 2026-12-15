@@ -1,0 +1,346 @@
+{
+  "evaluated_objects": 583,
+  "cylindrical_proxy_radius_m": 0.08,
+  "rail_station_m": 13.0,
+  "relative_mount_shift_deg": -15,
+  "checks_by_rail_azimuth": {
+    "45": {
+      "old_mount": {
+        "plume": [],
+        "guarded": [],
+        "housing": [
+          "Common load rail, failure propagation TBD.003"
+        ]
+      },
+      "shifted_mount": {
+        "plume": [],
+        "guarded": [],
+        "housing": []
+      },
+      "shadow": {
+        "blocked": 3201,
+        "rays": 3201
+      },
+      "rejected_straight_hits": [
+        "Cross frame / open.001",
+        "Diagonal brace",
+        "Frame cross member",
+        "Frame cross member.003",
+        "Longeron",
+        "Recessed truss diagonal.019",
+        "Secondary shield volume reserved"
+      ],
+      "route_segment_hits": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "Longeron"
+        ]
+      ],
+      "route_xyz_m": [
+        [
+          2.8643641471862793,
+          2.831745147705078,
+          1.63490891456604
+        ],
+        [
+          3.4000000953674316,
+          1.299038052558899,
+          0.75
+        ],
+        [
+          6.199999809265137,
+          1.0606601238250732,
+          1.0606601238250732
+        ],
+        [
+          8.800000190734863,
+          1.0606601238250732,
+          1.0606601238250732
+        ],
+        [
+          10.399999618530273,
+          1.8738329410552979,
+          1.8738329410552979
+        ],
+        [
+          11.800000190734863,
+          1.8738329410552979,
+          1.8738329410552979
+        ],
+        [
+          13.0,
+          1.0040916204452515,
+          1.0040916204452515
+        ]
+      ],
+      "nominal_force_kN_per_t": [
+        2.451662540435791,
+        -1.4866820573806763,
+        -0.858336329460144
+      ],
+      "rail_local_moment_kNm_per_t": [
+        -0.6309168338775635,
+        -7.153233528137207,
+        10.587678909301758
+      ],
+      "rail_local_moment_norm": 12.793191644022652
+    },
+    "135": {
+      "old_mount": {
+        "plume": [],
+        "guarded": [],
+        "housing": [
+          "Common load rail, failure propagation TBD.001"
+        ]
+      },
+      "shifted_mount": {
+        "plume": [],
+        "guarded": [],
+        "housing": []
+      },
+      "shadow": {
+        "blocked": 3201,
+        "rays": 3201
+      },
+      "rejected_straight_hits": [
+        "Cross frame / open.001",
+        "Diagonal brace.001",
+        "Frame cross member",
+        "Frame cross member.001",
+        "Longeron.001",
+        "Secondary shield volume reserved"
+      ],
+      "route_segment_hits": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "Longeron.001"
+        ]
+      ],
+      "route_xyz_m": [
+        [
+          2.8643641471862793,
+          -1.63490891456604,
+          2.831745147705078
+        ],
+        [
+          3.4000000953674316,
+          -0.75,
+          1.299038052558899
+        ],
+        [
+          6.199999809265137,
+          -1.0606601238250732,
+          1.0606601238250732
+        ],
+        [
+          8.800000190734863,
+          -1.0606601238250732,
+          1.0606601238250732
+        ],
+        [
+          10.399999618530273,
+          -1.8738329410552979,
+          1.8738329410552979
+        ],
+        [
+          11.800000190734863,
+          -1.8738329410552979,
+          1.8738329410552979
+        ],
+        [
+          13.0,
+          -1.0040916204452515,
+          1.0040916204452515
+        ]
+      ],
+      "nominal_force_kN_per_t": [
+        2.451662540435791,
+        0.858336329460144,
+        -1.4866820573806763
+      ],
+      "rail_local_moment_kNm_per_t": [
+        -0.6309168338775635,
+        -10.587678909301758,
+        -7.153233528137207
+      ],
+      "rail_local_moment_norm": 12.793191644022652
+    },
+    "225": {
+      "old_mount": {
+        "plume": [],
+        "guarded": [],
+        "housing": [
+          "Common load rail, failure propagation TBD"
+        ]
+      },
+      "shifted_mount": {
+        "plume": [],
+        "guarded": [],
+        "housing": []
+      },
+      "shadow": {
+        "blocked": 3201,
+        "rays": 3201
+      },
+      "rejected_straight_hits": [
+        "Cross frame / open.001",
+        "Diagonal brace.002",
+        "Frame cross member.001",
+        "Frame cross member.002",
+        "Longeron.002",
+        "Recessed truss diagonal.001",
+        "Secondary shield volume reserved"
+      ],
+      "route_segment_hits": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "Longeron.002"
+        ]
+      ],
+      "route_xyz_m": [
+        [
+          2.8643641471862793,
+          -2.831745147705078,
+          -1.63490891456604
+        ],
+        [
+          3.4000000953674316,
+          -1.299038052558899,
+          -0.75
+        ],
+        [
+          6.199999809265137,
+          -1.0606601238250732,
+          -1.0606601238250732
+        ],
+        [
+          8.800000190734863,
+          -1.0606601238250732,
+          -1.0606601238250732
+        ],
+        [
+          10.399999618530273,
+          -1.8738329410552979,
+          -1.8738329410552979
+        ],
+        [
+          11.800000190734863,
+          -1.8738329410552979,
+          -1.8738329410552979
+        ],
+        [
+          13.0,
+          -1.0040916204452515,
+          -1.0040916204452515
+        ]
+      ],
+      "nominal_force_kN_per_t": [
+        2.451662540435791,
+        1.4866820573806763,
+        0.858336329460144
+      ],
+      "rail_local_moment_kNm_per_t": [
+        -0.6309168338775635,
+        7.153233528137207,
+        -10.587678909301758
+      ],
+      "rail_local_moment_norm": 12.793191644022652
+    },
+    "315": {
+      "old_mount": {
+        "plume": [],
+        "guarded": [],
+        "housing": [
+          "Common load rail, failure propagation TBD.002"
+        ]
+      },
+      "shifted_mount": {
+        "plume": [],
+        "guarded": [],
+        "housing": []
+      },
+      "shadow": {
+        "blocked": 3201,
+        "rays": 3201
+      },
+      "rejected_straight_hits": [
+        "Cross frame / open.001",
+        "Diagonal brace.003",
+        "Frame cross member.002",
+        "Frame cross member.003",
+        "Longeron.003",
+        "Secondary shield volume reserved"
+      ],
+      "route_segment_hits": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "Longeron.003"
+        ]
+      ],
+      "route_xyz_m": [
+        [
+          2.8643641471862793,
+          1.63490891456604,
+          -2.831745147705078
+        ],
+        [
+          3.4000000953674316,
+          0.75,
+          -1.299038052558899
+        ],
+        [
+          6.199999809265137,
+          1.0606601238250732,
+          -1.0606601238250732
+        ],
+        [
+          8.800000190734863,
+          1.0606601238250732,
+          -1.0606601238250732
+        ],
+        [
+          10.399999618530273,
+          1.8738329410552979,
+          -1.8738329410552979
+        ],
+        [
+          11.800000190734863,
+          1.8738329410552979,
+          -1.8738329410552979
+        ],
+        [
+          13.0,
+          1.0040916204452515,
+          -1.0040916204452515
+        ]
+      ],
+      "nominal_force_kN_per_t": [
+        2.451662540435791,
+        -0.858336329460144,
+        1.4866820573806763
+      ],
+      "rail_local_moment_kNm_per_t": [
+        -0.6309168338775635,
+        10.587678909301758,
+        7.153233528137207
+      ],
+      "rail_local_moment_norm": 12.793191644022652
+    }
+  }
+}
