@@ -12,6 +12,10 @@ Four long radiator panels sit in the ideal shadow of the Ø8.2 m nose screen. Th
 
 **Latest check:** [full-hull fit](docs/full-hull-integration.md) narrows the radiator area and identifies the protruding coil ends. The blockout above is kept as the starting sketch, not the checked fit.
 
+## Film previs
+
+[Departure, a 20-second animatic](docs/departure-animatic.md): low Earth orbit, direct forward and port views, and an external optical feed approaching 0.50c. The film preview uses an older exterior and does not replace the engineering prototype above.
+
 ## Research tree
 
 - **Mission and visuals**
