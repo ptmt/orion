@@ -26,6 +26,8 @@ Power and area in this table are **per instantaneous tonne**; mass ratios are wh
 
 **Decision needed before detailed hardware:** for each flight, set a dry/wet mass range, thrust versus time, acceptable onboard dissipation, hot-loop temperature and available emitting area. If the fast case remains open only with an advanced, mostly exhaust-carried energy assumption, label that assumption explicitly rather than hiding it in the radiator shapes. Do not equate taking a smaller engine or lengthening the burn with a solved trajectory.
 
+The [radiator mass closure check](radiator-mass-closure.md) adds radiator mass back into the thrust and heat budget. It tests whether growing the drawn wing can close the problem before allocating more exterior space.
+
 ### Compare duty cycles before selecting the habitat
 
 Both references above provide thrust gravity throughout the flight except during reversal. Add a controlled coast comparison on the same 4.37 light-year route, with symmetric powered legs, a uniform dust column and arrival at rest:
