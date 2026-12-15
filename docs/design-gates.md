@@ -54,4 +54,14 @@ Keep the nose screen, neutral-dust layer and secondary shielding volumes reserve
 
 Protect an occupied volume and service spine, keep the uninterrupted load path reserved, and track crew size, sleep/work space, consumables, spares and shelter as separate mass entries. Carry the longer onboard time in the slow case explicitly; don't convert the visual shell into a life-support or exposure claim. Defer interiors and screens, detailed nozzle brackets, and cosmetic hardware until the major envelopes stop moving.
 
+### Cabin orientation follows the braking choice
+
+![Orion cabin diagram: coast has no thrust down; the down direction points aft during acceleration and flip braking, but noseward during nose-forward braking.](cabin-phase-orientation.svg)
+
+The diagram keeps the hull and camera fixed. In nose-forward braking the nose screen still leads, but apparent down reverses from aft to noseward. A 180° flip keeps down aft once the same drive resumes; the stern now leads. The turnaround itself is not modeled. In orbit or on coast there is no sustained thrust-provided down.
+
+Reserve attachment surfaces at both axial ends of the occupied volume and a weightless handhold route to the shelter. For the next Blender cutaway, keep a single tethered pouch visible in the same position in every shot: floating, pulled aft, then pulled noseward if the ship brakes nose-forward. The schematic is a shot plan, not an installed interior or a decision on the propulsion arrangement.
+
+A full rotating deck does not fit the [current envelope](systems-layout.md) at the illustrative 4 rpm point. Even the full 3.0 m nominal cabin radius yields only 0.054 g at the rim according to `a = (2π × rpm / 60)²r`. Reaching 0.10 g at 4 rpm takes 5.59 m radius, outside the 4.10 m disk's ideal axial shadow. At the cabin station (22 m) and 1° incidence, the disk would need to be at least Ø11.95 m to cover that bare radius, before hardware and clearance. These are geometry sensitivities; neither 4 rpm nor 0.10 g is a crew-health criterion. Keep a separate gravity provision open as an option with its own mass and protected-volume cost.
+
 Reproduce the scale check with `python3 tools/compare_design_gates.py`. This calculation does not choose an engine, set mass, certify protection, or alter the Blender exterior.
