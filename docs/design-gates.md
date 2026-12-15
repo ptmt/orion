@@ -56,6 +56,8 @@ Keep the nose screen, neutral-dust layer and secondary shielding volumes reserve
 
 Protect an occupied volume and service spine, keep the uninterrupted load path reserved, and track crew size, sleep/work space, consumables, spares and shelter as separate mass entries. Carry the longer onboard time in the slow case explicitly; don't convert the visual shell into a life-support or exposure claim. Defer interiors and screens, detailed nozzle brackets, and cosmetic hardware until the major envelopes stop moving.
 
+The [first mass and stowage ledger](mass-and-stowage.md) compares food references with the gross protected bay and keeps departure, braking and arrival inventories distinct.
+
 ### Cabin orientation follows the braking choice
 
 ![Orion cabin diagram: coast has no thrust down; the down direction points aft during acceleration and flip braking, but noseward during nose-forward braking.](cabin-phase-orientation.svg)
