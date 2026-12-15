@@ -1,6 +1,6 @@
 # Orion: integrated layout R0
 
-![Independent Blender blockout, in forward quarter and aft views](../models/integrated-r0/Orion-Balance-R0.jpg)
+![Independent Blender blockout, in forward quarter and aft views](../models/integrated-r0/Orion-Balance-R0.png)
 
 This independent blockout leaves the film scene untouched. Keep the [0.10 g / 0.50c baseline](cruise-and-aberration.md). Ask whether a hot radiator arrangement can fit behind the screen **and** leave a plausible heat allocation for an unspecified drive. Nothing here sizes the engine, proves a shield, or qualifies a radiator.
 
@@ -40,4 +40,4 @@ blender -b -t 4 --python-exit-code 1 --python tools/render_integrated_layout.py 
 python3 tools/assemble_integrated_layout.py /tmp/orion-integrated
 ```
 
-The last step needs Pillow and DejaVu Sans. No command saves to the film scene.
+The last step needs Pillow and DejaVu Sans. The review plate uses native 2× Blender views and freshly typeset labels in a 2560×1584 PNG. No command saves to the film scene.

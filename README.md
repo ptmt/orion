@@ -4,7 +4,7 @@ Orion is a sublight spacecraft study and a concept for a short film. The baselin
 
 ## Latest prototype: Integrated Layout R0
 
-![Blender review of Orion's Ø8.2 m nose screen, cabin, drive placeholders, and four heat-rejection panels](models/integrated-r0/Orion-Balance-R0.jpg)
+![Blender review of Orion's Ø8.2 m nose screen, cabin, drive placeholders, and four heat-rejection panels](models/integrated-r0/Orion-Balance-R0.png)
 
 Four long radiator panels sit in the ideal shadow of the Ø8.2 m nose screen. The prototype keeps the nose forward during braking and reserves separate forward braking hardware. It compares a larger nose screen and a flip with an aft screen rather than treating either as selected. [Design and calculations](docs/integrated-layout-r0.md) · [Editable Blender scene](models/integrated-r0/Orion-Balance-R0.blend) · [Previous film exterior](docs/exterior-design.md).
 

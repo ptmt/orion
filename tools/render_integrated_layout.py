@@ -101,12 +101,12 @@ def frame(name,loc,at,scale,w,h):
     s.render.filepath=str(out/(name+'.png'))
     bpy.ops.render.render(write_still=True)
 
-frame('quarter',(-15,-74,33),(28,0,0),63,1280,370)
-frame('aft',(73,-6,3),(22,0,0),14,380,320)
+frame('quarter',(-15,-74,33),(28,0,0),63,2560,740)
+frame('aft',(73,-6,3),(22,0,0),14,760,640)
 # Leave the editable file in the three-quarter setup.
 cam.location=(-15,-74,33)
 cam.rotation_euler=(Vector((28,0,0))-cam.location).to_track_quat('-Z','Y').to_euler()
 cam.data.ortho_scale=63
-s.render.resolution_x,s.render.resolution_y=1280,370
+s.render.resolution_x,s.render.resolution_y=2560,740
 s.render.filepath='//Orion-Balance-R0.png'
 bpy.ops.wm.save_as_mainfile(filepath=str(out/'Orion-Balance-R0.blend'),compress=True)
