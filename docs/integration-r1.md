@@ -16,23 +16,27 @@ This is the new **exterior look-development scene**, not an engineering release.
 
 ## First linked test: heat during acceleration and braking
 
-For comparison only: 100 t retained non-radiator mass at arrival, 10 kg per nominal emitting m², 1200 K, emissivity 0.90, 82.57% prior direct sky view, 5 MW set aside for other heat, and 0.25 ppm of ideal jet kinetic power deposited aboard. Keep the ideal 0.50c exhaust assumption and mass ratio of 9. The braking row uses a balanced equal-thrust set with a purely geometric multiplier of 1/cos(35°); there is no real nozzle model or configuration efficiency. All rows use the nominal undivided plate capacity of 24.03 MW, not a new calculation on the render mesh.
+Hold 100 t of non-radiator mass at arrival (an illustrative value, not a weighed vehicle), 10 kg per nominal emitting m², 1200 K, emissivity 0.90, 82.57% prior direct sky view, 5 MW set aside for other heat and 0.25 ppm of ideal jet kinetic power deposited aboard. Keep the 0.10 g / 0.50c flight profile unchanged. Both phases assume a **physical** exhaust speed of 0.50c in the instantaneous ship frame. There is no staging, jettison or modeled coast mass loss.
 
-| State | In-flight mass (test only) | Ideal jet power | Required rejection | Nominal spare capacity |
+In a symmetric canted set only the axial exhaust momentum contributes to braking. The effective exhaust speed in the relativistic rocket equation is thus `0.50c × cos(35°) = 0.40958c`. With a cruise rapidity `η = atanh(0.50)`, each phase requires `exp(η/(u_axial/c))` in mass ratio. Acceleration remains 3.000×; canted braking becomes 3.823×, so the total is **11.470× vs 9.000×** for straight exhaust. This uses the constant effective exhaust relation from [NASA TR R-188, equations 126–127](https://ntrs.nasa.gov/api/citations/19640002246/downloads/19640002246.pdf#page=24). For a given axial thrust, the 35° brake also takes `1/cos(35°)` times the ideal jet power of the straight exhaust. Updating the brake power alone, as in the original R1 estimate, misses the extra braking reserve carried from departure.
+
+| State | Straight control mass | Straight required heat | 35° nose-forward mass | 35° required heat |
 |---|---:|---:|---:|---:|
-| Start acceleration | 924.75 t | 72.85 TW | 23.21 MW | +0.82 MW |
-| End acceleration | 308.25 t | 24.28 TW | 11.07 MW | +12.96 MW |
-| Start braking | 308.25 t | 29.64 TW | 12.41 MW | +11.62 MW |
-| End braking | 102.75 t | 9.88 TW | 7.47 MW | +16.56 MW |
+| Start acceleration | 924.75 t | 23.21 MW | 1,178.58 t | 28.21 MW |
+| End acceleration | 308.25 t | 11.07 MW | 392.86 t | 12.74 MW |
+| Start braking | 308.25 t | 11.07 MW | 392.86 t | 14.45 MW |
+| End braking | 102.75 t | 7.02 MW | 102.75 t | 7.47 MW |
 
-**Departure sizes the hot loop in this test, even with canted braking.** The 0.82 MW is just 3.4% of capacity; a 5% reduction fails by 0.38 MW. At 0.50 ppm deposition the same ideal surface would need ~1375 K. Those numbers do not select a material, temperature or drive. They rule out calling this geometry thermally closed. Coast needs its own energy, waste heat and cold-stage budgets; shutting off the drive does not shut off the habitat or magnets.
+**Departure still sizes the hot loop. The 35° layout is short by 4.18 MW** against the 24.03 MW modeled capacity, before visual seams, supports, installation and losses. The earlier **+0.82 MW** belongs only to the straight-control departure at this mass and assumed drive loss. At 35°, the modeled deposition ceiling falls from 0.261 to **0.205 ppm**. Holding the radiator areal mass and prior sky fraction fixed, closing the same ideal budget would take about **324 m² at 1200 K** (including added radiator mass) or **1249 K at 275 m²**. No fit or materials capability follows. The [full-hull sweep](full-hull-integration.md#radiators-the-clearance-costs-area) already shows packaging problems above the selected area; do not extend the blades in the model on the basis of these figures.
+
+A straight-exhaust flip is only a comparison and does not include an aft shield, turn or altered protection. Keeping 9× mass ratio at the same physical brake exhaust instead limits peak speed to **~0.458c** in the ideal full-stop impulse calculation; that is not a new selected trajectory or trip time. Coast still needs its own energy, waste heat and cold-stage budgets.
 
 ## Before the exterior is frozen
 
 | Priority / system | What we can already place | What must be demonstrated or explicitly fictionalized |
 |---|---|---|
 | P0 · Thrust, braking and energy | Aft drive and four fore outlet reservations | Close an arrival/departure mass ledger. Map mass flow, thrust and waste heat onto each phase; keep antimatter power and containment a clearly marked fiction assumption. Trace force to the spine and track shifting center of mass. Test the balanced spare-pair mode separately; do not treat a surviving single outlet as clean axial thrust. |
-| P0 · Hot and cold loops | Four hot blades, headers and D package | Route hot supply and return, add pump/manifold envelopes and supports, then recheck the +20 mm hot envelope and shadow. Map cold-stage loads and a distinct warm rejection path; 1200 K blades are not directly cooling a cryostat. Replace blanket 5 MW with named loads, include blade seams, inaccessible area and one unavailable sector. Compare against the 255 m² wider-clearance control. |
+| P0 · Hot and cold loops | Four hot blades, headers and D package | Keep plumbing and supports as reversible envelopes until a coupled thermal option closes. Recheck the +20 mm hot envelope and shadow with the chosen route. Map cold-stage loads and a distinct warm rejection path; 1200 K blades are not directly cooling a cryostat. Replace blanket 5 MW with named loads, include blade seams, inaccessible area and one unavailable sector. Compare against the 255 m² wider-clearance control. |
 | P0 · Magnetic protection | Compact D above/below the axis | Fit D service risers, isolators and interfaces first. Test both D shapes with equal-seed 145.15 MeV H+ with fields on/off, counting hardware hits, downstream crossings and unresolved tracks. Repackage A/B/C only after this comparison; draw independent versus shared services. |
 | P0 · Passive protection | Primary disk, secondary barrier reservation | Separate neutrals, ions, grains and secondary particles. Validate material transport against the 140 MeV forward benchmark first. Keep tail-first plus aft protection as a separate fallback case; do not treat geometric shadow as dose or crew survival. |
 | P0 · Structure and usable volume | Structural rings and pressure-bay silhouette | Model non-overlapping pressure volume, protected cargo, airlock and access. Follow thrust and braking loads around the pressure vessel; include mount loads and strength, not only intersections. Show coast handholds and reverse apparent down under braking. Update inventory and mass moments at departure, brake onset and conditional arrival. |

@@ -4,7 +4,7 @@ Orion is a sublight spacecraft study and a concept for a short film. The baselin
 
 ## Latest prototype: Integration R1
 
-**Current sizing check:** the four **275 m²** hot blades have **24.03 MW** nominal modeled rejection at 1200 K. Peak departure heat leaves just **0.82 MW** in the stated test, even with canted braking included in the comparison. A 5% capacity reduction erases that margin. No drive, protection system or radiator loop is validated.
+**Current sizing check:** the four **275 m²** hot blades have **24.03 MW** nominal modeled rejection at 1200 K. With 35° nose-forward braking, carrying the extra braking reserve makes departure require **28.21 MW** in the reference test: **4.18 MW short**. The earlier +0.82 MW applies only to the straight-exhaust departure control. No drive, protection system or radiator loop is validated.
 
 ![Blender fore quarter of the R1 hull, with a segmented nose screen, compact reserve D coil, protected bay, four hot radiator blades and aft drive envelope](models/integration-r1/Orion-R1-Fore.webp)
 

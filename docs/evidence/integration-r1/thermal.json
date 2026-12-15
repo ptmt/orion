@@ -1,38 +1,87 @@
 {
-  "model": "Ideal constant exhaust and prior full-hull direct sky fraction. No actual drive, radiator aging or coast heating model.",
+  "model": "Ideal 0.50c physical exhaust; projected momentum and mass tracked per phase. No actual drive or installed radiator model.",
   "bare_radiator_capacity_MW": 24.02891763017216,
-  "margin_with_5pct_lower_capacity_MW": -0.3845508120048903,
-  "maximum_capacity_drop_pct": 3.399633233908024,
-  "max_arrival_nonradiator_mass_t": 104.60882189838591,
-  "departure_min_K_at_half_ppm": 1375.0257157214764,
-  "cases": {
-    "departure": {
-      "mass_t": 924.7499999999998,
-      "ideal_jet_TW": 72.84809024267376,
-      "heat_MW": 23.21202256066844,
-      "margin_MW": 0.8168950695037172,
-      "drive_loss_ceiling_ppm": 0.2612136785848806
-    },
-    "end_acceleration": {
-      "mass_t": 308.24999999999994,
-      "ideal_jet_TW": 24.28269674755792,
-      "heat_MW": 11.07067418688948,
-      "margin_MW": 12.95824344328268,
-      "drive_loss_ceiling_ppm": 0.7836410357546417
-    },
-    "brake_onset": {
-      "mass_t": 308.24999999999994,
-      "ideal_jet_TW": 29.64369913601917,
-      "heat_MW": 12.410924784004793,
-      "margin_MW": 11.617992846167366,
-      "drive_loss_ceiling_ppm": 0.6419211564271577
-    },
-    "brake_end": {
-      "mass_t": 102.75,
-      "ideal_jet_TW": 9.881233045339725,
-      "heat_MW": 7.470308261334932,
-      "margin_MW": 16.558609368837228,
-      "drive_loss_ceiling_ppm": 1.9257634692814727
+  "straight_control": {
+    "cant_deg": 0,
+    "axial_brake_exhaust_beta": 0.5,
+    "accel_mass_ratio": 2.9999999999999996,
+    "brake_mass_ratio": 2.9999999999999996,
+    "departure_arrival_mass_ratio": 8.999999999999998,
+    "arrival_rapidity": 1.1102230246251565e-16,
+    "max_arrival_nonradiator_mass_t": 104.60882189838591,
+    "min_area_m2_fixed_sky_at_1200_K": 265.4574378120208,
+    "min_K_at_nominal_area": 1189.6684380191266,
+    "cases": {
+      "departure": {
+        "mass_t": 924.7499999999998,
+        "ideal_jet_TW": 72.84809024267376,
+        "heat_MW": 23.21202256066844,
+        "margin_MW": 0.8168950695037172,
+        "drive_loss_ceiling_ppm": 0.2612136785848806
+      },
+      "end_acceleration": {
+        "mass_t": 308.24999999999994,
+        "ideal_jet_TW": 24.28269674755792,
+        "heat_MW": 11.07067418688948,
+        "margin_MW": 12.95824344328268,
+        "drive_loss_ceiling_ppm": 0.7836410357546417
+      },
+      "brake_onset": {
+        "mass_t": 308.24999999999994,
+        "ideal_jet_TW": 24.28269674755792,
+        "heat_MW": 11.07067418688948,
+        "margin_MW": 12.95824344328268,
+        "drive_loss_ceiling_ppm": 0.7836410357546417
+      },
+      "brake_end": {
+        "mass_t": 102.75,
+        "ideal_jet_TW": 8.094232249185975,
+        "heat_MW": 7.023558062296494,
+        "margin_MW": 17.005359567875665,
+        "drive_loss_ceiling_ppm": 2.3509231072639247
+      }
     }
-  }
+  },
+  "nose_forward": {
+    "cant_deg": 35,
+    "axial_brake_exhaust_beta": 0.4095760221444959,
+    "accel_mass_ratio": 2.9999999999999996,
+    "brake_mass_ratio": 3.8234683851575344,
+    "departure_arrival_mass_ratio": 11.470405155472601,
+    "arrival_rapidity": 0.0,
+    "max_arrival_nonradiator_mass_t": 81.48672782163924,
+    "min_area_m2_fixed_sky_at_1200_K": 324.13260323595296,
+    "min_K_at_nominal_area": 1249.1150263175332,
+    "cases": {
+      "departure": {
+        "mass_t": 1178.5841297248098,
+        "ideal_jet_TW": 92.84412332065541,
+        "heat_MW": 28.21103083016385,
+        "margin_MW": -4.182113199991692,
+        "drive_loss_ceiling_ppm": 0.20495554214510764
+      },
+      "end_acceleration": {
+        "mass_t": 392.8613765749367,
+        "ideal_jet_TW": 30.94804110688514,
+        "heat_MW": 12.737010276721284,
+        "margin_MW": 11.291907353450876,
+        "drive_loss_ceiling_ppm": 0.6148666264353229
+      },
+      "brake_onset": {
+        "mass_t": 392.8613765749367,
+        "ideal_jet_TW": 37.78058215523034,
+        "heat_MW": 14.445145538807585,
+        "margin_MW": 9.583772091364574,
+        "drive_loss_ceiling_ppm": 0.5036692540095705
+      },
+      "brake_end": {
+        "mass_t": 102.75,
+        "ideal_jet_TW": 9.881233045339725,
+        "heat_MW": 7.470308261334932,
+        "margin_MW": 16.558609368837228,
+        "drive_loss_ceiling_ppm": 1.9257634692814727
+      }
+    }
+  },
+  "beta_at_9x_mass_ratio_with_full_35deg_stop": 0.45793704578200006
 }
