@@ -4,7 +4,7 @@ The [full-hull check](full-hull-integration.md) showed that covering the existin
 
 ## What was fitted
 
-Use the [original bend template](../tools/build_r0.py) and keep x stations, x half-lengths, bend families and the winding offsets. Change only the flange centerline half-width in y and centerline height |z|. The 583-object original Blender scene is the input. During each dry-fit the 46 original D objects are removed, **including all D feeds, isolators, clamps and power/cryogenic boxes**. No other channel is repackaged. New D flanges and the eight drawn winding paths on each side are evaluated as Blender bevel meshes. Check triangle crossings against nearby retained film geometry and repeat the existing guarded brake-proxy checks with the substituted geometry. There is no fitted service package or certified clearance.
+Use the [original bend template](../tools/build_r0.py) and keep x stations, x half-lengths, bend families and the winding offsets. Change only the flange centerline half-width in y and centerline height |z|. The 583-object original Blender scene is the input. During each dry-fit the 48 original D objects are removed, **including all D feeds, isolators, clamps and power/cryogenic boxes**. No other channel is repackaged. New D flanges and the eight drawn winding paths on each side are evaluated as Blender bevel meshes. Check triangle crossings against nearby retained film geometry and repeat the existing guarded brake-proxy checks with the substituted geometry. There is no fitted service package or certified clearance.
 
 | D coil centerline | Flange / winding margin at 1° (evaluated vertices) | Nearby retained mesh crossings | Signed Bz axis integral, nT·m per A·turn |
 |---|---:|---|---:|
