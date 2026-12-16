@@ -26,7 +26,7 @@ The two views use the same hull. A/B/C coils are hidden pending repackaging; D i
   - **Checked:** [fin temperature and heat-delivery paths](docs/radiator-heat-path.md), with materials still open.
   - **Open:** a drive that meets the heat allowance at the required thrust; fitted hot and cold loops, plume and fault handling. [Brake geometry and load path](docs/fore-brake-frame.md) are a separate preliminary check.
 - **Protection**
-  - **Compared:** [nose screen requirements](docs/shield-r0.md) · [magnet variants](docs/r1-field-variants.md) · [coil packaging and refrigeration](docs/r1-magnets-and-loads.md) · [D coil dry-fit: bare windings only](docs/compact-d-dry-fit.md) · [cryo fin area](docs/cryo-fin-area.md).
+  - **Compared:** [nose screen requirements](docs/shield-r0.md) · [magnet variants](docs/r1-field-variants.md) · [coil packaging and refrigeration](docs/r1-magnets-and-loads.md) · [D coil dry-fit: bare windings only](docs/compact-d-dry-fit.md) · [cryo fin area](docs/cryo-fin-area.md) · [two-sided cold-panel check on R1](docs/r1-cold-view.md).
   - **Simulated input:** [flight dust ledger and Blender shots](docs/dust-flight.md) · [density patches](docs/dust-patch-exposure.md). The [material-transport branch](docs/r1-material-transport.md) still needs a validated 140 MeV forward benchmark and a separate 145.15 MeV cruise evaluation. No crew dose or survival claim.
 - **Habitat, loads and stores**
   - **Reserved:** [cabin envelope and load bridge](docs/cabin-bridge-cutaway.md) · [mass and stowage ledger](docs/mass-and-stowage.md) · [orientation under different braking modes](docs/design-gates.md#cabin-orientation-follows-the-braking-choice).

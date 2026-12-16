@@ -1,0 +1,177 @@
+{
+  "model": "R1 visible geometry. Two cold boxes replace display plates; evaluate each face at its nominal plane. No temperature model for other hull, reflections, supports, or flight attitude.",
+  "legacy_abc_enabled": true,
+  "hot_face_K": 1253,
+  "cold_face_K": 275,
+  "cold_reference_W": 4050,
+  "data": {
+    "wider": {
+      "side": {
+        "1": {
+          "fit": [],
+          "fit_100mm": [],
+          "outward": {
+            "first_hits": {
+              "sky": 251538,
+              "other hull": 8462
+            },
+            "samples": 260000,
+            "nadir_along_plus_y_sky_hits": 72504
+          },
+          "inward": {
+            "first_hits": {
+              "sky": 76985,
+              "other hull": 182874,
+              "opposite cold panel": 138,
+              "hot hardware": 3
+            },
+            "samples": 260000,
+            "nadir_along_plus_y_sky_hits": 0
+          },
+          "paired": [
+            {
+              "no_occluders": 0.0027604942159304437,
+              "direct_hot_tile": 0.000007702853741584769,
+              "occluded_by_header": 0
+            },
+            {
+              "no_occluders": 0.002768137468985021,
+              "direct_hot_tile": 0.000006252082082988993,
+              "occluded_by_header": 0
+            }
+          ]
+        },
+        "-1": {
+          "fit": [],
+          "fit_100mm": [],
+          "outward": {
+            "first_hits": {
+              "sky": 251743,
+              "other hull": 8257
+            },
+            "samples": 260000,
+            "nadir_along_plus_y_sky_hits": 72952
+          },
+          "inward": {
+            "first_hits": {
+              "sky": 77447,
+              "other hull": 182396,
+              "opposite cold panel": 156,
+              "hot plate": 1
+            },
+            "samples": 260000,
+            "nadir_along_plus_y_sky_hits": 0
+          },
+          "paired": [
+            {
+              "no_occluders": 0.0027604942159304463,
+              "direct_hot_tile": 0.000007795945880250177,
+              "occluded_by_header": 0
+            },
+            {
+              "no_occluders": 0.002768137468985009,
+              "direct_hot_tile": 0.000006499394151895323,
+              "occluded_by_header": 0
+            }
+          ]
+        }
+      },
+      "outward_area_m2": 18.599999999999998,
+      "drive_off_deepsky_W": 5254.182542031542,
+      "drive_off_margin_W": 1204.1825420315417,
+      "hot_face_net_inward_W": [
+        16.28070578925162,
+        13.3947814039941
+      ],
+      "unobstructed_hot_face_net_W": 5815.577053239305,
+      "hot_face_only_drive_on_margin_W": 1190.7877606275476,
+      "illustrative_eclipse_earth_IR_W": 1123.8154338461538,
+      "illustrative_parking_margin_W": 80.3671081853879
+    },
+    "longer": {
+      "side": {
+        "1": {
+          "fit": [],
+          "fit_100mm": [],
+          "outward": {
+            "first_hits": {
+              "sky": 252712,
+              "other hull": 7288
+            },
+            "samples": 260000,
+            "nadir_along_plus_y_sky_hits": 72827
+          },
+          "inward": {
+            "first_hits": {
+              "sky": 75749,
+              "other hull": 184242,
+              "opposite cold panel": 5,
+              "hot hardware": 2,
+              "hot plate": 2
+            },
+            "samples": 260000,
+            "nadir_along_plus_y_sky_hits": 0
+          },
+          "paired": [
+            {
+              "no_occluders": 0.0033665650956995236,
+              "direct_hot_tile": 0.000008022527391459428,
+              "occluded_by_header": 0
+            },
+            {
+              "no_occluders": 0.003379073525037038,
+              "direct_hot_tile": 0.000008164281606278354,
+              "occluded_by_header": 0
+            }
+          ]
+        },
+        "-1": {
+          "fit": [],
+          "fit_100mm": [],
+          "outward": {
+            "first_hits": {
+              "sky": 252914,
+              "other hull": 7086
+            },
+            "samples": 260000,
+            "nadir_along_plus_y_sky_hits": 73251
+          },
+          "inward": {
+            "first_hits": {
+              "sky": 75965,
+              "other hull": 184026,
+              "opposite cold panel": 5,
+              "hot plate": 3,
+              "hot hardware": 1
+            },
+            "samples": 260000,
+            "nadir_along_plus_y_sky_hits": 0
+          },
+          "paired": [
+            {
+              "no_occluders": 0.0033665650956995158,
+              "direct_hot_tile": 0.000009175782853531967,
+              "occluded_by_header": 0
+            },
+            {
+              "no_occluders": 0.003379073525037051,
+              "direct_hot_tile": 0.000008707710298506529,
+              "occluded_by_header": 0
+            }
+          ]
+        }
+      },
+      "outward_area_m2": 18.980000000000004,
+      "drive_off_deepsky_W": 5386.507684093926,
+      "drive_off_margin_W": 1336.5076840939264,
+      "hot_face_net_inward_W": [
+        18.43504523601985,
+        18.08526125856184
+      ],
+      "unobstructed_hot_face_net_W": 7244.127173253716,
+      "hot_face_only_drive_on_margin_W": 1318.4224228353646,
+      "illustrative_eclipse_earth_IR_W": 1151.6789520000002,
+      "illustrative_parking_margin_W": 184.8287320939262
+    }
+  }
+}
