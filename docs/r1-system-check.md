@@ -36,4 +36,24 @@ blender -b models/integration-r1/Orion-Integration-R1.blend --python-exit-code 1
   --python tools/check_r1_cold_expanded.py -- /tmp/orion-cold-expanded.json
 ```
 
+## Parking and coil commissioning are different states
+
+The earlier 400 km parking control has **221 W** warm-end reserve after Earth IR at the assumed 4.05 kW load. At 1 AU with diagnostic solar absorptivity 0.15, **1.08 m² projected and unshadowed** spends it, and one face-on 9.30 m² outward panel would absorb **1.90 kW**. These are isolated direct-solar sensitivities, not a parking attitude specification. [NASA solar irradiance](https://earth.gsfc.nasa.gov/climate/projects/solar-irradiance/science).
+
+Pointing the nose toward the Sun may geometrically hide the cold panels behind the opaque disk while roll puts nadir in their plane. For the aft outward corner (x = 18.20 m, y = ±0.75 m, z = ±3.2001 m), subtract the 100 mm test guard and 0.27° solar half-angle: the ideal Ø8.60 m disk shadows the entire face within **2.60°** of that axis. This neither removes Earth reflection nor establishes that the attitude is available or stable in the mission orbit.
+
+To separate reflected Earth light from direct sunlight, integrate a Lambertian 400 km Earth disk, no hull occlusion or clouds, with both outward faces in the Sun–nadir plane. Use uniform longwave exitance 240 W/m², illustrative uniform shortwave reflectance 0.30 and panel solar absorptivity 0.15. [NASA Earth energy budget](https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/).
+
+| Sun-to-nadir angle | Absorbed Earth shortwave | Residual after the 4.05 kW reference load |
+|---:|---:|---:|
+| 60°, Earth blocks the Sun | 0 W | +218 W |
+| 90° | 9 W | +209 W |
+| 120° | 163 W | +55 W |
+| 150° | 283 W | −65 W |
+| 180°, illuminated Earth | 326 W | −108 W |
+
+This unobstructed control gives 1.160 kW of IR, consistent with the earlier 1.157 kW ray estimate for the same roll. Even with direct Sun blocked by the nose, **the day-side Earth reflection can spend the full reserve** in this sensitivity. Thus the [Earth-departure animatic](departure-animatic.md) stays pre-burn with magnet standby or cooldown explicitly unassigned; commissioning and verification come before the flight phase that needs active protection. Do not equate render color to surface absorptivity or claim full duty in parking. Inward faces, hull exchange, true attitude/time history, transient heat capacity and standby power are still open.
+
+[Reproduce the Lambertian parking check](../tools/check_r1_parking_albedo.cjs) with `node tools/check_r1_parking_albedo.cjs`. Integrate over disk directions; for each ray use the first surface intersection and multiply reflected radiance by the local solar incidence, then project onto the outward panel normal. For the table use 5,427.64 W outward and the unoccluded IR/shortwave model; do not add the independent face-on Sun sensitivity to these shadowed control rows.
+
 **Design choice for the next pass:** keep four berths on the drawing and two as the compact control. Do not freeze four until its separate cargo geometry and the retained mass both close together. Use physically distinct hot, magnet and cabin rejection, then test installed routing and the one-bank brake case again. No change to the main editable scene.
