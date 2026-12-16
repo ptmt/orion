@@ -52,6 +52,22 @@ flowchart LR
 
 Draw the vulnerable jumpers outside the protected trunk, put isolation boundaries on both supply and return, and flag common hot-side, power, controls and co-routed trunk cuts. Do not credit crossfeed. [NASA's ISS leak investigation](https://ntrs.nasa.gov/citations/20220003097) documents stopping a leak by isolating both connecting jumpers and their radiator; it supports drawing the isolation boundary, not the feasibility of Orion's fluid, valves or materials.
 
+## Aft-neck routing trial: what does one isolation remove?
+
+![An aft-neck cross-section trial and a side schematic tracing two coolant banks between the fore and aft heat inputs and the radiator roots.](r1-radiator-routing.svg)
+
+At x = 26.20 m the [aft-transfer study](aft-transfer.md) places four unallocated Ø110 mm service lanes within one Ø610 mm bound. That clustered pack is a control, **not two independent cooling routes**. As a single-section trial, keep the old lane bound available and put the new A and B pairs at opposite sides: transverse centers `(y, z) = (±0.410, ±0.080) m`, one bank at each sign of y. Each line is a **Ø110 mm placeholder**. Against the conservative circular bounds, the trial leaves **58 mm** to the old lane envelope, **57 mm** to the inner clevis bound, **50 mm** between supply and return in each pair and **710 mm** between banks. These are raw 2D envelope gaps; no diameters or positions are selected. Separation in one plane does not exclude a long common strike, shared bracket, penetrations, or hidden clashes upstream and downstream.
+
+Trace both prospective heat paths: aft acceleration and fore braking. The [fore outlet station](fore-brake-frame.md) is at x = 2.25 m, but it does not identify where its waste heat enters a coolant loop. The staged heat-entry paths in the schematic are connectivity only. Branch at staggered positions where possible and put isolation on both supply and return; do not run the four forward sectors in series behind one unisolatable fitting. Verify the neck, bends, supports and pressure boundary in the evaluated hull before promoting either path.
+
+| After one bank is lost and the 5% derating is applied | Healthy-bank rejection | Stop from 0.50c | Earlier brake point |
+|---|---:|---:|---:|
+| No additional loss | 15.576 MW | 1.4986 ly | None |
+| Isolate one forward quarter on one live blade | 14.485 MW | 1.5001 ly | 0.0015 ly, about 1.1 days |
+| One shared branch isolates all four forward quarters of the live bank | 11.211 MW | 1.7484 ly | 0.250 ly, about 182 days |
+
+To reproduce, take the less productive alternating bank, remove one or four of its 1.148584 MW forward quarters **before** multiplying by 0.95, then use the braking quadrature above. The time differences are measured at 0.50c in the departure frame, not from impact. These are imposed failure footprints and say nothing about impact size or probability. The same one-bank model with its entire 1200–1150 K profile shifted **down 10 K** has only **0.22 MW** brake-onset margin after the debit. Track emitting-face temperature, hardware mass and incremental heat separately; do not spend the same reserve twice.
+
 ## Calculation and limits
 
 Use the [pinned R1 area ledger](https://github.com/ptmt/orion/blob/f40bd06b65ffd8c261dad1965e784cb2fd0a7407/docs/evidence/r1-radiator-expansion/result.json). Keep its direct-sky weights and uniform 1200 K base. Apply a separable **radial** surface-temperature sensitivity: 1200 K at the blade root, falling linearly to 1150 K at the tip, with the same fractional-width profile at every longitudinal station. With no fine radial sky weights in the stored ledger, assume those weights are independent of temperature across the width. The mean fourth-power factor is `(1 + r + r² + r³ + r⁴) / 5 = 0.92006715`, where `r = 1150 / 1200`. This reproduces the earlier report's gradient debit. Failed panels stay in the model as geometric obstructions at unchanged carried mass; no reradiation is credited.
