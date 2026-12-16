@@ -15,6 +15,23 @@
 
 The **0.10 g departure check** tolerates one isolated sector in this model, not an entire blade. The bank-loss model would cap departure at roughly **0.047 g** at unchanged instantaneous mass and fixed auxiliary load. At **0.10 g brake onset**, one bank alone could reject enough heat before installation debits: less propellant remains than at departure. A bank loss **plus** adjacent blade damage no longer closes at 0.10 g, even with alternating blades. The corresponding instantaneous canted-braking sensitivity is **0.074 g**; that is not a stopping-distance or safe-arrival result. There is no modeled probability for any fault.
 
+## How much earlier must Orion brake?
+
+![The 4.37 light-year course with nominal and fault-limited braking segments. Only the contiguous-bank fault requires braking before the ship reaches 0.50c.](r1-radiator-braking.svg)
+
+Keep the [4.37 ly reference flight](cruise-and-aberration.md), 0.50c peak speed and 0.10 g proper-acceleration cap. After nominal acceleration, only **2.871 ly** remain, including both coast and braking. This test assumes the listed fault is known before braking, the remaining circuit delivers its steady rated rejection immediately, and drive and auxiliary losses follow the same model at reduced thrust.
+
+| Fault at brake command | Steady rejection | Distance to stop from 0.50c | Earlier than nominal |
+|---|---:|---:|---:|
+| Nominal or one alternating bank lost (even with 5% derating) | ≥15.576 MW | 1.499 ly | None |
+| Alternating bank lost + two adjacent blades unavailable | 12.297 MW | 1.603 ly | 0.104 ly, about 76 days of planned coast in the departure frame |
+| Same combined fault, 5% less rejection | 11.682 MW | 1.674 ly | 0.176 ly, about 128 days of planned coast in the departure frame |
+| Contiguous bank lost + two adjacent blades unavailable | 8.238 MW | 3.066 ly | Does not fit, even with no coast |
+
+The first alternating combined-fault case starts braking at **0.074 g** but regains **0.10 g at 0.403c** as it burns propellant. Holding the initial lower acceleration for the whole burn would overestimate stopping distance. The contiguous case needs **0.194 ly** more than the entire post-acceleration route. The earlier command points are positions on the trajectory, not time allowances from impact. If a fault occurs later, recompute from the actual speed, mass and remaining distance. This is not a verified arrival capability.
+
+The same ideal effective-exhaust model gives the instantaneous mass fraction `exp((η − η₀) / u)`, where `η₀ = atanh(0.50)`, `η` is rapidity and `u = 0.50 cos(35°)`. The available acceleration fraction is `min(1, R exp((η₀ − η) / u))`, where `R = (Qavailable − 5)/(Qbrake − 5)` and the powers are in MW. If `Qavailable ≤ 5`, credit no powered stop. Integrate `(c²/(0.10 g)) sinh(η)` divided by this fraction over `0 ≤ η ≤ η₀` to obtain distance. Midpoint integration at 2,000 and 100,000 steps agrees to less than one millionth of a light-year across the table and reproduces the nominal stop.
+
 ## Routing hypothesis
 
 Number the blades around the hull from 0 to 7. Interleaving A/B keeps two adjacent blade losses from taking more than one live blade after either bank is isolated. Contiguous 4+4 banks may be easier to physically separate, but the same two-blade arc can take two live blades. Keep interleaving as a routing trial, not a selection: it is only useful if the runs and feeds can stay sufficiently separated. Compare both in the cutaway.
