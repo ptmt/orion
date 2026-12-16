@@ -2,7 +2,13 @@
 
 Orion is a sublight spacecraft study and a concept for a short film. The baseline uses **0.10 g** during powered legs and **0.50c** as a cruise reference. The models test design hypotheses; neither propulsion nor shielding is proven.
 
-## Latest prototype: Integration R1
+## Latest study: Orion R5 / Ø10 m
+
+![Blender view of the R5 working candidate: a 10 m circular nose screen, four stepped store pods, independent cold and cabin panels, and eight hot blades](docs/evidence/r5-layout/Orion-R5.webp)
+
+[Dimensions, heat budgets and reproducible fit tests](docs/r5-layout.md). R5 retains the 56 m axial reference. Moving the fore brake envelopes outboard and using 730 m² of hot blades leaves +2.72 MW in the one-bank brake test; the combined bank-and-adjacent-blade fault still needs reduced thrust. The 123 m³ storage envelope supports a four-person fit trial, not validated capacity. The editable R1 source remains unchanged.
+
+## Editable baseline: Integration R1
 
 **Current sizing check:** the four **275 m²** hot blades have **24.03 MW** nominal modeled rejection at 1200 K. With 35° nose-forward braking, carrying the extra braking reserve makes departure require **28.21 MW** in the reference test: **4.18 MW short**. The earlier +0.82 MW applies only to the straight-exhaust departure control. No drive, protection system or radiator loop is validated.
 
