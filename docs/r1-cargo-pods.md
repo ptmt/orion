@@ -1,0 +1,44 @@
+# Orion R1: fixed-length cargo dry fit
+
+**Keep the stepped midship pods as a two-person volume candidate. Reject the tested interblade addition at nominal one-bank braking.** The Blender scene and ship length are unchanged. This pass tests geometric envelopes and direct radiator view only.
+
+![Measured side projection of the stepped midship store envelopes](evidence/r1-cargo-pods/Orion-R1-Shoulder-Stores.svg)
+
+## Midships: fit around the load rails, not through them
+
+Use four 60° wedges at x = 18.65–26.05 m within the Ø8.60 m screen's **1° geometric** projection, reserving 100 mm in projection. An uninterrupted shell with 150 mm cabin setback offers **95.85 m³ gross / 76.68 m³ effective** at test packing 80%. It crosses the visible load rails and recessed diagonals in the actual R1 scene, and one phase also hits the hull stencil. Do not remove any of those from the fit input.
+
+| Trial | Effective space | Result |
+|---|---:|---|
+| Uninterrupted analytic shell | 76.68 m³ | Crosses rendered geometry |
+| Best fixed-setback trial after excluding clashing cells | 42.48 m³ | Below even two-person packaged-food reference |
+| Stepped setback, 50 mm expanded radial/axial screening envelope | **55.61 m³** | Inside the two-person 45–60 m³ range, below the four-person 90–120 m³ range |
+
+The stepped variant keeps four corridor gaps and tests 30 axial cells per pod independently. It skips the two forwardmost cells and increases the inner setback around rails in the other forward cells; the last 17 cells keep the base 150 mm setback. The result is **69.51 m³ nominal cell volume**, before multiplying by 0.80. Cap and triangle/vertex checks cover only render-visible R1 hardware in this span, not future mounts, hatches, services or all possible containment. The cells are not a connected storage compartment. The earliest two gaps, actual loading access, local thermal protection and shielding outside the straight-ray projection must be designed separately.
+
+## Interblade pockets: apparent fit, failed one-bank braking
+
+Compare four 25° pockets at r = 2.20–3.30 m from x = 29 m, centered at 102.5° + 90° × i; the opposite gap phase gives a similar result. The aft-only trial detects no **nominal surface** crossings against the archived visible hull in the checked cases and the packages stay within the geometric shadow. That is not clearance to installed mounts or coolant hardware. The test ray-casts both hot banks under the same 1200–1150 K profile and existing 5% derating, keeps failed fins in place, and credits no reflected or re-emitted power.
+
+| Same baseline mass and source heat | Effective storage | Weaker live bank | Margin vs 14.832 MW required |
+|---|---:|---:|---:|
+| Unchanged hot system, no cargo occlusion | — | 15.576 MW | +0.744 MW |
+| Stepped shoulder stores only | 55.61 m³ | 15.249 MW | **+0.417 MW** |
+| Shoulders + four 3.2 m pockets | 69.12 m³ | 14.561 MW | **−0.270 MW** |
+| Shoulders + four 10.3 m pockets | 99.11 m³ | 13.349 MW | **−1.482 MW** |
+
+The small aft pockets alone leave only +0.050 MW; they fail once the shoulder stores are included. Put differently, even the short combined case that misses the four-person volume already misses nominal braking. With shoulder stores alone, only **about 4.54 extra retained tonnes or 0.417 MW** remain at brake onset before other new loads, not both. This is relative to the existing 100 t non-hot-fin/rim allocation; do not add inventory twice if it was already included. A separate 10 K colder face profile would wipe out this residual even before new pumping or mass. Warm/cold circuit views with the stores and their own temperature control are still open.
+
+For four people, try a more compact food system or redesign packaging and heat rejection together; do not add these wedges by default. For two, fit access, insulation and real inventory first. Neither crew has an established 13-year food solution: [NASA's completed integration study](https://humanresearchroadmap.nasa.gov/tasks/task.aspx?i=501) did not find a single method sufficient for even its five-year shelf-life goal. No reliability or safe-arrival claim follows.
+
+## Reproduce
+
+```sh
+blender -b models/integration-r1/Orion-Integration-R1.blend --python-exit-code 1 \
+  --python tools/check_r1_cargo_pods.py -- /tmp/orion-shoulders.json
+blender -b models/integration-r1/Orion-Integration-R1.blend --python-exit-code 1 \
+  --python tools/check_r1_cargo_hot_view.py -- /tmp/orion-pod-view.json \
+  tools/check_r1_expansion.py /tmp/orion-shoulders.json
+```
+
+[Axial cells and bank data](evidence/r1-cargo-pods/summary.json) · [Earlier crew and three-loop check](r1-system-check.md).
