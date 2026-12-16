@@ -26,7 +26,7 @@ At 730 m² the nominal hot geometry leaves **+458 mm** shadow at 1° before the 
 
 ## Loaded reference and drive cooling
 
-Use the original ideal 0.50c exhaust and cruise, 0.10 g proper acceleration and braking, 4.37 ly path, 13.02 years onboard, 35° canted braking. Shield-area change alone adds **4.09 t** at the diagnostic 20 g/cm² added-rim column; no material or actual protection thickness is selected. With 7.30 t of trial fins and the old 100 t non-fin/rim placeholder, the modeled masses are **112.45 t arrival / 429.93 t brake onset / 1,289.80 t departure**, not a weighed vehicle or a verified propellant budget. The corresponding nominal thrust scale is **1.26 MN departure / 0.422 MN axial at brake onset**. At the same load pickup, an extra 0.70 m lateral offset alone adds roughly 148 kN·m per housing for a balanced two-outlet brake pair; check the actual fore frame and pressure-neck load path before selecting the mount. Do not count wrapped stores, pumps, new hardware or retained waste twice if already inside the 100 t placeholder.
+Use the original ideal 0.50c exhaust and cruise, 0.10 g proper acceleration and braking, 4.37 ly path, 13.02 years onboard, 35° canted braking. Shield-area change alone adds **4.09 t** at the diagnostic 20 g/cm² added-rim column; no material or actual protection thickness is selected. With 7.30 t of trial fins and the old 100 t non-fin/rim placeholder, the modeled masses are **112.45 t arrival / 429.93 t brake onset / 1,289.80 t departure**, not a weighed vehicle or a verified propellant budget. The corresponding nominal thrust scale is **1.26 MN departure / 0.422 MN axial at brake onset**. At the same load pickup, the 0.70 m radial move **changes the moment vector** by about 148 kN·m, opposing the existing moment in this particular comparison; it does not add 148 kN·m to its magnitude. The load-path controls below give the resultant and reactions. Do not count wrapped stores, pumps, new hardware or retained waste twice if already inside the 100 t placeholder.
 
 | Emitting area | 1° shadow before guard | Hot rejection / required at departure | Derated one-bank brake margin | Bank + adjacent arc |
 |---:|---:|---:|---:|---:|
@@ -37,6 +37,19 @@ Use the original ideal 0.50c exhaust and cruise, 0.10 g proper acceleration and 
 | 870 m² | 108 mm | 44.44 / 30.72 MW | +5.56 MW | +0.30 MW |
 
 The selected 730 m² control keeps the prescribed 1200–1150 K face profile, ε = 0.90, 1.1% seams, 0.25 ppm drive-heat hypothesis, and 5 MW unallocated heat. The bank-loss result uses the less productive hot bank and a further 5% debit; failed blades remain in place. Cargo solids and warm radiator proxies are counted as occluders, with no reradiation credit. At 730 m² the weaker bank has about **+2.72 MW** after a full bank loss. A bank loss plus loss of a live blade within a two-neighbour arc is **−1.79 MW** relative to nominal brake onset. In the same variable-thrust stopping model, that combined case takes **1.541 ly** from 0.50c instead of 1.499 ly. It moves the brake point about 0.042 ly earlier, or 31 days of nominal coast in the departure frame if known in time. The 870 m² test is the only one here to close both injected faults at nominal braking, but it sacrifices the 1.15° shadow test; 730 m² remains the balanced working candidate. The cold loop and warm loop below are separate and do not spend nominal MW budget by accident. All new hot plumbing power, real heat and incremental mass must be accounted for before any flight claim.
+
+### Fore attachment: keep the aft option first for the next fit
+
+At the R5 assumed brake-onset mass, a single balanced pair applies **210.81 kN axial and 147.61 kN radial inward per housing**. Compare the 30° outlet against the same x = 13.325 m, r = 1.42 m, 45° pickup. Use the [prior frame-control stations](fore-brake-frame.md#compare-one-and-two-frame-bays) with this R5 load, not the older 0.50 g reactions.
+
+| Placement | Moment at first pickup | Front transverse equivalent, one / two bays | Rear transverse equivalent, two bays | Housing box shadow at 1° after 100 mm test guard |
+|---|---:|---:|---:|---:|
+| Radial, x = 2.25 m, r = 4.40 m (render control) | 1.001 MN·m | 727 / 437 kN | 290 kN | +159 mm |
+| Aft, x = 3.75 m, r = 3.70 m | 0.927 MN·m | 684 / 416 kN | 268 kN | +833 mm |
+
+The incompatible old placement gives 1.148 MN·m on the same datum. A two-bay span changes the static force equivalents more than moving either housing. Both candidates still have **−54.25 kN·m** torsion about x; a third contact must close it (about 27 kN at the older illustrative 2.008 m lever). These are not joint or brace allowables. The aft housings overlap the x = 3.615–4.432 m station range, so unmodeled magnets or cold services may eliminate this candidate. Keep the radial render as the control until both attachment paths, hidden hardware, load reversal and supports are checked.
+
+Reproduce with `F = Fx × (1, −tan35° cos30°, −tan35° sin30°)` and `M = (p_outlet − p_pickup) × F`. At bay spacing L, use rear transverse reaction `(Mz/L, −My/L)` and front equal to the difference from the applied transverse force; this pair does not absorb torsion. For a conservative rectangular housing shadow use the larger absolute transverse box extent in each dimension and the aftmost x. This shadow bound is separate from the ~84 mm sampled plume gap.
 
 ## Cold and cabin checks, separate from the hot fins
 
