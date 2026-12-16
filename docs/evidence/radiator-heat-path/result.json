@@ -1,0 +1,54 @@
+{
+  "departure_lumped_heat_MW": 28.21103083016385,
+  "nominal_hot_area_m2": 275.0,
+  "visual_seam_fraction": 0.011,
+  "temperature_sensitivities": [
+    {
+      "active_fraction": 1.0,
+      "root_tip_drop_K": 0,
+      "root_K": 1252.5739053112975,
+      "tip_K": 1252.5739053112975
+    },
+    {
+      "active_fraction": 1.0,
+      "root_tip_drop_K": 50,
+      "root_K": 1277.3244339452276,
+      "tip_K": 1227.3244339452276
+    },
+    {
+      "active_fraction": 1.0,
+      "root_tip_drop_K": 100,
+      "root_K": 1301.5761989176226,
+      "tip_K": 1201.5761989176226
+    },
+    {
+      "active_fraction": 0.75,
+      "root_tip_drop_K": 0,
+      "root_K": 1345.9782560343083,
+      "tip_K": 1345.9782560343083
+    },
+    {
+      "active_fraction": 0.75,
+      "root_tip_drop_K": 50,
+      "root_K": 1370.7460949094907,
+      "tip_K": 1320.7460949094907
+    },
+    {
+      "active_fraction": 0.75,
+      "root_tip_drop_K": 100,
+      "root_K": 1395.0497558337547,
+      "tip_K": 1295.0497558337547
+    }
+  ],
+  "all_blades_1250_K_root_50_K_drop_MW": 25.82923220994932,
+  "deficit_MW": 2.3817986202145285,
+  "illustrative_tile_load_MW": [
+    0.37317503495156373,
+    0.5084196784910566
+  ],
+  "cool_emitting_area_m2_per_MW": {
+    "350": 1581.4348021042713,
+    "500": 379.7024959852356
+  },
+  "reversible_heat_pump_work_MW_per_MW_from_350_K_to_1277_K": 2.6485714285714286
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="410" viewBox="0 0 1040 410" role="img" aria-labelledby="heading summary">
+<title id="heading">Orion R1 thermal interfaces</title><desc id="summary">Heat passes from the drive through a coolant header, a tube and its fin joint to the blade surface. Cabin and cryogenic loads have separate rejection paths.</desc>
+<rect width="1040" height="410" fill="#121923"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="38" y="52" font-size="29" fill="#eef2f6">Orion R1 / heat path through one blade</text>
+<text x="40" y="84" font-size="16" fill="#adb9c7">Functional section, not to scale. Temperatures are sensitivity inputs, not qualified hardware.</text>
+<g fill="#243040" stroke="#718195" stroke-width="1.5">
+<rect x="40" y="125" width="170" height="118" rx="8"/><rect x="242" y="125" width="166" height="118" rx="8"/>
+<rect x="440" y="125" width="174" height="118" rx="8"/><rect x="646" y="125" width="216" height="118" rx="8"/>
+</g>
+<g stroke="#ffac69" stroke-width="3" fill="none"><path d="M213 183h24l-7-6m7 6-7 6M411 183h24l-7-6m7 6-7 6M617 183h24l-7-6m7 6-7 6M865 183h43l-7-6m7 6-7 6"/><path d="M325 245v34H125v-33l-6 7m6-7 6 7" stroke-dasharray="6 4"/></g>
+<g fill="#eaf0f6" font-size="15" font-weight="bold"><text x="57" y="156">Drive exchanger</text><text x="260" y="156">Sector header</text><text x="459" y="156">Tube + fin joint</text><text x="666" y="156">Emitting surface</text><text x="920" y="189">Space</text></g>
+<g fill="#adb9c7" font-size="13"><text x="57" y="192">Source temperature</text><text x="57" y="214">not set</text><text x="260" y="192">Supply temperature</text><text x="260" y="214">and isolation TBD</text><text x="459" y="192">Evaporator and bond</text><text x="459" y="214">drops TBD</text><text x="666" y="192">~1277 K root / 1227 K tip</text><text x="666" y="214">50 K linear drop example</text><text x="148" y="301">Coolant return</text></g>
+<path d="M40 322h960" stroke="#48596f"/>
+<text x="40" y="355" font-size="16" fill="#aec9df">Cabin, electrical systems and cryostat: separate temperature budgets.</text>
+<text x="40" y="382" font-size="15" fill="#adb9c7">Do not add cooler loads to the hot header without costing the temperature lift.</text>
+</g></svg>

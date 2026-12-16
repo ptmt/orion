@@ -23,6 +23,7 @@ The two views use the same hull. A/B/C coils are hidden pending repackaging; D i
   - **Comparisons:** [flight equations and alternate profiles](docs/flight-acceleration.md) · [whole-ship priorities](docs/design-gates.md).
 - **Propulsion and heat**
   - **Tested as bounds:** [baseline load inputs](docs/capped-baseline-loads.md) · [radiator mass feedback](docs/radiator-mass-closure.md) · [panel shadow and sky view](docs/hot-wing-shadow.md).
+  - **Checked:** [fin temperature and heat-delivery paths](docs/radiator-heat-path.md), with materials still open.
   - **Open:** a drive that meets the heat allowance at the required thrust; fitted hot and cold loops, plume and fault handling. [Brake geometry and load path](docs/fore-brake-frame.md) are a separate preliminary check.
 - **Protection**
   - **Compared:** [nose screen requirements](docs/shield-r0.md) · [magnet variants](docs/r1-field-variants.md) · [coil packaging and refrigeration](docs/r1-magnets-and-loads.md) · [D coil dry-fit: bare windings only](docs/compact-d-dry-fit.md) · [cryo fin area](docs/cryo-fin-area.md).
