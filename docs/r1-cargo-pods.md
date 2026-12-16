@@ -31,6 +31,14 @@ The small aft pockets alone leave only +0.050 MW; they fail once the shoulder st
 
 For four people, try a more compact food system or redesign packaging and heat rejection together; do not add these wedges by default. For two, fit access, insulation and real inventory first. Neither crew has an established 13-year food solution: [NASA's completed integration study](https://humanresearchroadmap.nasa.gov/tasks/task.aspx?i=501) did not find a single method sufficient for even its five-year shelf-life goal. No reliability or safe-arrival claim follows.
 
+## Sensitivity: 10% more circular screen area
+
+The current Ø8.60 m disk is already almost exactly **+10% projected area** over the older Ø8.20 m disk. Applying another +10% to Ø8.60 m raises the area from 58.09 to 63.90 m² and diameter to **Ø9.02 m**. The disk radius gains 210 mm, but the [guarded brake envelope](r1-radiator-expansion.md) reaches within just 84 mm of the current rim at the tightest of its three tested axial planes. Holding that proxy fixed therefore gives **126 mm radial overlap**, not additional clearance. A circular disk reaches geometric contact at Ø8.769 m (+3.96% area); holding an illustrative 50 mm gap gives Ø8.669 m (+1.60% area). These are bounds from the existing envelope, not plume-clearance criteria.
+
+Holding the accepted axial cells, angular widths, inner setbacks and 80% packing fixed, extending only the outer radii by 210 mm raises the **analytic** stepped-store estimate from 55.61 to **74.60 m³**. New strips were not checked for clashes or view factors. The uninterrupted shell ceiling before collision checks is 97.06 m³ effective, but it still includes volume rejected by the load rail fit. Holding the illustrative 50 mm brake gap instead lifts the same stepped estimate only to 58.64 m³. Neither stepped case covers the 90–120 m³ four-person food reference. For this sensitivity, integrate the change in each sector's squared outer radius, with the same `r_out = R_screen − 0.10 − x tan(1°)` and the existing cell lengths.
+
+At the study's diagnostic added-rim column (20 g/cm²), the +10% circular case adds **1.16 t**. At the existing drive assumptions, this adds **0.26 MW** at departure and **0.11 MW** at brake onset, before new storage structure and without re-running either bank's sky view. The column is not a protection requirement. If four-person volume warrants a new screen, compare a brake-compatible noncircular outline against an outlet-placement change before widening the circle; check actual pods and each hot bank again. No change to the current geometry.
+
 ## Reproduce
 
 ```sh
