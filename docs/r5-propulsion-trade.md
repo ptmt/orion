@@ -33,3 +33,21 @@ The [R5 hot radiator geometry](r5-layout.md) rejects about 38.2 MW in the refere
 | Unknown-physics concepts | Unspecified | Record as fiction separately; do not score as closing a physics budget. |
 
 For each candidate, identify the mechanism, phase-by-phase thrust and mass, source/jet/escaped/absorbed power separately, radiation species and crew exposure, stopping strategy and ship layout. Mark what is demonstrated, what follows from physics under stated assumptions, and what is fiction. End with a shortlist and the price of each assumption, or state that no option closes the baseline. Unproven efficiency or shielding should not be used to manufacture a passing result.
+
+## Mission relief controls
+
+Keep 0.50c as the nominal case. If no drive passes, test 0.45c first and 0.40c second, holding 0.10 g proper acceleration and braking and the 4.37 light-year distance. Hold the 0.50c physical exhaust and 35° braking cant **only** for the diagnostic mass ratio. No actual propulsion, heat balance or dose solution follows from these rows.
+
+| Cruise | Onboard trip | Onboard coast | Departure / arrival mass | Apparent angles of stars initially at ±60° |
+|---|---:|---:|---:|---:|
+| 0.50c | 13.02 yr | 2.38 yr | 11.47 | ±36.87° |
+| 0.45c | 13.46 yr | 4.07 yr | 8.61 | ±39.15° |
+| 0.40c | 14.18 yr | 5.97 yr | 6.56 | ±41.41° |
+
+At 0.45c the diagnostic departure mass falls by 25% **at the same arrival mass**, and the same stars still enter the fixed 90° forward camera. The trip is 0.44 years longer, with 1.69 extra years without thrust-provided gravity. Stores, life support, shielding, and actual arrival mass have not been rebudgeted. No baseline or scene change is made. For reproducibility, each powered leg spans (c²/a)(γ−1) and takes c atanh(β)/a onboard; divide the remaining distance by βcγ for onboard coast time. For the camera, use cos θ′ = (cos θ + β)/(1 + β cos θ); see [Bailer-Jones, Relativistic Optical Effects](https://www.cambridge.org/core/books/physics-of-interstellar-travel/relativistic-optical-effects/8FEE2575755EA0647911D62AE05D03DB).
+
+## Sail departure and stopping are separate cases
+
+- A departure beam does not by itself provide the opposite momentum needed to stop. Evaluate a destination beam (installed infrastructure), a separate onboard braking stage, destination starlight, and drag against the interstellar medium as distinct architecture assumptions.
+- [Heller, Hippke and Kervella](https://doi.org/10.3847/1538-3881/aa813f) model photogravitational braking for an extremely low sail loading. Their optimized Alpha Centauri A incoming speed is about 0.057c, with about 75 years to Alpha Cen A/B and another 46 to Proxima in the modeled scenario. This is not a universal sail speed limit or an Orion-scale result.
+- [Perakis and Hein](https://arxiv.org/abs/1603.03015) estimate approximately 29 years for an 8.25 t craft to brake from 0.05c to interplanetary speeds with magnetic and electric sails. This is a modeled reference, not a scaling law or proof of final capture. The braking sail is not Orion's charged-particle protection coil.
