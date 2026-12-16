@@ -4,16 +4,16 @@
 
 | Fault injected into the model | Rejection | Departure, needs 29.16 MW | Brake onset, needs 14.83 MW |
 |---|---:|---:|---:|
-| All working | 32.41 MW | +3.25 MW | +17.57 MW |
-| Worst single longitudinal sector isolated | 31.27 MW | +2.11 MW | +16.44 MW |
-| Worst single blade isolated | 28.34 MW | −0.82 MW | +13.50 MW |
-| One interleaved bank lost | 16.13 MW | −13.04 MW | +1.29 MW |
-| One interleaved bank lost, with a further 5% derating | 15.32 MW | −13.84 MW | +0.49 MW |
-| One interleaved bank lost and a two-neighbor blade arc unavailable | 12.09 MW | −17.07 MW | −2.74 MW |
-| One contiguous bank lost and a two-neighbor blade arc unavailable | 8.10 MW | −21.06 MW | −6.73 MW |
+| All working | 32.95 MW | +3.79 MW | +18.12 MW |
+| Worst single longitudinal sector isolated | 31.79 MW | +2.63 MW | +16.96 MW |
+| Worst single blade isolated | 28.81 MW | −0.35 MW | +13.98 MW |
+| One interleaved bank lost | 16.40 MW | −12.77 MW | +1.56 MW |
+| One interleaved bank lost, with a further 5% derating | 15.58 MW | −13.59 MW | +0.74 MW |
+| One interleaved bank lost and a two-neighbor blade arc unavailable | 12.30 MW | −16.86 MW | −2.53 MW |
+| One contiguous bank lost and a two-neighbor blade arc unavailable | 8.24 MW | −20.92 MW | −6.59 MW |
 | Shared dependency disables both banks | 0 MW credited | Fails | Fails |
 
-The **0.10 g departure check** tolerates one isolated sector in this model, not an entire blade. The bank-loss model would cap departure at roughly **0.046 g** at unchanged instantaneous mass and fixed auxiliary load. At **0.10 g brake onset**, one bank alone could reject enough heat before installation debits: less propellant remains than at departure. A bank loss **plus** adjacent blade damage no longer closes at 0.10 g, even with alternating blades. The corresponding instantaneous canted-braking sensitivity is **0.072 g**; that is not a stopping-distance or safe-arrival result. There is no modeled probability for any fault.
+The **0.10 g departure check** tolerates one isolated sector in this model, not an entire blade. The bank-loss model would cap departure at roughly **0.047 g** at unchanged instantaneous mass and fixed auxiliary load. At **0.10 g brake onset**, one bank alone could reject enough heat before installation debits: less propellant remains than at departure. A bank loss **plus** adjacent blade damage no longer closes at 0.10 g, even with alternating blades. The corresponding instantaneous canted-braking sensitivity is **0.074 g**; that is not a stopping-distance or safe-arrival result. There is no modeled probability for any fault.
 
 ## Routing hypothesis
 
@@ -37,11 +37,11 @@ Draw the vulnerable jumpers outside the protected trunk, put isolation boundarie
 
 ## Calculation and limits
 
-Use the [pinned R1 area ledger](https://github.com/ptmt/orion/blob/f40bd06b65ffd8c261dad1965e784cb2fd0a7407/docs/evidence/r1-radiator-expansion/result.json). Keep its direct-sky weights and uniform 1200 K base. Apply a separable **radial** surface-temperature sensitivity: 1200 K at the blade root, falling linearly to 1150 K at the tip, with the same fractional-width profile at every longitudinal station. With no fine radial sky weights in the stored ledger, assume those weights are independent of temperature across the width. The mean fourth-power factor is `(1 + r + r² + r³ + r⁴) / 5 = 0.90487625`, where `r = 1150 / 1200`. This is a separate, explicit profile calculation, not the earlier report's approximate gradient debit. Failed panels stay in the model as geometric obstructions at unchanged carried mass; no reradiation is credited.
+Use the [pinned R1 area ledger](https://github.com/ptmt/orion/blob/f40bd06b65ffd8c261dad1965e784cb2fd0a7407/docs/evidence/r1-radiator-expansion/result.json). Keep its direct-sky weights and uniform 1200 K base. Apply a separable **radial** surface-temperature sensitivity: 1200 K at the blade root, falling linearly to 1150 K at the tip, with the same fractional-width profile at every longitudinal station. With no fine radial sky weights in the stored ledger, assume those weights are independent of temperature across the width. The mean fourth-power factor is `(1 + r + r² + r³ + r⁴) / 5 = 0.92006715`, where `r = 1150 / 1200`. This reproduces the earlier report's gradient debit. Failed panels stay in the model as geometric obstructions at unchanged carried mass; no reradiation is credited.
 
 The R1 drive assumption gives `Q_brake = 5 + (Q_departure − 5) / (3 cos 35°)` in MW: brake-start mass is one third of departure mass and canted thrust costs a cosine factor. At unchanged mass and fixed auxiliary load, the conditional proper-acceleration ceiling is `0.10 g × clamp((Q_available − 5)/(Q_required − 5), 0, 1)`. The first combined fault is injected as any two adjacent blade positions, not as measured dust or fragmentation geometry.
 
-A 5% debit leaves **0.49 MW** for the intact bank at brake onset, before the installed mass, pumping heat, material/conduction limits, isolation transients or reduced flow. At the assumed trajectory and drive losses, each added arrival tonne adds **~0.092 MW** of brake-onset heat before new pump loads. Next gate: place the independent supply/return runs, weigh them and check the worst common cut and the required braking distance if heat forces thrust down.
+A 5% debit leaves **0.74 MW** for the intact bank at brake onset, before the installed mass, pumping heat, material/conduction limits, isolation transients or reduced flow. At the assumed trajectory and drive losses, each added arrival tonne adds **~0.092 MW** of brake-onset heat before new pump loads. Next gate: place the independent supply/return runs, weigh them and check the worst common cut and the required braking distance if heat forces thrust down.
 
 ```js
 // c = the eight-blade / 8.6 m entry from the pinned ledger's "cases"
