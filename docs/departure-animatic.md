@@ -9,6 +9,8 @@
 | 09–13 s | Port window at Earth orbit | Establishes where Earth is without an external camera. The Earth plate and two quick interior frames are Blender renders; the interior is a previs set. |
 | 13–20 s | A clean nose optical feed years later; acceleration compressed in time, then coast at 0.50c | Same camera and focal length. Stars move via the [aberration map](cruise-and-aberration.md), not a zoom or light streaks. The pattern holds when thrust shuts off. |
 
+**Thermal continuity for the next cut:** the Earth opening stays pre-burn. Do not imply full 20 K magnet operation in the parking shot. Show a separate standby/cooldown and commissioning state before powered departure; actual startup demand and timing remain open. See the [parking thermal check](r1-system-check.md#parking-and-coil-commissioning-are-different-states).
+
 ## Why an external camera
 
 A forward window behind the shield gives a useful local view including the back of the shield, but it does not see along the trajectory. Reserve a **replaceable optical head near the rim** for short unobstructed forward looks and a separate redundant view from another position. Keep the primary absorber continuous; do not make a hole in it just to make the frame pretty. Shutters, dust exposure, placement and occlusion still need an engineering check. The feed in this cut is a story and framing test, not a demonstration that an exposed camera survives cruise.
