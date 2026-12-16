@@ -39,6 +39,24 @@ Holding the accepted axial cells, angular widths, inner setbacks and 80% packing
 
 At the study's diagnostic added-rim column (20 g/cm²), the +10% circular case adds **1.16 t**. At the existing drive assumptions, this adds **0.26 MW** at departure and **0.11 MW** at brake onset, before new storage structure and without re-running either bank's sky view. The column is not a protection requirement. If four-person volume warrants a new screen, compare a brake-compatible noncircular outline against an outlet-placement change before widening the circle; check actual pods and each hot bank again. No change to the current geometry.
 
+## Shaped control: same +10% area, four shallow lobes
+
+![Current circle, expanded circle and four-lobe outline at equal scale](evidence/r1-cargo-pods/Orion-R1-Screen-Lobes.svg)
+
+Keep the entire Ø8.60 m disk and add a varying radial rim: `R(θ) = 4.30 + 0.414982 sin²[2(θ − 30°)]` m, with zero along +Y toward +Z. Minima point at the four brake outlets and maxima sit between them. Area by polar integration is **63.897 m²** (+10%); the maximum tip-to-tip span is **9.43 m**.
+
+Against the same analytic guarded cone, quarter-turn symmetry gives all four outlet clearances. Sampling 384 generators at each of **41 sections** between x = −0.20 and +0.20 m and measuring to a 1,440-edge screen outline gives **84.28 mm** minimum, indistinguishable from the original circular control in this grid. This samples a constant contour across that band, not the actual rim/support solid or a plume temperature model.
+
+Integrate the extra radius over each accepted cell and each 60° pod. Use distance from the outline rather than subtracting the guard only along the local radius: the 100 mm clearance and 1° drift can come from any azimuth. Two quadratures give 72.949 and 72.947 m³ effective, or **about 73 m³** vs 55.61 m³ for the existing width. No clash, access or rejection credit is assigned to the new strip.
+
+**Upper bound with this layout held fixed:** for any additive 10% outline preserving the disk, every added usable cross-section point moves radially outward into the added shield band when the projection and guard are restored. That outward map cannot decrease its area. Even if all 5.809 additional shield m² reached the existing 6.907 m of accepted cells, 80% packing gives at most **87.70 m³ total**. This bound does not apply to a changed cell layout, a relocated store or a new food system. It does rule out reaching the low four-person 90 m³ reference by simply reshaping this +10% add-on.
+
+Same diagnostic +1.16 t rim as for the expanded circle: the 0.417 MW shoulder-only brake margin would fall to **0.311 MW** even before new radiator occlusion or storage hardware. A shaped rim is worth considering if it helps a two-person store or another layout constraint; it is not a solution for four.
+
+```sh
+node tools/check_r1_screen_lobes.cjs docs/evidence/r1-cargo-pods/summary.json
+```
+
 ## Reproduce
 
 ```sh
