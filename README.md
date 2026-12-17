@@ -6,7 +6,9 @@ Orion is a sublight spacecraft study and a concept for a short film. The baselin
 
 ## Start here: current ship
 
-**Leading layout: Orion R5 / Ø16 m shield × 100 m hull.** This is the current design candidate, not the latest standalone editable ship. Start with the [Blender render, dimensions and measured checks](docs/r5-separated-bays.md). Separate tank and radiator bays passed the conditional volume and direct-sky checks; the enlarged shield blocks the old forward braking path. The 90 m variant is a comparison, not the lead.
+**Inputs for the next layout:** [mission and habitat design basis](docs/mission-habitat-basis.md). Hold four crew, 0.10 g, 0.50c and the Ø12 m × 22 m habitat envelope; solve the shield, hull and frame around them. The 100 m study below still uses the compact habitat.
+
+**Latest measured engineering prototype: Orion R5 / Ø16 m shield × 100 m hull.** It is a comparison baseline for the next iteration, not the enlarged-habitat layout or a standalone editable ship. Start with the [Blender render, dimensions and measured checks](docs/r5-separated-bays.md). Separate tank and radiator bays passed the conditional volume and direct-sky checks; the enlarged shield blocks the old forward braking path. The 90 m variant is a comparison, not the lead.
 
 ![Current 100 m layout: bronze nose shield, cyan working-mass tanks and a separate aft radiator bay](docs/r5-separated-100.webp)
 
@@ -17,7 +19,7 @@ Orion is a sublight spacecraft study and a concept for a short film. The baselin
 | Regenerate the current 100 m proxy and comparison | [Separated-bay Blender script](tools/check_r5_separated_bays.py) — runs against Integration R1; **no standalone 100 m `.blend`** is checked in |
 | Read or edit the screenplay | [`plot/`](plot/README.md) |
 
-Keep this section pointed at the **leading layout** and label the **editable source** separately whenever they diverge.
+Keep the **current design basis**, **latest measured prototype** and **editable source** separate whenever they diverge.
 
 ## Previous R5 reference: Ø10 m × 56 m
 
@@ -37,7 +39,7 @@ The two views use the same hull. A/B/C coils are hidden pending repackaging; D i
 
 ## Film previs
 
-[Long-duration habitat · Blender stills](docs/film.md). Separate hangar views show the 12 m × 22 m crew module and the 16 m shield before assembly in orbit. This film design leaves the compact R5 engineering study unchanged.
+[Long-duration habitat · Blender stills](docs/film.md). Separate hangar views show the 12 m × 22 m crew module and the 16 m shield before assembly in orbit. This is the habitat envelope for the next engineering iteration; existing compact-module checks are unchanged.
 
 [Departure, a 20-second animatic](docs/departure-animatic.md): low Earth orbit, direct forward and port views, and an external optical feed approaching 0.50c. The film preview uses an older exterior, not the R1 scene above.
 
