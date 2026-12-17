@@ -16,6 +16,12 @@
 
 The [source-energy frontier](r5-propulsion-trade.md#source-energy-frontier-independent-of-hull-geometry) shows which nominal propulsion gaps cannot be solved by adding hull volume. Use it alongside, not instead of, the geometry comparison.
 
+## Larger habitat: film scale and engineering comparison
+
+The [film study](film.md) uses a Ø12 m × 22 m crew shell with a four-person, 15-year brief. It is the visual reference branch, not yet integrated with the separate working-mass bay. Compare it to the old Ø6 × 7.7 m habitat before freezing the engineering layout. An ideal cylinder of the new dimensions encloses ~2,488 m³, around 11.4 times the old cylinder proxy; neither figure is usable interior volume. Include stowage, exercise, medical, circulation, pressure shell, isolation, radiative view and actual structural mass when sizing the interior.
+
+The larger nominal shell spans x=18.5–40.5 m, into the current 100 m working-fluid bay (x=26.2–66.2 m). Its maximum visual radius of about 6.19 m leaves roughly 0.95 m in the existing Ø16 m, 1° geometric shadow with a 150 mm allowance, using a conservative constant maximum radius through the aft end. This is a geometric check only, no dose or protection claim. Keeping the fin bay at its present stations and shifting only the tank front to x=40.5 m cuts its analytic capacity from ~2,110 to ~1,337 m³ before actual interface clearance. It already needed ~1,818 m³ without the larger habitat's mass. Therefore compare a longer hull (~114 m just to keep the old bay lengths, before fit) and redistributed volume, rather than importing the film mesh as a drop-in replacement. The 70.3 m render study does not include that working-fluid inventory, and neither branch has a fitted energy-source envelope.
+
 ## Order of work
 
 1. **Verify separated bays.** Start with Ø16 × 100 m (tank first) and Ø16 × 90 m; compare a radiator-first or narrower alternative if the first pair hits a hard constraint. Use evaluated geometry, not a pure bounding cylinder; measure usable volume, shadow clearance, two-view radiator exposure and the affected bank. Keep the 56 m R5 and its previous rejection as references.
