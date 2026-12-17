@@ -28,7 +28,7 @@ The two views use the same hull. A/B/C coils are hidden pending repackaging; D i
   - **Baseline:** [0.10 g / 0.50c flight and starfield aberration](docs/cruise-and-aberration.md). The reference 4.37 light-year mission takes 13.02 years onboard. The animatic includes a fixed-window aberration shot.
   - **Comparisons:** [flight equations and alternate profiles](docs/flight-acceleration.md) · [whole-ship priorities](docs/design-gates.md).
 - **Propulsion and heat**
-  - **Drive trade in progress:** [candidate map, common mission and physical limits](docs/r5-propulsion-trade.md). No engine is selected.
+  - **R5 drive trade:** [architecture comparison, assumptions and two branches to study](docs/r5-propulsion-trade.md). No examined candidate closes the nominal mission.
   - **Current R5 drive:** [fictional cartridge boundary, thrust, jet power and heat limits](docs/r5-drive-gates.md). Storage and drive conversion are separate open problems. The [radiation and deposition check](docs/r5-drive-radiation.md) rejects the compact isotropic source control.
   - **Tested as bounds:** [baseline load inputs](docs/capped-baseline-loads.md) · [radiator mass feedback](docs/radiator-mass-closure.md) · [panel shadow and sky view](docs/hot-wing-shadow.md).
   - **Checked:** [fin temperature and heat-delivery paths](docs/radiator-heat-path.md) · [area and isolated-loss comparison](docs/r1-radiator-expansion.md). [Radiator reserve by flight phase](docs/r1-radiator-banks.md): the eight-blade trial clears nominal brake-onset heat with one isolated bank in the profile model, but not with both bank loss and adjacent blade damage. Routing and isolation are not installed.
