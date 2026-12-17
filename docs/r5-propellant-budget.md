@@ -37,7 +37,7 @@ Physical exhaust speed is not the ship's cruise speed. This control keeps cruise
 |---:|---:|---:|---:|---:|---:|---:|
 | 0.50c | 1,789 | 1,280 | 198.0 | 307 | 47.5 | 140.9 |
 | 0.65c | 1,153 | 637 | 201.4 | 179 | 56.5 | 125.2 |
-| 0.866c | 930 | 273 | 272.6 | 88 | 82.3 | 157.9 |
+| 0.866c | 930 | 273 | 272.6 | 82 | 82.3 | 157.9 |
 
 The 0.65c row roughly halves the working volume at fixed density but needs more antimatter at brake onset. Liquid hydrogen would still require about 9,000 m³. At water-like density even an unobstructed 6 m circular barrel would need 22.5 m of length for the working mass alone. Neither proxy is usable tank capacity. At 50% conversion, non-jet power equals jet kinetic power. Allowing 33.2 MW of illustrative spare heat rejection in the 0.65c case would allow only about 0.27 ppm of the non-jet output to end up as onboard heat, before any jet interception. This is not a radiation dose estimate or a cooling closure.
 
