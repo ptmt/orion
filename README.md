@@ -22,6 +22,8 @@ The two views use the same hull. A/B/C coils are hidden pending repackaging; D i
 
 ## Film previs
 
+[R5 concept stills and Blender camera study](docs/film.md). A ground-level view of the separate shield and crew habitat cuts to the assembled ship above the Pacific.
+
 [Departure, a 20-second animatic](docs/departure-animatic.md): low Earth orbit, direct forward and port views, and an external optical feed approaching 0.50c. The film preview uses an older exterior, not the R1 scene above.
 
 ## Research tree
