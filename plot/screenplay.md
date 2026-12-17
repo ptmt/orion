@@ -30,32 +30,32 @@ The forward pane still holds the shield. Beside it a separate display shows the 
 
 A pair of stars edges into the frame. Cuts on the same view carry us across years. Both stars are now well inside the frame.
 
-A low vibration stops. In the sudden quiet, the pouch drifts off the end of its tether and hangs loose. The stars on the screen do not move.
+A low vibration stops. Mara nudges the pouch off the rail. The tether slackens, and the pouch hangs loose. The stars on the screen do not move.
 
 ## 3. INT. ORION, FLIGHT DECK — YEARS LATER, AT THE BRAKING POINT
 
 The same pouch. A scuff in the metal where its clip has rubbed. Mara catches it without looking.
 
-Ilya plays a new recording. Two short tones. A pause. One more. He lines it up with the old recording. A second feature, much fainter, doesn't line up.
+Three tracks on Ilya's screen: **EARTH ARCHIVE**, **SKY INPUT**, **INTERNAL REF**. On the first two, the same cadence: two short marks, a gap, then one. On the sky track there's a fainter feature beneath it.
 
-He flips the receiver to its internal reference. The three tones play again.
-
-**ILYA**  
-That part's ours.
-
-He puts the receiver back on the sky. In the headphones, there is something beneath the tones. Maybe.
-
-On the other display, the clock counts down to the planned braking point. Ilya reaches for the recorder's gain.
+He flips the receiver to its internal reference. The three bright marks repeat. The faint one doesn't.
 
 **ILYA**  
-One more pass.
+This copy's ours.
 
-Mara looks from the recording to the clock.
+He taps the sky input again, then glances at the untouched archive.
+
+On the other display, the clock counts down to the braking point.
+
+**ILYA**  
+One more pass. Fifteen minutes.
+
+Mara previews the delay. A hollow stop marker slips past the solid one. They don't even fit in the same inset.
 
 **MARA**  
-Not if we're going to stop.
+Not if we stop here.
 
-She leaves his recorder running. She arms the braking sequence.
+She cancels the preview but leaves his recorder running. **BRAKE ARMED.**
 
 ## 4. INT. ORION, FLIGHT DECK — FIRST BRAKE
 
