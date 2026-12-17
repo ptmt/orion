@@ -1,0 +1,574 @@
+{
+  "scene": "Orion / Integration R1 / engineering lookdev",
+  "source_git_blob": "f22ccbe93ccaafd8502e1d7ca8997abe69965730",
+  "model": {
+    "departure_jet_TW": 125.15451171491259,
+    "brake_jet_TW": 53.57443136413316,
+    "brake_working_m3": 178.77100176838746,
+    "brake_working_added_m3_per_retained_t": 1.5897821411150508
+  },
+  "cases": {
+    "control": {
+      "x_m": [
+        26.2,
+        51.2
+      ],
+      "radius_m": 0,
+      "pod_count": 0,
+      "fill": 0.9,
+      "capacity_m3": 0,
+      "lost_available_m3": 0,
+      "isolated_required_m3": 178.77100176838746,
+      "lost_margin_m3": -178.77100176838746,
+      "isolated_margin_m3": -178.77100176838746,
+      "bare": {
+        "mesh_hits": {},
+        "shadow_clearance_at_1deg_m": null
+      },
+      "guard50mm": {
+        "mesh_hits": {},
+        "shadow_clearance_at_1deg_m": null
+      },
+      "coarse": {
+        "blade_direct_view_pct": [
+          55.081385782319025,
+          54.638198086114706,
+          55.081385782319025,
+          54.638198086114706,
+          55.081385782319025,
+          54.638198086114706,
+          55.081385782319025,
+          54.638198086114706
+        ],
+        "banks_MW": [
+          19.35943913263614,
+          19.203672077992522
+        ],
+        "all_MW": 38.56311121062866,
+        "weak_bank_guarded_MW": 18.243488474092896,
+        "departure_margin_at_illustrative_jet_ledger_MW": 2.2744832819005154,
+        "brake_one_bank_margin_at_illustrative_jet_ledger_MW": -0.15011936694039463
+      },
+      "fine": {
+        "blade_direct_view_pct": [
+          54.62680547628158,
+          54.08139705416082,
+          54.62680547628158,
+          54.08139705416082,
+          54.62680547628158,
+          54.08139705416082,
+          54.62680547628158,
+          54.08139705416082
+        ],
+        "banks_MW": [
+          19.199667920626222,
+          19.007973376262317
+        ],
+        "all_MW": 38.20764129688854,
+        "weak_bank_guarded_MW": 18.057574707449202,
+        "departure_margin_at_illustrative_jet_ledger_MW": 1.9190133681603925,
+        "brake_one_bank_margin_at_illustrative_jet_ledger_MW": -0.33603313358408826
+      }
+    },
+    "full nominal": {
+      "x_m": [
+        26.2,
+        51.2
+      ],
+      "radius_m": 1.00315,
+      "pod_count": 4,
+      "fill": 0.9,
+      "capacity_m3": 276.9161290111213,
+      "lost_available_m3": 207.687096758341,
+      "isolated_required_m3": 288.8300808905355,
+      "lost_margin_m3": 28.916094989953535,
+      "isolated_margin_m3": -81.1429841321945,
+      "bare": {
+        "mesh_hits": {
+          "P1": [],
+          "P2": [],
+          "P3": [],
+          "P4": []
+        },
+        "shadow_clearance_at_1deg_m": 0.11822612815122469
+      },
+      "guard50mm": {
+        "mesh_hits": {
+          "P1": [],
+          "P2": [],
+          "P3": [],
+          "P4": []
+        },
+        "shadow_clearance_at_1deg_m": 0.06825275865562208
+      },
+      "coarse": {
+        "blade_direct_view_pct": [
+          35.559416470461635,
+          35.51986903360372,
+          35.559416470461635,
+          35.51986903360372,
+          35.559416470461635,
+          35.51986903360372,
+          35.559416470461635,
+          35.51986903360372
+        ],
+        "banks_MW": [
+          12.49805808213596,
+          12.484158355652529
+        ],
+        "all_MW": 24.982216437788487,
+        "weak_bank_guarded_MW": 11.859950437869902,
+        "departure_margin_at_illustrative_jet_ledger_MW": -11.30641149093966,
+        "brake_one_bank_margin_at_illustrative_jet_ledger_MW": -6.533657403163389
+      },
+      "fine": {
+        "blade_direct_view_pct": [
+          35.34910994577701,
+          35.36761558219271,
+          35.34910994577701,
+          35.36761558219271,
+          35.34910994577701,
+          35.36761558219271,
+          35.34910994577701,
+          35.36761558219271
+        ],
+        "banks_MW": [
+          12.424141707193645,
+          12.430645878007653
+        ],
+        "all_MW": 24.854787585201297,
+        "weak_bank_guarded_MW": 11.802934621833963,
+        "departure_margin_at_illustrative_jet_ledger_MW": -11.43384034352685,
+        "brake_one_bank_margin_at_illustrative_jet_ledger_MW": -6.590673219199328
+      }
+    },
+    "full with radial allowance": {
+      "x_m": [
+        26.25,
+        51.15
+      ],
+      "radius_m": 0.953,
+      "pod_count": 4,
+      "fill": 0.9,
+      "capacity_m3": 249.23699381863545,
+      "lost_available_m3": 186.92774536397658,
+      "isolated_required_m3": 277.8291321879047,
+      "lost_margin_m3": 8.15674359558912,
+      "isolated_margin_m3": -90.9013868239281,
+      "bare": {
+        "mesh_hits": {
+          "P1": [],
+          "P2": [],
+          "P3": [],
+          "P4": []
+        },
+        "shadow_clearance_at_1deg_m": 0.16834656223249578
+      },
+      "guard50mm": {
+        "mesh_hits": {
+          "P1": [],
+          "P2": [],
+          "P3": [],
+          "P4": []
+        },
+        "shadow_clearance_at_1deg_m": 0.11837353399257555
+      },
+      "coarse": {
+        "blade_direct_view_pct": [
+          36.769863459616886,
+          36.76487474136626,
+          36.769863459616886,
+          36.76487474136626,
+          36.769863459616886,
+          36.76487474136626,
+          36.769863459616886,
+          36.76487474136626
+        ],
+        "banks_MW": [
+          12.923493544171048,
+          12.921740160773895
+        ],
+        "all_MW": 25.845233704944945,
+        "weak_bank_guarded_MW": 12.2756531527352,
+        "departure_margin_at_illustrative_jet_ledger_MW": -10.443394223783201,
+        "brake_one_bank_margin_at_illustrative_jet_ledger_MW": -6.11795468829809
+      },
+      "fine": {
+        "blade_direct_view_pct": [
+          36.43000509338606,
+          36.43441473633392,
+          36.43000509338606,
+          36.43441473633392,
+          36.43000509338606,
+          36.43441473633392,
+          36.43000509338606,
+          36.43441473633392
+        ],
+        "banks_MW": [
+          12.80404362000311,
+          12.80559347596685
+        ],
+        "all_MW": 25.60963709596996,
+        "weak_bank_guarded_MW": 12.163841439002955,
+        "departure_margin_at_illustrative_jet_ledger_MW": -10.678990832758188,
+        "brake_one_bank_margin_at_illustrative_jet_ledger_MW": -6.229766402030336
+      }
+    },
+    "two opposite": {
+      "x_m": [
+        26.25,
+        51.15
+      ],
+      "radius_m": 0.953,
+      "pod_count": 2,
+      "fill": 0.9,
+      "capacity_m3": 124.61849690931773,
+      "lost_available_m3": 62.309248454658864,
+      "isolated_required_m3": 277.8291321879047,
+      "lost_margin_m3": -116.4617533137286,
+      "isolated_margin_m3": -215.51988373324582,
+      "bare": {
+        "mesh_hits": {
+          "P1": [],
+          "P3": []
+        },
+        "shadow_clearance_at_1deg_m": 0.16834656223249578
+      },
+      "guard50mm": {
+        "mesh_hits": {
+          "P1": [],
+          "P3": []
+        },
+        "shadow_clearance_at_1deg_m": 0.11837353399257555
+      },
+      "coarse": {
+        "blade_direct_view_pct": [
+          37.33177707619794,
+          37.06386339718818,
+          53.997635514767694,
+          53.99114182006164,
+          37.33177707619794,
+          37.06386339718818,
+          53.997635514767694,
+          53.99114182006164
+        ],
+        "banks_MW": [
+          16.049761448102153,
+          16.001538506962
+        ],
+        "all_MW": 32.05129995506415,
+        "weak_bank_guarded_MW": 15.201461581613898,
+        "departure_margin_at_illustrative_jet_ledger_MW": -4.237327973663994,
+        "brake_one_bank_margin_at_illustrative_jet_ledger_MW": -3.192146259419392
+      },
+      "fine": {
+        "blade_direct_view_pct": [
+          37.13957362221025,
+          36.74681812056145,
+          53.45205677638304,
+          53.411354285578895,
+          37.13957362221025,
+          36.74681812056145,
+          53.45205677638304,
+          53.411354285578895
+        ],
+        "banks_MW": [
+          15.92010739852158,
+          15.84393371931704
+        ],
+        "all_MW": 31.76404111783862,
+        "weak_bank_guarded_MW": 15.051737033351188,
+        "departure_margin_at_illustrative_jet_ledger_MW": -4.524586810889527,
+        "brake_one_bank_margin_at_illustrative_jet_ledger_MW": -3.3418708076821027
+      }
+    },
+    "four short/fore": {
+      "x_m": [
+        26.25,
+        41.25
+      ],
+      "radius_m": 0.953,
+      "pod_count": 4,
+      "fill": 0.9,
+      "capacity_m3": 147.54813599500338,
+      "lost_available_m3": 110.66110199625254,
+      "isolated_required_m3": 237.41334965830526,
+      "lost_margin_m3": -68.10989977213492,
+      "isolated_margin_m3": -126.75224766205272,
+      "bare": {
+        "mesh_hits": {
+          "P1": [],
+          "P2": [],
+          "P3": [],
+          "P4": []
+        },
+        "shadow_clearance_at_1deg_m": 0.34115166507037653
+      },
+      "guard50mm": {
+        "mesh_hits": {
+          "P1": [],
+          "P2": [],
+          "P3": [],
+          "P4": []
+        },
+        "shadow_clearance_at_1deg_m": 0.2911786368304563
+      },
+      "coarse": {
+        "blade_direct_view_pct": [
+          44.1876973191343,
+          43.93834501640886,
+          44.1876973191343,
+          43.93834501640886,
+          44.1876973191343,
+          43.93834501640886,
+          44.1876973191343,
+          43.93834501640886
+        ],
+        "banks_MW": [
+          15.530637519576105,
+          15.442997736033378
+        ],
+        "all_MW": 30.973635255609484,
+        "weak_bank_guarded_MW": 14.67084784923171,
+        "departure_margin_at_illustrative_jet_ledger_MW": -5.314992673118663,
+        "brake_one_bank_margin_at_illustrative_jet_ledger_MW": -3.7227599918015812
+      },
+      "fine": {
+        "blade_direct_view_pct": [
+          43.948037560249,
+          43.79096261019208,
+          43.948037560249,
+          43.79096261019208,
+          43.948037560249,
+          43.79096261019208,
+          43.948037560249,
+          43.79096261019208
+        ],
+        "banks_MW": [
+          15.446404371684396,
+          15.391197283269697
+        ],
+        "all_MW": 30.837601654954092,
+        "weak_bank_guarded_MW": 14.621637419106213,
+        "departure_margin_at_illustrative_jet_ledger_MW": -5.451026273774055,
+        "brake_one_bank_margin_at_illustrative_jet_ledger_MW": -3.7719704219270778
+      }
+    },
+    "four short/aft": {
+      "x_m": [
+        36.15,
+        51.15
+      ],
+      "radius_m": 0.953,
+      "pod_count": 4,
+      "fill": 0.9,
+      "capacity_m3": 147.54813599500338,
+      "lost_available_m3": 110.66110199625254,
+      "isolated_required_m3": 237.41334965830526,
+      "lost_margin_m3": -68.10989977213492,
+      "isolated_margin_m3": -126.75224766205272,
+      "bare": {
+        "mesh_hits": {
+          "P1": [],
+          "P2": [],
+          "P3": [],
+          "P4": []
+        },
+        "shadow_clearance_at_1deg_m": 0.16834656223249578
+      },
+      "guard50mm": {
+        "mesh_hits": {
+          "P1": [],
+          "P2": [],
+          "P3": [],
+          "P4": []
+        },
+        "shadow_clearance_at_1deg_m": 0.11837353399257555
+      },
+      "coarse": {
+        "blade_direct_view_pct": [
+          43.27253228453113,
+          43.08973338505913,
+          43.27253228453113,
+          43.08973338505913,
+          43.27253228453113,
+          43.08973338505913,
+          43.27253228453113,
+          43.08973338505913
+        ],
+        "banks_MW": [
+          15.20898472286299,
+          15.144736445199339
+        ],
+        "all_MW": 30.35372116806233,
+        "weak_bank_guarded_MW": 14.387499622939371,
+        "departure_margin_at_illustrative_jet_ledger_MW": -5.934906760665818,
+        "brake_one_bank_margin_at_illustrative_jet_ledger_MW": -4.006108218093919
+      },
+      "fine": {
+        "blade_direct_view_pct": [
+          43.14750156567182,
+          42.926672592434954,
+          43.14750156567182,
+          42.926672592434954,
+          43.14750156567182,
+          42.926672592434954,
+          43.14750156567182,
+          42.926672592434954
+        ],
+        "banks_MW": [
+          15.165040211353556,
+          15.087425514385025
+        ],
+        "all_MW": 30.25246572573858,
+        "weak_bank_guarded_MW": 14.333054238665772,
+        "departure_margin_at_illustrative_jet_ledger_MW": -6.036162202989566,
+        "brake_one_bank_margin_at_illustrative_jet_ledger_MW": -4.060553602367518
+      }
+    },
+    "four medium/fore": {
+      "x_m": [
+        26.25,
+        46.25
+      ],
+      "radius_m": 0.953,
+      "pod_count": 4,
+      "fill": 0.9,
+      "capacity_m3": 198.90614499683778,
+      "lost_available_m3": 149.17960874762832,
+      "isolated_required_m3": 257.82536103689085,
+      "lost_margin_m3": -29.591393020759142,
+      "isolated_margin_m3": -108.64575228926253,
+      "bare": {
+        "mesh_hits": {
+          "P1": [],
+          "P2": [],
+          "P3": [],
+          "P4": []
+        },
+        "shadow_clearance_at_1deg_m": 0.2538763404292892
+      },
+      "guard50mm": {
+        "mesh_hits": {
+          "P1": [],
+          "P2": [],
+          "P3": [],
+          "P4": []
+        },
+        "shadow_clearance_at_1deg_m": 0.20390331218936897
+      },
+      "coarse": {
+        "blade_direct_view_pct": [
+          40.86417977668299,
+          40.78658987942275,
+          40.86417977668299,
+          40.78658987942275,
+          40.86417977668299,
+          40.78658987942275,
+          40.86417977668299,
+          40.78658987942275
+        ],
+        "banks_MW": [
+          14.36252174588059,
+          14.3352512465643
+        ],
+        "all_MW": 28.69777299244489,
+        "weak_bank_guarded_MW": 13.618488684236084,
+        "departure_margin_at_illustrative_jet_ledger_MW": -7.590854936283257,
+        "brake_one_bank_margin_at_illustrative_jet_ledger_MW": -4.775119156797206
+      },
+      "fine": {
+        "blade_direct_view_pct": [
+          40.185348688800374,
+          40.12955927352914,
+          40.185348688800374,
+          40.12955927352914,
+          40.185348688800374,
+          40.12955927352914,
+          40.185348688800374,
+          40.12955927352914
+        ],
+        "banks_MW": [
+          14.123933174795235,
+          14.104324884737736
+        ],
+        "all_MW": 28.22825805953297,
+        "weak_bank_guarded_MW": 13.399108640500849,
+        "departure_margin_at_illustrative_jet_ledger_MW": -8.060369869195178,
+        "brake_one_bank_margin_at_illustrative_jet_ledger_MW": -4.994499200532442
+      }
+    },
+    "four medium/aft": {
+      "x_m": [
+        31.15,
+        51.15
+      ],
+      "radius_m": 0.953,
+      "pod_count": 4,
+      "fill": 0.9,
+      "capacity_m3": 198.90614499683778,
+      "lost_available_m3": 149.17960874762832,
+      "isolated_required_m3": 257.82536103689085,
+      "lost_margin_m3": -29.591393020759142,
+      "isolated_margin_m3": -108.64575228926253,
+      "bare": {
+        "mesh_hits": {
+          "P1": [],
+          "P2": [],
+          "P3": [],
+          "P4": []
+        },
+        "shadow_clearance_at_1deg_m": 0.16834656223249578
+      },
+      "guard50mm": {
+        "mesh_hits": {
+          "P1": [],
+          "P2": [],
+          "P3": [],
+          "P4": []
+        },
+        "shadow_clearance_at_1deg_m": 0.11837353399257555
+      },
+      "coarse": {
+        "blade_direct_view_pct": [
+          40.24042277575549,
+          40.147281455121906,
+          40.24042277575549,
+          40.147281455121906,
+          40.24042277575549,
+          40.147281455121906,
+          40.24042277575549,
+          40.147281455121906
+        ],
+        "banks_MW": [
+          14.143290048611135,
+          14.110553694905995
+        ],
+        "all_MW": 28.25384374351713,
+        "weak_bank_guarded_MW": 13.405026010160695,
+        "departure_margin_at_illustrative_jet_ledger_MW": -8.034784185211016,
+        "brake_one_bank_margin_at_illustrative_jet_ledger_MW": -4.9885818308725955
+      },
+      "fine": {
+        "blade_direct_view_pct": [
+          39.572420705701994,
+          39.46656450168126,
+          39.572420705701994,
+          39.46656450168126,
+          39.572420705701994,
+          39.46656450168126,
+          39.572420705701994,
+          39.46656450168126
+        ],
+        "banks_MW": [
+          13.908507549369316,
+          13.871302299184613
+        ],
+        "all_MW": 27.77980984855393,
+        "weak_bank_guarded_MW": 13.177737184225382,
+        "departure_margin_at_illustrative_jet_ledger_MW": -8.508818080174215,
+        "brake_one_bank_margin_at_illustrative_jet_ledger_MW": -5.215870656807908
+      }
+    }
+  }
+}
