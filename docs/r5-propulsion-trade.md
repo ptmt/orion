@@ -4,7 +4,7 @@
 
 ## Verdict
 
-**No examined architecture closes the nominal crewed mission with demonstrated technology or a defensible integrated vehicle budget.** An energy source alone is not a drive. The closest concept without an onboard annihilation source is an externally powered sail if there is braking infrastructure at the destination. For a first flight with no infrastructure, keep an idealized self-contained drive as a clearly fictional branch and make the missing radiation and energy routing explicit. Do not select or remodel an engine yet.
+**No examined architecture closes the nominal crewed mission with demonstrated technology or a defensible integrated vehicle budget.** An energy source alone is not a drive. Orion is the first arrival and cannot depend on prepared destination infrastructure. Prioritize a self-contained, explicitly fictional drive and make the missing radiation and energy routing explicit. A two-ended sail network is retained only as a counterfactual. Do not select or remodel an engine yet.
 
 ## Common test
 
@@ -91,8 +91,27 @@ On the ideal 1 km face, the mean received flux is about 21 MW/m². A hypothetica
 
 No small reserve substitutes for the destination beam: a full backup brake from 0.50c requires a mass ratio of 1.73 even for an ideal axial photon rocket; the 35° canted R5 working-mass control needs 3.82. Keep a preinstalled network, multiple shorter links, or accepting a different mission distinct from any demonstrated fallback. No baseline or scene change follows from this gate.
 
-## Shortlist for Orion
+## First-arrival requirement
 
-1. **If the story can include prepared infrastructure:** compare a departure and destination sail network first. Next gate: power actually intercepted versus distance and sail temperature, and a positive capture/failure plan. Do not claim that a departure array solves arrival.
-2. **If the ship must be the first to arrive:** keep self-contained high-specific-energy propulsion with separate working mass as an explicit fictional branch. Model storage and energy routing as independent assumptions, not as one “antimatter” label. Next gate: show what actually carries away energy at each end, whether it intersects the ship, and what the crew sees. The direct-products and photon cases remain reference bounds, not selected hardware.
-3. **First mission relaxation:** test 0.45c before giving up the visible optics or changing the baseline. It improves the ideal mass ratio while leaving a much longer coast; it does not rescue the cited compact radiation case or turn fusion into a closed R5 engine.
+Orion is the first arrival. No destination transmitter, relay, depot, brake stage, or prior mission may be required. The baseline must stop under its own power; a departure-side assist can still be scored separately if the ship carries the entire stopping capability. Passive environmental braking is a sensitivity, not a credited baseline function. The requirement does not select a working engine or a radiation-safe attitude.
+
+The active model is high-specific-energy propulsion with separate working mass. Use the existing ideal control (0.50c physical exhaust, 112.45 t arrival mass, 0.10 g proper acceleration) to compare a 180° flip with straight thrust versus nose-forward braking with a 35° cant. Neither row assigns a real source efficiency. Retain 0.50c cruise as nominal and 0.45c solely as a sensitivity.
+
+| Cruise | Braking attitude | Departure mass | Mass at brake onset | Jet kinetic power at departure | Jet kinetic power at brake onset |
+|---|---|---:|---:|---:|---:|
+| 0.50c | Flip, straight | 1,012 t | 337 t | 79.7 TW | 26.6 TW |
+| 0.50c | Nose forward, 35° | 1,290 t | 430 t | 101.6 TW | 41.3 TW |
+| 0.45c | Flip, straight | 782 t | 296 t | 61.6 TW | 23.4 TW |
+| 0.45c | Nose forward, 35° | 968 t | 367 t | 76.3 TW | 35.3 TW |
+
+With f = 1 for straight and cos(35°) for canted braking, the brake mass ratio is exp[atanh(β)/(0.50 f)]. The departure ratio multiplies that by exp[atanh(β)/0.50]. In the ideal mono-velocity output limit, jet kinetic power equals thrust × c × (γ_exhaust−1)/(γ_exhaust β_exhaust f), using the phase's local f. Both the straight and canted numbers omit added shields, plumbing, power conversion and source losses. The flip is a lower-power control only; the rear end would face incident material and must earn its own protection and thermal fit.
+
+At nominal cruise, keeping the nose forward costs roughly **278 t at departure and 14.8 TW at braking onset** in this fixed-arrival-mass comparison. At 0.45c, the canted reference drops departure jet power by 25% but brake-onset jet power by only about 15%. Holding the current canted R5 thermal allowances as a diagnostic (33.2 MW departure, 13.1 MW after one bank out at braking), this buys only about 0.44 and 0.37 ppm of respective jet kinetic power as additional onboard heat budget fractions at those two operating points. Those are total available fractions after other heat, not required source efficiencies, crew dose, or closure. Do not reuse the canted radiators' capacity for the flipped geometry without checking it.
+
+**Next design gate:** keep nose-forward as the geometry control; compare it to a shielded flip at the same mission points. Track where the useful jet and unconverted output go for each attitude, whether they intersect the shield, radiators, or crews' line of sight, and separately account for onboard absorption and dose. If neither routing closes, report which assumption is still fictional instead of assigning an efficiency. This gate precedes engine selection or new geometry.
+
+## Active and parked branches
+
+- **Active:** self-contained working-mass drive with speculative energy storage and separate, unproven energy and radiation routing. Direct-products and photon cases remain references.
+- **Sensitivity:** 0.45c with the same acceleration; not a new baseline.
+- **Parked:** destination beam and other preinstalled infrastructure; useful only as counterfactuals for a different mission.
