@@ -28,3 +28,17 @@ Even a completely filled cylinder 56 m long and 10 m in diameter is only **4,398
 For expelled working rest mass dW at 0.50c, its jet kinetic energy is (γₑ−1)dW c². Annihilating dA of antimatter plus the same ordinary mass supplies 2 dA c² before losses. Thus dA/dW=(γₑ−1)/(2η), where η is conversion efficiency. Total vehicle mass lost is dW+2dA, so effective axial momentum per unit lost rest energy corresponds to u/c = γₑ βₑ cos θ / [1+(γₑ−1)/η]. For each constant-attitude powered leg the mass ratio is exp[atanh(β_cruise)/(u/c)]. The total mass ratio is the product of the two legs; using only the brake leg gives the brake-onset reserve. Lower efficiency increases the required departure mass as well as the energy bill per tonne of exhaust. It is not sufficient to divide the 100%-row antimatter mass by η.
 
 100% is the mathematical best case *for this working-mass architecture*, not a bound for all engine families. Lower efficiencies are hypothetical sensitivities, not predictions. See the [architecture trade](r5-propulsion-trade.md) and [radiation check](r5-drive-radiation.md) before treating any loss channel as acceptable.
+
+## Exhaust speed sensitivity
+
+Physical exhaust speed is not the ship's cruise speed. This control keeps cruise at 0.50c, efficiency at 50%, arrival mass at 112.45 t and the nose-forward cant at 35°. As above, unconverted energy is assumed to leave with zero net momentum in the ship frame. The main chart instead varies efficiency at fixed exhaust speed.
+
+| Physical exhaust | Departure mass, t | Working mass, t (also m³ at 1,000 kg/m³) | Antimatter at departure, t | Working mass at brake onset, t | Antimatter at brake onset, t | Departure jet kinetic power, TW |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.50c | 1,789 | 1,280 | 198.0 | 307 | 47.5 | 140.9 |
+| 0.65c | 1,153 | 637 | 201.4 | 179 | 56.5 | 125.2 |
+| 0.866c | 930 | 273 | 272.6 | 88 | 82.3 | 157.9 |
+
+The 0.65c row roughly halves the working volume at fixed density but needs more antimatter at brake onset. Liquid hydrogen would still require about 9,000 m³. At water-like density even an unobstructed 6 m circular barrel would need 22.5 m of length for the working mass alone. Neither proxy is usable tank capacity. At 50% conversion, non-jet power equals jet kinetic power. Allowing 33.2 MW of illustrative spare heat rejection in the 0.65c case would allow only about 0.27 ppm of the non-jet output to end up as onboard heat, before any jet interception. This is not a radiation dose estimate or a cooling closure.
+
+At fixed efficiency the wet-mass optimum of this model maximizes γβ/[1+(γ−1)/η]; it occurs at β=√[1−(1−η)²]. At 50% this is 0.866c. That row minimizes total departure mass but increases both peak departure jet power and the supply of antimatter relative to the 0.65c row. It is not a propulsion recommendation.

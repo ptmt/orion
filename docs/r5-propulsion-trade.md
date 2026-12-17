@@ -112,6 +112,8 @@ At nominal cruise, keeping the nose forward costs roughly **278 t at departure a
 
 See the [R5 propellant budget and chart](r5-propellant-budget.md) for what the ideal trajectory requires in actual reaction mass and source mass.
 
+At the same arrival mass, the departure difference is not a shield mass allowance. In the ideal 0.50c exhaust case the straight trajectory multiplies every retained tonne by nine at departure, so its net retained-mass crossover is **30.9 t**. The flip is lighter only if the total net retained penalty (rear shield, mounts and other changes, less any removed forward-brake hardware) is below that number. At the hypothetical 50% conversion, the crossover is 35.6 t for 0.50c exhaust or 29.3 t for 0.65c exhaust. Equal departure mass implies neither equal protection nor equal heat rejection. See [the exhaust comparison](r5-propellant-budget.md#exhaust-speed-sensitivity).
+
 ## Active and parked branches
 
 - **Active:** self-contained working-mass drive with speculative energy storage and separate, unproven energy and radiation routing. Direct-products and photon cases remain references.
