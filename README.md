@@ -2,6 +2,8 @@
 
 Orion is a sublight spacecraft study and a concept for a short film. The baseline uses **0.10 g** during powered legs and **0.50c** as a cruise reference. The models test design hypotheses; neither propulsion nor shielding is proven.
 
+**Short film:** [screenplay and production notes](plot/README.md).
+
 ## Latest study: Orion R5 / Ø10 m
 
 ![Blender view of the R5 working candidate: a 10 m circular nose screen, four stepped store pods, independent cold and cabin panels, and eight hot blades](docs/evidence/r5-layout/Orion-R5.webp)
