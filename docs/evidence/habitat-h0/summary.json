@@ -1,0 +1,22 @@
+{
+  "nominal_shell_diameter_m": 12,
+  "nominal_shell_length_m": 22,
+  "gross_taper_proxy_m3": 2248.02,
+  "bay_boundaries_x_m": [
+    20.5,
+    23.5,
+    26.5,
+    29.5,
+    32.5,
+    35.5,
+    38.5
+  ],
+  "visible_crew_refs": 4,
+  "staging_route_width_m": 1.24,
+  "route_near_edge_from_axis_m": 2.0,
+  "route_to_spine_lateral_clearance_m": 1.22,
+  "route_scope": "Straight barrel only; does not reach either hatch or validate evacuation.",
+  "film_hatch_face_radius_m": 0.88,
+  "film_spine_radius_m": 0.78,
+  "forward_transfer": "UNRESOLVED; neither decorative face nor ring is a clear opening."
+}

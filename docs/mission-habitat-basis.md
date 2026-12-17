@@ -26,6 +26,8 @@ The old **Ø16 m × 100 m** [prototype](r5-separated-bays.md) is a control with 
 
 ## Interior blockout brief
 
+[Open the H0 Blender cutaway and editable scene](habitat-h0.md). The offset route clears the straight barrel on the staging plan; its end connections are not fitted.
+
 | Zone | What to reserve in Blender |
 |---|---|
 | Forward | Flight and engineering stations with an external forward camera feed; a sideward sightline only if it can be protected |
