@@ -1,42 +1,38 @@
-# Orion R5 in the assembly hall and low Earth orbit
+# Orion film model · long-duration habitat
 
-## Concept stills
+![Technicians inspecting the crew module at hatch height](../references/Orion-Habitat.jpg)
 
-These AI-generated stills use Blender renders of R5 as visual references. The crew and equipment suggest scale, and the closer orbital angle explores surface finishes in low sunlight. Exact dimensions and hardware details may differ from the model.
+![The shield resting face-up on a low inspection fixture](../references/Orion-Shield.jpg)
 
-![Technicians inspecting the shield and habitat in the assembly hall](../references/hangar-concept.webp)
+![The same shield and six-bay habitat fitted to the orbital truss](../references/Orion-Wide-Orbit.jpg)
 
-![The assembled Orion above Earth, viewed from the shield](../references/orbit-concept.webp)
+## Scale and continuity
 
-## Blender camera study
+The two hangar stills and the orbital view use the same [Blender geometry](../tools/film_hull.py). The standing technicians measure 1.80 m to the top of the hard hat. The hangar uses procedural geometry, materials and lighting throughout. The orbital background uses [NASA photograph ISS036-E-036601](https://images-assets.nasa.gov/image/iss036e036601/iss036e036601~orig.jpg) from Expedition 36.
 
-The optional ten-second camera study pairs the two shots below. See the [screenplay](../plot/screenplay.md) for the orbital opening.
+| Dimension | Compact R5 | Long-duration film study |
+|---|---:|---:|
+| Shield diameter | 10 m | 16 m |
+| Habitat shell diameter | 6 m | 12 m |
+| Habitat shell length | 7.7 m | 22 m |
+| Nominal body length | 56 m | 70.3 m |
 
-### 00–04 s · Earth
+Six 3 m bays along the thrust axis and two 2 m end sections give the crew module its length. The hatch and exterior fittings bring the modeled assembly to 22.58 m long and 12.37 m across. The aft truss, radiators and drive move back 14.3 m. The former external store cells are omitted from this study.
 
-A low camera tracks past two separate assemblies in a high bay. The 10 m shield sets the scale. The warm work lights pick out the graphite face and the habitat's hatch against the cooler overhead fixtures. This optional prologue cuts directly to orbit. No launch or change to the screenplay is implied.
+The brief is four people for 15 years. One possible allocation is private cabins, a shared galley, exercise and medical space, operations, life support, and stores and repair. Only the exterior is modeled. Usable volume, circulation, consumables, redundancy and shielding still need an interior study. The [compact R5](r5-layout.md) engineering results apply to the original hull. The larger shield borrows the diameter from the [separated-bay study](r5-separated-bays.md), which also identifies a braking clearance problem.
 
-### 04–10 s · Orbit
+## Render the stills
 
-The camera arcs about 89° from the shield toward the drive and crosses the ship's equatorial plane. The key light stays fixed in world space. A broad blue light below the vehicle supplies Earth bounce. The drifting background uses [NASA photograph ISS036-E-036601](https://images-assets.nasa.gov/image/iss036e036601/iss036e036601~orig.jpg), taken over the South Pacific by the Expedition 36 crew on 22 August 2013. The shot uses a flat photographic background and an artistic camera path. It does not simulate orbital mechanics.
-
-The hull follows the [R5 study](r5-layout.md) using the saved cargo layout and editable R1 source. Face tiles, mounting brackets, hatch, insulation, paint, support stands and the building are film details. Keep them out of fit and thermal calculations.
-
-## Reproduce
-
-Run from the repository root with Blender 5.2 and FFmpeg. The first invocation for each shot writes a full-resolution PNG and a standalone editable scene under `renders/<shot>/`. The second produces the lighter 24 fps preview frames. Use `--cpu` to skip Metal compilation on macOS.
+From the repository root with Blender 5.2, run
 
 ```sh
 scene=models/integration-r1/Orion-Integration-R1.blend
-for shot in hangar orbit; do
+for shot in hangar shield orbit; do
   blender -b "$scene" --python-exit-code 1 -P tools/render_film.py -- "$shot" \
-    --width 2400 --samples 36 --frames 36 --save
-  blender -b "$scene" --python-exit-code 1 -P tools/render_film.py -- "$shot" \
-    --width 1152 --samples 8 --movie
+    --cpu --width 2640 --samples 40 --frames 36 --save
 done
-ffmpeg -framerate 24 -i renders/hangar/%04d.png -framerate 24 -i renders/orbit/%04d.png \
-  -filter_complex '[0:v][1:v]concat=n=2:v=1:a=0' -c:v libx264 -crf 15 \
-  -pix_fmt yuv420p -movflags +faststart renders/Orion-Assembly-Orbit.mp4
 ```
 
-For a finishing pass, increase both movie renders to `--width 3840 --samples 128`. For single-frame lighting checks, omit `--movie` and pass frame numbers such as `--frames 1 48 96`.
+Each shot writes `Orion.blend` and `still-36.png` under `renders/habitat/`, `renders/shield/` or `renders/wide-orbit/`, respectively. The two ground scenes each contain only the assembly under inspection. The orbital scene contains both. All three stills are full-resolution JPEGs exported at quality 98.
+
+[Screenplay](../plot/screenplay.md)

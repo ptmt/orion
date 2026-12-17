@@ -22,7 +22,7 @@ The two views use the same hull. A/B/C coils are hidden pending repackaging; D i
 
 ## Film previs
 
-[R5 concept stills and Blender camera study](docs/film.md). A ground-level view of the separate shield and crew habitat cuts to the assembled ship above the Pacific.
+[Long-duration habitat · Blender stills](docs/film.md). Separate hangar views show the 12 m × 22 m crew module and the 16 m shield before assembly in orbit. This film design leaves the compact R5 engineering study unchanged.
 
 [Departure, a 20-second animatic](docs/departure-animatic.md): low Earth orbit, direct forward and port views, and an external optical feed approaching 0.50c. The film preview uses an older exterior, not the R1 scene above.
 
