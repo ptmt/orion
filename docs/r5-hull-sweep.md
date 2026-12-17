@@ -19,11 +19,13 @@ Reference rows use 1,000 kg/m³, 1,300 K, assumed sky factor 0.40, 50% jet conve
 | Ø10 m × 56 m | Existing reference: no room for both new bays | — | — | — | — |
 | Ø14 m × 120 m | 0.65c exhaust, 10 cells, 50 m tanks then 39 m hot | 1,964 / 1,966 m³ | 3,444 t | 1,984 m² | +7.4 / +5.3 MW |
 | Ø16 m × 90 m | 0.65c exhaust, 12 cells, 35 m tanks then 24 m hot | 1,725 / 1,892 m³ | 3,042 t | 1,756 m² | +6.2 / +4.2 MW |
-| **Ø16 m × 100 m** | **0.65c exhaust, 12 cells, 40 m tanks then 29 m hot** | **1,818 / 2,110 m³** | **3,206 t** | **2,039 m²** | **+18.0 / +10.0 MW** |
+| **Ø16 m × 100 m** | **0.65c exhaust, 12 cells, 40 m tanks then 29 m hot** | **1,818 / 2,110 m³** | **3,206 t** | **2,061 m²** | **+18.0 / +10.0 MW** |
 | Ø16 m × 100 m | 0.65c exhaust, 10 cells, 29 m hot then 40 m tanks | 1,980 / 2,003 m³ | 3,472 t | 2,385 m² | +28.1 / +15.1 MW |
 | Ø16 m × 100 m | 0.75c exhaust, 12 cells, hot first, full-capacity cell trapped | 1,732 / 1,779 m³ | 3,625 t | 2,385 m² | +2.1 / +0.4 MW |
 
 In the same 1,000 kg/m³, 1,300 K and 0.40 sky slice, **no 0.50c-exhaust case passes** the bounded-inventory volume and heat test, and no **0.65c-exhaust** case passes if a cell can remain trapped at full geometric load. For 0.65c and the bounded-inventory case, raising the working density to 1,300 kg/m³ admits a tight Ø14 × 80 m branch (only 17 m³ model volume surplus). Lowering the temperature to 1,200 K admits an Ø16 × 100 m branch with a different bay allocation and only about 0.08 MW at departure; this is effectively marginal. The 100 m tank-first reference above has an analytic dry-mass allowance of roughly 28 additional tonnes at unchanged assumptions before a volume or illustrative thermal inequality fails. The 90 m control has about 13 t. These are mass-growth sensitivities, not allowances validated for the energy-source installation.
+
+**Independent reserve-only control:** even if departure working mass were stored elsewhere and the new reserve bay blocked no sky, the original fins are not enough once the reserve is carried. Eight equally loaded cells at brake onset need about 264 m³ of dense working fluid before hardware in the 0.65c-exhaust model. The same 5 MW + 0.25 ppm of jet comparison rises to 45.48 MW at departure and 22.33 MW at braking, against the clean R5 capacities of 38.21 and 18.06 MW. Adding 10 retained tonnes raises those comparative loads to 49.08 and 23.87 MW. This is a separate brake-reserve inventory check, not a smaller tank for the entire departure load.
 
 ## Why this is not a closure
 
