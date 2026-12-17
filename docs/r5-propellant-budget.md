@@ -42,3 +42,21 @@ Physical exhaust speed is not the ship's cruise speed. This control keeps cruise
 The 0.65c row roughly halves the working volume at fixed density but needs more antimatter at brake onset. Liquid hydrogen would still require about 9,000 m³. At water-like density even an unobstructed 6 m circular barrel would need 22.5 m of length for the working mass alone. Neither proxy is usable tank capacity. At 50% conversion, non-jet power equals jet kinetic power. Allowing 33.2 MW of illustrative spare heat rejection in the 0.65c case would allow only about 0.27 ppm of the non-jet output to end up as onboard heat, before any jet interception. This is not a radiation dose estimate or a cooling closure.
 
 At fixed efficiency the wet-mass optimum of this model maximizes γβ/[1+(γ−1)/η]; it occurs at β=√[1−(1−η)²]. At 50% this is 0.866c. That row minimizes total departure mass but increases both peak departure jet power and the supply of antimatter relative to the 0.65c row. It is not a propulsion recommendation.
+
+## Dense working mass and external tank exposure
+
+Use **1,000 kg/m³** as the working density for the next layout comparison, not as a decision to fly water or proof of engine compatibility. Interior or shield-shadowed modules are the first candidate; side pods outside the shield shadow are a separate exposed candidate. These are working-mass tanks only, not the energy source or its containment.
+
+| Canted braking at 0.50c cruise | Net working volume at 1,000 kg/m³ | Length of each of two unobstructed Ø4 m cylinders |
+|---|---:|---:|
+| 0.50c exhaust, ideal conversion | 1,020 m³ | 40.6 m |
+| 0.50c exhaust, 50% conversion diagnostic | 1,280 m³ | 50.9 m |
+| 0.65c exhaust, 50% conversion diagnostic | 637 m³ | 25.4 m |
+
+The last column is volume divided by total circular section, not fitted capacity: no endcaps, ullage, insulation, mounts, access, independent shielding, source inventory, or interference with radiators. The same two Ø4 m cylinders, 40 m each, carry only about 71 t of liquid hydrogen. External placement does not rescue that density without changing the overall size.
+
+**Neutral does not mean immune.** Neutral tank contents do not receive the same magnetic deflection as free ions. Nevertheless, incoming fast ions can deposit energy in walls and contents and generate secondaries; neutral interstellar hydrogen is not swept aside by an ion-deflection field before interacting with material. Dust is a separate impact and erosion load. See [Hoang et al.](https://iopscience.iop.org/article/10.3847/1538-4357/aa5da6); [NIST PSTAR](https://physics.nist.gov/PhysRefData/Star/Text/PSTAR.html) covers proton stopping, not full secondary transport.
+
+For scale only, at 0.50c hydrogen nuclei carry 145 MeV of kinetic energy in the ship frame. At a hypothetical 1 hydrogen nucleus/cm³ at rest in the ambient frame, the unshielded normal incident kinetic-energy flux is about 4 kW/m² in the ship frame. Two fully exposed Ø4 m cap projections would intercept about **0.10 MW** of incident kinetic power in that example. This is not tank heating, a route density measurement, or an impact probability; charged fraction, magnetic deflection, wall interactions and dust are not modeled. A perfectly aligned cylindrical side is nearly grazing, but cap projections do not vanish, and attitude, nearby scattering and secondaries expose additional surfaces. A 180° flip trades which end is exposed.
+
+Next layout check: get *usable* protected volume from the loaded geometry first. Only use unshadowed pods as a controlled comparison with local protection, a lost-pod/isolation case that preserves enough propellant to stop, and a check for blocked radiator view. Compare the net mass and envelope cost to extending shield coverage; do not credit survival just because the tank is not carrying crew. No change to R5 shield diameter, pod geometry, or engine yet.
