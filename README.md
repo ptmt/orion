@@ -4,7 +4,22 @@ Orion is a sublight spacecraft study and a concept for a short film. The baselin
 
 **Short film:** [screenplay and production notes](plot/README.md).
 
-## Latest study: Orion R5 / Ø10 m
+## Start here: current ship
+
+**Leading layout: Orion R5 / Ø16 m shield × 100 m hull.** This is the current design candidate, not the latest standalone editable ship. Start with the [Blender render, dimensions and measured checks](docs/r5-separated-bays.md). Separate tank and radiator bays passed the conditional volume and direct-sky checks; the enlarged shield blocks the old forward braking path. The 90 m variant is a comparison, not the lead.
+
+![Current 100 m layout: bronze nose shield, cyan working-mass tanks and a separate aft radiator bay](docs/r5-separated-100.webp)
+
+| If you want to… | Open this |
+|---|---|
+| See what the current ship looks like and what's still unresolved | [100 m separated-bay prototype](docs/r5-separated-bays.md) |
+| Open an editable whole-ship file in Blender | [Integration R1 source scene](models/integration-r1/Orion-Integration-R1.blend) — older geometry, still the editable source |
+| Regenerate the current 100 m proxy and comparison | [Separated-bay Blender script](tools/check_r5_separated_bays.py) — runs against Integration R1; **no standalone 100 m `.blend`** is checked in |
+| Read or edit the screenplay | [`plot/`](plot/README.md) |
+
+Keep this section pointed at the **leading layout** and label the **editable source** separately whenever they diverge.
+
+## Previous R5 reference: Ø10 m × 56 m
 
 ![Blender view of the R5 working candidate: a 10 m circular nose screen, four stepped store pods, independent cold and cabin panels, and eight hot blades](docs/evidence/r5-layout/Orion-R5.webp)
 
@@ -12,7 +27,7 @@ Orion is a sublight spacecraft study and a concept for a short film. The baselin
 
 ## Editable baseline: Integration R1
 
-**Current sizing check:** the four **275 m²** hot blades have **24.03 MW** nominal modeled rejection at 1200 K. With 35° nose-forward braking, carrying the extra braking reserve makes departure require **28.21 MW** in the reference test: **4.18 MW short**. The earlier +0.82 MW applies only to the straight-exhaust departure control. No drive, protection system or radiator loop is validated.
+**R1 sizing check:** the four **275 m²** hot blades have **24.03 MW** nominal modeled rejection at 1200 K. With 35° nose-forward braking, carrying the extra braking reserve makes departure require **28.21 MW** in the reference test: **4.18 MW short**. The earlier +0.82 MW applies only to the straight-exhaust departure control. No drive, protection system or radiator loop is validated.
 
 ![Blender fore quarter of the R1 hull, with a segmented nose screen, compact reserve D coil, protected bay, four hot radiator blades and aft drive envelope](models/integration-r1/Orion-R1-Fore.webp)
 
@@ -51,7 +66,7 @@ The two views use the same hull. A/B/C coils are hidden pending repackaging; D i
   - **Open:** protected cargo volume, actual pressure-shell and structural mass, life support and prolonged coast operation.
 - **Archive and backlog:** [Layout A systems](docs/systems-layout.md) · [production backlog](docs/exterior-design.md#production-backlog) · [R1 roadmap](docs/roadmap.md) · [orbital render reference](references/Orion-Orbit-LEO.png).
 
-Update the latest prototype and research status here when a new layout lands. Use English for documentation, captions and render labels. Keep visual hypotheses separate from verified geometry and numerical results.
+Update [Start here](#start-here-current-ship) and the research status here when a new layout lands. Use English for documentation, captions and render labels. Keep visual hypotheses separate from verified geometry and numerical results.
 
 ## Reproduce
 
