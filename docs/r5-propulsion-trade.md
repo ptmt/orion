@@ -114,6 +114,19 @@ See the [R5 propellant budget and chart](r5-propellant-budget.md) for what the i
 
 At the same arrival mass, the departure difference is not a shield mass allowance. In the ideal 0.50c exhaust case the straight trajectory multiplies every retained tonne by nine at departure, so its net retained-mass crossover is **30.9 t**. The flip is lighter only if the total net retained penalty (rear shield, mounts and other changes, less any removed forward-brake hardware) is below that number. At the hypothetical 50% conversion, the crossover is 35.6 t for 0.50c exhaust or 29.3 t for 0.65c exhaust. Equal departure mass implies neither equal protection nor equal heat rejection. See [the exhaust comparison](r5-propellant-budget.md#exhaust-speed-sensitivity).
 
+## Source-energy frontier independent of hull geometry
+
+Can a less speculative source meet the same mission even if the tanks and radiators fit? As a comparison, cap onboard wet-to-final mass at **12:1**, in the ballpark of the current hypothetical self-contained study. This is not a new requirement. Retain the 35° nose-forward stop, 4.37 light-years and 0.10 g proper acceleration. For the onboard expulsion model with no dropped stages, perfect alignment and no non-jet loss, the most optimistic effective exhaust at usable mass defect q is u/c = √(2q−q²). At cruise rapidity η, the required ratio is exp(ηF/(u/c)), with F = 1+sec(35°) for both burns onboard or sec(35°) if an ideal home-side assist supplies all departure impulse.
+
+| Departure and stop | Minimum usable mass defect for 0.50c within 12:1 | Ideal mass ratio for 0.50c at q=0.007 | Cruise ceiling within 12:1 at q=0.007 | Ideal onboard duration at that ceiling |
+|---|---:|---:|---:|---:|
+| Both legs onboard | 12.9% | 30,577:1 | 0.131c | 34.25 yr |
+| Ideal home-side push; onboard stop | 3.71% | 292:1 | 0.236c | 20.34 yr |
+
+The already-used 0.7% fusion comparison is an optimistic energy ceiling, not a practical drive. The home-side case assumes the same acceleration profile while granting free departure impulse; it excludes beam infrastructure, enlarged vehicle systems and sail mass. Even with that gift, ordinary fusion does not close the nominal mission with the illustrative mass ratio. Neither slower ceiling accounts for the extra life support and reserves, real conversion and thrust, dose, or heat. No baseline is changed. The conclusion is that further geometry work cannot, by itself, close this source-energy gap.
+
+**Film sensitivity only:** in the [existing 90° forward shot](cruise-and-aberration.md), level source stars at ±60° would remain offscreen at both slower ceilings. A fixed 110° field at 0.131c or a fixed 100° field at 0.236c would let those stars enter naturally while leaving them offscreen at rest. Apply the aberration to the full-sky or overscan input; this is a framing alternative, not a reason to silently change the current shot or speed.
+
 ## Active and parked branches
 
 - **Active:** self-contained working-mass drive with speculative energy storage and separate, unproven energy and radiation routing. Direct-products and photon cases remain references.

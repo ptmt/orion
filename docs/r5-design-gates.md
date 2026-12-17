@@ -14,6 +14,8 @@
 
 [CERN BASE](https://home.cern/news-page/base-experiment-cern-succeeds-transporting-antimatter/) demonstrates small-sample charged antimatter transport under laboratory conditions. [CERN ALPHA](https://alpha.web.cern.ch/2-trapping-antihydrogen/) describes magnetic trapping of cold electrically neutral antihydrogen through its weak magnetic moment. Neither is evidence for bulk storage over the mission. Keep any nonmagnetic reservoir a visibly labeled placeholder; do not model real containment hardware from these precedents. The current [hull sweep](r5-hull-sweep.md) also has no physical energy-source envelope: its preferred case budgets mass-equivalent consumables but does not fit them in the scene.
 
+The [source-energy frontier](r5-propulsion-trade.md#source-energy-frontier-independent-of-hull-geometry) shows which nominal propulsion gaps cannot be solved by adding hull volume. Use it alongside, not instead of, the geometry comparison.
+
 ## Order of work
 
 1. **Verify separated bays.** Start with Ø16 × 100 m (tank first) and Ø16 × 90 m; compare a radiator-first or narrower alternative if the first pair hits a hard constraint. Use evaluated geometry, not a pure bounding cylinder; measure usable volume, shadow clearance, two-view radiator exposure and the affected bank. Keep the 56 m R5 and its previous rejection as references.
