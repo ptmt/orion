@@ -17,6 +17,17 @@ Procedure: open the same Blender R1 integration source used for the previous R5 
 
 Reproduce with [Blender probe](../tools/check_r5_separated_bays.py) and [raw ray/geometry output](evidence/r5-separated-bays/summary.json). [Analytic hull comparison and thermal gates](r5-hull-sweep.md).
 
+## Reproduce the current render
+
+From the repository root in a full checkout, run with Blender 4.3:
+
+```sh
+blender -b models/integration-r1/Orion-Integration-R1.blend -t 2 --python-exit-code 1 \
+  -P tools/check_r5_separated_bays.py -- /tmp/orion-r5-separated-bays.json
+```
+
+The verified outputs are `/tmp/orion-r5-separated-bays.json` (both lengths) and `/tmp/Orion-separated-100.png` (only the 100 m model). At 100 m the JSON should report about 131.03 MW all-on and 62.09 MW on the guarded weaker bank. The command does not create an editable `.blend` or change the R1 source.
+
 ## Straight-brake control before sizing an aft shield
 
 A 180° flip is an analytical control, not an evaluated scene. Change only braking from 35° cant to straight, retain 0.50c cruise, 0.65c physical exhaust and 50% conversion, and charge tank mass against the whole installed envelope. Do not yet add aft protection mass or assume it leaves the existing radiator view unchanged.
