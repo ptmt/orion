@@ -1,0 +1,30 @@
+# Orion R5: working mass and antimatter bounds
+
+**Result for first arrival, 0.50c cruise, 0.10 g and self-contained braking:** even with perfect energy-to-jet conversion, the idealized straight/flip and canted controls need roughly **779–1,020 t of reaction mass** and **60–79 t of antimatter**. These are mass-energy bookkeeping results for two hypothetical trajectories, not a way to produce, store, or handle antimatter, and not a flight-ready fuel budget.
+
+![Sensitivity of liquid hydrogen volume and antimatter mass to conversion efficiency](r5-propellant-budget.svg)
+
+## Departure load and braking reserve
+
+Both trajectories use the same illustrative post-brake mass of 112.45 t and a physical exhaust speed of 0.50c in the ship frame. **Efficiency** is the fraction of total annihilation energy that becomes jet kinetic energy. Non-jet energy in this sensitivity escapes with zero net momentum in the instantaneous ship frame; if that assumption fails, these rows do not apply. This says nothing about whether it actually escapes past the ship without depositing heat or irradiating it.
+
+| Efficiency | Brake attitude | Departure mass, t | Working mass, t | Working volume as LH₂, m³ | Antimatter at departure, t | Of which still aboard at brake onset, t |
+|---:|---|---:|---:|---:|---:|---:|
+| 100% | Straight / flip | 1,012 | 779 | 11,004 | 60.3 | 15.1 |
+| 100% | Nose-forward cant | 1,290 | 1,020 | 14,402 | 78.9 | 21.3 |
+| 75% | Straight / flip | 1,116 | 832 | 11,755 | 85.8 | 20.7 |
+| 75% | Nose-forward cant | 1,438 | 1,099 | 15,525 | 113.4 | 29.4 |
+| 50% | Straight / flip | 1,358 | 952 | 13,440 | 147.2 | 32.9 |
+| 50% | Nose-forward cant | 1,789 | 1,280 | 18,080 | 198.0 | 47.5 |
+| 25% | Straight / flip | 2,448 | 1,442 | 20,374 | 446.3 | 78.8 |
+| 25% | Nose-forward cant | 3,439 | 2,055 | 29,023 | 635.8 | 119.4 |
+
+These are net consumables only. An equal mass of ordinary matter is required to pair with the antimatter and is already included in departure mass, **not** in the working-mass volume. The illustrative working-mass density is 70.8 kg/m³ for liquid hydrogen ([IMO physical-property table](https://wwwcdn.imo.org/localresources/en/KnowledgeCentre/IndexofIMOResolutions/MSCResolutions/MSC.420%2897%29.pdf#page=8)). If the same working mass could be carried as a water-density liquid (1,000 kg/m³), the perfect-conversion working volume would instead be about **779 or 1,020 m³**. This compares densities, not propellant performance or compatibility. No ullage, tank, cryogenic equipment, containment, backup fuel, or new rear shield is included. No storage density is assigned to antimatter.
+
+Even a completely filled cylinder 56 m long and 10 m in diameter is only **4,398 m³**: a generous bounding envelope, not Orion's internal volume. Liquid hydrogen would need 2.5–3.3 times this volume at perfect conversion, before the ordinary annihilation partner or any equipment. At 0.45c with the same assumptions, it still takes about **8,185 m³ and 44.8 t antimatter** (straight/flip), or **10,466 m³ and 57.3 t** (cant). Liquid hydrogen does not fit the existing silhouette even in this idealization. A denser working fluid changes the volume constraint, not the required relativistic jet energy.
+
+## Reproduction and limits
+
+For expelled working rest mass dW at 0.50c, its jet kinetic energy is (γₑ−1)dW c². Annihilating dA of antimatter plus the same ordinary mass supplies 2 dA c² before losses. Thus dA/dW=(γₑ−1)/(2η), where η is conversion efficiency. Total vehicle mass lost is dW+2dA, so effective axial momentum per unit lost rest energy corresponds to u/c = γₑ βₑ cos θ / [1+(γₑ−1)/η]. For each constant-attitude powered leg the mass ratio is exp[atanh(β_cruise)/(u/c)]. The total mass ratio is the product of the two legs; using only the brake leg gives the brake-onset reserve. Lower efficiency increases the required departure mass as well as the energy bill per tonne of exhaust. It is not sufficient to divide the 100%-row antimatter mass by η.
+
+100% is the mathematical best case *for this working-mass architecture*, not a bound for all engine families. Lower efficiencies are hypothetical sensitivities, not predictions. See the [architecture trade](r5-propulsion-trade.md) and [radiation check](r5-drive-radiation.md) before treating any loss channel as acceptable.
