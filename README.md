@@ -6,17 +6,18 @@ Orion is a sublight spacecraft study and a concept for a short film. The baselin
 
 ## Start here: current ship
 
-**Inputs for the next layout:** [mission and habitat design basis](docs/mission-habitat-basis.md). Hold four crew, 0.10 g, 0.50c and the Ø12 m × 22 m habitat envelope; solve the shield, hull and frame around them. The 100 m study below still uses the compact habitat.
+**Inputs for the next layout:** [mission and habitat design basis](docs/mission-habitat-basis.md). Hold four crew, 0.10 g, 0.50c and the Ø12 m × 22 m habitat envelope; solve the shield, hull and frame around them. The latest exterior below uses the enlarged habitat; the older 100 m study remains a compact-habitat control.
 
-**Latest measured engineering prototype: Orion R5 / Ø16 m shield × 100 m hull.** It is a comparison baseline for the next iteration, not the enlarged-habitat layout or a standalone editable ship. Start with the [Blender render, dimensions and measured checks](docs/r5-separated-bays.md). Separate tank and radiator bays passed the conditional volume and direct-sky checks; the enlarged shield blocks the old forward braking path. The 90 m variant is a comparison, not the lead.
+**Latest measured exterior: Ø17 m shield × 115 m hull, with 24 axial working-fluid cells.** [Open the render, fit and fault checks](docs/r5-split-layout.md). The guarded single-half loss passes the provisional volume screen; a whole-slot loss still fails. The aft disk is a geometric control, not a validated brake.
 
-![Current 100 m layout: bronze nose shield, cyan working-mass tanks and a separate aft radiator bay](docs/r5-separated-100.webp)
+![Current 115 m split-bay model: nose screen, four-person habitat, working-fluid tanks, radiators and an optional aft disk](docs/evidence/split-layout/Orion-split-115.webp)
 
 | If you want to… | Open this |
 |---|---|
-| See what the current ship looks like and what's still unresolved | [100 m separated-bay prototype](docs/r5-separated-bays.md) |
-| Open an editable whole-ship file in Blender | [Integration R1 source scene](models/integration-r1/Orion-Integration-R1.blend) — older geometry, still the editable source |
-| Regenerate the current 100 m proxy and comparison | [Separated-bay Blender script](tools/check_r5_separated_bays.py) — runs against Integration R1; **no standalone 100 m `.blend`** is checked in |
+| Open the latest editable exterior | [115 m split-bay .blend](models/split-layout/Orion-split-115.blend) |
+| Re-run both hull comparisons | [Blender probe](tools/check_split_layout.py) · [results and command](docs/r5-split-layout.md) |
+| See the previous compact-habitat comparison | [90/100 m separated-bay study](docs/r5-separated-bays.md) |
+| Open the older detailed editable source | [Integration R1 .blend](models/integration-r1/Orion-Integration-R1.blend) |
 | Read or edit the screenplay | [`plot/`](plot/README.md) |
 
 Keep the **current design basis**, **latest measured prototype** and **editable source** separate whenever they diverge.
