@@ -38,19 +38,19 @@ The same pouch. A scuff in the metal where its clip has rubbed. Mara catches it 
 
 Three tracks on Ilya's screen: **EARTH ARCHIVE**, **SKY INPUT**, **INTERNAL REF**. On the first two, the same cadence: two short marks, a gap, then one. On the sky track there's a fainter feature beneath it.
 
-He flips the receiver to its internal reference. The three bright marks repeat. The faint one doesn't.
+Ilya leaves **SKY INPUT** recording and briefly mutes **INTERNAL REF**. On the sky track the bright marks drop out. The faint trace keeps drawing. The archive doesn't change.
 
 **ILYA**  
 This copy's ours.
 
-He taps the sky input again, then glances at the untouched archive.
+He glances at the untouched archive.
 
 On the other display, the clock counts down to the braking point.
 
 **ILYA**  
-One more pass. Fifteen minutes.
+One more pass. Fifteen minutes, just listening.
 
-Mara previews the delay. A hollow stop marker slips past the solid one. They don't even fit in the same inset.
+Mara previews the delay. **SAME BURN · +1.0 AU.** A hollow stop marker slips past the solid one. They don't even fit in the same inset.
 
 **MARA**  
 Not if we stop here.
