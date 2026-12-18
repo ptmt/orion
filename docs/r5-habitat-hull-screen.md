@@ -27,3 +27,20 @@ Run the [straight-brake control](r5-separated-bays.md#straight-brake-control-bef
 | Ø18 × 115 m | +886 / −79 m³ | 205 / 189 t |
 
 A straight flip buys room with balanced inventory but **none of these four cases passes the full-cell test even before the aft shield**. The caps are arithmetic limits, not demonstrated isolation or policy. The first mesh pair is **Ø17 × 115 m versus Ø16 × 130 m**, with Ø18 × 115 m as the higher-margin sensitivity. Fit the actual habitat interface, guarded tanks, full forward and reverse shadows, radiator views and load paths; then retest with a stated maximum trapped inventory and the measured habitat/frame mass. Aft protection and source fit are still open. Keep the compact study and film meshes unchanged.
+
+## Axial cell split: single-half and common-pair faults
+
+Keep twelve radial slots but split each working-fluid envelope axially in two. Use the same worst-end inner radius for both halves, a 0.40 m central interface plus one extra pair of curved ends per slot, and the same outer end allowances. **+40 t** retained dry mass means +20 t habitat/frame and +20 t aft allowance on paper, not measured hardware. Charge tank mass on all geometric capacity as in the straight flip control above. This is a working-fluid volume comparison, not a brake selection or allowance for fitted isolation hardware.
+
+| Shield diameter × hull length | Split capacity | One full half trapped | Both full halves trapped | Max total inventory in one shared fault domain |
+|---|---:|---:|---:|---:|
+| Ø16 × 115 m | 1,877 m³ | +65 m³ | −355 m³ | 90.3 t |
+| Ø17 × 115 m | 2,202 m³ | +213 m³ | −279 m³ | 131.5 t |
+| Ø16 × 130 m | 2,235 m³ | +216 m³ | −284 m³ | 133.4 t |
+| Ø18 × 115 m | 2,551 m³ | +374 m³ | −197 m³ | 175.9 t |
+
+Use the existing twelve-slot inner radius `r` and tank bay length `lt` in `C = 24 × 0.9 × π × r² × ((lt − 0.10 − 0.40)/2 − 2r/3)`. For the 1,000 kg/m³ control, `W = 4.371206 × (m0 + 40 + 0.05C) + 5.371206 × Z`, with trapped mass `Z = C/24` for one full half and `C/12` for both. Compare `C − W`; solve `W = C` for the shared fault-domain cap. Comparing 14, 16, 18 and 24 smaller capsules around the circumference instead gives about −199 to −321 m³ for Ø17 × 115 m and −216 to −348 m³ for Ø16 × 130 m. Repacking the ring does not pass this control.
+
+For the preferred pair the common-fault cap is about **72% of a full pair at brake onset** before further additions. This is another sensitivity, not an operating rule: it requires a verified inventory limit and a worst-case distribution, not an average across the bay. Even with the axial split, the full-pair case fails. Model the shorter Ø17 × 115 m first and retain Ø16 × 130 m as comparison. Make shared failure domains visible and check installation, both shadow directions and bank sky views; do not treat two nominal boundaries as independent if they share a line, controller or local damage exposure. The table says nothing about energy-source fit or shielding performance.
+
+For the habitat mass ledger, keep initial, brake-onset and arrival inventory distinct. Consumption by itself does not move mass off the ship; only a specified external loss changes the retained mass between burns. In the ideal straight control, each extra tonne carried through both burns adds 4.371 t of working fluid before tank feedback; if it actually leaves after acceleration and before braking with negligible impulse the control adds 1.135 t instead. Do not book the dry food proxy as new mass until checking what the compact ledger already includes.
