@@ -40,9 +40,11 @@ The two views use the same hull. A/B/C coils are hidden pending repackaging; D i
 
 ## Film previs
 
+[Flyby 02 · ten-second orbital camera study](film/README.md) follows the 16 m shield and truss to a full view of the 70.3 m film hull. It shares the 12 m × 22 m crew module with the [115 m engineering prototype](docs/r5-split-layout.md).
+
 [Habitat H1 · transverse deck basis](docs/habitat-h1-basis.md). Under thrust, rooms stack along the ship’s axis. [H0](docs/habitat-h0.md) is archived as a packaging sketch, not a deck plan.
 
-[Long-duration habitat · Blender stills](docs/film.md). Separate hangar views show the 12 m × 22 m crew module and the 16 m shield before assembly in orbit. This is the habitat envelope for the next engineering iteration; existing compact-module checks are unchanged.
+[Long-duration habitat · Blender stills](docs/film.md). Separate hangar views show the 12 m × 22 m crew module and the 16 m shield before assembly in orbit. The shield and aft structure shown here predate the split-bay layout.
 
 [Departure, a 20-second animatic](docs/departure-animatic.md): low Earth orbit, direct forward and port views, and an external optical feed approaching 0.50c. The film preview uses an older exterior, not the R1 scene above.
 

@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 from render_r5_layout import build_r5
 
 parser = argparse.ArgumentParser()
-parser.add_argument("shot", choices=["hangar", "shield", "orbit"])
+parser.add_argument("shot", choices=["hangar", "shield", "orbit", "flyby", "flyby2"])
 parser.add_argument("--width", type=int, default=2560)
 parser.add_argument("--samples", type=int, default=64)
 parser.add_argument("--frames", type=int, nargs="+", default=[48])
@@ -19,11 +19,19 @@ parser.add_argument("--movie", action="store_true")
 parser.add_argument("--save", action="store_true")
 parser.add_argument("--cpu", action="store_true")
 args = parser.parse_args(sys.argv[sys.argv.index("--") + 1 :])
-ground = args.shot != "orbit"
+revised = args.shot == "flyby2"
+flyby = args.shot in ("flyby", "flyby2")
+ground = args.shot in ("hangar", "shield")
 out = (
     ROOT
     / "renders"
-    / {"hangar": "habitat", "shield": "shield", "orbit": "wide-orbit"}[args.shot]
+    / {
+        "hangar": "habitat",
+        "shield": "shield",
+        "flyby": "flyby",
+        "flyby2": "flyby2",
+        "orbit": "wide-orbit",
+    }[args.shot]
 )
 out.mkdir(exist_ok=True, parents=True)
 if ground:
@@ -221,7 +229,17 @@ def emit(name):
 
 from film_hull import build
 
-build(args.shot, box, ring, radial, lettering, light, finish, parts, emit)
+build(
+    "orbit" if flyby else args.shot,
+    box,
+    ring,
+    radial,
+    lettering,
+    light,
+    finish,
+    parts,
+    emit,
+)
 if not ground:
     nose = Vector()
     # Carry the outboard brake housings back to the shield and inner frame.
@@ -230,7 +248,16 @@ if not ground:
         box(steel, radial(nose, 1.35, 4.19, a), (2.42, 0.15, 0.22), a)
         box(steel, radial(nose, 2.4, 3.28, a), (0.18, 1.95, 0.18), a)
         box(gold, radial(nose, 1.27, 4.19, a), (0.32, 0.18, 0.25), a)
-    light("SUN", (-18, -5, 20), (0, 0, 0), 8, (1, 0.92, 0.79), 0.0093)
+    light(
+        "SUN",
+        (-10, 11, 20) if flyby else (-18, -5, 20),
+        (0, 0, 0),
+        8,
+        (1, 0.92, 0.79),
+        0.0093,
+    )
+    if flyby:
+        light("AREA", (38, -28, -21), (32, 0, 0), 5200, (0.58, 0.74, 1), 44)
     light("AREA", (23, -17, -24), (23, 0, 0), 10500, (0.32, 0.56, 1), 37)
 
 emit("High bay" if ground else "Flight structure")
@@ -240,46 +267,67 @@ s.world.color = (0.035, 0.051, 0.08) if ground else (0.002, 0.003, 0.006)
 cam = bpy.data.objects.new("Dolly", bpy.data.cameras.new("Cinema"))
 s.collection.objects.link(cam)
 s.camera = cam
-cam.data.lens = {"hangar": 32, "shield": 30, "orbit": 43}[args.shot]
+cam.data.lens = {"hangar": 32, "shield": 30, "flyby": 34, "flyby2": 34, "orbit": 43}[
+    args.shot
+]
 cam.data.clip_end = 2000
-if not ground:
-    bpy.ops.mesh.primitive_plane_add()
-    plate = bpy.context.object
-    plate.name = "Pacific / NASA ISS036-E-036601"
-    plate.parent = cam
-    plate.rotation_euler.z = 0.4
-    plate.visible_shadow = plate.visible_diffuse = plate.visible_glossy = False
-    mat = finish("Pacific", (0, 0, 0), glow=1)
-    tree = mat.node_tree
-    tex = tree.nodes.new("ShaderNodeTexImage")
-    tex.image = bpy.data.images.load(str(ROOT / "references/iss036e036601.jpg"))
-    plate.scale = (660, 660 * tex.image.size[1] / tex.image.size[0], 1)
-    emission = tree.nodes.new("ShaderNodeEmission")
-    tree.links.new(tex.outputs[0], emission.inputs[0])
-    tree.links.new(emission.outputs[0], tree.nodes.get("Material Output").inputs[0])
-    plate.data.materials.append(mat)
-s.frame_start = 1
-s.frame_end = 96 if ground else 144
-s.render.fps = 24
-for frame in range(1, s.frame_end + 1):
-    t = (frame - 1) / (s.frame_end - 1)
-    if args.shot == "shield":
-        cam.location = (-10 + 2 * t, -19, 15)
-        focus = (0, 0, 0.22)
-    elif ground:
-        cam.location = (-14 + 2 * t, -32, 2.4)
-        focus = (6, -1, 7.15)
+if flyby:
+    sys.path.insert(0, str(ROOT))
+    from film.environments import orbit
+    from film.shots import flyby_01
+    from film.geometry import hardware
+
+    hardware.detail(box, ring, radial, lettering, finish, emit, parts)
+    if revised:
+        from film.shots import flyby_02
+        from film.geometry import finishes
+
+        flyby_02.animate(s, cam)
+        finishes.apply(s, box, ring, radial, emit, parts)
     else:
-        a = -1.05 + 1.55 * t
-        cam.location = (34 + 96 * sin(a), -96 * cos(a), 17 - 25 * t)
-        focus = (29, 0, 0)
-        plate.location = (-205 + 44 * t, -203, -800)
-        plate.keyframe_insert("location", frame=frame)
-    cam.rotation_euler = (
-        (Vector(focus) - cam.location).to_track_quat("-Z", "Y").to_euler()
-    )
-    cam.keyframe_insert("location", frame=frame)
-    cam.keyframe_insert("rotation_euler", frame=frame)
+        flyby_01.animate(s, cam)
+    orbit.build(s, revised=revised)
+
+
+else:
+    if not ground:
+        bpy.ops.mesh.primitive_plane_add()
+        plate = bpy.context.object
+        plate.name = "Pacific / NASA ISS036-E-036601"
+        plate.parent = cam
+        plate.rotation_euler.z = 0.4
+        plate.visible_shadow = plate.visible_diffuse = plate.visible_glossy = False
+        mat = finish("Pacific", (0, 0, 0), glow=1)
+        tree = mat.node_tree
+        tex = tree.nodes.new("ShaderNodeTexImage")
+        tex.image = bpy.data.images.load(str(ROOT / "references/iss036e036601.jpg"))
+        plate.scale = (660, 660 * tex.image.size[1] / tex.image.size[0], 1)
+        emission = tree.nodes.new("ShaderNodeEmission")
+        tree.links.new(tex.outputs[0], emission.inputs[0])
+        tree.links.new(emission.outputs[0], tree.nodes.get("Material Output").inputs[0])
+        plate.data.materials.append(mat)
+    s.frame_start = 1
+    s.frame_end = 96 if ground else 144
+    s.render.fps = 24
+    for frame in range(1, s.frame_end + 1):
+        t = (frame - 1) / (s.frame_end - 1)
+        if args.shot == "shield":
+            cam.location = (-10 + 2 * t, -19, 15)
+            focus = (0, 0, 0.22)
+        elif ground:
+            cam.location = (-14 + 2 * t, -32, 2.4)
+            focus = (6, -1, 7.15)
+        else:
+            a = -1.05 + 1.55 * t
+            cam.location = (34 + 96 * sin(a), -96 * cos(a), 17 - 25 * t)
+            focus = (29, 0, 0)
+            plate.location = (-205 + 44 * t, -203, -800)
+            plate.keyframe_insert("location", frame=frame)
+        cam.rotation_euler = (
+            (Vector(focus) - cam.location).to_track_quat("-Z", "Y").to_euler()
+        )
+        cam.keyframe_insert("location", frame=frame)
+        cam.keyframe_insert("rotation_euler", frame=frame)
 
 s.render.engine = "CYCLES"
 prefs = bpy.context.preferences.addons["cycles"].preferences
@@ -308,7 +356,7 @@ s.render.image_settings.file_format = "PNG"
 s.render.image_settings.color_mode = "RGB"
 s.view_settings.view_transform = "AgX"
 s.view_settings.look = "AgX - Medium High Contrast"
-s.view_settings.exposure = -1.25 if ground else -0.28
+s.view_settings.exposure = -1.25 if ground else (-0.56 if revised else -0.28)
 s.render.filepath = str(out) + "/"
 s.frame_set(args.frames[0])
 if args.save:
@@ -319,6 +367,8 @@ if args.save:
                 area.spaces.active.overlay.show_overlays = False
     bpy.ops.file.pack_all()
     bpy.ops.wm.save_as_mainfile(filepath=str(out / "Orion.blend"))
+if flyby and not args.movie:
+    s.render.use_motion_blur = False
 if args.movie:
     bpy.ops.render.render(animation=True)
 else:

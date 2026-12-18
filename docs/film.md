@@ -6,6 +6,12 @@
 
 ![The same shield and six-bay habitat fitted to the orbital truss](../references/Orion-Wide-Orbit.jpg)
 
+## Flyby 02
+
+[Three frames and the ten-second Blender shot](../film/README.md) follow the same 70.3 m ship from the outer shield tiles to a full view over Earth. This shot uses a spherical Earth with independent surface, cloud and atmosphere layers. The earlier orbital still above uses a photographic background.
+
+The [115 m split-bay prototype](r5-split-layout.md) keeps the 12 m × 22 m habitat and adds a 17 m shield and 24 working-fluid cells. The film shots retain the earlier 16 m shield and aft structure. See the [H1 deck basis](habitat-h1-basis.md) for interior planning.
+
 ## Scale and continuity
 
 The two hangar stills and the orbital view use the same [Blender geometry](../tools/film_hull.py). The standing technicians measure 1.80 m to the top of the hard hat. The hangar uses procedural geometry, materials and lighting throughout. The orbital background uses [NASA photograph ISS036-E-036601](https://images-assets.nasa.gov/image/iss036e036601/iss036e036601~orig.jpg) from Expedition 36.
