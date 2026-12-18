@@ -1,5 +1,7 @@
 # Flyby 02
 
+[Watch the 960 × 400 review clip](../references/Orion-Flyby2.mp4) · 10 seconds · 24 fps · silent
+
 The camera follows the [70.3 m film hull](../docs/film.md) for ten seconds at 24 fps. It tracks across the shield, holds the rim in the foreground as the crew module appears, then slows into the wide view. The camera stays ahead of the shield plane throughout.
 
 ![Frame 19. Brushed metal, graphite and locking marks](../references/Flyby2-019.jpg)
@@ -45,8 +47,9 @@ The check samples all camera poses and checks the closing composition. To render
 ```sh
 "$B" -b renders/flyby2/Orion.blend --python-exit-code 1 -P film/preview.py -a
 sh film/encode.sh flyby2
+sh film/encode.sh flyby2 review
 ```
 
-The silent H.264 preview lands at `renders/flyby2/Orion-Flyby.mp4`. The 240 PNG frames in `renders/flyby2/preview/` can be regenerated in ranges with `-s 31 -e 60 -a`. The packed scene, maps, PNGs and movie stay local.
+The silent H.264 preview lands at `renders/flyby2/Orion-Flyby.mp4`. The 240 PNG frames in `renders/flyby2/preview/` can be regenerated in ranges with `-s 31 -e 60 -a`. The review command exports the compact MP4 to `references/`. The packed scene, maps, PNGs and 1440 × 600 movie stay local.
 
-To regenerate the earlier cut, substitute `flyby` for `flyby2` and use frames `17 65 120`. Both versions share the cached Earth maps in `renders/flyby/`.
+To regenerate the earlier cut, substitute `flyby` for `flyby2` and use frames `17 65 120`. Omit the review command for the first cut. Both versions share the cached Earth maps in `renders/flyby/`.

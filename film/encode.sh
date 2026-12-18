@@ -7,9 +7,17 @@ case "${1:-flyby}" in
   *) exit 2 ;;
 esac
 out="renders/$shot/Orion-Flyby.mp4"
+scale=out_color_matrix=bt709
+crf=15
+if [ "$shot" = flyby2 ] && [ "${2:-}" = review ]; then
+    out=references/Orion-Flyby2.mp4
+    scale=960:400:flags=lanczos:out_color_matrix=bt709
+    crf=21
+fi
+test -s "renders/$shot/preview/$(printf '%04d' "$frames").png"
 ffmpeg -loglevel error -y -framerate 24 -start_number 1 -i "renders/$shot/preview/%04d.png" \
-    -frames:v "$frames" -vf 'scale=out_color_matrix=bt709,format=yuv420p' \
-    -c:v libx264 -preset slow -crf 15 -colorspace bt709 -color_primaries bt709 \
+    -frames:v "$frames" -vf "scale=$scale,format=yuv420p" \
+    -c:v libx264 -preset slow -crf "$crf" -colorspace bt709 -color_primaries bt709 \
     -color_trc bt709 -movflags +faststart \
     -metadata comment="Earth textures adapted from Solar System Scope, https://www.solarsystemscope.com/textures/ (CC BY 4.0)" \
     "$out"
