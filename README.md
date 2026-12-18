@@ -39,7 +39,7 @@ The two views use the same hull. A/B/C coils are hidden pending repackaging; D i
 
 ## Film previs
 
-[Habitat H0 · interior cutaway and editable Blender scene](docs/habitat-h0.md). A four-person room and access study, separate from the flight decks and exterior.
+[Habitat H1 · transverse deck basis](docs/habitat-h1-basis.md). Under thrust, rooms stack along the ship’s axis. [H0](docs/habitat-h0.md) is archived as a packaging sketch, not a deck plan.
 
 [Long-duration habitat · Blender stills](docs/film.md). Separate hangar views show the 12 m × 22 m crew module and the 16 m shield before assembly in orbit. This is the habitat envelope for the next engineering iteration; existing compact-module checks are unchanged.
 

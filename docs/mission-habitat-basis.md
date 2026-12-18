@@ -26,7 +26,7 @@ The old **Ø16 m × 100 m** [prototype](r5-separated-bays.md) is a control with 
 
 ## Interior blockout brief
 
-[Open the H0 Blender cutaway and editable scene](habitat-h0.md). The offset route clears the straight barrel on the staging plan; its end connections are not fitted.
+[Start with the H1 transverse deck basis](habitat-h1-basis.md). The [H0 packaging sketch](habitat-h0.md) is archived and must not be used as a deck plan.
 
 | Zone | What to reserve in Blender |
 |---|---|
@@ -36,4 +36,4 @@ The old **Ø16 m × 100 m** [prototype](r5-separated-bays.md) is a control with 
 | Protected core | Medical and emergency shelter space for all four; keep it accessible from both ends of the occupied module |
 | Service and stores | Accessible life-support racks, workshop, daily lockers, bulk food and spares, and segregated waste; reserve room to remove a rack, not just stand in front of it |
 
-Start with transverse decks: under aft thrust, apparent down is toward the stern. Keep a continuous axial passage with handholds and restraints for coast; keep exits and racks usable independently of the final braking attitude. Don't cut detailed rooms until the pressure boundaries, circulation and service clearances are visible. First interior deliverables: one labeled cutaway with four human scale references, one eye-level frame looking from the galley through to the stores, and one frame at the flight station where the nose shield blocks any direct forward view. Keep the wide-orbit exterior and the interior on the same habitat dimensions.
+Start with transverse decks: under aft thrust, apparent down is toward the stern. Keep a continuous axial passage with handholds and restraints for coast; keep exits and racks usable independently of the final braking attitude. Don't cut detailed rooms until the pressure boundaries, circulation and service clearances are visible. First interior deliverables: one labeled cutaway with four human scale references, one eye-level frame from the galley toward its vertical passage, and one frame at the flight station where the nose shield blocks any direct forward view. Keep the wide-orbit exterior and the interior on the same habitat dimensions.
