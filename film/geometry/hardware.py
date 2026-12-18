@@ -6,7 +6,7 @@ import bpy
 from mathutils import Vector
 
 
-def detail(box, ring, radial, lettering, finish, emit, parts):
+def detail(box, ring, radial, lettering, finish, emit, parts, *, split=False):
     dark = finish("Black oxide", (0.012, 0.016, 0.019), 0.41, 0.4, 120)
     alloy = finish("Turned aluminium", (0.48, 0.5, 0.53), 0.85, 0.29, 95)
     enamel = finish("Safety ochre", (0.92, 0.26, 0.019), 0.27, 0.45, 55)
@@ -119,6 +119,9 @@ def detail(box, ring, radial, lettering, finish, emit, parts):
             )
     for x in (3.85, 7.55, 10.8):
         ring(origin, alloy, x, 0.12, 2.43, 2.56, 96)
+    if split:
+        emit("Truss / feeds")
+        return
     for side in (-1, 1):
         for i in range(20):
             box(alloy, (11.7 + i * 0.336, side * 3.26, 0), (0.012, 0.021, 2.84))

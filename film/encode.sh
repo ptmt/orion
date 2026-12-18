@@ -4,13 +4,15 @@ cd "$(dirname "$0")/.."
 case "${1:-flyby}" in
   flyby) frames=120; shot=flyby ;;
   flyby2) frames=240; shot=flyby2 ;;
+  flyby3) frames=624; shot=flyby3 ;;
+  flyby4) frames=768; shot=flyby4 ;;
   *) exit 2 ;;
 esac
 out="renders/$shot/Orion-Flyby.mp4"
 scale=out_color_matrix=bt709
 crf=15
-if [ "$shot" = flyby2 ] && [ "${2:-}" = review ]; then
-    out=references/Orion-Flyby2.mp4
+if [ "$shot" != flyby ] && [ "${2:-}" = review ]; then
+    out="references/Orion-Flyby${shot#flyby}.mp4"
     scale=960:400:flags=lanczos:out_color_matrix=bt709
     crf=21
 fi

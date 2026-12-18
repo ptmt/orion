@@ -7,7 +7,7 @@ import bpy
 
 
 def build(shot, box, ring, radial, label, light, finish, parts, emit):
-    ground = shot != "orbit"
+    ground = shot not in ("orbit", "split")
 
     def mat(name):
         return bpy.data.materials[name]
@@ -247,6 +247,8 @@ def build(shot, box, ring, radial, label, light, finish, parts, emit):
             )
             rod(steel, radial(origin, 16, 1.4, a), at(-10.2, 4.92, a), 0.085)
             rod(steel, at(10.2, 4.92, a), at(13.5, 1.55, a), 0.085)
+        if shot == "split":
+            return
         rod(ink, (10.9, 0, 0), (67.4, 0, 0), 0.78, 64)
         return
 

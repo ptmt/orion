@@ -1,4 +1,4 @@
-"""Orion R5 film plates. Run in Blender with the Integration R1 file open."""
+"""Orion film plates. Flybys 03 and 04 take the 115 m split scene, earlier shots use R1."""
 
 import argparse, json, math, sys
 from pathlib import Path
@@ -8,10 +8,12 @@ from mathutils import Vector
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
-from render_r5_layout import build_r5
+
 
 parser = argparse.ArgumentParser()
-parser.add_argument("shot", choices=["hangar", "shield", "orbit", "flyby", "flyby2"])
+parser.add_argument(
+    "shot", choices=["hangar", "shield", "orbit", "flyby", "flyby2", "flyby3", "flyby4"]
+)
 parser.add_argument("--width", type=int, default=2560)
 parser.add_argument("--samples", type=int, default=64)
 parser.add_argument("--frames", type=int, nargs="+", default=[48])
@@ -19,8 +21,9 @@ parser.add_argument("--movie", action="store_true")
 parser.add_argument("--save", action="store_true")
 parser.add_argument("--cpu", action="store_true")
 args = parser.parse_args(sys.argv[sys.argv.index("--") + 1 :])
-revised = args.shot == "flyby2"
-flyby = args.shot in ("flyby", "flyby2")
+split = args.shot in ("flyby3", "flyby4")
+revised = split or args.shot == "flyby2"
+flyby = revised or args.shot == "flyby"
 ground = args.shot in ("hangar", "shield")
 out = (
     ROOT
@@ -30,6 +33,8 @@ out = (
         "shield": "shield",
         "flyby": "flyby",
         "flyby2": "flyby2",
+        "flyby3": "flyby3",
+        "flyby4": "flyby4",
         "orbit": "wide-orbit",
     }[args.shot]
 )
@@ -38,7 +43,14 @@ if ground:
     bpy.ops.wm.read_factory_settings(use_empty=True)
     s = bpy.context.scene
     s.unit_settings.system = "METRIC"
+elif split:
+    s = bpy.context.scene
+    if not s.objects.get("H1 habitat external shell"):
+        raise ValueError("This shot requires models/split-layout/Orion-split-115.blend")
+    s.objects["Envelope profile"].hide_set(True)
 else:
+    from render_r5_layout import build_r5
+
     s = build_r5(
         json.loads((ROOT / "docs/evidence/r5-layout/summary.json").read_text())[
             "layout"
@@ -230,7 +242,7 @@ def emit(name):
 from film_hull import build
 
 build(
-    "orbit" if flyby else args.shot,
+    "split" if split else "orbit" if flyby else args.shot,
     box,
     ring,
     radial,
@@ -241,13 +253,14 @@ build(
     emit,
 )
 if not ground:
-    nose = Vector()
-    # Carry the outboard brake housings back to the shield and inner frame.
-    for j in range(4):
-        a = math.radians(30 + j * 90)
-        box(steel, radial(nose, 1.35, 4.19, a), (2.42, 0.15, 0.22), a)
-        box(steel, radial(nose, 2.4, 3.28, a), (0.18, 1.95, 0.18), a)
-        box(gold, radial(nose, 1.27, 4.19, a), (0.32, 0.18, 0.25), a)
+    if not split:
+        nose = Vector()
+        # Carry the outboard brake housings back to the shield and inner frame.
+        for j in range(4):
+            a = math.radians(30 + j * 90)
+            box(steel, radial(nose, 1.35, 4.19, a), (2.42, 0.15, 0.22), a)
+            box(steel, radial(nose, 2.4, 3.28, a), (0.18, 1.95, 0.18), a)
+            box(gold, radial(nose, 1.27, 4.19, a), (0.32, 0.18, 0.25), a)
     light(
         "SUN",
         (-10, 11, 20) if flyby else (-18, -5, 20),
@@ -267,9 +280,15 @@ s.world.color = (0.035, 0.051, 0.08) if ground else (0.002, 0.003, 0.006)
 cam = bpy.data.objects.new("Dolly", bpy.data.cameras.new("Cinema"))
 s.collection.objects.link(cam)
 s.camera = cam
-cam.data.lens = {"hangar": 32, "shield": 30, "flyby": 34, "flyby2": 34, "orbit": 43}[
-    args.shot
-]
+cam.data.lens = {
+    "hangar": 32,
+    "shield": 30,
+    "flyby": 34,
+    "flyby2": 34,
+    "flyby3": 34,
+    "flyby4": 34,
+    "orbit": 43,
+}[args.shot]
 cam.data.clip_end = 2000
 if flyby:
     sys.path.insert(0, str(ROOT))
@@ -277,13 +296,26 @@ if flyby:
     from film.shots import flyby_01
     from film.geometry import hardware
 
-    hardware.detail(box, ring, radial, lettering, finish, emit, parts)
+    hardware.detail(box, ring, radial, lettering, finish, emit, parts, split=split)
     if revised:
         from film.shots import flyby_02
         from film.geometry import finishes
 
-        flyby_02.animate(s, cam)
+        if split:
+            from film.shots import flyby_03
+            from film.geometry import split_hull
+
+            if args.shot == "flyby3":
+                flyby_03.animate(s, cam)
+        else:
+            flyby_02.animate(s, cam)
         finishes.apply(s, box, ring, radial, emit, parts)
+        if split:
+            split_hull.dress(s, box, ring, radial, finish, emit, parts)
+            if args.shot == "flyby4":
+                from film.shots import flyby_04
+
+                flyby_04.animate(s, cam)
     else:
         flyby_01.animate(s, cam)
     orbit.build(s, revised=revised)

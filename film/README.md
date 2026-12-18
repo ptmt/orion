@@ -1,3 +1,55 @@
+# Flyby 04
+
+Watch Orion pass the stationary camera · 32 seconds · 24 fps · silent
+
+The [camera](shots/flyby_04.py) closes from 25 to 14 m laterally from the ship’s axis, then retreats to 25 m. At eight seconds the position, orientation and focus lock. Orion moves at a constant 4.875 m/s relative to the camera along the ship’s axis. The stern leaves the frame and Earth remains in view.
+
+The commands below generate `renders/flyby4/Orion-Flyby.mp4`, a compact `references/Orion-Flyby4.mp4` and `references/Flyby4-*.jpg` stills locally.
+
+This shot uses the same split layout and Earth maps as Flyby 03. The close view adds lighter graphite radiator panels, seam strips and fasteners.
+
+## Render Flyby 04
+
+Run from the repository root with Blender 5.2 and FFmpeg. Set `ORION_METAL=1` for Metal preview rendering on macOS. The generated scene packs the maps and includes the animated camera.
+
+```sh
+B=${B:-blender}
+sh film/get_maps.sh
+"$B" -b models/split-layout/Orion-split-115.blend --python-exit-code 1 \
+  -P tools/render_film.py -- flyby4 --width 2400 --samples 20 --cpu --frames 1 77 239 390 563 700 --save
+"$B" -b renders/flyby4/Orion.blend --python-exit-code 1 -P film/check_pass.py
+"$B" -b --factory-startup --python-exit-code 1 -P film/export_stills.py -- flyby4
+"$B" -b renders/flyby4/Orion.blend --python-exit-code 1 -P film/preview.py -a
+sh film/encode.sh flyby4
+sh film/encode.sh flyby4 review
+```
+
+# Flyby 03
+
+Watch the full hull pass · 26 seconds · 24 fps · silent
+
+The [camera](shots/flyby_03.py) starts 26 m ahead of the forward screen, tracks along the habitat, crosses both banks of working fluid cells and turns back toward the radiator fins from 26 m beyond the stern. Three-second ramps ease the camera into and out of the pass. Peak speed drops from 13.41 to 7.28 m/s and peak rotation from 16.88 to 6.37°/s compared with Flyby 02.
+
+The commands below generate `renders/flyby3/Orion-Flyby.mp4`, a compact `references/Orion-Flyby3.mp4` and `references/Flyby3-*.jpg` stills locally.
+
+The source is the [115 m split layout](../models/split-layout/Orion-split-115.blend). The [film detail pass](geometry/split_hull.py) uses the source meshes for the 17 m screen, H1 shell, 24 capsules and eight fins. The optional aft disk is visible as a geometric study. Its supports and surface finish are artistic additions. Earth uses the same credited Solar System Scope maps as Flyby 02.
+
+## Render Flyby 03
+
+Run from the repository root with Blender 5.2 and FFmpeg. Set `ORION_METAL=1` for Metal preview rendering on macOS. The generated scene packs the maps and includes the animated camera.
+
+```sh
+B=${B:-blender}
+sh film/get_maps.sh
+"$B" -b models/split-layout/Orion-split-115.blend --python-exit-code 1 \
+  -P tools/render_film.py -- flyby3 --width 2400 --samples 24 --cpu --frames 1 173 312 476 624 --save
+"$B" -b renders/flyby3/Orion.blend --python-exit-code 1 -P film/check_flyby.py
+"$B" -b --factory-startup --python-exit-code 1 -P film/export_stills.py -- flyby3
+"$B" -b renders/flyby3/Orion.blend --python-exit-code 1 -P film/preview.py -a
+sh film/encode.sh flyby3
+sh film/encode.sh flyby3 review
+```
+
 # Flyby 02
 
 [Watch the 960 × 400 review clip](../references/Orion-Flyby2.mp4) · 10 seconds · 24 fps · silent
