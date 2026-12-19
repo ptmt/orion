@@ -25,6 +25,12 @@ With one trapped cell, the Ø19 × 115 m trial has **10.2 t** of additional fixe
 
 **[Braking without a flip](docs/fore-drive.md)** compares smaller fore engines behind the nose shield. The 20° trial starts braking at 0.05 g and throttles back at 0.10 g. Adding [fore supports and two distribution rings](docs/fore-pickups.md) leaves 15.85 t on Ø19.5 at 0.50c with one trapped cell. Ø19 falls 0.58 t short under the same trial charges.
 
+### Six-deck interior
+
+[H2 deck plans, rooms and shielding study](docs/habitat-h2.md) · [Editable 20 cm shelter variant](models/habitat-h2/Orion-H2-20cm.blend) · [Galley](docs/evidence/habitat-h2/mess.png) · [Private cabin](docs/evidence/habitat-h2/cabin.png)
+
+Four crew live on transverse decks in the Ø12 × 22 m habitat. The 0.45c comparison tests a retained water shelter and working fluid around the barrel. Radiation dose and operation with gravity reversed remain open.
+
 ### Structure and exterior
 
 **Structural study.** The [frame and backlog review](docs/r5-frame-audit.md) compares 60 frame and hull combinations. Charging a trial braced frame and reverse disk leaves the Ø17 × 115 m layout 232 m³ short for one trapped cell. A separate Ø19 × 115 m trial recovers 44.6 m³ under ideal assumptions. Neither clears a shared-slot failure or establishes structural integrity.
@@ -41,7 +47,7 @@ With one trapped cell, the Ø19 × 115 m trial has **10.2 t** of additional fixe
 | Re-run both hull comparisons | [Blender probe](tools/check_split_layout.py) · [results and command](docs/r5-split-layout.md) |
 | See the previous compact-habitat comparison | [90/100 m separated-bay study](docs/r5-separated-bays.md) |
 | Open the older detailed editable source | [Integration R1 .blend](models/integration-r1/Orion-Integration-R1.blend) |
-| Open the latest editable interior set | [H1 two-deck .blend](models/habitat-h1/Orion-H1.blend) · [render checks](docs/habitat-h1-previs.md) |
+| Open the latest editable interior set | [H2 six-deck .blend](models/habitat-h2/Orion-H2-20cm.blend) · [H2 plans](docs/evidence/habitat-h2/plans.png) |
 | Read or edit the screenplay | [`plot/`](plot/README.md) |
 
 Keep the **current design basis**, **latest measured prototype** and **editable source** separate whenever they diverge.
