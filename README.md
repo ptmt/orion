@@ -6,7 +6,22 @@ Orion is a sublight spacecraft study and a concept for a short film. The baselin
 
 ## Start here: current ship
 
-**[Ship model](docs/ship-model.md)** · [Editable inputs](ship_model.json) · Run `python3 tools/ship_model.py --sweep` to compare ten measured layouts. The solver couples propulsion and retained mass, checks tank, frame and hot-loop limits, and lists missing power and cooling inputs. Fictional nonmagnetic cartridges and radiation-shield magnets have separate budgets.
+### Ship model
+
+[Edit the inputs](ship_model.json) · [Read the equations](docs/ship-model.md) · [Inspect the solver](tools/ship_model.py)
+
+The model calculates how engine and storage mass affect thrust, working fluid, antimatter inventory and heat rejection. **Magnets are reserved for radiation protection.** Orion stores antimatter in fictional nonmagnetic cartridges with a separate mass, power and cooling budget.
+
+Run from the repository root with Python 3. The solver uses saved Blender measurements.
+
+```sh
+python3 tools/ship_model.py          # Detailed balance for the selected hull
+python3 tools/ship_model.py --sweep  # Compare all ten measured layouts
+```
+
+With one trapped cell, the Ø19 × 115 m trial has **10.2 t** of additional fixed mass available before its tanks run out of room. The Ø19.5 × 115 m trial has **23.9 t** before it reaches the ideal frame limit. Both figures are optimistic because the default model leaves 17 inputs unknown (`null`).
+
+### Structure and exterior
 
 **Structural study.** The [frame and backlog review](docs/r5-frame-audit.md) compares 60 frame and hull combinations. Charging a trial braced frame and reverse disk leaves the Ø17 × 115 m layout 232 m³ short for one trapped cell. A separate Ø19 × 115 m trial recovers 44.6 m³ under ideal assumptions. Neither clears a shared-slot failure or establishes structural integrity.
 
