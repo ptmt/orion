@@ -1,6 +1,6 @@
 # Habitat H1: transverse deck basis
 
-**Status: geometric layout inputs, not an evaluated Blender scene or a habitable design.** Keep four crew and the authored Ø12 × 22 m shell. Orion's +X axis runs from nose to stern; at 0.10 g departure thrust apparent down is +X. Floors occupy YZ planes, and furniture, equipment and people stand with feet aft, heads toward the nose. Rooms on different decks are stacked along X. In coast there is no apparent down. A straight flip keeps aft down in ship coordinates during the braking burn; nose-forward braking reverses it. A departure render does not establish that the latter layout is usable under braking.
+**Status: geometric layout inputs; no habitable design is established.** The independent [H1 Blender trial](habitat-h1-previs.md) tests two of these decks and their camera orientation. Keep four crew and the authored Ø12 × 22 m shell. Orion's +X axis runs from nose to stern; at 0.10 g departure thrust apparent down is +X. Floors occupy YZ planes, and furniture, equipment and people stand with feet aft, heads toward the nose. Rooms on different decks are stacked along X. In coast there is no apparent down. A straight flip keeps aft down in ship coordinates during the braking burn; nose-forward braking reverses it. A departure render does not establish that the latter layout is usable under braking.
 
 ## First two-deck trial
 

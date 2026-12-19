@@ -27,6 +27,19 @@ The all-fin and bank values are direct-sky exposure estimates from cosine-weight
 
 The short layout is the better next geometry because it preserves the single-half margin without 15 m more hull. **One half can be lost only if it really is independent.** If the whole slot can fail, the short layout still lacks 314 m³. Neither adding the aft disk nor having nominal heat margin changes that. Next distinguish independent and shared service paths, price retained frame and interfaces, and examine stopping geometry separately. The [paper sizing comparison](r5-habitat-hull-screen.md#axial-cell-split-single-half-and-common-pair-faults) is a control with the original, larger radii and is not the measured mesh result.
 
+## A trapped cell also shifts the center of mass
+
+The volume screen does not prove that the ship remains balanced. Keep other dry and consumable source mass centered and draw the usable working fluid equally from 23 healthy halves. This is a first-moment control, not a measured mass distribution or a fitted trim system.
+
+| Layout | Full trapped half / ring radius | Off-axis center of mass: start / halfway / end | Uncompensated torque for centered 0.10 g thrust |
+|---|---:|---:|---:|
+| Ø17 × 115 m | 87.4 t / 5.57 m | 0.306 / 0.619 / 1.148 m | 0.363 / 0.435 / 0.478 MN·m |
+| Ø16 × 130 m | 88.2 t / 5.04 m | 0.275 / 0.558 / 1.034 m | 0.331 / 0.397 / 0.436 MN·m |
+
+Halfway is halfway through the ideal constant-proper-acceleration burn on the ship clock. At proper-time fraction `f`, mass is `M=(dry+Z) × 2.851835^(1−f)` for trapped mass `Z=C/24`. Each healthy half has `b=(M−dry−Z)/[23(1+k)]` with `k=(gamma(0.65c)−1)/0.50`. The lateral first moment is `r(Z−b)`; divide by `M` for the offset, or multiply by 0.980665 m/s² for centered-line torque. Symmetric nominal draw in this ledger gives zero lateral moment by construction.
+
+Keeping a full opposite half as ballast would restore lateral balance in the symmetric toy model but has the same volume cost as retaining two full halves. For the 115 m hull the existing volume margin buys at most **29 t** more retained liquid, not the 87.4 t needed for that full counterweight; spending the entire 29 t opposite still leaves a 0.72 m endpoint offset. Neither this calculation nor the 1° geometric screen authorizes a changed attitude or establishes an available thrust line. Add phase-dependent lateral moments and fitted masses to the frame and braking checks before selecting a frame material, fault case or thrust arrangement.
+
 ## Reproduce
 
 ```sh

@@ -1,0 +1,50 @@
+{
+  "status": "Blender set and orientation check only; not a route / safety / pressure evaluation",
+  "units": "metres",
+  "departure_apparent_down": [
+    1,
+    0,
+    0
+  ],
+  "evaluated_floor_x_m": [
+    29.299999237060547,
+    32.29999923706055
+  ],
+  "floor_pitch_m": 3.0,
+  "galley_eye_height_m": 1.5999984741210938,
+  "crew_head_x_m": 27.530000686645508,
+  "crew_feet_x_m": 29.299999237060547,
+  "projection": {
+    "GALLEY | physical up noseward": {
+      "head_ndc": [
+        0.6990797519683838,
+        0.6986381411552429,
+        2.625237464904785
+      ],
+      "feet_ndc": [
+        0.6823027729988098,
+        0.08386298269033432,
+        2.8668341636657715
+      ],
+      "head_above_by_image_fraction": 0.6147751584649086
+    },
+    "SECTION | stacked in ship X": {
+      "head_ndc": [
+        0.4146660566329956,
+        0.6762598156929016,
+        16.643266677856445
+      ],
+      "feet_ndc": [
+        0.4146660566329956,
+        0.5091562867164612,
+        17.047359466552734
+      ],
+      "head_above_by_image_fraction": 0.16710352897644043
+    }
+  },
+  "shaft_roll_datum": [
+    0,
+    0,
+    1
+  ]
+}

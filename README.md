@@ -18,6 +18,7 @@ Orion is a sublight spacecraft study and a concept for a short film. The baselin
 | Re-run both hull comparisons | [Blender probe](tools/check_split_layout.py) · [results and command](docs/r5-split-layout.md) |
 | See the previous compact-habitat comparison | [90/100 m separated-bay study](docs/r5-separated-bays.md) |
 | Open the older detailed editable source | [Integration R1 .blend](models/integration-r1/Orion-Integration-R1.blend) |
+| Open the latest editable interior set | [H1 two-deck .blend](models/habitat-h1/Orion-H1.blend) · [render checks](docs/habitat-h1-previs.md) |
 | Read or edit the screenplay | [`plot/`](plot/README.md) |
 
 Keep the **current design basis**, **latest measured prototype** and **editable source** separate whenever they diverge.
@@ -42,7 +43,7 @@ The two views use the same hull. A/B/C coils are hidden pending repackaging; D i
 
 [Flyby 02 · ten-second orbital camera study](film/README.md) follows the 16 m shield and truss to a full view of the 70.3 m film hull. It shares the 12 m × 22 m crew module with the [115 m engineering prototype](docs/r5-split-layout.md).
 
-[Habitat H1 · transverse deck basis](docs/habitat-h1-basis.md). Under thrust, rooms stack along the ship’s axis. [H0](docs/habitat-h0.md) is archived as a packaging sketch, not a deck plan.
+[Habitat H1 · two-deck Blender cutaway and galley still](docs/habitat-h1-previs.md). During departure, decks stack along the axis and aft is down. The standalone H1 set checks the camera and furniture against the [deck basis](docs/habitat-h1-basis.md); it is not integrated into either exterior. [H0](docs/habitat-h0.md) remains archived.
 
 [Long-duration habitat · Blender stills](docs/film.md). Separate hangar views show the 12 m × 22 m crew module and the 16 m shield before assembly in orbit. The shield and aft structure shown here predate the split-bay layout.
 
