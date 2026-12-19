@@ -1,0 +1,1171 @@
+[
+  {
+    "diameter_m": 17,
+    "collisions": [
+      [
+        "Source 30 5",
+        "Working fluid 01A"
+      ],
+      [
+        "Source 30 6",
+        "Working fluid 01A"
+      ],
+      [
+        "Fluid 30 4",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Fluid 30 5",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Source 120 5",
+        "Working fluid 04A"
+      ],
+      [
+        "Source 120 6",
+        "Working fluid 04A"
+      ],
+      [
+        "Fluid 120 4",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Fluid 120 5",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Source 210 5",
+        "Working fluid 07A"
+      ],
+      [
+        "Source 210 6",
+        "Working fluid 07A"
+      ],
+      [
+        "Fluid 210 4",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Fluid 210 5",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Source 300 5",
+        "Working fluid 10A"
+      ],
+      [
+        "Source 300 6",
+        "Working fluid 10A"
+      ],
+      [
+        "Fluid 300 4",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Fluid 300 5",
+        "Habitat fittings conservative box cylinder"
+      ]
+    ],
+    "lengths_m": {
+      "Source 30": 41.17695452886849,
+      "Fluid 30": 36.01604416895207,
+      "Source 120": 41.17695452886849,
+      "Fluid 120": 36.01604416895207,
+      "Source 210": 41.17695452886849,
+      "Fluid 210": 36.01604416895207,
+      "Source 300": 41.17695452886849,
+      "Fluid 300": 36.01604416895207
+    },
+    "intended": [
+      [
+        "Arm 30 3",
+        "Housing 30"
+      ],
+      [
+        "Arm 30 3",
+        "Axial structure envelope"
+      ],
+      [
+        "Arm 30 3",
+        "Arm 30 13"
+      ],
+      [
+        "Arm 30 13",
+        "Housing 30"
+      ],
+      [
+        "Arm 30 13",
+        "Axial structure envelope"
+      ],
+      [
+        "Arm 120 3",
+        "Housing 120"
+      ],
+      [
+        "Arm 120 3",
+        "Axial structure envelope"
+      ],
+      [
+        "Arm 120 3",
+        "Arm 120 13"
+      ],
+      [
+        "Arm 120 13",
+        "Housing 120"
+      ],
+      [
+        "Arm 120 13",
+        "Axial structure envelope"
+      ],
+      [
+        "Arm 210 3",
+        "Housing 210"
+      ],
+      [
+        "Arm 210 3",
+        "Axial structure envelope"
+      ],
+      [
+        "Arm 210 3",
+        "Arm 210 13"
+      ],
+      [
+        "Arm 210 13",
+        "Housing 210"
+      ],
+      [
+        "Arm 210 13",
+        "Axial structure envelope"
+      ],
+      [
+        "Arm 300 3",
+        "Housing 300"
+      ],
+      [
+        "Arm 300 3",
+        "Axial structure envelope"
+      ],
+      [
+        "Arm 300 3",
+        "Arm 300 13"
+      ],
+      [
+        "Arm 300 13",
+        "Housing 300"
+      ],
+      [
+        "Arm 300 13",
+        "Axial structure envelope"
+      ],
+      [
+        "Source 30 0",
+        "Housing 30"
+      ],
+      [
+        "Source 30 0",
+        "Source 30 1"
+      ],
+      [
+        "Source 30 1",
+        "Source 30 2"
+      ],
+      [
+        "Source 30 2",
+        "Source 30 3"
+      ],
+      [
+        "Source 30 3",
+        "Source 30 4"
+      ],
+      [
+        "Source 30 4",
+        "Source 30 5"
+      ],
+      [
+        "Source 30 5",
+        "Source 30 6"
+      ],
+      [
+        "Source 30 6",
+        "Source 30 7"
+      ],
+      [
+        "Source 30 7",
+        "Cartridges"
+      ],
+      [
+        "Fluid 30 0",
+        "Housing 30"
+      ],
+      [
+        "Fluid 30 0",
+        "Fluid 30 1"
+      ],
+      [
+        "Fluid 30 1",
+        "Fluid 30 2"
+      ],
+      [
+        "Fluid 30 2",
+        "Fluid 30 3"
+      ],
+      [
+        "Fluid 30 3",
+        "Fluid 30 4"
+      ],
+      [
+        "Fluid 30 4",
+        "Fluid 30 5"
+      ],
+      [
+        "Fluid 30 5",
+        "Working fluid 02A"
+      ],
+      [
+        "Source 120 0",
+        "Housing 120"
+      ],
+      [
+        "Source 120 0",
+        "Source 120 1"
+      ],
+      [
+        "Source 120 1",
+        "Source 120 2"
+      ],
+      [
+        "Source 120 2",
+        "Source 120 3"
+      ],
+      [
+        "Source 120 3",
+        "Source 120 4"
+      ],
+      [
+        "Source 120 4",
+        "Source 120 5"
+      ],
+      [
+        "Source 120 5",
+        "Source 120 6"
+      ],
+      [
+        "Source 120 6",
+        "Source 120 7"
+      ],
+      [
+        "Source 120 7",
+        "Cartridges"
+      ],
+      [
+        "Fluid 120 0",
+        "Housing 120"
+      ],
+      [
+        "Fluid 120 0",
+        "Fluid 120 1"
+      ],
+      [
+        "Fluid 120 1",
+        "Fluid 120 2"
+      ],
+      [
+        "Fluid 120 2",
+        "Fluid 120 3"
+      ],
+      [
+        "Fluid 120 3",
+        "Fluid 120 4"
+      ],
+      [
+        "Fluid 120 4",
+        "Fluid 120 5"
+      ],
+      [
+        "Fluid 120 5",
+        "Working fluid 05A"
+      ],
+      [
+        "Source 210 0",
+        "Housing 210"
+      ],
+      [
+        "Source 210 0",
+        "Source 210 1"
+      ],
+      [
+        "Source 210 1",
+        "Source 210 2"
+      ],
+      [
+        "Source 210 2",
+        "Source 210 3"
+      ],
+      [
+        "Source 210 3",
+        "Source 210 4"
+      ],
+      [
+        "Source 210 4",
+        "Source 210 5"
+      ],
+      [
+        "Source 210 5",
+        "Source 210 6"
+      ],
+      [
+        "Source 210 6",
+        "Source 210 7"
+      ],
+      [
+        "Source 210 7",
+        "Cartridges"
+      ],
+      [
+        "Fluid 210 0",
+        "Housing 210"
+      ],
+      [
+        "Fluid 210 0",
+        "Fluid 210 1"
+      ],
+      [
+        "Fluid 210 1",
+        "Fluid 210 2"
+      ],
+      [
+        "Fluid 210 2",
+        "Fluid 210 3"
+      ],
+      [
+        "Fluid 210 3",
+        "Fluid 210 4"
+      ],
+      [
+        "Fluid 210 4",
+        "Fluid 210 5"
+      ],
+      [
+        "Fluid 210 5",
+        "Working fluid 08A"
+      ],
+      [
+        "Source 300 0",
+        "Housing 300"
+      ],
+      [
+        "Source 300 0",
+        "Source 300 1"
+      ],
+      [
+        "Source 300 1",
+        "Source 300 2"
+      ],
+      [
+        "Source 300 2",
+        "Source 300 3"
+      ],
+      [
+        "Source 300 3",
+        "Source 300 4"
+      ],
+      [
+        "Source 300 4",
+        "Source 300 5"
+      ],
+      [
+        "Source 300 5",
+        "Source 300 6"
+      ],
+      [
+        "Source 300 6",
+        "Source 300 7"
+      ],
+      [
+        "Source 300 7",
+        "Cartridges"
+      ],
+      [
+        "Fluid 300 0",
+        "Housing 300"
+      ],
+      [
+        "Fluid 300 0",
+        "Fluid 300 1"
+      ],
+      [
+        "Fluid 300 1",
+        "Fluid 300 2"
+      ],
+      [
+        "Fluid 300 2",
+        "Fluid 300 3"
+      ],
+      [
+        "Fluid 300 3",
+        "Fluid 300 4"
+      ],
+      [
+        "Fluid 300 4",
+        "Fluid 300 5"
+      ],
+      [
+        "Fluid 300 5",
+        "Working fluid 11A"
+      ]
+    ],
+    "shadow_m": 0.35350272793853854,
+    "sky": {
+      "sky": [
+        0.46089793434594817,
+        0.46375965540168823,
+        0.4637696869413935,
+        0.4634794225456947,
+        0.46219279733284085,
+        0.463684107926214,
+        0.46473632946238497,
+        0.46366310649881015
+      ],
+      "all_mw": 134.7051277105883,
+      "bank_mw": 63.9333230473516,
+      "damaged_bank_mw": 47.88655805161066
+    }
+  },
+  {
+    "diameter_m": 19,
+    "collisions": [],
+    "lengths_m": {
+      "Source 30": 41.561642585323646,
+      "Fluid 30": 36.16769724357857,
+      "Source 120": 41.561642585323646,
+      "Fluid 120": 36.16769724357857,
+      "Source 210": 41.561642585323646,
+      "Fluid 210": 36.16769724357857,
+      "Source 300": 41.561642585323646,
+      "Fluid 300": 36.16769724357857
+    },
+    "intended": [
+      [
+        "Arm 30 3",
+        "Housing 30"
+      ],
+      [
+        "Arm 30 3",
+        "Axial structure envelope"
+      ],
+      [
+        "Arm 30 3",
+        "Arm 30 13"
+      ],
+      [
+        "Arm 30 13",
+        "Housing 30"
+      ],
+      [
+        "Arm 30 13",
+        "Axial structure envelope"
+      ],
+      [
+        "Arm 120 3",
+        "Housing 120"
+      ],
+      [
+        "Arm 120 3",
+        "Axial structure envelope"
+      ],
+      [
+        "Arm 120 3",
+        "Arm 120 13"
+      ],
+      [
+        "Arm 120 13",
+        "Housing 120"
+      ],
+      [
+        "Arm 120 13",
+        "Axial structure envelope"
+      ],
+      [
+        "Arm 210 3",
+        "Housing 210"
+      ],
+      [
+        "Arm 210 3",
+        "Axial structure envelope"
+      ],
+      [
+        "Arm 210 3",
+        "Arm 210 13"
+      ],
+      [
+        "Arm 210 13",
+        "Housing 210"
+      ],
+      [
+        "Arm 210 13",
+        "Axial structure envelope"
+      ],
+      [
+        "Arm 300 3",
+        "Housing 300"
+      ],
+      [
+        "Arm 300 3",
+        "Axial structure envelope"
+      ],
+      [
+        "Arm 300 3",
+        "Arm 300 13"
+      ],
+      [
+        "Arm 300 13",
+        "Housing 300"
+      ],
+      [
+        "Arm 300 13",
+        "Axial structure envelope"
+      ],
+      [
+        "Source 30 0",
+        "Housing 30"
+      ],
+      [
+        "Source 30 0",
+        "Source 30 1"
+      ],
+      [
+        "Source 30 1",
+        "Source 30 2"
+      ],
+      [
+        "Source 30 2",
+        "Source 30 3"
+      ],
+      [
+        "Source 30 3",
+        "Source 30 4"
+      ],
+      [
+        "Source 30 4",
+        "Source 30 5"
+      ],
+      [
+        "Source 30 5",
+        "Source 30 6"
+      ],
+      [
+        "Source 30 6",
+        "Source 30 7"
+      ],
+      [
+        "Source 30 7",
+        "Cartridges"
+      ],
+      [
+        "Fluid 30 0",
+        "Housing 30"
+      ],
+      [
+        "Fluid 30 0",
+        "Fluid 30 1"
+      ],
+      [
+        "Fluid 30 1",
+        "Fluid 30 2"
+      ],
+      [
+        "Fluid 30 2",
+        "Fluid 30 3"
+      ],
+      [
+        "Fluid 30 3",
+        "Fluid 30 4"
+      ],
+      [
+        "Fluid 30 4",
+        "Fluid 30 5"
+      ],
+      [
+        "Fluid 30 5",
+        "Working fluid 02A"
+      ],
+      [
+        "Source 120 0",
+        "Housing 120"
+      ],
+      [
+        "Source 120 0",
+        "Source 120 1"
+      ],
+      [
+        "Source 120 1",
+        "Source 120 2"
+      ],
+      [
+        "Source 120 2",
+        "Source 120 3"
+      ],
+      [
+        "Source 120 3",
+        "Source 120 4"
+      ],
+      [
+        "Source 120 4",
+        "Source 120 5"
+      ],
+      [
+        "Source 120 5",
+        "Source 120 6"
+      ],
+      [
+        "Source 120 6",
+        "Source 120 7"
+      ],
+      [
+        "Source 120 7",
+        "Cartridges"
+      ],
+      [
+        "Fluid 120 0",
+        "Housing 120"
+      ],
+      [
+        "Fluid 120 0",
+        "Fluid 120 1"
+      ],
+      [
+        "Fluid 120 1",
+        "Fluid 120 2"
+      ],
+      [
+        "Fluid 120 2",
+        "Fluid 120 3"
+      ],
+      [
+        "Fluid 120 3",
+        "Fluid 120 4"
+      ],
+      [
+        "Fluid 120 4",
+        "Fluid 120 5"
+      ],
+      [
+        "Fluid 120 5",
+        "Working fluid 05A"
+      ],
+      [
+        "Source 210 0",
+        "Housing 210"
+      ],
+      [
+        "Source 210 0",
+        "Source 210 1"
+      ],
+      [
+        "Source 210 1",
+        "Source 210 2"
+      ],
+      [
+        "Source 210 2",
+        "Source 210 3"
+      ],
+      [
+        "Source 210 3",
+        "Source 210 4"
+      ],
+      [
+        "Source 210 4",
+        "Source 210 5"
+      ],
+      [
+        "Source 210 5",
+        "Source 210 6"
+      ],
+      [
+        "Source 210 6",
+        "Source 210 7"
+      ],
+      [
+        "Source 210 7",
+        "Cartridges"
+      ],
+      [
+        "Fluid 210 0",
+        "Housing 210"
+      ],
+      [
+        "Fluid 210 0",
+        "Fluid 210 1"
+      ],
+      [
+        "Fluid 210 1",
+        "Fluid 210 2"
+      ],
+      [
+        "Fluid 210 2",
+        "Fluid 210 3"
+      ],
+      [
+        "Fluid 210 3",
+        "Fluid 210 4"
+      ],
+      [
+        "Fluid 210 4",
+        "Fluid 210 5"
+      ],
+      [
+        "Fluid 210 5",
+        "Working fluid 08A"
+      ],
+      [
+        "Source 300 0",
+        "Housing 300"
+      ],
+      [
+        "Source 300 0",
+        "Source 300 1"
+      ],
+      [
+        "Source 300 1",
+        "Source 300 2"
+      ],
+      [
+        "Source 300 2",
+        "Source 300 3"
+      ],
+      [
+        "Source 300 3",
+        "Source 300 4"
+      ],
+      [
+        "Source 300 4",
+        "Source 300 5"
+      ],
+      [
+        "Source 300 5",
+        "Source 300 6"
+      ],
+      [
+        "Source 300 6",
+        "Source 300 7"
+      ],
+      [
+        "Source 300 7",
+        "Cartridges"
+      ],
+      [
+        "Fluid 300 0",
+        "Housing 300"
+      ],
+      [
+        "Fluid 300 0",
+        "Fluid 300 1"
+      ],
+      [
+        "Fluid 300 1",
+        "Fluid 300 2"
+      ],
+      [
+        "Fluid 300 2",
+        "Fluid 300 3"
+      ],
+      [
+        "Fluid 300 3",
+        "Fluid 300 4"
+      ],
+      [
+        "Fluid 300 4",
+        "Fluid 300 5"
+      ],
+      [
+        "Fluid 300 5",
+        "Working fluid 11A"
+      ]
+    ],
+    "shadow_m": 0.35475658657785125,
+    "sky": {
+      "sky": [
+        0.45298721071401093,
+        0.4544804505142919,
+        0.45400071118104857,
+        0.4533454985186654,
+        0.45250557787266,
+        0.4552823881935439,
+        0.4550913944978906,
+        0.4529462451609754
+      ],
+      "all_mw": 160.08806290386553,
+      "bank_mw": 76.01104803639709,
+      "damaged_bank_mw": 56.94774934067528
+    }
+  },
+  {
+    "diameter_m": 19.5,
+    "collisions": [],
+    "lengths_m": {
+      "Source 30": 41.6877592462571,
+      "Fluid 30": 36.296970188213436,
+      "Source 120": 41.6877592462571,
+      "Fluid 120": 36.296970188213436,
+      "Source 210": 41.6877592462571,
+      "Fluid 210": 36.296970188213436,
+      "Source 300": 41.6877592462571,
+      "Fluid 300": 36.296970188213436
+    },
+    "intended": [
+      [
+        "Arm 30 3",
+        "Housing 30"
+      ],
+      [
+        "Arm 30 3",
+        "Axial structure envelope"
+      ],
+      [
+        "Arm 30 3",
+        "Arm 30 13"
+      ],
+      [
+        "Arm 30 13",
+        "Housing 30"
+      ],
+      [
+        "Arm 30 13",
+        "Axial structure envelope"
+      ],
+      [
+        "Arm 120 3",
+        "Housing 120"
+      ],
+      [
+        "Arm 120 3",
+        "Axial structure envelope"
+      ],
+      [
+        "Arm 120 3",
+        "Arm 120 13"
+      ],
+      [
+        "Arm 120 13",
+        "Housing 120"
+      ],
+      [
+        "Arm 120 13",
+        "Axial structure envelope"
+      ],
+      [
+        "Arm 210 3",
+        "Housing 210"
+      ],
+      [
+        "Arm 210 3",
+        "Axial structure envelope"
+      ],
+      [
+        "Arm 210 3",
+        "Arm 210 13"
+      ],
+      [
+        "Arm 210 13",
+        "Housing 210"
+      ],
+      [
+        "Arm 210 13",
+        "Axial structure envelope"
+      ],
+      [
+        "Arm 300 3",
+        "Housing 300"
+      ],
+      [
+        "Arm 300 3",
+        "Axial structure envelope"
+      ],
+      [
+        "Arm 300 3",
+        "Arm 300 13"
+      ],
+      [
+        "Arm 300 13",
+        "Housing 300"
+      ],
+      [
+        "Arm 300 13",
+        "Axial structure envelope"
+      ],
+      [
+        "Source 30 0",
+        "Housing 30"
+      ],
+      [
+        "Source 30 0",
+        "Source 30 1"
+      ],
+      [
+        "Source 30 1",
+        "Source 30 2"
+      ],
+      [
+        "Source 30 2",
+        "Source 30 3"
+      ],
+      [
+        "Source 30 3",
+        "Source 30 4"
+      ],
+      [
+        "Source 30 4",
+        "Source 30 5"
+      ],
+      [
+        "Source 30 5",
+        "Source 30 6"
+      ],
+      [
+        "Source 30 6",
+        "Source 30 7"
+      ],
+      [
+        "Source 30 7",
+        "Cartridges"
+      ],
+      [
+        "Fluid 30 0",
+        "Housing 30"
+      ],
+      [
+        "Fluid 30 0",
+        "Fluid 30 1"
+      ],
+      [
+        "Fluid 30 1",
+        "Fluid 30 2"
+      ],
+      [
+        "Fluid 30 2",
+        "Fluid 30 3"
+      ],
+      [
+        "Fluid 30 3",
+        "Fluid 30 4"
+      ],
+      [
+        "Fluid 30 4",
+        "Fluid 30 5"
+      ],
+      [
+        "Fluid 30 5",
+        "Working fluid 02A"
+      ],
+      [
+        "Source 120 0",
+        "Housing 120"
+      ],
+      [
+        "Source 120 0",
+        "Source 120 1"
+      ],
+      [
+        "Source 120 1",
+        "Source 120 2"
+      ],
+      [
+        "Source 120 2",
+        "Source 120 3"
+      ],
+      [
+        "Source 120 3",
+        "Source 120 4"
+      ],
+      [
+        "Source 120 4",
+        "Source 120 5"
+      ],
+      [
+        "Source 120 5",
+        "Source 120 6"
+      ],
+      [
+        "Source 120 6",
+        "Source 120 7"
+      ],
+      [
+        "Source 120 7",
+        "Cartridges"
+      ],
+      [
+        "Fluid 120 0",
+        "Housing 120"
+      ],
+      [
+        "Fluid 120 0",
+        "Fluid 120 1"
+      ],
+      [
+        "Fluid 120 1",
+        "Fluid 120 2"
+      ],
+      [
+        "Fluid 120 2",
+        "Fluid 120 3"
+      ],
+      [
+        "Fluid 120 3",
+        "Fluid 120 4"
+      ],
+      [
+        "Fluid 120 4",
+        "Fluid 120 5"
+      ],
+      [
+        "Fluid 120 5",
+        "Working fluid 05A"
+      ],
+      [
+        "Source 210 0",
+        "Housing 210"
+      ],
+      [
+        "Source 210 0",
+        "Source 210 1"
+      ],
+      [
+        "Source 210 1",
+        "Source 210 2"
+      ],
+      [
+        "Source 210 2",
+        "Source 210 3"
+      ],
+      [
+        "Source 210 3",
+        "Source 210 4"
+      ],
+      [
+        "Source 210 4",
+        "Source 210 5"
+      ],
+      [
+        "Source 210 5",
+        "Source 210 6"
+      ],
+      [
+        "Source 210 6",
+        "Source 210 7"
+      ],
+      [
+        "Source 210 7",
+        "Cartridges"
+      ],
+      [
+        "Fluid 210 0",
+        "Housing 210"
+      ],
+      [
+        "Fluid 210 0",
+        "Fluid 210 1"
+      ],
+      [
+        "Fluid 210 1",
+        "Fluid 210 2"
+      ],
+      [
+        "Fluid 210 2",
+        "Fluid 210 3"
+      ],
+      [
+        "Fluid 210 3",
+        "Fluid 210 4"
+      ],
+      [
+        "Fluid 210 4",
+        "Fluid 210 5"
+      ],
+      [
+        "Fluid 210 5",
+        "Working fluid 08A"
+      ],
+      [
+        "Source 300 0",
+        "Housing 300"
+      ],
+      [
+        "Source 300 0",
+        "Source 300 1"
+      ],
+      [
+        "Source 300 1",
+        "Source 300 2"
+      ],
+      [
+        "Source 300 2",
+        "Source 300 3"
+      ],
+      [
+        "Source 300 3",
+        "Source 300 4"
+      ],
+      [
+        "Source 300 4",
+        "Source 300 5"
+      ],
+      [
+        "Source 300 5",
+        "Source 300 6"
+      ],
+      [
+        "Source 300 6",
+        "Source 300 7"
+      ],
+      [
+        "Source 300 7",
+        "Cartridges"
+      ],
+      [
+        "Fluid 300 0",
+        "Housing 300"
+      ],
+      [
+        "Fluid 300 0",
+        "Fluid 300 1"
+      ],
+      [
+        "Fluid 300 1",
+        "Fluid 300 2"
+      ],
+      [
+        "Fluid 300 2",
+        "Fluid 300 3"
+      ],
+      [
+        "Fluid 300 3",
+        "Fluid 300 4"
+      ],
+      [
+        "Fluid 300 4",
+        "Fluid 300 5"
+      ],
+      [
+        "Fluid 300 5",
+        "Working fluid 11A"
+      ]
+    ],
+    "shadow_m": 0.3550083150166259,
+    "sky": {
+      "sky": [
+        0.4514251241036822,
+        0.4523457385187996,
+        0.4516502484409706,
+        0.4511344633764039,
+        0.450813005517381,
+        0.4533022483072453,
+        0.45235218259349114,
+        0.4511575136292869
+      ],
+      "all_mw": 166.3696174652094,
+      "bank_mw": 78.98841013498772,
+      "damaged_bank_mw": 59.206670923470895
+    }
+  }
+]
