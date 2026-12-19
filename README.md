@@ -27,6 +27,8 @@ With one trapped cell, the Ø19 × 115 m trial has **10.2 t** of additional fixe
 
 ### Six-deck interior
 
+[Three rooms in detail](docs/deck-briefs.md) · [NASA photos and design briefs](docs/deck-briefs.md#d2--a-room-to-come-back-to) · [Five rendered views](docs/deck-briefs.md#blender-review) · [Editable D2–D4 scene](models/deck-briefs/Orion-D2-D4.blend)
+
 [H2 deck plans, rooms and shielding study](docs/habitat-h2.md) · [Editable 20 cm shelter variant](models/habitat-h2/Orion-H2-20cm.blend) · [Galley](docs/evidence/habitat-h2/mess.png) · [Private cabin](docs/evidence/habitat-h2/cabin.png)
 
 Four crew live on transverse decks in the Ø12 × 22 m habitat. The 0.45c comparison tests a retained water shelter and working fluid around the barrel. Radiation dose and operation with gravity reversed remain open.
@@ -47,7 +49,8 @@ Four crew live on transverse decks in the Ø12 × 22 m habitat. The 0.45c compar
 | Re-run both hull comparisons | [Blender probe](tools/check_split_layout.py) · [results and command](docs/r5-split-layout.md) |
 | See the previous compact-habitat comparison | [90/100 m separated-bay study](docs/r5-separated-bays.md) |
 | Open the older detailed editable source | [Integration R1 .blend](models/integration-r1/Orion-Integration-R1.blend) |
-| Open the latest editable interior set | [H2 six-deck .blend](models/habitat-h2/Orion-H2-20cm.blend) · [H2 plans](docs/evidence/habitat-h2/plans.png) |
+| Open the detailed room study | [D2–D4 interior](models/deck-briefs/Orion-D2-D4.blend) · [Blender review](docs/deck-briefs.md#blender-review) |
+| Open the six-deck control | [H2 six-deck .blend](models/habitat-h2/Orion-H2-20cm.blend) · [H2 plans](docs/evidence/habitat-h2/plans.png) |
 | Read or edit the screenplay | [`plot/`](plot/README.md) |
 
 Keep the **current design basis**, **latest measured prototype** and **editable source** separate whenever they diverge.

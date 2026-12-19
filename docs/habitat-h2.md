@@ -1,6 +1,6 @@
 # H2 · Four people on six transverse decks
 
-[Editable 20 cm shelter study](../models/habitat-h2/Orion-H2-20cm.blend) · [10 cm comparison](../models/habitat-h2/Orion-H2.blend) · [All floor plans](evidence/habitat-h2/plans.png) · [Shielding and mass](#what-can-surround-the-crew)
+[D2–D4 room briefs and Blender details](deck-briefs.md) · [Editable 20 cm shelter study](../models/habitat-h2/Orion-H2-20cm.blend) · [10 cm comparison](../models/habitat-h2/Orion-H2.blend) · [All floor plans](evidence/habitat-h2/plans.png) · [Shielding and mass](#what-can-surround-the-crew)
 
 **Carry the 20 cm medical shelter and a separate, drainable working-fluid sleeve into a 0.45c comparison.** Keeping the shelter water aboard gives the crew a place to go after the last propellant is spent. The sleeve adds coverage around living spaces for most of the trip. The original 0.50c mission stays in the ledger and fails this combination. Neither version has a demonstrated crew dose.
 

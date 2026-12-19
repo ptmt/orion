@@ -2,7 +2,7 @@
 
 These three rooms sit one above another during departure. Start in a private cabin on D2. Go one level aft for dinner and one more for the shelter. Going to medical should be possible without crossing a dining table, clearing a workstation or asking someone to move their personal belongings.
 
-[Six-deck plan](evidence/habitat-h2/plans.png) · [H2 dimensions, access and radiation calculations](habitat-h2.md)
+[Jump to the five rendered views](#blender-review) · [Six-deck plan](evidence/habitat-h2/plans.png) · [H2 dimensions, access and radiation calculations](habitat-h2.md)
 
 ### Common construction
 
@@ -30,7 +30,7 @@ The first views show departure with feet toward the stern. Preserve both overhea
 
 ![Individual portions attached to metal trays on the International Space Station](evidence/deck-briefs/iss073e0508106.jpg)
 
-[NASA photograph ISS073-E-0508106, dinner aboard the station](https://images.nasa.gov/details/iss073e0508106). Look at the portions separated on the tray, the clip beside it and the partly opened packages. The tabletop has to hold a collection of small objects still.
+[NASA photograph ISS073-E-0508106, dinner aboard the station](https://images.nasa.gov/details/iss073e0508106). NASA describes the two trays fixed with hook-and-loop strips in the Unity galley. Look at the portions separated on the tray, the clip beside it and the partly opened packages. The tabletop has to hold a collection of small objects still.
 
 **Preparing a meal.** At one end of the worktop, a pouch clicks into a recessed filling station. Put a short tether on the cap and a removable catch tray beneath the nozzle. Next comes a warming drawer with a positive latch. At the far end, provide a wipe dispenser and a closed return for packaging. The operator should be able to complete a meal without crossing the trunk openings with an open container.
 
@@ -44,7 +44,7 @@ The first views show departure with feet toward the stern. Preserve both overhea
 
 ![Portable ultrasound console, color-grouped controls, probe and coiled service lines on the station](evidence/deck-briefs/iss034e010836.jpg)
 
-[NASA photograph ISS034-E-010836, ICV Echo ultrasound scan](https://images.nasa.gov/details/iss034e010836). The most useful feature is how the probe, gloves and cable sit next to the controls. Give the operator a place to park a tool before using both hands.
+[NASA photograph ISS034-E-010836, ICV Echo ultrasound scan](https://images.nasa.gov/details/iss034e010836). The most useful feature is how the probe and coiled cable sit next to the controls. Give the operator a place to park a tool before using both hands.
 
 **At the bedside.** The central cabinet carries a compact diagnostic display, grouped physical controls and a docked probe. Route the short cable against the cabinet with a visible return loop. Put a sealed care kit at each berth and give the lower berths a second restraint point. Distinguish the four stations by number, including in low light. No cable should cross an entry. Keep the upper bunk lamps shielded from the lower occupants.
 
@@ -55,3 +55,46 @@ The first views show departure with feet toward the stern. Preserve both overhea
 ## Review sequence
 
 First compare the three room views with the photographs. Check one everyday action in each room, then walk both vertical routes with the other trunk unavailable. For a separate braking layout, put the camera on the former ceiling and check reach, glare, door access and loose objects again. Keep the [H2 scenes](habitat-h2.md) unchanged as dimensional controls.
+
+## Blender review
+
+[Open the editable D2–D4 scene](../models/deck-briefs/Orion-D2-D4.blend). This file includes the six-deck H2 context. The three new detail collections are nested under their respective decks. Use the camera names below to inspect individual setups. The spacecraft exterior and both previous H2 scenes remain separate.
+
+### Cabin
+
+![The D2 cabin with headboard ventilation, clipped personal prints, reading shade and restrained bedding](evidence/deck-briefs/cabin.png)
+
+The **Cabin** camera looks across the desk into one of the two detailed cabins on the +Z side. The two opposite rooms retain their H2 blockout. A paper journal and a pair of small landscape prints make this space more personal. The notebook slips behind a fabric band. The desk pen still needs a capture point before coast.
+
+### Mess and Meal service
+
+![Wide galley view with four individual places and the filling station at the left](evidence/deck-briefs/mess.png)
+
+![A drink pouch beneath the water nozzle, with a retained cap and slotted catch tray](evidence/deck-briefs/service.png)
+
+The **Mess** camera includes both work areas and the table. **Meal service** shows the nozzle and drip tray at hand scale. The table still uses the original raised trays, now with marked places, clips, food portions and lidded cups. Recessed locks, drawers that open and the ability to remove the worktop remain design tasks. The open dishes represent a meal under thrust.
+
+### Shelter and Medical watch
+
+![Looking along the shelter aisle toward numbered berths and a central diagnostic station](evidence/deck-briefs/shelter.png)
+
+![The simulation display, docked probe, rotary controls and color-grouped keypad](evidence/deck-briefs/station.png)
+
+The **Shelter** camera gives the aisle view. **Medical watch** shows how the probe parks above the foldout controls. The traces and latch lettering are static props. The added props have no assigned shielding or clinical performance. The previous [water inventory](habitat-h2.md#what-can-surround-the-crew) stays unchanged. New hardware still needs weighing.
+
+### Access findings
+
+- [Entry translations](evidence/deck-briefs/thresholds.json) use a 1.77 × 0.60 × 0.45 m box. With the gate removed, the straight path at Y = ±2.20 m overlaps the D2 privacy screen. Starting the translation at Y = ±2.40 m clears it. D3 clears on both centerlines. D4 clears with the corresponding gate and plug assembly removed.
+- [Equipment translations](evidence/deck-briefs/access.json) use the earlier 1.77 × 0.80 × 1.00 m box. Both trunks and the open D4 approaches clear. The 0.95 m-wide control still overlaps the jacket at both doors.
+- The check uses world-aligned bounds of evaluated meshes, curves and lettering. It covers straight paths only. It omits gate and plug travel, a person handling the equipment, transfers to the beds, and the change to reversed gravity.
+
+### Reproduce
+
+From the repository root with Blender 5.2 and Python 3, run the detailed variant separately from the base H2 scene. For a preview, replace `"$PWD"` with a scratch output directory and append `quick` to the first command.
+
+```sh
+B=${B:-blender}
+"$B" -b -t 9 --python-exit-code 1 -P tools/render_habitat_h2.py -- "$PWD" --rooms
+"$B" -b models/deck-briefs/Orion-D2-D4.blend --python-exit-code 1 -P tools/check_h2_access.py -- docs/evidence/deck-briefs --rooms
+python3 -m unittest discover -s tools
+```
