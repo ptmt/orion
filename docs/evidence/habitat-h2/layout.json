@@ -1,0 +1,92 @@
+{
+  "decks": [
+    {
+      "deck": 1,
+      "name": "Flight & communications",
+      "floor_x_m": 23.3,
+      "trunk_centres_open": [
+        true,
+        true
+      ]
+    },
+    {
+      "deck": 2,
+      "name": "Private quarters",
+      "floor_x_m": 26.3,
+      "trunk_centres_open": [
+        true,
+        true
+      ]
+    },
+    {
+      "deck": 3,
+      "name": "Galley & mess",
+      "floor_x_m": 29.3,
+      "trunk_centres_open": [
+        true,
+        true
+      ]
+    },
+    {
+      "deck": 4,
+      "name": "Medical shelter",
+      "floor_x_m": 32.3,
+      "trunk_centres_open": [
+        true,
+        true
+      ]
+    },
+    {
+      "deck": 5,
+      "name": "Exercise & hygiene",
+      "floor_x_m": 35.3,
+      "trunk_centres_open": [
+        true,
+        true
+      ]
+    },
+    {
+      "deck": 6,
+      "name": "Life support & repair",
+      "floor_x_m": 38.3,
+      "trunk_centres_open": [
+        false,
+        false
+      ]
+    }
+  ],
+  "departure_down": "+X",
+  "braking_down": "-X",
+  "coast_down": null,
+  "trunk_y_m": [
+    -2.2,
+    2.2
+  ],
+  "trunk_width_depth_m": [
+    1.24,
+    1.5
+  ],
+  "shelter_bounds_m": [
+    [
+      29.5,
+      32.3
+    ],
+    [
+      -3.2,
+      3.2
+    ],
+    [
+      1.15,
+      3.85
+    ]
+  ],
+  "plug_centres_y_m": [
+    -2.2,
+    2.2
+  ],
+  "plug_x_m": [
+    29.9,
+    31.9
+  ],
+  "scope": "Slab centre rays only. No path, fit, pressure or dose verification."
+}
