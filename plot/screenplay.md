@@ -30,7 +30,7 @@ The forward pane still holds the shield. Beside it a separate display shows the 
 
 A pair of stars edges into the frame. Cuts on the same view carry us across years. Both stars are now well inside the frame.
 
-A low vibration stops. Mara nudges the pouch off the rail. The tether slackens, and the pouch hangs loose. The stars on the screen do not move.
+A low vibration stops. Mara nudges the pouch toward its clip. The tether slackens. The pouch drifts past her hand. The stars on the screen do not move.
 
 ## 3. INT. ORION, FLIGHT DECK — YEARS LATER, AT THE BRAKING POINT
 
