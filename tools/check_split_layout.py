@@ -32,11 +32,11 @@ def tree(items):
         ff.extend(tuple(len(vv)+i for i in p) for p in f);vv.extend(v)
     return BVHTree.FromPolygons(vv,ff)
 
-def shape(D,L,lt,split):
+def shape(D,L,lt,split,fin_inset=0):
     half=D/2
     x0=41.1; tx=x0+lt; xf=tx+.05; end=L-4.8
-    R=lambda x:half-.15-TA*x
-    edge=R(tx)
+    edge=half-.15-TA*tx
+    R=lambda x:half-.15-TA*x-fin_inset
     rr=min((edge-2.05)/2,(edge*sin(pi/12)-.05)/(1+sin(pi/12)))-.025
     axis=edge-rr
     # Keep slot centers and derate capsule radius 32 mm to preserve 150 mm
@@ -82,8 +82,44 @@ def shape(D,L,lt,split):
     vol=len(tanks)*.9*pi*ir*ir*((lt-.1-(.4 if split else 0))/len(spans)-2*ir/3)
     return locals()
 
-def sky(q, aft, nx, rays):
+def frame_members():
+    # Keep the 12 rails between the cell azimuths. Build closed cylinders.
+    sys.path.insert(0,str(Path(__file__).parent))
+    from check_split_frame import ARM, N, ENDS
+    members=[]
+    for j in range(N):
+        a=2*pi*j/N
+        def point(x,r):
+            return Vector((x,r*cos(a),r*sin(a)))
+        for tag,start,finish,radius in [
+            ("H1 rail",point(18.21,ARM),point(40.8,ARM),.09),
+            *[(name,point(x,ARM),point(x+dx,r),.12) for name,x,dx,r in ENDS]
+        ]:
+            axis=(finish-start).normalized()
+            u=axis.orthogonal().normalized()
+            v=axis.cross(u)
+            verts=[p+radius*(u*cos(i*pi/24)+v*sin(i*pi/24)) for p in (start,finish) for i in range(48)]
+            faces=[tuple(range(47,-1,-1)),tuple(range(48,96))]
+            faces.extend((i,(i+1)%48,48+(i+1)%48,48+i) for i in range(48))
+            members.append((f"{tag} {j+1}",verts,faces))
+    for x in [18.21, *[20.5+i*3 for i in range(7)], 40.8]:
+        r=.12 if x in (18.21,40.8) else .05
+        verts=[]
+        faces=[]
+        for i in range(144):
+            ca,sa=cos(i*pi/72),sin(i*pi/72)
+            for k in range(16):
+                radial=ARM+r*cos(k*pi/8)
+                verts.append(Vector((x+r*sin(k*pi/8),radial*ca,radial*sa)))
+                a=i*16+k
+                b=i*16+(k+1)%16
+                faces.append((a,(a+16)%2304,(b+16)%2304,b))
+        members.append((f"Rail tie {x}",verts,faces))
+    return members
+
+def sky(q, aft, nx, rays, members=()):
     items=[q['nose'],q['keepout'],q['core'],*q['guarded'],*q['fins']]
+    items.extend(members)
     if aft: items.append(q['aft'])
     bvh=tree(items); xf=q['xf']; end=q['end']; R=q['R']
     report=[]
@@ -112,7 +148,10 @@ def sky(q, aft, nx, rays):
         mw=weighted_clear/(nx*6)*(end-xf)*.989*.90*5.670374419e-8/1e6
         report.append((weighted_clear/ideal,mw))
     powers=[p[1] for p in report]
-    return {"sky":[p[0] for p in report],"all_mw":sum(powers),"bank_mw":.95*min(sum(powers[::2]),sum(powers[1::2]))}
+    result={"sky":[p[0] for p in report],"all_mw":sum(powers),"bank_mw":.95*min(sum(powers[::2]),sum(powers[1::2]))}
+    if members:
+        result["damaged_bank_mw"]=.95*min(sum(powers[i::2])-max(powers[i::2]) for i in (0,1))
+    return result
 
 def analyze(q):
     D,L,lt,C=[q[k] for k in ('D','L','lt','vol')]
@@ -134,10 +173,11 @@ def analyze(q):
         single_trapped_margin_m3=C-4.371206*dry-5.371206*Z,
         common_slot_margin_m3=C-4.371206*dry-5.371206*Z*(2 if q['split'] else 1),
         legacy_load_mw=gates,sky_forward_only=f,sky_with_aft=a,sky_with_aft_fine=fine)
+    if "--frame-sweep" in sys.argv: d["base_dry_t"]=dry
     print(json.dumps(d),flush=True)
     return d
 
-def render(q):
+def render(q, members=(), stem="Orion-split-115"):
     bpy.ops.wm.read_factory_settings(use_empty=True)
     s=bpy.context.scene
     s.unit_settings.system='METRIC'
@@ -153,10 +193,12 @@ def render(q):
         return o
     add(q['nose'],"Forward screen",(.58,.28,.10),True)
     add(q['shell'],"Habitat",(.69,.72,.74),True)
-    for row in q['collars']: add(row,"Bay index",(.25,.32,.38),True)
+    for row in ([] if members else q['collars']): add(row,"Bay index",(.25,.32,.38),True)
     add(q['core'],"Structural proxy",(.22,.25,.30),True)
     for row in q['tanks']: add(row,"Working fluid A" if row[0].endswith('A') else "Working fluid B",(.17,.61,.66) if row[0].endswith('A') else (.09,.38,.55),True)
     for row in q['fins']: add(row,"Radiators",(.67,.42,.25))
+    for member in members:
+        add(member,"Frame trial",(.96,.27,.055),True)
     last=add(q['aft'],"Aft screen comparison",(.44,.19,.09),True)
     last["scope"]="Optional disk for reverse shadow control. Does not fit a drive."
     c=bpy.data.cameras.new("Envelope profile")
@@ -169,13 +211,34 @@ def render(q):
     sh.light='STUDIO';sh.color_type='MATERIAL';sh.show_shadows=False;sh.show_cavity=True;sh.cavity_type='BOTH'
     sh.background_type='WORLD';s.world=bpy.data.worlds.new("Charcoal stage");s.world.color=(.045,.055,.075)
     s.render.resolution_x=2000;s.render.resolution_y=900;s.render.resolution_percentage=100
-    s.render.image_settings.file_format='PNG';s.render.filepath="//Orion-split-115.png"
+    s.render.image_settings.file_format='PNG';s.render.filepath="//"+stem+".png"
     for sc in bpy.data.screens:
         for a in sc.areas:
             if a.type=='VIEW_3D':a.spaces.active.region_3d.view_perspective='CAMERA'
-    bpy.ops.wm.save_as_mainfile(filepath=str(OUT/"Orion-split-115.blend"),compress=True)
+    bpy.ops.wm.save_as_mainfile(filepath=str(OUT/(stem+".blend")),compress=True)
     bpy.ops.render.render(write_still=True)
 
-results=[analyze(shape(D,L,t,split)) for D,L,t in [(17,115,40),(16,130,50)] for split in (False,True)]
-(OUT/"summary.json").write_text(json.dumps(results,indent=2)+"\n")
-render(shape(17,115,40,True))
+if "--frame-sweep" in sys.argv:
+    # Preserve the measured controls and camera. Keep new variants out of the
+    # published model until their load and mission budgets have been reviewed.
+    cases=[(17,115,40),(16,130,50)]+[(d,115,40) for d in (17.5,18,18.5,19,19.5,20,20.5,21)]
+    results=[]
+    for D,L,t in cases:
+        q=shape(D,L,t,True,fin_inset=.001 if D>17 else 0)
+        row=analyze(q)
+        row.update(cell_axis_m=q["axis"], guarded_core_gap_m=q["axis"]-q["rr"]-.05-1.92)
+        members=frame_members()
+        other=tree([q['shell'],*q['guarded'],*q['fins']])
+        row['member_contacts']=[m[0] for m in members if tree([m]).overlap(other)]
+        for _,verts,_ in members:
+            assert all(hypot(v.y,v.z)+TA*v.x<=q['forward'] and
+                       hypot(v.y,v.z)+TA*(L-v.x)<=q['back'] for v in verts)
+        row['braced_sky']=sky(q,True,18,96,members)
+        results.append(row)
+    if "--draw-frame" in sys.argv:
+        render(shape(19,115,40,True,fin_inset=.001),members,"Orion-frame-trial-19")
+    (OUT/"frame-sweep.json").write_text(json.dumps(results,indent=2)+"\n")
+else:
+    results=[analyze(shape(D,L,t,split)) for D,L,t in [(17,115,40),(16,130,50)] for split in (False,True)]
+    (OUT/"summary.json").write_text(json.dumps(results,indent=2)+"\n")
+    render(shape(17,115,40,True))

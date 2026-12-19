@@ -1,0 +1,245 @@
+[
+  {
+    "D": 17,
+    "L": 115,
+    "capacity": 2097.785635615207,
+    "single_trapped_margin_m3": 155.556661673878,
+    "base_dry_t": 336.9193820296359,
+    "cell_axis_m": 5.573370324944306,
+    "aft_disk_diameter_m": 16.7382510544538,
+    "fore_residual_m": 0.14995873495580803,
+    "guarded_mesh_pair_contacts": [],
+    "guarded_mesh_other_contacts": [],
+    "guarded_core_gap_m": 2.2743464155670585,
+    "member_contacts": [],
+    "sky_with_aft_fine": {
+      "all_mw": 131.45914279221125,
+      "bank_mw": 62.398637167726086
+    },
+    "braced_sky": {
+      "all_mw": 131.45914279221125,
+      "bank_mw": 62.398637167726086,
+      "damaged_bank_mw": 46.71938552054807
+    }
+  },
+  {
+    "D": 16,
+    "L": 130,
+    "capacity": 2116.86595791097,
+    "single_trapped_margin_m3": 150.27546722393714,
+    "base_dry_t": 341.5156732695893,
+    "cell_axis_m": 5.037510423629229,
+    "aft_disk_diameter_m": 16.57260368282219,
+    "fore_residual_m": 0.14995343990133492,
+    "guarded_mesh_pair_contacts": [],
+    "guarded_mesh_other_contacts": [],
+    "guarded_core_gap_m": 1.8771772622190799,
+    "member_contacts": [
+      "aft 1",
+      "aft 2",
+      "aft 3",
+      "aft 4",
+      "aft 5",
+      "aft 6",
+      "aft 7",
+      "aft 8",
+      "aft 9",
+      "aft 10",
+      "aft 11",
+      "aft 12"
+    ],
+    "sky_with_aft_fine": {
+      "all_mw": 133.59365411235882,
+      "bank_mw": 63.40728906897864
+    },
+    "braced_sky": {
+      "all_mw": 133.59365411235882,
+      "bank_mw": 63.40728906897864,
+      "damaged_bank_mw": 47.481258284831725
+    }
+  },
+  {
+    "D": 17.5,
+    "L": 115,
+    "capacity": 2265.668566104742,
+    "single_trapped_margin_m3": 232.26275203098623,
+    "base_dry_t": 349.1824962178339,
+    "cell_axis_m": 5.771969163254413,
+    "aft_disk_diameter_m": 17.236456559664294,
+    "fore_residual_m": 0.1509601166107437,
+    "guarded_mesh_pair_contacts": [],
+    "guarded_mesh_other_contacts": [],
+    "guarded_core_gap_m": 2.421544092187273,
+    "member_contacts": [],
+    "sky_with_aft_fine": {
+      "all_mw": 137.2341581913094,
+      "bank_mw": 65.16050402247522
+    },
+    "braced_sky": {
+      "all_mw": 137.2341581913094,
+      "bank_mw": 65.16050402247522,
+      "damaged_bank_mw": 48.80836249860864
+    }
+  },
+  {
+    "D": 18,
+    "L": 115,
+    "capacity": 2439.6792311836884,
+    "single_trapped_margin_m3": 312.02224288272123,
+    "base_dry_t": 361.83519295184215,
+    "cell_axis_m": 5.970568001564521,
+    "aft_disk_diameter_m": 17.7346619436324,
+    "fore_residual_m": 0.15096184235689414,
+    "guarded_mesh_pair_contacts": [],
+    "guarded_mesh_other_contacts": [],
+    "guarded_core_gap_m": 2.568741768807489,
+    "member_contacts": [],
+    "sky_with_aft_fine": {
+      "all_mw": 143.02370063452491,
+      "bank_mw": 67.8757186516929
+    },
+    "braced_sky": {
+      "all_mw": 143.02370063452491,
+      "bank_mw": 67.8757186516929,
+      "damaged_bank_mw": 50.85925188595487
+    }
+  },
+  {
+    "D": 18.5,
+    "L": 115,
+    "capacity": 2619.7807685529833,
+    "single_trapped_margin_m3": 394.8349306920429,
+    "base_dry_t": 374.87097311670755,
+    "cell_axis_m": 6.169166839874629,
+    "aft_disk_diameter_m": 18.232867995985487,
+    "fore_residual_m": 0.15096300078477043,
+    "guarded_mesh_pair_contacts": [],
+    "guarded_mesh_other_contacts": [],
+    "guarded_core_gap_m": 2.715939445427705,
+    "member_contacts": [],
+    "sky_with_aft_fine": {
+      "all_mw": 148.85101504627866,
+      "bank_mw": 70.66558127472292
+    },
+    "braced_sky": {
+      "all_mw": 148.85101504627866,
+      "bank_mw": 70.66558127472292,
+      "damaged_bank_mw": 52.96711974427031
+    }
+  },
+  {
+    "D": 19,
+    "L": 115,
+    "capacity": 2805.9363159135582,
+    "single_trapped_margin_m3": 480.6802595867731,
+    "base_dry_t": 388.28799359747677,
+    "cell_axis_m": 6.367765678184737,
+    "aft_disk_diameter_m": 18.73107342549744,
+    "fore_residual_m": 0.15096453766674678,
+    "guarded_mesh_pair_contacts": [],
+    "guarded_mesh_other_contacts": [],
+    "guarded_core_gap_m": 2.863137122047921,
+    "member_contacts": [],
+    "sky_with_aft_fine": {
+      "all_mw": 154.59058360426584,
+      "bank_mw": 73.39467743943496
+    },
+    "braced_sky": {
+      "all_mw": 154.59058360426584,
+      "bank_mw": 73.39467743943496,
+      "damaged_bank_mw": 54.98797386783349
+    }
+  },
+  {
+    "D": 19.5,
+    "L": 115,
+    "capacity": 2998.1090109663483,
+    "single_trapped_margin_m3": 569.5376736947356,
+    "base_dry_t": 402.08441127919644,
+    "cell_axis_m": 6.566364516494845,
+    "aft_disk_diameter_m": 19.229278885164085,
+    "fore_residual_m": 0.15096560227221723,
+    "guarded_mesh_pair_contacts": [],
+    "guarded_mesh_other_contacts": [],
+    "guarded_core_gap_m": 3.0103347986681372,
+    "member_contacts": [],
+    "sky_with_aft_fine": {
+      "all_mw": 160.2580438408335,
+      "bank_mw": 76.09367086478662
+    },
+    "braced_sky": {
+      "all_mw": 160.2580438408335,
+      "bank_mw": 76.09367086478662,
+      "damaged_bank_mw": 57.05571405772333
+    }
+  },
+  {
+    "D": 20,
+    "L": 115,
+    "capacity": 3196.261991412286,
+    "single_trapped_margin_m3": 661.3866171437531,
+    "base_dry_t": 416.25838304691325,
+    "cell_axis_m": 6.764963354804953,
+    "aft_disk_diameter_m": 19.72748401087658,
+    "fore_residual_m": 0.15096632135625931,
+    "guarded_mesh_pair_contacts": [],
+    "guarded_mesh_other_contacts": [],
+    "guarded_core_gap_m": 3.1575324752883533,
+    "member_contacts": [],
+    "sky_with_aft_fine": {
+      "all_mw": 166.00178100421812,
+      "bank_mw": 78.83177570365733
+    },
+    "braced_sky": {
+      "all_mw": 166.00178100421812,
+      "bank_mw": 78.83177570365733,
+      "damaged_bank_mw": 59.096295616828044
+    }
+  },
+  {
+    "D": 20.5,
+    "L": 115,
+    "capacity": 3400.3583949523068,
+    "single_trapped_margin_m3": 756.206534061649,
+    "base_dry_t": 430.808065785674,
+    "cell_axis_m": 6.963562193115061,
+    "aft_disk_diameter_m": 20.225690096451743,
+    "fore_residual_m": 0.1509672463308025,
+    "guarded_mesh_pair_contacts": [],
+    "guarded_mesh_other_contacts": [],
+    "guarded_core_gap_m": 3.3047301519085694,
+    "member_contacts": [],
+    "sky_with_aft_fine": {
+      "all_mw": 171.51678701162245,
+      "bank_mw": 81.46731491518072
+    },
+    "braced_sky": {
+      "all_mw": 171.51678701162245,
+      "bank_mw": 81.46731491518072,
+      "damaged_bank_mw": 61.07839585776298
+    }
+  },
+  {
+    "D": 21,
+    "L": 115,
+    "capacity": 3610.361359287343,
+    "single_trapped_margin_m3": 853.9768685762458,
+    "base_dry_t": 445.73161638052517,
+    "cell_axis_m": 7.162161031425169,
+    "aft_disk_diameter_m": 20.72389595986735,
+    "fore_residual_m": 0.15096783834390415,
+    "guarded_mesh_pair_contacts": [],
+    "guarded_mesh_other_contacts": [],
+    "guarded_core_gap_m": 3.4519278285287855,
+    "member_contacts": [],
+    "sky_with_aft_fine": {
+      "all_mw": 177.06006175856803,
+      "bank_mw": 84.06158105370508
+    },
+    "braced_sky": {
+      "all_mw": 177.06006175856803,
+      "bank_mw": 84.06158105370508,
+      "damaged_bank_mw": 63.0174824503884
+    }
+  }
+]

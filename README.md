@@ -6,9 +6,11 @@ Orion is a sublight spacecraft study and a concept for a short film. The baselin
 
 ## Start here: current ship
 
+**Structural study.** The [frame and backlog review](docs/r5-frame-audit.md) compares 60 frame and hull combinations. Charging a trial braced frame and reverse disk leaves the Ø17 × 115 m layout 232 m³ short for one trapped cell. A separate Ø19 × 115 m trial recovers 44.6 m³ under ideal assumptions. Neither clears a shared-slot failure or establishes structural integrity.
+
 **Inputs for the next layout:** [mission and habitat design basis](docs/mission-habitat-basis.md). Hold four crew, 0.10 g, 0.50c and the Ø12 m × 22 m habitat envelope; solve the shield, hull and frame around them. The latest exterior below uses the enlarged habitat; the older 100 m study remains a compact-habitat control.
 
-**Latest measured exterior: Ø17 m shield × 115 m hull, with 24 axial working-fluid cells.** [Open the render, fit and fault checks](docs/r5-split-layout.md). The guarded single-half loss passes the provisional volume screen; a whole-slot loss still fails. The aft disk is a geometric control, not a validated brake.
+**Film exterior and reference mesh: Ø17 m shield × 115 m hull, with 24 axial working-fluid cells.** [Open the render, fit and fault checks](docs/r5-split-layout.md). Before the new frame and aft disk charges, the guarded single-half loss passes the provisional volume screen; a whole-slot loss still fails. The aft disk is a geometric control, not a validated brake.
 
 ![Current 115 m split-bay model: nose screen, four-person habitat, working-fluid tanks, radiators and an optional aft disk](docs/evidence/split-layout/Orion-split-115.webp)
 

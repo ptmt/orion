@@ -1,0 +1,24 @@
+{
+  "lower_from_above": [],
+  "second_trunk_control": [
+    "H1-03 Galley | transverse slab"
+  ],
+  "inboard_staging": [
+    "Closed swing guard",
+    "Spine service collar"
+  ],
+  "inboard_rotated": [
+    "Bare spine proxy, keep visible",
+    "Closed swing guard",
+    "Spine service collar"
+  ],
+  "side_entry": [
+    "Fixed fall guard"
+  ],
+  "exit_to_medical": [],
+  "open_trial": [
+    [],
+    [],
+    []
+  ]
+}

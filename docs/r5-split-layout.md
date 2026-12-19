@@ -6,6 +6,8 @@
 
 [Editable Blender scene](../models/split-layout/Orion-split-115.blend) · [Raw checks](evidence/split-layout/summary.json) · [Script](../tools/check_split_layout.py)
 
+**Mass update.** The [frame comparison](r5-frame-audit.md) adds explicit structural and reverse-disk charges to the controls below. The Ø17 single-half margin changes from +156 to −232 m³ with the diagonal frame. Keep the original table for reproducing the geometry study.
+
 ## Fit, failure and cooling are separate tests
 
 | Guarded comparison | Ø17 × 115 m | Ø16 × 130 m |
