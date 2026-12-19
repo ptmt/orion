@@ -1,0 +1,30 @@
+"""Regression checks for the exported Blender measurements."""
+import json
+from pathlib import Path
+import unittest
+
+EVIDENCE = Path(__file__).resolve().parents[1] / "docs/evidence/deck-briefs"
+
+
+class DeckDetails(unittest.TestCase):
+    def test_room_thresholds(self):
+        rows = json.loads((EVIDENCE/"thresholds.json").read_text())
+        paths = {(row["deck"],row["y_m"]):row["gate_and_plug_removed"] for row in rows}
+        for sign in (-1,1):
+            self.assertTrue(paths[2,sign*2.2][0].startswith("Sliding screen"))
+            self.assertFalse(paths[2,sign*2.4])
+            self.assertFalse(paths[3,sign*2.2])
+            self.assertFalse(paths[4,sign*2.2])
+
+    def test_equipment_transfer(self):
+        rows = json.loads((EVIDENCE/"access.json").read_text())
+        self.assertCountEqual([(r["y_m"],r["box_xyz_m"][1]) for r in rows],
+                              [(y,w) for y in (-2.2,2.2) for w in (.8,.95)])
+        for row in rows:
+            self.assertFalse(row["shaft"])
+            self.assertTrue(any(hit.startswith("Closed plug") for hit in row["d4_closed"]))
+            opened = row["d4_gate_and_plug_removed"]
+            if row["box_xyz_m"][1] == .8:
+                self.assertFalse(opened)
+            else:
+                self.assertIn("Jacket wall",opened)

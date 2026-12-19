@@ -1,0 +1,54 @@
+[
+  {
+    "deck": 2,
+    "y_m": -2.2,
+    "end_z_m": 2.1,
+    "gate_and_plug_removed": [
+      "Sliding screen.001"
+    ]
+  },
+  {
+    "deck": 2,
+    "y_m": -2.4,
+    "end_z_m": 2.1,
+    "gate_and_plug_removed": []
+  },
+  {
+    "deck": 3,
+    "y_m": -2.2,
+    "end_z_m": 2.1,
+    "gate_and_plug_removed": []
+  },
+  {
+    "deck": 4,
+    "y_m": -2.2,
+    "end_z_m": 1.95,
+    "gate_and_plug_removed": []
+  },
+  {
+    "deck": 2,
+    "y_m": 2.2,
+    "end_z_m": 2.1,
+    "gate_and_plug_removed": [
+      "Sliding screen"
+    ]
+  },
+  {
+    "deck": 2,
+    "y_m": 2.4,
+    "end_z_m": 2.1,
+    "gate_and_plug_removed": []
+  },
+  {
+    "deck": 3,
+    "y_m": 2.2,
+    "end_z_m": 2.1,
+    "gate_and_plug_removed": []
+  },
+  {
+    "deck": 4,
+    "y_m": 2.2,
+    "end_z_m": 1.95,
+    "gate_and_plug_removed": []
+  }
+]

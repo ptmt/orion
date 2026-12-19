@@ -1,0 +1,96 @@
+[
+  {
+    "y_m": -2.2,
+    "box_xyz_m": [
+      1.77,
+      0.8,
+      1.0
+    ],
+    "shaft": [],
+    "d4_closed": [
+      "Closed plug.001",
+      "Gate proxy.022",
+      "Gate proxy.023",
+      "LATCHED.001",
+      "Plug catch.002",
+      "Plug catch.003",
+      "Plug centre.001",
+      "Plug handle.001",
+      "Plug status.001"
+    ],
+    "d4_gate_and_plug_removed": []
+  },
+  {
+    "y_m": -2.2,
+    "box_xyz_m": [
+      1.77,
+      0.95,
+      1.0
+    ],
+    "shaft": [],
+    "d4_closed": [
+      "Closed plug.001",
+      "Gate proxy.022",
+      "Gate proxy.023",
+      "Jacket wall",
+      "LATCHED.001",
+      "Plug catch.002",
+      "Plug catch.003",
+      "Plug centre.001",
+      "Plug handle.001",
+      "Plug status.001",
+      "Return.002"
+    ],
+    "d4_gate_and_plug_removed": [
+      "Jacket wall",
+      "Return.002"
+    ]
+  },
+  {
+    "y_m": 2.2,
+    "box_xyz_m": [
+      1.77,
+      0.8,
+      1.0
+    ],
+    "shaft": [],
+    "d4_closed": [
+      "Closed plug",
+      "Gate proxy.019",
+      "Gate proxy.020",
+      "LATCHED",
+      "Plug catch",
+      "Plug catch.001",
+      "Plug centre",
+      "Plug handle",
+      "Plug status"
+    ],
+    "d4_gate_and_plug_removed": []
+  },
+  {
+    "y_m": 2.2,
+    "box_xyz_m": [
+      1.77,
+      0.95,
+      1.0
+    ],
+    "shaft": [],
+    "d4_closed": [
+      "Closed plug",
+      "Gate proxy.019",
+      "Gate proxy.020",
+      "Jacket wall",
+      "LATCHED",
+      "Plug catch",
+      "Plug catch.001",
+      "Plug centre",
+      "Plug handle",
+      "Plug status",
+      "Return.001"
+    ],
+    "d4_gate_and_plug_removed": [
+      "Jacket wall",
+      "Return.001"
+    ]
+  }
+]

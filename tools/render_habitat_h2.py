@@ -10,11 +10,17 @@ from mathutils import Vector, Matrix
 
 args = sys.argv[sys.argv.index('--')+1:]
 root = Path(args[0]).resolve()
-deep = '--20cm' in args
+rooms = '--rooms' in args
+deep = rooms or '--20cm' in args
 out = root / 'docs/evidence/habitat-h2'
 models = root / 'models/habitat-h2'
 if deep:
     out = out / '20cm'
+if rooms:
+    sys.path.insert(0,str(Path(__file__).parent))
+    import deck_details
+    out = root / 'docs/evidence/deck-briefs'
+    models = root / 'models/deck-briefs'
 for path in [out, models]:
     path.mkdir(parents=True, exist_ok=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -412,6 +418,10 @@ for i,fn in enumerate([flight,bunks,mess,shelter,exercise,repair]):
     floor = 23.3 + i*3
     architecture(i)
     fn()
+    if rooms and i in (1,2,3):
+        col = bpy.data.collections.new(f'D{i+1}   Detail pass')
+        groups[i].children.link(col)
+        deck_details.furnish(i+1, sys.modules[__name__])
     section_lights.append(area((0,-4,1.89),(0,1,1),5,240,(.74,.88,1)))
     legend = ['FLIGHT','QUARTERS','MESS','MEDICAL','EXERCISE','SYSTEMS'][i]
     signs.extend([text('0'+str(i+1),7.05,-1,1.7,.67,sign_gold),
@@ -438,7 +448,10 @@ pilot=camera('Flight',pos(-2.87,1.02,1.62),pos(.16,3.54,1.29),20)
 floor=26.3
 cabin=camera('Cabin',pos(2.34,1.41,1.60),pos(1.48,3.3,1.08),18)
 floor=29.3
-galley=camera('Mess',pos(-2.87,.96,1.56),pos(.24,2.95,1.17),19)
+if rooms:
+    galley=camera('Mess',pos(-2.95,1.04,1.60),pos(-.21,3.16,1.13),19)
+else:
+    galley=camera('Mess',pos(-2.87,.96,1.56),pos(.24,2.95,1.17),19)
 floor=32.3
 med=camera('Shelter',pos(-2.89,1.49,1.58),pos(.02,3.12,1.37),18)
 for o in signs+section_lights:
@@ -449,10 +462,24 @@ sc.render.resolution_x=1440
 sc.render.resolution_y=900
 sc.render.image_settings.file_format='PNG'
 bpy.context.preferences.filepaths.save_version=0
-bpy.ops.wm.save_as_mainfile(filepath=str(models/('Orion-H2-20cm.blend' if deep else 'Orion-H2.blend')),compress=True)
-for cam,name,w,h in [(section,'section',1280,1600),(galley,'mess',1440,900),(med,'shelter',1440,900),(pilot,'flight',1440,900),(cabin,'cabin',1440,900)]:
-    if deep and cam != med:
-        continue
+filename = 'Orion-H2-20cm.blend' if deep else 'Orion-H2.blend'
+if rooms:
+    filename = 'Orion-D2-D4.blend'
+    sc.cycles.samples = 16
+    floor = 32.3
+    station=camera('Medical watch',pos(.15,1.44,1.61),pos(0,2.89,1.37),23)
+    floor = 29.3
+    service=camera('Meal service',pos(-2.51,2.18,1.52),pos(-1.36,4.14,1.25),29)
+bpy.ops.wm.save_as_mainfile(filepath=str(models/filename),compress=True)
+views = [(section,'section',1280,1600),(galley,'mess',1440,900),
+         (med,'shelter',1440,900),(pilot,'flight',1440,900),(cabin,'cabin',1440,900)]
+if rooms:
+    views = [(cam,name,1600,1000) for cam,name in [
+        (cabin,'cabin'),(galley,'mess'),(service,'service'),
+        (med,'shelter'),(station,'station')]]
+elif deep:
+    views = [views[2]]
+for cam,name,w,h in views:
     if 'quick' in args:
         sc.render.resolution_percentage=42
         sc.cycles.samples=3
