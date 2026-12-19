@@ -21,6 +21,8 @@ python3 tools/ship_model.py --sweep  # Compare all ten measured layouts
 
 With one trapped cell, the Ø19 × 115 m trial has **10.2 t** of additional fixed mass available before its tanks run out of room. The Ø19.5 × 115 m trial has **23.9 t** before it reaches the ideal frame limit. Both figures are optimistic because the default model leaves 17 inputs unknown (`null`).
 
+**Reverse-brake check:** a full aft disk that also shadows the forward disk at 1° consumes more than either allowance. The [mass-only screen](docs/r5-reverse-screen-budget.md) leaves Ø19 and Ø19.5 short by 20.1 t and 7.1 t respectively, before adding drive or source hardware.
+
 ### Structure and exterior
 
 **Structural study.** The [frame and backlog review](docs/r5-frame-audit.md) compares 60 frame and hull combinations. Charging a trial braced frame and reverse disk leaves the Ø17 × 115 m layout 232 m³ short for one trapped cell. A separate Ø19 × 115 m trial recovers 44.6 m³ under ideal assumptions. Neither clears a shared-slot failure or establishes structural integrity.
