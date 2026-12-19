@@ -43,9 +43,10 @@ class Habitat(unittest.TestCase):
         for row in results[6:] + [results[3]]:
             self.assertEqual(row["water_closed_10cm_pct"], 100)
             self.assertLess(row["water_open_10cm_pct"], 100)
+            self.assertEqual(row["water_closed_20cm_pct"], 100)
         self.assertLess(results[3]["aft_tank_hit_pct"], 10)
         self.assertGreater(results[3]["band_10cm_pct"], 75)
-        self.assertGreater(results[6]["water_open_zero_pct"], 20)
+        self.assertGreater(results[-4]["water_open_zero_pct"], 20)
 
     def test_mass_feedback(self):
         rows = {r["case"]: r for r in budget.compare() if r["nose_m"] == 19.5
@@ -57,3 +58,21 @@ class Habitat(unittest.TestCase):
         self.assertIn("working_fluid", rows["both_94"]["failed"])
         self.assertIn("working_fluid", rows["retained_band"]["failed"])
         self.assertFalse(rows["water_98"]["failed"])
+        self.assertAlmostEqual(rows["deep_98"]["retained_liquid_t"], 15.264)
+        self.assertIn("working_fluid", rows["deep_98"]["failed"])
+        self.assertAlmostEqual(rows["deep_both_98"]["fixed_margin_t"], -5.519622, places=5)
+
+    def test_blender_checks(self):
+        base = budget.BAND_DATA.parent
+        for path, depth in [(base,.1), (base/"20cm",.2)]:
+            layout = h.model.load(path/"layout.json")
+            self.assertEqual(tuple(map(tuple, layout["shelter_bounds_m"])), h.OUTER)
+            self.assertEqual(layout["water_depth_m"], depth)
+            for i, deck in enumerate(layout["decks"]):
+                self.assertAlmostEqual(deck["floor_x_m"], 23.3 + i*3)
+                self.assertEqual(deck["trunk_centres_open"], [i < 5]*2)
+            for route in h.model.load(path/"access.json"):
+                self.assertFalse(route["shaft"])
+                self.assertTrue(route["d4_closed"])
+                self.assertEqual(bool(route["d4_gate_and_plug_removed"]),
+                                 route["box_xyz_m"][1] > .9)

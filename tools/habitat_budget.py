@@ -1,6 +1,6 @@
 """H2 retained mass and water-loss sensitivities for the twin-header branch."""
 import csv
-from math import pi
+from math import cos, log1p, pi, radians, sqrt
 import sys
 
 if __package__:
@@ -21,26 +21,43 @@ def makeup(recovery, days=4*365.25*15):
     return days * 3.785411784 * (1-recovery) / 1000
 
 
+def last_draw_years(spec, result):
+    """If the sleeve is drained last, when does it first lose full coverage?"""
+    d = spec["drive"]
+    v = d["exhaust_c"]
+    gamma = 1/sqrt(1-v*v)
+    factor = 1 + (gamma-1)/d["jet_efficiency"]
+    slope = factor / (gamma*v*cos(radians(20)))
+    start = result["cutoff_t"] + BAND_T*factor
+    # In these runs all sleeve draw takes place after reaching the 0.10 g cap.
+    assert start < result["phases"]["brake_onset"]["mass_t"] * .05/.10
+    return log1p(BAND_T*factor/result["cutoff_t"]) / slope * model.C/model.YEAR/.980665
+
+
 def compare():
     headers = model.load(pickups.FIT.with_name("headers.json"))
     for band in model.load(BAND_DATA):
         d = band["diameter_m"]
         fit = next(f for f in headers if f["diameter_m"] == d)
-        for speed, cells in [(.5,1), (.46,2)]:
+        for speed, cells in [(.5,1), (.46,2), (.45,2)]:
             hardware = pickups.trial(fit, speed, cells, 10, 15)["added_t"]
-            for name, jacket, sleeve, retained, recovery in [
-                ("control", False, False, False, None),
-                ("water", True, False, False, None),
-                ("retained_band", False, True, True, None),
-                ("fuel_band", False, True, False, None),
-                ("both", True, True, False, None),
-                ("water_98", True, False, False, .98),
-                ("both_98", True, True, False, .98),
-                ("both_94", True, True, False, .94),
+            for name, depth, sleeve, retained, recovery in [
+                ("control", 0, False, False, None),
+                ("water", .1, False, False, None),
+                ("retained_band", 0, True, True, None),
+                ("fuel_band", 0, True, False, None),
+                ("both", .1, True, False, None),
+                ("water_98", .1, False, False, .98),
+                ("both_98", .1, True, False, .98),
+                ("both_94", .1, True, False, .94),
+                ("deep", .2, False, False, None),
+                ("deep_98", .2, False, False, .98),
+                ("deep_both_98", .2, True, False, .98),
             ]:
+                water = columns.volume(columns.OUTER) - columns.volume(columns.interior(depth))
                 # Proxy tankage charge on the whole filled volume, including mobile fuel.
-                liquid = JACKET_T*jacket + BAND_T*retained
-                packaging = .05 * (JACKET_T*jacket + BAND_T*sleeve)
+                liquid = water + BAND_T*retained
+                packaging = .05 * (water + BAND_T*sleeve)
                 reserve = 0 if recovery is None else makeup(recovery)
                 spec = model.load()
                 spec["mission"].update(cruise_c=speed, acceleration_g=.1)
@@ -58,6 +75,8 @@ def compare():
                 yield dict(nose_m=d, cruise_c=speed, trapped_cells=cells, case=name,
                            retained_liquid_t=liquid, container_t=packaging, makeup_t=reserve,
                            relocated_fuel_t=BAND_T if sleeve and not retained else 0,
+                           draw_years=last_draw_years(spec,result) if sleeve and not retained else None,
+                           onboard_years=result["onboard_years"],
                            launch_t=result["phases"]["departure"]["mass_t"],
                            brake_fluid_t=fluid, fixed_margin_t=result["additional_fixed_t"],
                            working_margin_m3=result["working_margin_m3"],

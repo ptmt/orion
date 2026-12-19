@@ -10,8 +10,11 @@ from mathutils import Vector, Matrix
 
 args = sys.argv[sys.argv.index('--')+1:]
 root = Path(args[0]).resolve()
+deep = '--20cm' in args
 out = root / 'docs/evidence/habitat-h2'
 models = root / 'models/habitat-h2'
+if deep:
+    out = out / '20cm'
 for path in [out, models]:
     path.mkdir(parents=True, exist_ok=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -317,49 +320,57 @@ def mess():
     box('Back',0,-4.24,.96,3.89,.2,1.15,cloth,.08)
 
 def shelter():
-    for h in [.05,2.75]:
-        box('Jacket cap',0,2.5,h,6.4,2.7,.1,ice,.005)
+    # Keep the outside, door locations and cot lengths fixed for both liners.
+    t = .2 if deep else .1
+    delta = t - .1
+    for h in [t/2,2.8-t/2]:
+        box('Jacket cap',0,2.5,h,6.4,2.7,t,ice,.005)
     for s in [-1,1]:
-        box('Jacket end',s*3.15,2.5,1.4,.1,2.7,2.6,ice,.005)
-        box('Return',s*2.875,1.2,1.4,.45,.1,2.6,ice,.004,cut=True)
-        for h in [.25,2.55]:
-            box('Jamb',s*2.2,1.2,h,.9,.1,.30,ice,.005,cut=True)
-        box('Closed plug',s*2.2,1.2,1.4,.9,.1,2,ice,.004,cut=True)
+        box('Jacket end',s*(3.2-t/2),2.5,1.4,t,2.7,2.8-2*t,ice,.005)
+        box('Return',s*(2.875-delta/2),1.15+t/2,1.4,.45-delta,t,2.8-2*t,ice,.004,cut=True)
+        for h in [.25+delta/2,2.55-delta/2]:
+            box('Jamb',s*2.2,1.15+t/2,h,.9,t,.30-delta,ice,.005,cut=True)
+        box('Closed plug',s*2.2,1.15+t/2,1.4,.9,t,2,ice,.004,cut=True)
         for h in [.47,1.63]:
-            box('Shelter cot',s*1.94,3.18,h,2.18,.92,.19,alloy,.049)
-            box('Pad',s*1.94,3.18,h+.16,2.12,.88,.17,pearl,.077)
-            box('Pillow',s*2.69,3.18,h+.29,.48,.77,.13,cloth,.057)
+            box('Shelter cot',s*(1.94-delta),3.18,h,2.18,.92,.19,alloy,.049)
+            box('Pad',s*(1.94-delta),3.18,h+.16,2.12,.88,.17,pearl,.077)
+            box('Pillow',s*(2.69-delta),3.18,h+.29,.48,.77,.13,cloth,.057)
             for dx in [-.5,.41]:
-                box('Webbing',s*1.94+dx,3.18,h+.26,.068,.88,.03,red)
-            bar('Cot rail',(s*1.05,2.72,h+.34),(s*2.65,2.72,h+.34),.023,alloy)
-            box('Reading bar',s*1.94,3.676,h+.82,1.78,.047,.05,light)
-        for x in [s*.85,s*3.02]:
-            bar('Berth post',(x,2.74,.1),(x,2.74,2.7),.033,alloy)
+                box('Webbing',s*(1.94-delta)+dx,3.18,h+.26,.068,.88,.03,red)
+            bar('Cot rail',(s*1.05,2.72,h+.34),(s*(2.65-delta),2.72,h+.34),.023,alloy)
+            box('Reading bar',s*(1.94-delta),3.676-delta,h+.82,1.78,.047,.05,light)
+        for x in [s*.85,s*(3.02-delta)]:
+            bar('Berth post',(x,2.74,t),(x,2.74,2.8-t),.033,alloy)
         for h in [.35,2.4]:
-            bar('Aid rail',(s*.21,1.33,h),(s*1.55,1.33,h),.024,rust,True)
+            bar('Aid rail',(s*.21,1.33+delta,h),(s*1.55,1.33+delta,h),.024,rust,True)
         locker(s*4.09,2.05,.94,6)
         locker(s*3.13,-2.61,1.02,4)
-        area((s*1.45,2.13,2.54),(s*1.45,3,.78),1.6,69,(.72,.89,1))
-        box('Medical light',s*1.48,2.04,2.64,2.28,.29,.085,light)
+        area((s*1.45,2.13,2.54-delta),(s*1.45,3,.78),1.6,69,(.72,.89,1))
+        box('Medical light',s*1.48,2.04,2.64-delta,2.28,.29,.085,light)
     for s in [-1,1]:
-        bar('Plug handle',(s*2.50,1.29,1.09),(s*2.50,1.29,1.78),.028,alloy,True)
-        box('Plug centre',s*2.2,1.254,1.4,.78,.02,1.9,mist,.01,cut=True)
+        bar('Plug handle',(s*2.50,1.29+delta,1.09),(s*2.50,1.29+delta,1.78),.028,alloy,True)
+        box('Plug centre',s*2.2,1.26+delta,1.4,.78,.02,1.9,mist,.01,cut=True)
         for h in [.6,2.2]:
-            box('Plug catch',s*2.2,1.284,h,.34,.04,.055,rust,cut=True)
-        box('End panel',s*3.06,2.04,1.45,.065,1.33,2.31,pearl,.024)
+            box('Plug catch',s*2.2,1.284+delta,h,.34,.04,.055,rust,cut=True)
+        box('End panel',s*(3.06-delta),2.04,1.44,.065,1.33,2.31,pearl,.024)
         for j in range(7):
-            box('Vent',s*3.02,1.98,.54+j*.035,.024,.81,.018,ink,.005)
+            box('Vent',s*(3.02-delta),1.98,.54+j*.035,.024,.81,.018,ink,.005)
         for z in [.54,1.7]:
-            box('Medical kit',s*2.53,3.64,z+.48,.43,.15,.28,red)
+            box('Medical kit',s*2.53,3.64-delta,z+.48,.43,.15,.28,red)
             for w,h in [(.15,.047),(.047,.15)]:
-                box('Aid mark',s*2.53,3.56,z+.48,w,.01,h,white,.002)
-    box('Jacket wall',0,1.2,1.4,3.50,.1,2.6,ice,.005,cut=True)
-    box('Jacket wall',0,3.8,1.4,6.2,.1,2.6,ice,.005)
-    locker(0,3.37,1.32,6)
-    screen(0,2.98,1.47,1.29,.74,'04    /    MEDICAL')
-    box('Patch',0,2.99,2.15,.42,.04,.42,red)
+                box('Aid mark',s*2.53,3.56-delta,z+.48,w,.01,h,white,.002)
+    box('Jacket wall',0,1.15+t/2,1.4,3.50,t,2.8-2*t,ice,.005,cut=True)
+    box('Jacket wall',0,3.85-t/2,1.4,6.4-2*t,t,2.8-2*t,ice,.005)
+    before = set(col.objects)
+    locker(0,3.37-delta,1.32,6)
+    if deep:
+        for part in set(col.objects)-before:
+            part.scale.z *= .90
+            part.location.x = floor-1.4 + (part.location.x-floor+1.4)*.90
+    screen(0,2.98-delta,1.47,1.29,.74,'04    /    MEDICAL')
+    box('Patch',0,2.99-delta,2.15,.42,.04,.42,red)
     for w,h in [(.29,.084),(.084,.29)]:
-        box('Aid',0,2.959,2.15,w,.018,h,white,.004)
+        box('Aid',0,2.959-delta,2.15,w,.018,h,white,.004)
     box('Care bench',0,-3.65,.73,2.32,1,.26,pearl)
     box('Pedestal',0,-3.65,.31,.74,.72,.62,alloy)
 
@@ -438,8 +449,10 @@ sc.render.resolution_x=1440
 sc.render.resolution_y=900
 sc.render.image_settings.file_format='PNG'
 bpy.context.preferences.filepaths.save_version=0
-bpy.ops.wm.save_as_mainfile(filepath=str(models/'Orion-H2.blend'),compress=True)
+bpy.ops.wm.save_as_mainfile(filepath=str(models/('Orion-H2-20cm.blend' if deep else 'Orion-H2.blend')),compress=True)
 for cam,name,w,h in [(section,'section',1280,1600),(galley,'mess',1440,900),(med,'shelter',1440,900),(pilot,'flight',1440,900),(cabin,'cabin',1440,900)]:
+    if deep and cam != med:
+        continue
     if 'quick' in args:
         sc.render.resolution_percentage=42
         sc.cycles.samples=3
@@ -469,7 +482,7 @@ for i in groups:
     assert all((v is None)==(i<5) for v in openings)
     surfaces.append(dict(deck=i+1,name=decks[i],floor_x_m=round(walk,4),
                          trunk_centres_open=[v is None for v in openings]))
-result = dict(decks=surfaces, departure_down='+X', braking_down='-X',
+result = dict(water_depth_m=.2 if deep else .1, decks=surfaces, departure_down='+X', braking_down='-X',
               coast_down=None,trunk_y_m=[-2.2,2.2],trunk_width_depth_m=[1.24,1.50],
               shelter_bounds_m=[[29.5,32.3],[-3.2,3.2],[1.15,3.85]],
               plug_centres_y_m=[-2.2,2.2],plug_x_m=[29.9,31.9],

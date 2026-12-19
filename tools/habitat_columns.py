@@ -10,7 +10,11 @@ else:
     import ship_model as model
 
 OUTER = ((29.5, 32.3), (-3.2, 3.2), (1.15, 3.85))
-INNER = tuple((a+.1, b-.1) for a,b in OUTER)
+def interior(depth):
+    return tuple((a+depth,b-depth) for a,b in OUTER)
+
+
+INNER = interior(.1)
 DOORS = tuple(((29.9, 31.9), (y-.45, y+.45), (1.15, 1.25)) for y in (-2.2, 2.2))
 BAND = (20.5, 37.6, 6.8, 6.9)
 
@@ -91,6 +95,10 @@ def directions(n):
 def samples():
     for deck in range(6):
         yield f"D{deck+1}", (21.9+3*deck, 0, 2.5)
+    # Torso points above the four pads, common to both jacket layouts.
+    for y in (-1.84, 1.84):
+        for h in (.99, 2.15):
+            yield f"cot_{y}_{h}", (32.3-h, y, 3.18)
     for i, y in enumerate([-2.2, 2.2]):
         for j, z in enumerate([1.55, 3.45]):
             yield f"D4_{i+1}_{j+1}", (30.9, y, z)
@@ -99,14 +107,20 @@ def samples():
 def compare(n):
     tanks = list(tank_capsules())
     for name,p in samples():
-        aft = side = side10 = closed = opened = gap = 0
+        aft = side = side10 = closed = opened = gap = deep = deep_open = 0
+        thick = interior(.2)
+        plugs = [(a,b,(1.15,1.35)) for a,b,_ in DOORS]
         for v in directions(n):
             if v[0] > 0 and any(intersects(p,v,c) for c in tanks):
                 aft += 1
             path = band_path(p,v)
             side += path > 0
             side10 += path >= .1-1e-10
-            water = chord(p,v,OUTER)-chord(p,v,INNER)
+            total = chord(p,v,OUTER)
+            water = total-chord(p,v,INNER)
+            full = total-chord(p,v,thick)
+            deep += full >= .2-1e-10
+            deep_open += full - sum(chord(p,v,d) for d in plugs) >= .2-1e-10
             closed += water >= .1-1e-10
             unsealed = water - sum(chord(p,v,door) for door in DOORS)
             opened += unsealed >= .1-1e-10
@@ -115,7 +129,8 @@ def compare(n):
                    **{key:round(100*count/n, 4) for key,count in [
                        ("aft_tank_hit_pct",aft), ("band_hit_pct",side),
                        ("band_10cm_pct",side10), ("water_closed_10cm_pct",closed),
-                       ("water_open_10cm_pct",opened), ("water_open_zero_pct",gap)]})
+                       ("water_open_10cm_pct",opened), ("water_open_zero_pct",gap),
+                       ("water_closed_20cm_pct",deep), ("water_open_20cm_pct",deep_open)]})
 
 
 if __name__ == "__main__":
