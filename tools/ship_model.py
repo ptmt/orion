@@ -5,7 +5,8 @@ import csv
 import json
 import sys
 from copy import deepcopy
-from math import atanh, expm1, isfinite, sqrt
+from dataclasses import dataclass
+from math import atanh, cos, expm1, isfinite, radians, sqrt
 from pathlib import Path
 
 if __package__:
@@ -72,7 +73,39 @@ def validate(spec):
     return missing
 
 
-def solve(spec, *, measured_sky=None):
+@dataclass(frozen=True)
+class ForeBrake:
+    """Independent forward outlets, axial proper deceleration, no aft disk."""
+
+    axial_g: float
+    cant_deg: float
+
+    def __post_init__(self):
+        if not (isfinite(self.axial_g) and self.axial_g > 0 and 0 <= self.cant_deg < 90):
+            raise ValueError("invalid braking acceleration or cant")
+
+
+def trajectory(m, brake_g):
+    """Two constant proper acceleration legs and any remaining coast."""
+    b = m["cruise_c"]
+    inv_gamma = sqrt(1 - b * b)
+    scale = C / YEAR / 9.80665
+    distance = scale * b * b / (inv_gamma * (1 + inv_gamma))
+    outbound = distance / m["acceleration_g"]
+    inbound = distance / brake_g
+    coast = m["distance_ly"] - outbound - inbound
+    time = scale * atanh(b)
+    return dict(
+        departure_ly=outbound,
+        brake_ly=inbound,
+        coast_ly=coast,
+        departure_years=time / m["acceleration_g"],
+        brake_years=time / brake_g,
+        coast_years=max(0, coast) * inv_gamma / b,
+    )
+
+
+def solve(spec, *, measured_sky=None, fore_brake=None):
     missing = validate(spec)
     m, h, d = spec["mission"], spec["hull"], spec["drive"]
     store = spec["nonmagnetic_cartridges"]
@@ -91,12 +124,15 @@ def solve(spec, *, measured_sky=None):
     hull = frame.screen(q, "braced-Al10")
     a = 9.80665 * m["acceleration_g"]
     b = m["cruise_c"]
-    inv_gamma = sqrt(1 - b * b)
-    burn_distance = 2 * C / a / YEAR * b * b / (inv_gamma * (1 + inv_gamma))
-    coast = m["distance_ly"] - burn_distance
-    if coast < -1e-10:
+    brake_g = fore_brake.axial_g if fore_brake else m["acceleration_g"]
+    projection = cos(radians(fore_brake.cant_deg)) if fore_brake else 1
+    legs = trajectory(m, brake_g)
+    if legs["coast_ly"] < -1e-10:
+        burn_distance = legs["departure_ly"] + legs["brake_ly"]
         raise ValueError(f"two burns require {burn_distance:.3f} ly")
-    years = 2 * C / a / YEAR * atanh(b) + max(0, coast) * sqrt(1 - b * b) / b
+    years = sum(v for key, v in legs.items() if key.endswith("_years"))
+    if fore_brake and measured_sky is None:
+        raise ValueError("supply sky measurements without the aft disk")
 
     # Constant coefficient per tonne remaining at cutoff, including trapped fluid.
     beta = d["exhaust_c"]
@@ -104,13 +140,16 @@ def solve(spec, *, measured_sky=None):
     energy = (gamma * beta) ** 2 / (gamma + 1)
     k = energy / d["jet_efficiency"]
     exponent = atanh(b) * (1 + k) / (gamma * beta)
-    burn_growth = expm1(exponent)
-    trip_growth = expm1(2 * exponent)
-    R = 1 + burn_growth
+    burn_growth = expm1(exponent / projection)
+    trip_growth = expm1(exponent + exponent / projection)
     w = trip_growth / (1 + k)
     am = w * k / 2
-    thrust = R**2 * a / 1000  # MN per cutoff tonne
-    jet = thrust * C * energy / (gamma * beta) / 1e6  # TW per cutoff tonne
+    thrust = (1 + trip_growth) * a / 1000  # MN per cutoff tonne
+    brake_axial = (1 + burn_growth) * 9.80665 * brake_g / 1000
+    brake_total = brake_axial / projection
+    frame_force = max(thrust, brake_axial)
+    installed = thrust + brake_total if fore_brake else thrust
+    tw_per_mn = C * energy / (gamma * beta) / 1e6
     trapped = q["capacity"] * h["trapped_cells"] / 24
 
     # Only the radiation shielding system is assigned a magnetic cold stage.
@@ -129,7 +168,7 @@ def solve(spec, *, measured_sky=None):
 
     volumes = [d["required_engine_bay_m3"], store["required_combined_source_bay_m3"]]
     fixed = {
-        "reference_dry": hull["dry_t"],
+        "reference_dry": hull["dry_t"] - (hull["disk_t"] if fore_brake else 0),
         "other": h["extra_retained_t"],
         "stores": h["extra_stores_t"],
         "radiation_magnets": shield["extra_system_t"],
@@ -144,7 +183,7 @@ def solve(spec, *, measured_sky=None):
             else known(warm) * thermal["extra_cooling_t_per_warm_MW"] / 1000
         ),
     }
-    engine_gain = thrust * (d["extra_engine_t_per_MN"] or 0)
+    engine_gain = installed * (d["extra_engine_t_per_MN"] or 0)
     storage_gain = am * (store["extra_storage_kg_per_t_antimatter"] or 0) / 1000
     gain = engine_gain + storage_gain
     base = known(fixed.values()) + trapped
@@ -153,6 +192,7 @@ def solve(spec, *, measured_sky=None):
         length_m=q["L"],
         unpriced_or_unknown=missing,
         onboard_years=years,
+        legs=legs,
         person_days=m["crew"] * 365.25 * m["stores_years"],
         fixed_mass_t=fixed,
         trapped_t=trapped,
@@ -195,14 +235,18 @@ def solve(spec, *, measured_sky=None):
     ]:
         fluid = growth * final / (1 + k)
         mass = (1 + growth) * final
-        force = mass * a / 1000 if name != "coast" else 0
-        tw = force * C * energy / (gamma * beta) / 1e6
+        braking = name in ("brake_onset", "before_cutoff")
+        acceleration = brake_g * 9.80665 if braking else a
+        force = mass * acceleration / 1000 if name != "coast" else 0
+        total = force / projection if braking else force
+        tw = total * tw_per_mn
         phases[name] = dict(
             mass_t=mass,
             working_t=fluid + trapped,
             antimatter_t=fluid * k / 2,
             partner_t=fluid * k / 2,
             thrust_MN=force,
+            total_engine_MN=total,
             jet_TW=tw,
             source_TW=tw / d["jet_efficiency"],
             nonjet_TW=tw * (1 / d["jet_efficiency"] - 1),
@@ -211,7 +255,7 @@ def solve(spec, *, measured_sky=None):
     # A numerical solution can exceed the installed ship. Never add virtual tanks.
     limits = {
         "working_fluid": (q["capacity"] - trapped) / w,
-        "ideal_frame_2x": hull["euler_MN"] / (2 * thrust),
+        "ideal_frame_2x": hull["euler_MN"] / (2 * frame_force),
     }
     heat = {}
     for state, capacity, phase in [
@@ -227,7 +271,7 @@ def solve(spec, *, measured_sky=None):
         )
         if ppm > 0:
             limits[state] = (capacity - hot) / (
-                ppm * (jet if state == "departure" else jet / R)
+                ppm * tw_per_mn * (thrust if state == "departure" else brake_total)
             )
     ceiling = min(limits.values())
     failures = [key for key, limit in limits.items() if final > limit + 1e-8]
@@ -259,12 +303,12 @@ def solve(spec, *, measured_sky=None):
         phases=phases,
         working_capacity_m3=q["capacity"],
         working_margin_m3=q["capacity"] - trapped - w * final,
-        ideal_frame_ratio=hull["euler_MN"] / (thrust * final),
+        ideal_frame_ratio=hull["euler_MN"] / (frame_force * final),
         hot=heat,
         cutoff_limits_t=limits,
         additional_fixed_t=ceiling * (1 - gain) - base,
         additional_engine_only_t_per_MN=(
-            None if extra_gain is None else extra_gain / thrust
+            None if extra_gain is None else extra_gain / installed
         ),
         additional_storage_only_kg_per_t=(
             None if extra_gain is None else 1000 * extra_gain / am
