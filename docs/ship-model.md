@@ -57,7 +57,7 @@ The minimum of the tank, ideal frame and selected hot-loop mass ceilings limits 
 
 The frame target of two comes from the [structural comparison](r5-frame-audit.md) and assumes full rail participation. At half participation Ø19.5 already falls to 2.002 before further mass. The solver holds the measured tank and radiator geometry fixed. Widening, moving equipment, changing the drive path or adding fins requires new geometry checks. A bay volume comparison cannot verify placement.
 
-For Ø19, spending every spare tonne on just the engine would allow 2.077 additional t/MN. Spending it all on just storage would allow 11.998 kg/t of antimatter. As an arithmetic test, set the two coefficients to 1 and 5 respectively. Departure rises from 4,920.24 to 4,994.56 t and the remaining fixed allowance falls to **1.04 t**. Neither coefficient represents actual hardware.
+For Ø19, spending every spare tonne on just the engine would allow 2.077 additional t/MN. Spending it all on just storage would allow 11.998 kg/t of antimatter. As an arithmetic test, set the two coefficients to 1 and 5 respectively. Departure rises from 4,920.24 to 4,994.56 t and the remaining fixed allowance falls to **1.04 t**. Neither coefficient represents actual hardware. The [drive fit](drive-fit.md) reruns this trial with separate source sleeves and new sky measurements for an open aft disk.
 
 The [full reverse-shadow check](r5-reverse-screen-budget.md) uses the same solver with a larger aft disk charged as extra fixed mass. Both positive-headroom candidates fail that variant before the radiator sky view is recalculated.
 

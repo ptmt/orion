@@ -7,7 +7,7 @@ Next, fit the drive and source against the [input register](ship-inventory.md) a
 ### First · mass, power and heat
 
 - [x] **[Inventory the missing inputs](ship-inventory.md).** Give each unknown a unit, source or explicit fictional assumption, and optimistic, nominal and pessimistic values where defensible. Leave unsupported values open. Reconcile additions with the [existing dry mass](r5-frame-audit.md) to avoid double counting.
-- [ ] **Fit the drive and source.** Budget the engine, thrust frame, conversion efficiency and exhaust clearance. Reserve separate space for fictional nonmagnetic cartridges and their ordinary-matter partner. Track storage hardware, standby power, heat and redundancy.
+- [ ] **Fit the drive and source.** [The first Blender fit](drive-fit.md) clears a trial exhaust opening but leaves the mount disconnected and reverse protection open. Budget the engine, thrust frame, conversion efficiency and exhaust clearance. Reserve separate space for fictional nonmagnetic cartridges and their ordinary-matter partner. Track storage hardware, standby power, heat and redundancy.
 - [ ] **Verify working-fluid isolation.** Fit tanks, supports, pumps, valves and feeds. Show what a single failure can strand and rerun the independent-cell and shared-slot cases through braking.
 - [ ] **Size radiation protection.** Account for shield magnets, cold reserves, refrigeration and switching loads independently of cartridge storage. Track charged particles, neutral debris and secondary radiation separately.
 - [ ] **Weigh H1 and its supplies.** Locate the pressure shell, equipment, life support, food, water, waste and spares for four crew over the 15-year planning case. Track where retained mass moves.
