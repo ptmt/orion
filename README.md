@@ -23,6 +23,8 @@ With one trapped cell, the Ø19 × 115 m trial has **10.2 t** of additional fixe
 
 **Reverse-brake check:** a full aft disk that also shadows the forward disk at 1° consumes more than either allowance. The [mass-only screen](docs/r5-reverse-screen-budget.md) leaves Ø19 and Ø19.5 short by 20.1 t and 7.1 t respectively, before adding drive or source hardware.
 
+**[Braking without a flip](docs/fore-drive.md)** compares smaller fore engines behind the nose shield. The 20° trial starts braking at 0.05 g and throttles back at 0.10 g. It clears the 0.50c single-cell screen on Ø19 and Ø19.5, with mounts and feeds still open.
+
 ### Structure and exterior
 
 **Structural study.** The [frame and backlog review](docs/r5-frame-audit.md) compares 60 frame and hull combinations. Charging a trial braced frame and reverse disk leaves the Ø17 × 115 m layout 232 m³ short for one trapped cell. A separate Ø19 × 115 m trial recovers 44.6 m³ under ideal assumptions. Neither clears a shared-slot failure or establishes structural integrity.

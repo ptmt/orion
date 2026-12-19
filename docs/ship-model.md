@@ -22,6 +22,8 @@ See the [17-input register and dry mass reconciliation](ship-inventory.md) befor
 
 Every `null` is an unknown. The output lists them. The 17 unknown inputs in the default file receive no incremental mass or load charge. The resulting demands are optimistic. A null margin means the budget is incomplete. A known load exceeding a supplied capacity fails even with other loads missing. Electrical input and total rejected heat are distinct entries. Include dissipated electrical power in the appropriate thermal input once. Supply and cooling mass coefficients apply to known demand, with any spare hardware charged separately.
 
+The [nose-forward variant](fore-drive.md) uses separate departure and braking mass ratios and engine ratings. The straight control below remains the default.
+
 ## The equation
 
 Let **M** be the mass remaining at cutoff, including trapped fluid. Use tonnes, a 1 t/m³ working-fluid proxy and the [straight propulsion ledger](r5-propellant-budget.md). For cruise speed b and exhaust speed v in units of c, efficiency η and proper acceleration a in m/s²:
