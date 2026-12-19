@@ -21,6 +21,15 @@ Next, check isolation and source delivery on the [twin-header trial](fore-pickup
 - [ ] **Build an interactive dashboard.** Let a reader edit assumptions and compare mass, thrust, heat and fault margins. Display unknowns and reproduce the command-line results for the same inputs.
 - [ ] **Drive Blender from the same model.** Generate the engineering cutaway, H1 interior and cinematic exterior from shared dimensions. Change one input and verify the resulting geometry, guarded clearances, radiator views and solver inputs agree.
 
+### Crew views and exterior maintenance
+
+Use the [camera and robot trial](cameras.md) as a starting point. Keep the 15-year planning case and record which assumptions change the result.
+
+- [ ] **Find the smallest useful camera layout.** Compare 24, 36 and 48 fixed units on the same 115 m mesh with four science instruments held constant. Map lines of sight, pixels across each service target and blind zones. Repeat after losing one camera and then a shared power or data branch. Flag any critical exchange that loses its independent second view.
+- [ ] **Test the rooms under failure.** Compare a dark panel, live exterior and simulated daylight for glare, comfort and task errors. Freeze a feed, cut wireless access and isolate the crew network. Verify that crew recognize stale imagery and reach independent controls from the shelter. Repeat with gravity reversed. Measure panel power and heat at day and night settings.
+- [ ] **Size the maintenance fleet.** Compare patrol and on-demand inspection with 14 robots and smaller fleets. Sweep failure rates, travel and recharge times, spare consumption and a blocked rail. Report repair delays, unavailable camera hours and stranded jobs. Demonstrate a cartridge exchange and disabled robot recovery under both thrust directions. Test rear shield access separately for continuous coverage.
+- [ ] **Charge the installation to the ship.** Include panels, cameras, processors, wiring, robots, docks, transfer lock, rails and spares in the [inventory](ship-inventory.md). Check penetrations, peak bandwidth, standby and repair power, waste heat and remaining mass margin before selecting counts.
+
 ### Then · verify the mission
 
 - [ ] **Simulate the complete flight.** Track mass, center of gravity, trim, temperatures, equipment degradation and reserves over time. Inject individual and shared failures at different phases. Report whether each case can stop at the destination and identify the first unmet requirement.

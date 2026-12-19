@@ -3,7 +3,7 @@
   "segments": [
     {
       "deck": 6,
-      "name": "Life support & repair",
+      "name": "Camera repair & life support",
       "start": 1,
       "room_frames": 134,
       "end": 278
@@ -38,7 +38,7 @@
     },
     {
       "deck": 1,
-      "name": "Flight deck",
+      "name": "Focus room",
       "start": 2014,
       "room_frames": 192,
       "end": 2205

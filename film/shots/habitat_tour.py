@@ -11,12 +11,15 @@ out = Path(args[0]).resolve()
 out.mkdir(parents=True, exist_ok=True)
 scene = bpy.context.scene
 fps = 24
-names = {6:'Life support & repair', 5:'Exercise & hygiene', 4:'Medical shelter',
-         3:'Galley & lounge', 2:'Private quarters', 1:'Flight deck'}
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+from habitat_fit import refit
+refit()
+names = {6:'Camera repair & life support', 5:'Exercise & hygiene', 4:'Medical shelter',
+         3:'Galley & lounge', 2:'Private quarters', 1:'Focus room'}
 # Time, lateral position, distance from shaft, yaw, pitch, focal length.
 # The same local frame is used by render_habitat_h2. Angles in degrees.
 rooms = {
- 6: [(0,-.82,1.06,5,-11,19),(2.7,-1.76,1.28,38,-11,19),
+ 6: [(0,-.82,1.06,14,-19,19),(2.7,-1.76,1.28,44,-14,19),
      (5.6,-2.20,.14,18,-6,18)],
  5: [(0,-2.20,.14,-5,-6,18),(2.3,-1.97,-.19,-39,-4,17),
      (4.4,-2.38,.68,8,-13,17),(6.8,-2.68,1.23,57,-8,18),
@@ -27,13 +30,13 @@ rooms = {
      (14,-2.2,.14,0,-4,18)],
  3: [(0,-2.2,.14,0,-5,18),(2.6,-2.25,2.13,18,-11,22),
      (5.4,-2.96,1.14,52,-10,19),(7.6,-3.56,.19,98,-7,18),
-     (10.4,-3.56,-1.29,129,-11,19),(12.8,-3.50,.30,65,-6,18),
+     (10.4,-3.56,-1.29,151,1,19),(12.8,-3.50,.30,65,-6,18),
      (15.5,-2.2,.14,6,-4,18)],
- 2: [(0,-2.2,.14,0,-5,18),(2.2,-2.44,1.79,4,-12,17),
-     (4.9,-2.47,1.61,35,-14,19),(7.6,-2.42,1.51,20,-7,18),
+ 2: [(0,-2.2,.14,0,-5,18),(2.2,-2.44,1.79,9,6,17),
+     (4.9,-2.47,1.61,29,-5,19),(7.6,-2.42,1.51,20,-7,18),
      (9.7,-2.2,.14,0,-4,18)],
  1: [(0,-2.2,.14,0,-6,18),(2.4,-2.62,1.23,49,-7,20),
-     (5.7,-.54,1.61,19,-7,20),(8,0,1.70,0,-4,22)],
+     (5.7,-.54,1.61,19,-7,20),(8,-.81,1.33,15,-5,17)],
 }
 # Use the port through-route with its fall bars and medical plug stowed
 # off set. Ladder rungs remain visible. The opposite trunk is unchanged.
@@ -102,7 +105,7 @@ def pose(deck,t):
     duration = keys[-1][0]
     if t <= duration:
         u,v,yaw,pitch,lens = interpolate(keys,t)
-        rise = bob = 0
+        rise = .18*smooth(t/duration) if deck == 1 else 0
     else:
         f = (t-duration)/6
         lift = smooth(min(1,max(0,(f-.14)/.72)))
@@ -178,7 +181,7 @@ scene.render.image_settings.file_format='JPEG'
 scene.render.image_settings.quality=96
 scene.display.render_aa='8'
 sh=scene.display.shading
-sh.color_type='MATERIAL'
+sh.color_type='TEXTURE'
 sh.light='STUDIO'
 sh.show_cavity=True
 sh.cavity_type='WORLD'

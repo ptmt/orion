@@ -2,16 +2,18 @@
 
 [Watch the continuous tour](../references/Orion-Habitat-Tour.mp4) · [Animated Blender scene](../models/habitat-tour/Orion-Ascent.blend) · [Camera checks](../models/habitat-tour/timeline.json)
 
-Start at the life support workbench, climb 15 m toward the nose and finish at the flight consoles. The camera looks up through each opening, with a slight side-to-side shift as the climber changes hands. The labeled MP4 includes six chapters, synthetic machinery ambience and rung contacts. The editable scene contains the camera move and landing signs. Open the **Ascent** camera and play the timeline.
+Start at the camera repair bench, climb 15 m toward the nose and finish among three quiet desks overlooking a simulated lake. The camera looks up through each opening, with a slight side-to-side shift as the climber changes hands. The labeled MP4 includes six chapters, synthetic machinery ambience and rung contacts. The editable scene contains the camera move and landing signs. Open the **Ascent** camera and play the timeline.
 
 | Chapter | Time | View |
 |---|---:|---|
-| D6 | 00:00 | Life support and repair bench |
-| D5 | 00:12 | Exercise stations and the closed hygiene pod |
+| D6 | 00:00 | Camera cartridges and optics tester beside life support |
+| D5 | 00:12 | Treadmills facing simulated orbital views |
 | D4 | 00:27 | Shelter berths and medical console |
-| D3 | 00:47 | Galley, four-seat table and lounge |
-| D2 | 01:08 | One representative private cabin |
-| D1 | 01:24 | Flight deck |
+| D3 | 00:47 | Galley, four-seat table and panoramic lounge window |
+| D2 | 01:08 | Private cabin with a lake view above the bunk |
+| D1 | 01:24 | Focus room, wired docks and covered backup terminal |
+
+The [tour refit](shots/habitat_fit.py) adds the furniture and packs simulated views into the scene. The [camera study](../docs/cameras.md) describes the proposed live feeds and robotic maintenance.
 
 This is a Blender Workbench motion preview under departure gravity. It follows one person’s viewpoint through the [D2–D4 detailed set](../docs/deck-briefs.md) with no visible avatar. The +Y trunk gates and matching medical plug are hidden for passage. The shaft and other plug remain in the scene. The camera path clears the visible mesh surfaces by at least 0.21 m at the sampled frames. Straight segments between samples have no detected surface crossings. Body clearance, fall protection and operating the closures still need separate tests.
 

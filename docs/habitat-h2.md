@@ -6,6 +6,8 @@
 
 ![Six decks stacked nose to stern around a central spine, with two ladder trunks](evidence/habitat-h2/section.png)
 
+The [room tour](../film/README.md#habitat-ascent) tests a later [focus room and virtual windows](cameras.md) in this envelope. The plans and stills below retain the original flight consoles for comparison.
+
 ## Which way is down?
 
 The Ø12 × 22 m H1 exterior stays fixed. H2 uses 18 m of its barrel for six 3 m levels. A 200 mm slab allowance leaves 2.80 m before fittings. The tapered end transitions, ports and external hatches remain outside the room model. The cutaway hides foreground panels, gates and some fixtures. The [full floor plans](evidence/habitat-h2/plans.png) cut the editable scene 2 m above each departure floor.
