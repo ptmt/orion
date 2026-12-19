@@ -1,0 +1,73 @@
+{
+  "fps": 24,
+  "segments": [
+    {
+      "deck": 6,
+      "name": "Life support & repair",
+      "start": 1,
+      "room_frames": 134,
+      "end": 278
+    },
+    {
+      "deck": 5,
+      "name": "Exercise & hygiene",
+      "start": 279,
+      "room_frames": 218,
+      "end": 640
+    },
+    {
+      "deck": 4,
+      "name": "Medical shelter",
+      "start": 641,
+      "room_frames": 336,
+      "end": 1120
+    },
+    {
+      "deck": 3,
+      "name": "Galley & lounge",
+      "start": 1121,
+      "room_frames": 372,
+      "end": 1636
+    },
+    {
+      "deck": 2,
+      "name": "Private quarters",
+      "start": 1637,
+      "room_frames": 233,
+      "end": 2013
+    },
+    {
+      "deck": 1,
+      "name": "Flight deck",
+      "start": 2014,
+      "room_frames": 192,
+      "end": 2205
+    }
+  ],
+  "stowed": [
+    "Gate proxy",
+    "Gate proxy.001",
+    "Gate proxy.002",
+    "Gate proxy.006",
+    "Gate proxy.007",
+    "Gate proxy.008",
+    "Gate proxy.012",
+    "Gate proxy.013",
+    "Gate proxy.014",
+    "Gate proxy.018",
+    "Gate proxy.019",
+    "Gate proxy.020",
+    "Closed plug",
+    "Plug handle",
+    "Plug centre",
+    "Plug catch",
+    "Plug catch.001",
+    "Plug status",
+    "LATCHED",
+    "Gate proxy.024",
+    "Gate proxy.025",
+    "Gate proxy.026"
+  ],
+  "min_clearance_m": 0.21217453479766846,
+  "contacts": []
+}

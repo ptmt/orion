@@ -27,6 +27,8 @@ With one trapped cell, the Ø19 × 115 m trial has **10.2 t** of additional fixe
 
 ### Six-deck interior
 
+**[Watch the room tour](references/Orion-Habitat-Tour.mp4)** · [Chapter times and animated Blender camera](film/README.md#habitat-ascent). Climb from the D6 service deck to D1 in one continuous first-person shot.
+
 [Three rooms in detail](docs/deck-briefs.md) · [NASA photos and design briefs](docs/deck-briefs.md#d2--a-room-to-come-back-to) · [Five rendered views](docs/deck-briefs.md#blender-review) · [Editable D2–D4 scene](models/deck-briefs/Orion-D2-D4.blend)
 
 [H2 deck plans, rooms and shielding study](docs/habitat-h2.md) · [Editable 20 cm shelter variant](models/habitat-h2/Orion-H2-20cm.blend) · [Galley](docs/evidence/habitat-h2/mess.png) · [Private cabin](docs/evidence/habitat-h2/cabin.png)

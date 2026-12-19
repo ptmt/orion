@@ -1,3 +1,31 @@
+# Habitat ascent
+
+[Watch the continuous tour](../references/Orion-Habitat-Tour.mp4) · [Animated Blender scene](../models/habitat-tour/Orion-Ascent.blend) · [Camera checks](../models/habitat-tour/timeline.json)
+
+Start at the life support workbench, climb 15 m toward the nose and finish at the flight consoles. The camera looks up through each opening, with a slight side-to-side shift as the climber changes hands. The labeled MP4 includes six chapters, synthetic machinery ambience and rung contacts. The editable scene contains the camera move and landing signs. Open the **Ascent** camera and play the timeline.
+
+| Chapter | Time | View |
+|---|---:|---|
+| D6 | 00:00 | Life support and repair bench |
+| D5 | 00:12 | Exercise stations and the closed hygiene pod |
+| D4 | 00:27 | Shelter berths and medical console |
+| D3 | 00:47 | Galley, four-seat table and lounge |
+| D2 | 01:08 | One representative private cabin |
+| D1 | 01:24 | Flight deck |
+
+This is a Blender Workbench motion preview under departure gravity. It follows one person’s viewpoint through the [D2–D4 detailed set](../docs/deck-briefs.md) with no visible avatar. The +Y trunk gates and matching medical plug are hidden for passage. The shaft and other plug remain in the scene. The camera path clears the visible mesh surfaces by at least 0.21 m at the sampled frames. Straight segments between samples have no detected surface crossings. Body clearance, fall protection and operating the closures still need separate tests.
+
+### Reproduce the tour
+
+Use Blender 5.2, Python 3 with Pillow, FFmpeg and ffprobe from the repository root. The camera script writes the scene, timeline and 2,205 frames under the output directory. Add `--preview` after the output directory for a reduced one-frame-per-second inspection using a separate scratch folder.
+
+```sh
+B=${B:-blender}
+"$B" -b models/deck-briefs/Orion-D2-D4.blend --python-exit-code 1 \
+  -P film/shots/habitat_tour.py -- renders/tour
+python3 film/encode_tour.py renders/tour references/Orion-Habitat-Tour.mp4
+```
+
 # Flyby 04
 
 Watch Orion pass the stationary camera · 32 seconds · 24 fps · silent
