@@ -1,8 +1,10 @@
 # Orion R5: drive architecture and thermal gate
 
-**Fictional premise:** sealed, replaceable energy cartridges can store and meter antimatter over the mission. Do not equate this to scaling a laboratory trap. The cartridge mass, standby power, coolant load, lifetime, fault response and storage temperature are open allocations. Cold reserve shielding coils are a different subsystem and cannot be booked as cartridge refrigeration. Independent isolation is a requirement, not proof that loss of power is benign.
+**Fictional premise:** sealed, replaceable nonmagnetic energy cartridges can store and meter antimatter over the mission. Do not equate this to scaling a laboratory trap. The cartridge mass, standby power, coolant load, lifetime, fault response and storage temperature are open allocations. Cold reserve shielding coils are a different subsystem and cannot be booked as cartridge refrigeration. Independent isolation is a requirement, not proof that loss of power is benign.
 
 In real experiments, CERN's [BASE transport trap](https://home.cern/press/media-kits/antimatter-transportation-media-kit/) confines small populations of charged antiprotons with electric and magnetic fields in vacuum. Neutral antihydrogen is different: [ALPHA](https://alpha.web.cern.ch/2-trapping-antihydrogen/) uses its weak magnetic moment and very cold atoms. Neither is evidence for mission-scale storage. Do not specify operating field, storage density, stockpile or containment hardware from these precedents.
+
+The [ship model](ship-model.md) carries separate entries for cartridge storage, drive mass, shield cooling and electrical supply.
 
 ## Keep the engine separate from the energy source
 

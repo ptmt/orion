@@ -1,0 +1,46 @@
+{
+  "mission": {
+    "crew": 4,
+    "stores_years": 15,
+    "distance_ly": 4.37,
+    "cruise_c": 0.50,
+    "acceleration_g": 0.10
+  },
+  "hull": {
+    "nose_diameter_m": 19,
+    "length_m": 115,
+    "trapped_cells": 1,
+    "extra_retained_t": 0,
+    "extra_stores_t": null,
+    "unallocated_bay_m3": null
+  },
+  "drive": {
+    "exhaust_c": 0.65,
+    "jet_efficiency": 0.50,
+    "extra_engine_t_per_MN": null,
+    "required_engine_bay_m3": null
+  },
+  "nonmagnetic_cartridges": {
+    "extra_storage_kg_per_t_antimatter": null,
+    "required_combined_source_bay_m3": null,
+    "standby_electric_kW": null,
+    "warm_rejection_kW": null
+  },
+  "radiation_shield_magnets": {
+    "extra_system_t": null,
+    "cold_load_W": null,
+    "electric_W_per_cold_W": null
+  },
+  "thermal": {
+    "hot_base_MW": 5,
+    "deposition_ppm_of_jet": 0.25,
+    "other_warm_kW": null,
+    "warm_capacity_kW": null,
+    "extra_cooling_t_per_warm_MW": null
+  },
+  "power": {
+    "other_electric_kW": null,
+    "continuous_supply_kW": null,
+    "extra_supply_t_per_electric_MW": null
+  }
+}
