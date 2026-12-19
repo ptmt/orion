@@ -1,4 +1,31 @@
-# R1: open checks
+# Orion engineering roadmap
+
+## Ship model
+
+Start with the [17 unknown inputs](../ship_model.json) and the [thermal balance](ship-model.md#energy-and-heat). Compare Ø19 m and Ø19.5 m at 115 m length against the Ø17 m control. Keep the [mission basis](mission-habitat-basis.md) fixed for the initial comparison.
+
+### First · mass, power and heat
+
+- [ ] **Inventory the missing inputs.** Give each unknown a unit, source or explicit fictional assumption, and optimistic, nominal and pessimistic values where defensible. Leave unsupported values open. Reconcile additions with the [existing dry mass](r5-frame-audit.md) to avoid double counting.
+- [ ] **Fit the drive and source.** Budget the engine, thrust frame, conversion efficiency and exhaust clearance. Reserve separate space for fictional nonmagnetic cartridges and their ordinary-matter partner. Track storage hardware, standby power, heat and redundancy.
+- [ ] **Verify working-fluid isolation.** Fit tanks, supports, pumps, valves and feeds. Show what a single failure can strand and rerun the independent-cell and shared-slot cases through braking.
+- [ ] **Size radiation protection.** Account for shield magnets, cold reserves, refrigeration and switching loads independently of cartridge storage. Track charged particles, neutral debris and secondary radiation separately.
+- [ ] **Weigh H1 and its supplies.** Locate the pressure shell, equipment, life support, food, water, waste and spares for four crew over the 15-year planning case. Track where retained mass moves.
+- [ ] **Balance energy by phase.** Account for jet power, escaping energy and onboard deposition through departure, coast, braking and shutdown. Report any unexplained energy and keep crew exposure separate from heat.
+- [ ] **Check the cooling and power systems.** Fit radiator headers, pumps and panels. Close hot, warm and cold budgets separately, including continuous and emergency power during coast. Rerun one-bank and three-fin braking, then feed subsystem masses back into the solver.
+- [ ] **Test frame stiffness.** Replace ideal rail coupling with joint and shear stiffness estimates. Check lateral loads, buckling, vibration, fatigue and thermal expansion under both thrust directions and off-axis inventory.
+
+### Next · compare designs and build geometry
+
+- [ ] **Extend the [solver sweep](../tools/ship_model.py).** Vary hull length, shield diameter, tank layout, radiator area and temperature, and frame sections and materials. Report the first failing constraint and remaining margins for each design. Run speed and acceleration sensitivities separately from the baseline.
+- [ ] **Build an interactive dashboard.** Let a reader edit assumptions and compare mass, thrust, heat and fault margins. Display unknowns and reproduce the command-line results for the same inputs.
+- [ ] **Drive Blender from the same model.** Generate the engineering cutaway, H1 interior and cinematic exterior from shared dimensions. Change one input and verify the resulting geometry, guarded clearances, radiator views and solver inputs agree.
+
+### Then · verify the mission
+
+- [ ] **Simulate the complete flight.** Track mass, center of gravity, trim, temperatures, equipment degradation and reserves over time. Inject individual and shared failures at different phases. Report whether each case can stop at the destination and identify the first unmet requirement.
+
+## R1: open checks
 
 For geometry and trajectory studies, attach a labeled Blender render where practical. Show comparisons from the same camera. A render does not replace numerical evidence.
 
@@ -8,12 +35,12 @@ For geometry and trajectory studies, attach a labeled Blender render where pract
 - [ ] **Heat and turn-around.** Separate incident energy, local heat deposition, and secondary radiation. Check the screen shadow and radiator view during cruise and the start of braking.
 - [ ] **Passive optics.** Test sensitivity to rare large targets and background from warm parts of the spacecraft. Do not rely on optics for continuous protection.
 
-## Current packaging studies
+### Current packaging studies
 
 - [Coil shape, cryogenic power, and the 1 g load case](r1-magnets-and-loads.md). R0 cryostats protrude beyond the screen; no verified load path. Magnetic design remains open. Unfinished traces are reported separately for the 0.5c proton subset; the next physical test compares transport with field ON/OFF using identical material geometry.
 - [Cryocooler radiator dry fit](cryo-fin-study.md): rotating the panels cleared the D service blocks, but flanges block part of the view.
 
-## Completed studies
+### Completed studies
 
 - **R1.1:** [Static tracing on R0 geometry](r1-magnetic-trace.md): four pairs tested separately; thermal and failure cases remain open.
 - **R1.2:** [Backup-spacing comparison on a tilted grid and first static A → B snapshots](r1-layout-comparison.md).

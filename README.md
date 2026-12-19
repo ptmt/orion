@@ -8,7 +8,7 @@ Orion is a sublight spacecraft study and a concept for a short film. The baselin
 
 ### Ship model
 
-[Edit the inputs](ship_model.json) · [Read the equations](docs/ship-model.md) · [Inspect the solver](tools/ship_model.py)
+[Engineering TODOs](docs/roadmap.md#ship-model) · [Edit the inputs](ship_model.json) · [Read the equations](docs/ship-model.md) · [Inspect the solver](tools/ship_model.py)
 
 The model calculates how engine and storage mass affect thrust, working fluid, antimatter inventory and heat rejection. **Magnets are reserved for radiation protection.** Orion stores antimatter in fictional nonmagnetic cartridges with a separate mass, power and cooling budget.
 
@@ -93,7 +93,7 @@ The two views use the same hull. A/B/C coils are hidden pending repackaging; D i
   - **Current sizing gate:** [whole-ship thermal status and crew capacity](docs/r1-heat-and-crew-audit.md). [Integrated fit and thermal check](docs/r1-system-check.md): four berth envelopes fit a barrel slice; cargo, net habitable volume and one-bank heat margin still gate the complement. The [fixed-length storage trial](docs/r1-cargo-pods.md) retains 55.6 m³ effective at midships; the added interblade pockets miss one-bank braking heat.
   - **Reserved:** [cabin envelope and load bridge](docs/cabin-bridge-cutaway.md) · [mass and stowage ledger](docs/mass-and-stowage.md) · [orientation under different braking modes](docs/design-gates.md#cabin-orientation-follows-the-braking-choice).
   - **Open:** protected cargo volume, actual pressure-shell and structural mass, life support and prolonged coast operation.
-- **Archive and backlog:** [Layout A systems](docs/systems-layout.md) · [production backlog](docs/exterior-design.md#production-backlog) · [R1 roadmap](docs/roadmap.md) · [orbital render reference](references/Orion-Orbit-LEO.png).
+- **Archive and backlog:** [Layout A systems](docs/systems-layout.md) · [production backlog](docs/exterior-design.md#production-backlog) · [R1 roadmap](docs/roadmap.md#r1-open-checks) · [orbital render reference](references/Orion-Orbit-LEO.png).
 
 Update [Start here](#start-here-current-ship) and the research status here when a new layout lands. Use English for documentation, captions and render labels. Keep visual hypotheses separate from verified geometry and numerical results.
 
