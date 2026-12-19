@@ -57,6 +57,8 @@ The frame target of two comes from the [structural comparison](r5-frame-audit.md
 
 For Ø19, spending every spare tonne on just the engine would allow 2.077 additional t/MN. Spending it all on just storage would allow 11.998 kg/t of antimatter. As an arithmetic test, set the two coefficients to 1 and 5 respectively. Departure rises from 4,920.24 to 4,994.56 t and the remaining fixed allowance falls to **1.04 t**. Neither coefficient represents actual hardware.
 
+The [full reverse-shadow check](r5-reverse-screen-budget.md) uses the same solver with a larger aft disk charged as extra fixed mass. Both positive-headroom candidates fail that variant before the radiator sky view is recalculated.
+
 ## Energy and heat
 
 The Ø19 control carries 2,761.39 t working fluid, 835.40 t antimatter and 835.40 t ordinary partner. At launch the engine needs 4.825 MN and 534.25 TW of jet power. At 50% conversion the source supplies 1,068.50 TW. The other 534.25 TW requires an escape and deposition model. No radiation safety result follows from this budget.
