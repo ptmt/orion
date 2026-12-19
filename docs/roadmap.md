@@ -2,13 +2,13 @@
 
 ## Ship model
 
-Next, fit the drive and source against the [input register](ship-inventory.md) and [thermal balance](ship-model.md#energy-and-heat). Compare Ø19 m and Ø19.5 m at 115 m length against the Ø17 m control. Keep the [mission basis](mission-habitat-basis.md) fixed for the initial comparison.
+Next, check isolation and source delivery on the [twin-header trial](fore-pickups.md) against the [input register](ship-inventory.md) and [thermal balance](ship-model.md#energy-and-heat). Compare Ø19 m and Ø19.5 m at 115 m length against the Ø17 m control. Keep the [mission basis](mission-habitat-basis.md) fixed for the initial comparison.
 
 ### First · mass, power and heat
 
 - [x] **[Inventory the missing inputs](ship-inventory.md).** Give each unknown a unit, source or explicit fictional assumption, and optimistic, nominal and pessimistic values where defensible. Leave unsupported values open. Reconcile additions with the [existing dry mass](r5-frame-audit.md) to avoid double counting.
-- [ ] **Fit the drive and source.** [The first Blender fit](drive-fit.md) clears a trial exhaust opening but leaves the mount disconnected and reverse protection open. [Nose-forward braking](fore-drive.md) clears a 20° plume at x = 6 m. Fit independent pickups and feeds for the surviving pair. Budget the engine, thrust frame, conversion efficiency and exhaust clearance. Reserve separate space for fictional nonmagnetic cartridges and their ordinary-matter partner. Track storage hardware, standby power, heat and redundancy.
-- [ ] **Verify working-fluid isolation.** Fit tanks, supports, pumps, valves and feeds. Show what a single failure can strand and rerun the independent-cell and shared-slot cases through braking.
+- [ ] **Fit the drive and source.** [The first Blender fit](drive-fit.md) clears a trial exhaust opening but leaves the mount disconnected and reverse protection open. [Nose-forward braking](fore-drive.md) clears a 20° plume at x = 6 m. The [pickup study](fore-pickups.md) reserves two arms per outlet and four source routes. Fit the joints and partner links. Budget the engine, thrust frame, conversion efficiency and exhaust clearance. Reserve separate space for fictional nonmagnetic cartridges and their ordinary-matter partner. Track storage hardware, standby power, heat and redundancy.
+- [ ] **Verify working-fluid isolation.** [Twin headers](fore-pickups.md) reach the forward cell guards. Fit tank supports, pumps, 24 branch shutoffs and the departure feeds. Show what a single failure can strand and rerun the independent-cell and shared-slot cases through braking.
 - [ ] **Size radiation protection.** Account for shield magnets, cold reserves, refrigeration and switching loads independently of cartridge storage. Track charged particles, neutral debris and secondary radiation separately.
 - [ ] **Weigh H1 and its supplies.** Locate the pressure shell, equipment, life support, food, water, waste and spares for four crew over the 15-year planning case. Track where retained mass moves.
 - [ ] **Balance energy by phase.** Account for jet power, escaping energy and onboard deposition through departure, coast, braking and shutdown. Report any unexplained energy and keep crew exposure separate from heat.

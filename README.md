@@ -23,7 +23,7 @@ With one trapped cell, the Ø19 × 115 m trial has **10.2 t** of additional fixe
 
 **Reverse-brake check:** a full aft disk that also shadows the forward disk at 1° consumes more than either allowance. The [mass-only screen](docs/r5-reverse-screen-budget.md) leaves Ø19 and Ø19.5 short by 20.1 t and 7.1 t respectively, before adding drive or source hardware.
 
-**[Braking without a flip](docs/fore-drive.md)** compares smaller fore engines behind the nose shield. The 20° trial starts braking at 0.05 g and throttles back at 0.10 g. It clears the 0.50c single-cell screen on Ø19 and Ø19.5, with mounts and feeds still open.
+**[Braking without a flip](docs/fore-drive.md)** compares smaller fore engines behind the nose shield. The 20° trial starts braking at 0.05 g and throttles back at 0.10 g. Adding [fore supports and two distribution rings](docs/fore-pickups.md) leaves 15.85 t on Ø19.5 at 0.50c with one trapped cell. Ø19 falls 0.58 t short under the same trial charges.
 
 ### Structure and exterior
 
