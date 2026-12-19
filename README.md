@@ -41,7 +41,9 @@ The two views use the same hull. A/B/C coils are hidden pending repackaging; D i
 
 ## Film previs
 
-[Flyby 02 · ten-second orbital camera study](film/README.md) follows the 16 m shield and truss to a full view of the 70.3 m film hull. It shares the 12 m × 22 m crew module with the [115 m engineering prototype](docs/r5-split-layout.md).
+[Flyby 02 · current opening reference](film/README.md#flyby-02) is the ten-second review clip with the 70.3 m film hull and Ø16 m shield. The [screenplay cut](plot/README.md#orbit-exterior-to-first-cabin-shot) still uses its frame 232.
+
+[Flyby 03 · tracking pass](film/README.md#flyby-03) and [Flyby 04 · locked-camera pass](film/README.md#flyby-04) are candidates using the [115 m split hull and Ø17 m shield](docs/r5-split-layout.md). Their render commands are in the film guide; they do not replace the current opening reference.
 
 [Habitat H1 · two-deck Blender cutaway and galley still](docs/habitat-h1-previs.md). During departure, decks stack along the axis and aft is down. The standalone H1 set checks the camera and furniture against the [deck basis](docs/habitat-h1-basis.md); it is not integrated into either exterior. [H0](docs/habitat-h0.md) remains archived.
 

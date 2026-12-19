@@ -1,7 +1,8 @@
 # Orion short film
 
 - [Read the screenplay draft](screenplay.md)
-- [Flyby 02: exterior plate and frame references](../film/README.md)
+- [Flyby 02: current exterior plate and frame references](../film/README.md#flyby-02)
+- [Flyby 03: 115 m tracking candidate](../film/README.md#flyby-03) · [Flyby 04: 115 m locked-camera candidate](../film/README.md#flyby-04)
 - [Existing 20-second departure animatic](../docs/departure-animatic.md)
 - [Engineering baseline and open propulsion questions](../docs/r5-design-gates.md)
 
@@ -16,6 +17,8 @@ In the receiver insert, match cadence on separately labeled tracks, not uncorrec
 ## Orbit exterior to first cabin shot
 
 Use [Flyby 02, frame 232](../references/Flyby2-232.jpg) and the quiet tail as the current exterior reference for the **70.3 m film silhouette, Ø16 m shield**. It is not the 115 m engineering model. Try Ilya's first two archive tones over the tail, then the third on the inside cut if it makes the playback source clear. This is a sound bridge, not sound heard outside the ship. Keep the existing Earth texture credit with any separate edit.
+
+To compare the 115 m locked-camera candidate without rendering the full clip, look at [Flyby 04](../film/README.md#flyby-04) frames 700 and 768 against 02 frame 232. Check the stern and Earth in both rendered frames before moving the cut or archive tones. The Earth angles below apply to Flyby 02 only.
 
 Before promising the Earth strip in Mara's viewport, choose the actual port side and test the aperture against the same Earth placement. In this asset the solid Earth limb is **35.8° off a −Y broadside ray** and **4.7° off +Y** (about 36.0° and 4.8° respectively if steering only in YZ toward −Z). The earlier cabin animatic does not assign physical port to a sign. These are angular checks from the ship origin, excluding hull occlusion and atmospheric glow. Reproduce using center direction `normalize(0.12, 0.28, −1)` and angular radius `asin(6371/6791)`; a candidate view ray intersects the ground sphere if it lies within that cone. Verify from the actual eye point through the shutter and shell before matching the shot. Under parking conditions Earthward is not deck-down: use [the transverse H1 orientation](../docs/habitat-h1-basis.md) as the fixture datum and allow the limb to be sloped in frame.
 
