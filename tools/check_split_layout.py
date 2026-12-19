@@ -5,8 +5,7 @@ from mathutils import Vector
 from mathutils.bvhtree import BVHTree
 from itertools import combinations
 from math import sin, cos, pi, hypot, sqrt
-OUT=Path(sys.argv[sys.argv.index('--')+1]).resolve()
-OUT.mkdir(parents=True,exist_ok=True)
+
 TA=math.tan(pi/180)
 PROFILE=[(18.5,1.6),(18.94,3.45),(19.71,5.12),(20.5,5.94),(38.5,5.94),(39.84,4),(40.5,1.6)]
 
@@ -218,27 +217,30 @@ def render(q, members=(), stem="Orion-split-115"):
     bpy.ops.wm.save_as_mainfile(filepath=str(OUT/(stem+".blend")),compress=True)
     bpy.ops.render.render(write_still=True)
 
-if "--frame-sweep" in sys.argv:
-    # Preserve the measured controls and camera. Keep new variants out of the
-    # published model until their load and mission budgets have been reviewed.
-    cases=[(17,115,40),(16,130,50)]+[(d,115,40) for d in (17.5,18,18.5,19,19.5,20,20.5,21)]
-    results=[]
-    for D,L,t in cases:
-        q=shape(D,L,t,True,fin_inset=.001 if D>17 else 0)
-        row=analyze(q)
-        row.update(cell_axis_m=q["axis"], guarded_core_gap_m=q["axis"]-q["rr"]-.05-1.92)
-        members=frame_members()
-        other=tree([q['shell'],*q['guarded'],*q['fins']])
-        row['member_contacts']=[m[0] for m in members if tree([m]).overlap(other)]
-        for _,verts,_ in members:
-            assert all(hypot(v.y,v.z)+TA*v.x<=q['forward'] and
-                       hypot(v.y,v.z)+TA*(L-v.x)<=q['back'] for v in verts)
-        row['braced_sky']=sky(q,True,18,96,members)
-        results.append(row)
-    if "--draw-frame" in sys.argv:
-        render(shape(19,115,40,True,fin_inset=.001),members,"Orion-frame-trial-19")
-    (OUT/"frame-sweep.json").write_text(json.dumps(results,indent=2)+"\n")
-else:
-    results=[analyze(shape(D,L,t,split)) for D,L,t in [(17,115,40),(16,130,50)] for split in (False,True)]
-    (OUT/"summary.json").write_text(json.dumps(results,indent=2)+"\n")
-    render(shape(17,115,40,True))
+if __name__ == "__main__":
+    OUT=Path(sys.argv[sys.argv.index('--')+1]).resolve()
+    OUT.mkdir(parents=True,exist_ok=True)
+    if "--frame-sweep" in sys.argv:
+        # Preserve the measured controls and camera. Keep new variants out of the
+        # published model until their load and mission budgets have been reviewed.
+        cases=[(17,115,40),(16,130,50)]+[(d,115,40) for d in (17.5,18,18.5,19,19.5,20,20.5,21)]
+        results=[]
+        for D,L,t in cases:
+            q=shape(D,L,t,True,fin_inset=.001 if D>17 else 0)
+            row=analyze(q)
+            row.update(cell_axis_m=q["axis"], guarded_core_gap_m=q["axis"]-q["rr"]-.05-1.92)
+            members=frame_members()
+            other=tree([q['shell'],*q['guarded'],*q['fins']])
+            row['member_contacts']=[m[0] for m in members if tree([m]).overlap(other)]
+            for _,verts,_ in members:
+                assert all(hypot(v.y,v.z)+TA*v.x<=q['forward'] and
+                           hypot(v.y,v.z)+TA*(L-v.x)<=q['back'] for v in verts)
+            row['braced_sky']=sky(q,True,18,96,members)
+            results.append(row)
+        if "--draw-frame" in sys.argv:
+            render(shape(19,115,40,True,fin_inset=.001),members,"Orion-frame-trial-19")
+        (OUT/"frame-sweep.json").write_text(json.dumps(results,indent=2)+"\n")
+    else:
+        results=[analyze(shape(D,L,t,split)) for D,L,t in [(17,115,40),(16,130,50)] for split in (False,True)]
+        (OUT/"summary.json").write_text(json.dumps(results,indent=2)+"\n")
+        render(shape(17,115,40,True))

@@ -72,7 +72,7 @@ def validate(spec):
     return missing
 
 
-def solve(spec):
+def solve(spec, *, measured_sky=None):
     missing = validate(spec)
     m, h, d = spec["mission"], spec["hull"], spec["drive"]
     store = spec["nonmagnetic_cartridges"]
@@ -185,7 +185,7 @@ def solve(spec):
     dry = final - trapped
     hot = thermal["hot_base_MW"]
     ppm = thermal["deposition_ppm_of_jet"]
-    sky = q["braced_sky"]
+    sky = q["braced_sky"] if measured_sky is None else measured_sky
     phases = {}
     for name, growth in [
         ("departure", trip_growth),
