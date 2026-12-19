@@ -62,3 +62,41 @@ class ForeBrakeTests(unittest.TestCase):
                 model.ForeBrake(g, angle)
         with self.assertRaisesRegex(ValueError, "sky"):
             model.solve(self.spec, fore_brake=model.ForeBrake(.06, 45))
+
+    def test_constant_thrust_matches_midpoint_integration(self):
+        from math import atanh, exp, sinh
+        for g, cap in [(.05, .1), (.05, .05), (.05, .25)]:
+            brake = model.ForeBrake(g, 20, cap)
+            legs = model.trajectory(self.spec, brake)
+            y = atanh(.5)
+            step = y / 10000
+            slope = (1 + model.frame.K) / (model.frame.GAMMA * .65 * cos(radians(20)))
+            years = distance = 0
+            for i in range(10000):
+                u = (i + .5) * step
+                dt = step * model.C / model.YEAR / (9.80665 * min(cap, g * exp(slope*u)))
+                years += dt
+                distance += dt * sinh(y - u)
+            self.assertAlmostEqual(legs["brake_years"], years, places=6)
+            self.assertAlmostEqual(legs["brake_ly"], distance, places=6)
+
+    def test_measured_cases(self):
+        if __package__:
+            from . import fore_brake as study
+        else:
+            import fore_brake as study
+        rows = model.load(study.GEOMETRY)
+        for geometry in rows:
+            self.assertEqual(len(geometry["cases"]), 18)
+            for case in geometry["cases"]:
+                self.assertEqual(case["clear"], not case["contacts"])
+        wide = next(row for row in rows if row["diameter_m"] == 19.5)
+        self.assertEqual(study.trial(wide, 45, .05)["failed"], "distance")
+        self.assertIn("working_fluid", study.trial(wide, 45, .05, cap=.1)["failed"])
+        result = study.trial(wide, 20, .05, cap=.1)
+        self.assertEqual(result["failed"], "")
+        self.assertAlmostEqual(result["years"], 13.322124, places=5)
+        self.assertAlmostEqual(result["fixed_margin_t"], 26.622298, places=5)
+        self.assertEqual(result["x_m"], 6)
+        self.assertAlmostEqual(result["brake_total_MN"], 4 * result["outlet_kN"] / 1000)
+        self.assertEqual(study.trial(wide, 20, .05, .46, trapped=2, cap=.1)["failed"], "")

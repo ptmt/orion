@@ -6,7 +6,7 @@ import json
 import sys
 from copy import deepcopy
 from dataclasses import dataclass
-from math import atanh, cos, expm1, isfinite, radians, sqrt
+from math import atanh, cos, exp, expm1, isfinite, log, radians, sinh, sqrt
 from pathlib import Path
 
 if __package__:
@@ -79,28 +79,55 @@ class ForeBrake:
 
     axial_g: float
     cant_deg: float
+    cap_g: float = None  # Hold onset thrust until reaching this acceleration.
 
     def __post_init__(self):
         if not (isfinite(self.axial_g) and self.axial_g > 0 and 0 <= self.cant_deg < 90):
             raise ValueError("invalid braking acceleration or cant")
+        if self.cap_g is not None and not (self.axial_g <= self.cap_g < float("inf")):
+            raise ValueError("brake cap must be at least the onset acceleration")
 
 
-def trajectory(m, brake_g):
-    """Two constant proper acceleration legs and any remaining coast."""
+def trajectory(spec, fore_brake=None):
+    """Integrate ship time and path length in rapidity, with optional thrust cap."""
+    m = spec["mission"]
+    brake_g = fore_brake.axial_g if fore_brake else m["acceleration_g"]
     b = m["cruise_c"]
     inv_gamma = sqrt(1 - b * b)
     scale = C / YEAR / 9.80665
     distance = scale * b * b / (inv_gamma * (1 + inv_gamma))
     outbound = distance / m["acceleration_g"]
     inbound = distance / brake_g
+    y = atanh(b)
+    time = scale * y
+    brake_time = time / brake_g
+    end_g = brake_g
+    if fore_brake and fore_brake.cap_g is not None:
+        d = spec["drive"]
+        beta = d["exhaust_c"]
+        gamma = 1 / sqrt(1 - beta**2)
+        k = (gamma - 1) / d["jet_efficiency"]
+        slope = (1 + k) / (gamma * beta * cos(radians(fore_brake.cant_deg)))
+        # u = rapidity already shed. At fixed thrust g(u) = g0 exp(slope*u).
+        u = min(y, log(fore_brake.cap_g / brake_g) / slope)
+        end_g = brake_g * exp(slope * u)
+
+        def integral(rate):
+            return -expm1(-rate * u) / rate if rate else u
+
+        brake_time = scale * (integral(slope) / brake_g + (y - u) / end_g)
+        inbound = scale * (
+            (exp(y) * integral(slope + 1) - exp(-y) * integral(slope - 1)) / (2 * brake_g)
+            + 2 * sinh((y - u) / 2)**2 / end_g
+        )
     coast = m["distance_ly"] - outbound - inbound
-    time = scale * atanh(b)
     return dict(
         departure_ly=outbound,
         brake_ly=inbound,
         coast_ly=coast,
         departure_years=time / m["acceleration_g"],
-        brake_years=time / brake_g,
+        brake_years=brake_time,
+        cutoff_g=end_g,
         coast_years=max(0, coast) * inv_gamma / b,
     )
 
@@ -126,7 +153,7 @@ def solve(spec, *, measured_sky=None, fore_brake=None):
     b = m["cruise_c"]
     brake_g = fore_brake.axial_g if fore_brake else m["acceleration_g"]
     projection = cos(radians(fore_brake.cant_deg)) if fore_brake else 1
-    legs = trajectory(m, brake_g)
+    legs = trajectory(spec, fore_brake)
     if legs["coast_ly"] < -1e-10:
         burn_distance = legs["departure_ly"] + legs["brake_ly"]
         raise ValueError(f"two burns require {burn_distance:.3f} ly")
@@ -237,6 +264,8 @@ def solve(spec, *, measured_sky=None, fore_brake=None):
         mass = (1 + growth) * final
         braking = name in ("brake_onset", "before_cutoff")
         acceleration = brake_g * 9.80665 if braking else a
+        if name == "before_cutoff":
+            acceleration = legs["cutoff_g"] * 9.80665
         force = mass * acceleration / 1000 if name != "coast" else 0
         total = force / projection if braking else force
         tw = total * tw_per_mn
