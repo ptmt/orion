@@ -2,11 +2,11 @@
 
 ## Ship model
 
-Start with the [17 unknown inputs](../ship_model.json) and the [thermal balance](ship-model.md#energy-and-heat). Compare Ø19 m and Ø19.5 m at 115 m length against the Ø17 m control. Keep the [mission basis](mission-habitat-basis.md) fixed for the initial comparison.
+Next, fit the drive and source against the [input register](ship-inventory.md) and [thermal balance](ship-model.md#energy-and-heat). Compare Ø19 m and Ø19.5 m at 115 m length against the Ø17 m control. Keep the [mission basis](mission-habitat-basis.md) fixed for the initial comparison.
 
 ### First · mass, power and heat
 
-- [ ] **Inventory the missing inputs.** Give each unknown a unit, source or explicit fictional assumption, and optimistic, nominal and pessimistic values where defensible. Leave unsupported values open. Reconcile additions with the [existing dry mass](r5-frame-audit.md) to avoid double counting.
+- [x] **[Inventory the missing inputs](ship-inventory.md).** Give each unknown a unit, source or explicit fictional assumption, and optimistic, nominal and pessimistic values where defensible. Leave unsupported values open. Reconcile additions with the [existing dry mass](r5-frame-audit.md) to avoid double counting.
 - [ ] **Fit the drive and source.** Budget the engine, thrust frame, conversion efficiency and exhaust clearance. Reserve separate space for fictional nonmagnetic cartridges and their ordinary-matter partner. Track storage hardware, standby power, heat and redundancy.
 - [ ] **Verify working-fluid isolation.** Fit tanks, supports, pumps, valves and feeds. Show what a single failure can strand and rerun the independent-cell and shared-slot cases through braking.
 - [ ] **Size radiation protection.** Account for shield magnets, cold reserves, refrigeration and switching loads independently of cartridge storage. Track charged particles, neutral debris and secondary radiation separately.

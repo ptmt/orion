@@ -6,6 +6,8 @@
 
 **Story premise.** Sealed nonmagnetic cartridges store and meter antimatter. Their technology is fictional. Magnets belong exclusively to the radiation shield, with a separate cold stage and power demand. No shielding effectiveness, bulk storage density or containment lifetime is assumed. The ordinary annihilation partner and the fluid expelled for thrust are separate inventories.
 
+See the [17-input register and dry mass reconciliation](ship-inventory.md) before assigning new loads or replacing allowances.
+
 ## What to edit
 
 | JSON section | Inputs and treatment |
