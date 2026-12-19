@@ -1,4 +1,5 @@
 """Price a pair-redundant nose brake with two pinned arms per outlet."""
+import argparse
 import csv
 import sys
 from itertools import product
@@ -59,10 +60,23 @@ def trial(fit, speed, trapped, wall_mm, feed_kg_m):
     critical = pi**2 * 70e9 * inertia / length**2 / 1000
     ratio = critical / -rear
     failures = result["failed"].copy()
-    if fit["collisions"] or fit["shadow_m"] < 0:
+    if fit["collisions"] or fit.get("missing") or fit["shadow_m"] < 0:
         failures.append("route fit")
     if ratio < 2:
         failures.append("rear arm below 2x")
+    if "Header A" in fit["lengths_m"]:
+        # A failed slot removes one forward and one aft half. Drain healthy
+        # aft cells before braking. Both rings access the other eleven fronts.
+        route = dict(healthy_front_margin_t=11*cell-usable,
+                     fixed_allowance_per_tap_kg=result["additional_fixed_t"]*1000/24)
+        if route["healthy_front_margin_t"] < 0:
+            failures.append("front capacity")
+    else:
+        route = dict(four_cell_margin_t=4*cell-usable, two_cell_margin_t=2*cell-usable)
+        if usable > 4*cell:
+            failures.append("four ports insufficient")
+        elif usable > 2*cell:
+            failures.append("surviving pair access")
     return dict(nose_m=d, cruise_c=speed, trapped_cells=trapped, wall_mm=wall_mm,
                 feed_kg_m=feed_kg_m, arms_t=stock, joints_t=stock*.25, lines_t=lines,
                 added_t=extra, outlet_kN=outlet, front_tension_kN=front,
@@ -71,19 +85,21 @@ def trial(fit, speed, trapped, wall_mm, feed_kg_m):
                 fixed_margin_t=result["additional_fixed_t"],
                 **{k+"_MW": v["margin_MW"] for k, v in result["hot"].items()},
                 brake_fluid_t=usable, minimum_healthy_cells=ceil(usable/cell),
-                four_cell_margin_t=4*cell-usable, two_cell_margin_t=2*cell-usable,
+                **route,
                 failed=" | ".join(failures))
 
 
-def comparison():
+def comparison(headers=False):
     for fit, (speed, cells), wall, charge in product(
-        model.load(FIT), [(.50, 1), (.50, 2), (.46, 2)], (4, 6, 8, 10, 12), (5, 15, 30)
+        model.load(FIT.with_name("headers.json") if headers else FIT), [(.50, 1), (.50, 2), (.46, 2)], (4, 6, 8, 10, 12), (5, 15, 30)
     ):
         yield trial(fit, speed, cells, wall, charge)
 
 
 if __name__ == "__main__":
-    rows = list(comparison())
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--headers", action="store_true", help="use two distribution rings")
+    rows = list(comparison(parser.parse_args().headers))
     writer = csv.DictWriter(sys.stdout, fieldnames=rows[0], lineterminator="\n")
     writer.writeheader()
     for row in rows:

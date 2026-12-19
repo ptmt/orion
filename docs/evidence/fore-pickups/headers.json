@@ -1,0 +1,318 @@
+[
+  {
+    "diameter_m": 17,
+    "collisions": [
+      [
+        "Tap A 1",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap A 2",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap A 3",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap A 4",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap A 5",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap A 6",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap A 7",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap A 8",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap A 9",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap A 10",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap A 11",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap A 12",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap B 1",
+        "Rail tie 40.8"
+      ],
+      [
+        "Tap B 1",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap B 2",
+        "Rail tie 40.8"
+      ],
+      [
+        "Tap B 2",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap B 3",
+        "Rail tie 40.8"
+      ],
+      [
+        "Tap B 3",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap B 4",
+        "Rail tie 40.8"
+      ],
+      [
+        "Tap B 4",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap B 5",
+        "Rail tie 40.8"
+      ],
+      [
+        "Tap B 5",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap B 6",
+        "Rail tie 40.8"
+      ],
+      [
+        "Tap B 6",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap B 7",
+        "Rail tie 40.8"
+      ],
+      [
+        "Tap B 7",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap B 8",
+        "Rail tie 40.8"
+      ],
+      [
+        "Tap B 8",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap B 9",
+        "Rail tie 40.8"
+      ],
+      [
+        "Tap B 9",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap B 10",
+        "Rail tie 40.8"
+      ],
+      [
+        "Tap B 10",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap B 11",
+        "Rail tie 40.8"
+      ],
+      [
+        "Tap B 11",
+        "Habitat fittings conservative box cylinder"
+      ],
+      [
+        "Tap B 12",
+        "Rail tie 40.8"
+      ],
+      [
+        "Tap B 12",
+        "Habitat fittings conservative box cylinder"
+      ]
+    ],
+    "missing": [],
+    "lengths_m": {
+      "Source 30": 41.17695452886849,
+      "Fluid 30": 32.718081693853826,
+      "Source 120": 41.17695452886849,
+      "Fluid 120": 34.418081126246186,
+      "Source 210": 41.17695452886849,
+      "Fluid 210": 32.718081693853826,
+      "Source 300": 41.17695452886849,
+      "Fluid 300": 34.418081126246186,
+      "Header A": 45.553093477052,
+      "Tap A 1": 3.541959814486926,
+      "Tap A 2": 3.5419596588264994,
+      "Tap A 3": 3.541959814486926,
+      "Tap A 4": 3.541959814486926,
+      "Tap A 5": 3.5419596588264994,
+      "Tap A 6": 3.541959814486926,
+      "Tap A 7": 3.541959814486926,
+      "Tap A 8": 3.5419596588264994,
+      "Tap A 9": 3.541959814486926,
+      "Tap A 10": 3.541959814486926,
+      "Tap A 11": 3.5419596588264994,
+      "Tap A 12": 3.541959814486926,
+      "Header B": 48.06636759992384,
+      "Tap B 1": 2.7613022529317117,
+      "Tap B 2": 2.76130222055316,
+      "Tap B 3": 2.7613022313460105,
+      "Tap B 4": 2.7613022529317117,
+      "Tap B 5": 2.76130222055316,
+      "Tap B 6": 2.7613022313460105,
+      "Tap B 7": 2.7613022529317117,
+      "Tap B 8": 2.76130222055316,
+      "Tap B 9": 2.7613022313460105,
+      "Tap B 10": 2.7613022529317117,
+      "Tap B 11": 2.76130222055316,
+      "Tap B 12": 2.7613022313460105
+    },
+    "shadow_m": -0.09253525405761387,
+    "sky": {
+      "sky": [
+        0.46089793434594817,
+        0.46375965540168823,
+        0.4637696869413935,
+        0.4634794225456947,
+        0.46219279733284085,
+        0.463684107926214,
+        0.46473632946238497,
+        0.46366310649881015
+      ],
+      "all_mw": 134.7051277105883,
+      "bank_mw": 63.9333230473516,
+      "damaged_bank_mw": 47.88655805161066
+    }
+  },
+  {
+    "diameter_m": 19,
+    "collisions": [],
+    "missing": [],
+    "lengths_m": {
+      "Source 30": 41.561642585323646,
+      "Fluid 30": 33.10276927278804,
+      "Source 120": 41.561642585323646,
+      "Fluid 120": 34.8027687051804,
+      "Source 210": 41.561642585323646,
+      "Fluid 210": 33.10276927278804,
+      "Source 300": 41.561642585323646,
+      "Fluid 300": 34.8027687051804,
+      "Header A": 45.553093477052,
+      "Tap A 1": 3.242334090216575,
+      "Tap A 2": 3.242334036215772,
+      "Tap A 3": 3.242334090216575,
+      "Tap A 4": 3.242334090216575,
+      "Tap A 5": 3.242334036215772,
+      "Tap A 6": 3.242334090216575,
+      "Tap A 7": 3.242334090216575,
+      "Tap A 8": 3.242334036215772,
+      "Tap A 9": 3.242334090216575,
+      "Tap A 10": 3.242334090216575,
+      "Tap A 11": 3.242334036215772,
+      "Tap A 12": 3.242334090216575,
+      "Header B": 48.06636759992384,
+      "Tap B 1": 2.2263253286432283,
+      "Tap B 2": 2.2263253336631013,
+      "Tap B 3": 2.2263253119103172,
+      "Tap B 4": 2.2263253286432283,
+      "Tap B 5": 2.2263253336631013,
+      "Tap B 6": 2.2263253119103172,
+      "Tap B 7": 2.2263253286432283,
+      "Tap B 8": 2.2263253336631013,
+      "Tap B 9": 2.2263253119103172,
+      "Tap B 10": 2.2263253286432283,
+      "Tap B 11": 2.2263253336631013,
+      "Tap B 12": 2.2263253119103172
+    },
+    "shadow_m": 0.35475658657785125,
+    "sky": {
+      "sky": [
+        0.45298721071401093,
+        0.4544804505142919,
+        0.45400071118104857,
+        0.4533454985186654,
+        0.45250557787266,
+        0.4552823881935439,
+        0.4550913944978906,
+        0.4529462451609754
+      ],
+      "all_mw": 160.08806290386553,
+      "bank_mw": 76.01104803639709,
+      "damaged_bank_mw": 56.94774934067528
+    }
+  },
+  {
+    "diameter_m": 19.5,
+    "collisions": [],
+    "missing": [],
+    "lengths_m": {
+      "Source 30": 41.6877592462571,
+      "Fluid 30": 33.22888609114009,
+      "Source 120": 41.6877592462571,
+      "Fluid 120": 34.92888552353245,
+      "Source 210": 41.6877592462571,
+      "Fluid 210": 33.22888609114009,
+      "Source 300": 41.6877592462571,
+      "Fluid 300": 34.92888552353245,
+      "Header A": 45.553093477052,
+      "Tap A 1": 3.19401796298322,
+      "Tap A 2": 3.194017912830877,
+      "Tap A 3": 3.19401796298322,
+      "Tap A 4": 3.19401796298322,
+      "Tap A 5": 3.194017912830877,
+      "Tap A 6": 3.19401796298322,
+      "Tap A 7": 3.19401796298322,
+      "Tap A 8": 3.194017912830877,
+      "Tap A 9": 3.19401796298322,
+      "Tap A 10": 3.19401796298322,
+      "Tap A 11": 3.194017912830877,
+      "Tap A 12": 3.19401796298322,
+      "Header B": 48.06636759992384,
+      "Tap B 1": 2.118175107330046,
+      "Tap B 2": 2.1181750932602355,
+      "Tap B 3": 2.1181750915015094,
+      "Tap B 4": 2.118175107330046,
+      "Tap B 5": 2.1181750932602355,
+      "Tap B 6": 2.1181750915015094,
+      "Tap B 7": 2.118175107330046,
+      "Tap B 8": 2.1181750932602355,
+      "Tap B 9": 2.1181750915015094,
+      "Tap B 10": 2.118175107330046,
+      "Tap B 11": 2.1181750932602355,
+      "Tap B 12": 2.1181750915015094
+    },
+    "shadow_m": 0.3550083150166259,
+    "sky": {
+      "sky": [
+        0.4514251241036822,
+        0.4523457385187996,
+        0.4516502484409706,
+        0.4511344633764039,
+        0.450813005517381,
+        0.4533022483072453,
+        0.45235218259349114,
+        0.4511575136292869
+      ],
+      "all_mw": 166.3696174652094,
+      "bank_mw": 78.98841013498772,
+      "damaged_bank_mw": 59.206670923470895
+    }
+  }
+]

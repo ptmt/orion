@@ -40,3 +40,17 @@ class Pickups(unittest.TestCase):
         self.assertLess(thin["outlet_kN"], row["outlet_kN"])
         self.assertIn("working_fluid", study.trial(self.wide, .5, 2, 10, 15)["failed"])
         self.assertEqual(study.trial(self.wide, .46, 2, 10, 15)["minimum_healthy_cells"], 7)
+
+    def test_headers(self):
+        for fit in study.model.load(study.FIT.with_name("headers.json")):
+            self.assertFalse(fit["missing"])
+            self.assertEqual(len(fit["lengths_m"]), 34)
+            self.assertEqual(bool(fit["collisions"]), fit["diameter_m"] == 17)
+            self.assertEqual(fit["shadow_m"] < 0, fit["diameter_m"] == 17)
+            if fit["diameter_m"] == 19.5:
+                r = study.trial(fit, .5, 1, 10, 15)
+                self.assertEqual(r["failed"], "")
+                self.assertAlmostEqual(r["fixed_margin_t"], 15.846628, places=5)
+                self.assertGreater(r["healthy_front_margin_t"], 0)
+                self.assertIn("working_fluid", study.trial(fit, .5, 2, 10, 15)["failed"])
+                self.assertEqual(study.trial(fit, .46, 2, 10, 15)["failed"], "")

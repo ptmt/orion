@@ -22,7 +22,7 @@ def tube(name, start, end, radius):
     return name, vertices, faces
 
 
-def build(q, diameter):
+def build(q, diameter, headers=None):
     arms, feeds, engines, plumes = [], [], [], []
     lengths = {}
     angle = radians(20)
@@ -46,6 +46,9 @@ def build(q, diameter):
             if name == "Source":
                 path += [point(40.9, 6.55, -.45), point(41.5, 5, -.45),
                          point(42.5, 3.4, -.45), point(45.21, 3.4, -.45)]
+            elif headers:
+                station, r = headers[az]
+                path[-1:] = [point(station, 6.55, .45), point(station, r, .45)]
             else:
                 path += [point(40.6, q["axis"]*cos(pi/12), q["axis"]*sin(pi/12)),
                          point(41.07, q["axis"]*cos(pi/12), q["axis"]*sin(pi/12))]
