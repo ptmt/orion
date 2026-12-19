@@ -100,3 +100,17 @@ class ForeBrakeTests(unittest.TestCase):
         self.assertEqual(result["x_m"], 6)
         self.assertAlmostEqual(result["brake_total_MN"], 4 * result["outlet_kN"] / 1000)
         self.assertEqual(study.trial(wide, 20, .05, .46, trapped=2, cap=.1)["failed"], "")
+
+    def test_pair_loss(self):
+        if __package__:
+            from . import fore_brake as study
+        else:
+            import fore_brake as study
+        standard, redundant = [
+            r for r in study.pair_loss() if r["nose_m"] == 19.5 and r["cruise_c"] == .5
+        ]
+        self.assertAlmostEqual(standard["overshoot_at_nominal_onset_ly"], 2.116287, places=5)
+        self.assertEqual(redundant["overshoot_at_nominal_onset_ly"], 0)
+        self.assertGreater(redundant["engine_mount_t"], standard["engine_mount_t"])
+        self.assertGreater(redundant["surviving_outlet_kN"], 2 * standard["surviving_outlet_kN"])
+        self.assertAlmostEqual(redundant["fixed_margin_t"], 25.653017, places=5)

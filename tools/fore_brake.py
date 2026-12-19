@@ -14,7 +14,7 @@ else:
 GEOMETRY = model.ROOT / "docs/evidence/fore-drive/geometry.json"
 
 
-def trial(geometry, cant, brake_g, speed=.5, launch_g=.1, efficiency=.5, trapped=1, cap=None):
+def trial(geometry, cant, brake_g, speed=.5, launch_g=.1, efficiency=.5, trapped=1, cap=None, backup=False):
     """Keep the first clearing station for each angle. All stations share sky."""
     case = next(c for c in geometry["cases"] if c["cant_deg"] == cant and c["clear"])
     spec = model.load()
@@ -25,7 +25,7 @@ def trial(geometry, cant, brake_g, speed=.5, launch_g=.1, efficiency=.5, trapped
     spec["drive"].update(jet_efficiency=efficiency, extra_engine_t_per_MN=1)
     spec["nonmagnetic_cartridges"].update(extra_storage_kg_per_t_antimatter=5,
                                           standby_electric_kW=2, warm_rejection_kW=3)
-    profile = model.ForeBrake(brake_g, cant, cap)
+    profile = model.ForeBrake(brake_g, cant, cap, backup)
     legs = model.trajectory(spec, profile)
     row = dict(nose_m=geometry["diameter_m"], cruise_c=speed, launch_g=launch_g,
                brake_g=brake_g, cutoff_g=legs["cutoff_g"], cant_deg=cant, x_m=case["x_m"], efficiency=efficiency,
@@ -69,6 +69,31 @@ def comparison(full=False):
             yield trial(geometry, *args)
 
 
+def pair_loss():
+    """Compare the same loaded vehicle at onset with half or full thrust available."""
+    for geometry in model.load(GEOMETRY):
+        for angle, speed, cells in [(20, .5, 1), (20, .46, 2), (45, .44, 1)]:
+            for backup in (False, True):
+                nominal = trial(geometry, angle, .05, speed, trapped=cells, cap=.1, backup=backup)
+                spec = model.load()
+                spec["mission"].update(cruise_c=speed, acceleration_g=.1)
+                spec["drive"]["jet_efficiency"] = .5
+                onset = .05 if backup else .025
+                legs = model.trajectory(spec, model.ForeBrake(onset, angle, .1))
+                yield dict(
+                    nose_m=geometry["diameter_m"], cruise_c=speed, cant_deg=angle,
+                    trapped_cells=cells, full_pair_backup=backup,
+                    engine_mount_t=nominal["engine_mount_t"],
+                    fixed_margin_t=nominal["fixed_margin_t"],
+                    nominal_failed=nominal["failed"],
+                    surviving_outlet_kN=nominal["outlet_kN"] * (2 if backup else 1),
+                    surviving_radial_kN=nominal["mount_radial_kN"] * (2 if backup else 1),
+                    required_braking_ly=legs["brake_ly"],
+                    overshoot_at_nominal_onset_ly=nominal["coast_ly"] - legs["coast_ly"],
+                    coast_if_known_before_launch_ly=legs["coast_ly"],
+                )
+
+
 def speed_limits():
     """Find the upper mass/heat boundary, then check stores at that speed."""
     for geometry in model.load(GEOMETRY):
@@ -93,10 +118,16 @@ def speed_limits():
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     options = parser.add_mutually_exclusive_group()
+    options.add_argument("--pairs", action="store_true", help="opposing pair failure at onset")
     options.add_argument("--limits", action="store_true", help="speed boundaries for capped thrust")
     options.add_argument("--full", action="store_true", help="include off-baseline sensitivities")
     args = parser.parse_args()
-    rows = speed_limits() if args.limits else comparison(args.full)
+    if args.pairs:
+        rows = pair_loss()
+    elif args.limits:
+        rows = speed_limits()
+    else:
+        rows = comparison(args.full)
     first = next(rows)
     writer = csv.DictWriter(sys.stdout, fieldnames=first.keys(), lineterminator="\n")
     writer.writeheader()

@@ -81,6 +81,8 @@ class ForeBrake:
     cant_deg: float
     cap_g: float = None  # Hold onset thrust until reaching this acceleration.
 
+    full_pair_backup: bool = False  # Each opposing pair can carry the full brake load.
+
     def __post_init__(self):
         if not (isfinite(self.axial_g) and self.axial_g > 0 and 0 <= self.cant_deg < 90):
             raise ValueError("invalid braking acceleration or cant")
@@ -175,7 +177,9 @@ def solve(spec, *, measured_sky=None, fore_brake=None):
     brake_axial = (1 + burn_growth) * 9.80665 * brake_g / 1000
     brake_total = brake_axial / projection
     frame_force = max(thrust, brake_axial)
-    installed = thrust + brake_total if fore_brake else thrust
+    installed = thrust
+    if fore_brake:
+        installed += brake_total * (2 if fore_brake.full_pair_backup else 1)
     tw_per_mn = C * energy / (gamma * beta) / 1e6
     trapped = q["capacity"] * h["trapped_cells"] / 24
 
