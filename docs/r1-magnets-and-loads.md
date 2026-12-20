@@ -2,7 +2,7 @@
 
 ![R0 coil views, radiator shadow comparison, and axial load path](evidence/magnets-and-loads/Orion-Coils-and-Load-Review.webp)
 
-[Blender scene](../models/magnets-and-loads/Orion-Coils-and-Load-Review.blend). The top render panels show the **actual R0 mesh geometry**, not the circular envelopes from [Layout A](systems-layout.md). The bottom row compares radiator shadowing only in whole-spacecraft layouts; the R0 coils are not installed in those layouts.
+[Blender scene](../models/magnets-and-loads/Orion-Coils-and-Load-Review.blend). The top render panels show the **actual R0 mesh geometry**, not the circular envelopes from Layout A. The bottom row compares radiator shadowing only in whole-spacecraft layouts; the R0 coils are not installed in those layouts.
 
 ## What is in the nose
 

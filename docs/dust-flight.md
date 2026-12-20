@@ -54,7 +54,7 @@ For an interval ds of the path in the ambient rest frame, the column addition is
 
 [Hoang et al.](https://arxiv.org/abs/1608.05284) distinguish dust erosion and gas interaction and provide a literature benchmark at 0.2c; the published erosion depth is not extrapolated to 0.883c here. The Blender scene animates a **procedural wear illustration** driven by relative cumulative dust energy, preserving the underlying hull and camera. Its spots, depth and color are art direction. No lost hardware or crater size is inferred. Frames 1/121/241 show the three stages; the animation is set up, with only the three stills rendered. The original hero scene is unchanged.
 
-See the [equal-column patch sensitivity](dust-patch-exposure.md) for a matched fore/aft comparison and face-specific incident spectra.
+See the equal-column patch sensitivity for a matched fore/aft comparison and face-specific incident spectra.
 
 ## Hull arrival and ten-person crew
 

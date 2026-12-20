@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orion · Mission comparison</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:5vw 4vw;background:#091724;color:#edf4fa;font:16px/1.5 system-ui;max-width:1400px}
+header{border-top:2px solid #78dfce;padding-top:1rem;color:#78dfce;letter-spacing:.14em;font-size:.8rem}
+h1{font-size:clamp(2rem,4vw,3.8rem);letter-spacing:-.05em;line-height:1.04;margin:2rem 0 1rem}
+p,label,th{color:#acbfd0}form{display:flex;flex-wrap:wrap;gap:1rem;align-items:end;margin:2rem 0}
+input,select,button{display:block;color:inherit;font:inherit;background:#182f42;border:1px solid #42627b;border-radius:6px;padding:.55rem .8rem;margin-top:.4rem;width:8rem}
+button{color:#071e2a;background:#78dfce;font-weight:bold;cursor:pointer;width:auto}
+section{overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{padding:.8rem;text-align:right;border-bottom:1px solid #28465c}
+td:first-child,th:first-child,td:last-child,th:last-child{text-align:left}th{font-size:.84rem;font-weight:500}tr:nth-child(even){background:#112537}
+.bad{color:#ffac8b}.ok{color:#89edd7}small{color:#acbfd0}summary{cursor:pointer}details{margin-top:1.5rem}
+</style>
+<header>ORION &nbsp; / &nbsp; ENGINEERING STUDY &nbsp; · &nbsp; 115 M</header>
+<h1>Can the ship stop?</h1>
+<p>Four crew · 4.37 ly · 15 years of supplies · nose-forward braking<br>
+<span id="converter"></span> All hardware ratings are provisional.</p>
+<form id="settings">
+<label>Cruise (c)<input name="speed" type="number" step=".001" min=".001" max=".999" value=".50" required></label>
+<label>Thrust (g)<input name="accel" type="number" step=".001" min=".001" max="1" value=".10" required></label>
+<label>Reserved cells<select name="cells"><option>0<option>1<option selected>2</select></label>
+<label>Cameras<select name="cameras"><option>24<option>36<option selected>48</select></label>
+<label>Robots<select name="robots"><option>8<option>11<option selected>14</select></label>
+<button>Compare hulls</button></form>
+<p id="status" role="status"></p><section><table><thead><tr><th>Hull / drive<th>Launch t<th>Thrust MN<th>Fluid m³ ±<th>Bay m³ ±<th>Three fins MW ±<th>Arm ratio<th>First limit</tr></thead><tbody id="results"></tbody></table></section>
+<p>Margins below zero indicate a shortfall. The arm target is 2.0. Conditional results cover only the modeled screens.</p>
+<div id="detail"></div>
+<script>
+const form=document.querySelector('form'), rows=document.querySelector('#results'), detail=document.querySelector('#detail'), message=document.querySelector('#status');
+async function run(e){
+ e?.preventDefault();
+ rows.replaceChildren();detail.replaceChildren();message.textContent='Calculating…';form.querySelector('button').disabled=true;
+ try{
+ const data=await (await fetch('/compare?'+new URLSearchParams(new FormData(form)))).json();
+ if(data.error)throw Error(data.error);
+ const chosen=data.find(r=>r.selected_design);
+ document.querySelector('#converter').textContent='Selected propulsion · '+chosen.drive+' · '+chosen.exhaust_c+'c exhaust · '+(chosen.efficiency*100)+'% efficiency · '+chosen.ppm+' ppm deposition.';
+ message.textContent=data[0].years.toFixed(2)+' onboard years. Open evidence includes '+data[0].unknowns.join(', ')+'.';
+ for(const r of data.sort((a,b)=>Number(b.selected_design)-Number(a.selected_design))){
+ const name=(r.selected_design?'Selected · ':'')+'Ø'+r.diameter+' · '+r.drive;
+ const tr=rows.insertRow();if(r.selected_design)tr.style.background='#164542';
+ [name,r.departure_t,r.thrust_MN,r.fluid_m3,r.bay_m3,r.braking_three_fins_MW,r.arm_ratio,r.failed[0]||'Conditional'].forEach((v,i)=>{
+ const cell=tr.insertCell();cell.textContent=typeof v==='number'?v.toFixed(2):v;
+ if(i>=3)cell.className=(i===7?r.failed.length:v<(i===6?2:0))?'bad':'ok';
+ });
+ const panel=document.createElement('details'), label=document.createElement('summary');
+ panel.open=r.selected_design;label.textContent=name+' · Faults and camera coverage';panel.append(label);
+ for(const line of ['Blind targets '+r.blind+'/44 · Fewer than two views after a branch loss '+r.bus_losses+'/44',...(r.failed.length?['Preflight limits — '+r.failed.join(', ')]:Object.entries(r.faults).map(([fault,limit])=>fault+' — '+(limit||'stops in model')))]){
+ const p=document.createElement('p');p.textContent=line;panel.append(p);
+ }
+ detail.append(panel);
+ }
+ }catch(err){message.textContent=err.message}finally{form.querySelector('button').disabled=false}
+}
+form.onsubmit=run;run();
+</script></html>

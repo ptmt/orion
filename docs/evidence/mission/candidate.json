@@ -1,0 +1,324 @@
+{
+  "nose_m": 19.5,
+  "length_m": 115,
+  "unpriced_or_unknown": [],
+  "onboard_years": 13.020156470093305,
+  "legs": {
+    "departure_ly": 1.498607443459326,
+    "brake_ly": 1.498607443459326,
+    "coast_ly": 1.3727851130813482,
+    "departure_years": 5.321211453181112,
+    "brake_years": 5.321211453181112,
+    "cutoff_g": 0.1,
+    "coast_years": 2.3777335637310815
+  },
+  "person_days": 21915.0,
+  "fixed_mass_t": {
+    "reference_dry": 446.7458649238481,
+    "other": 99.24444979330549,
+    "stores": 41.76359598492721,
+    "radiation_magnets": 16,
+    "auxiliary_power": 2.263,
+    "warm_cooling": 3.3817
+  },
+  "trapped_t": 249.84241758052903,
+  "bay_margin_m3": 693.0687081423177,
+  "engine_gain": 0.008297802757223263,
+  "storage_gain": 0.003836222857046252,
+  "total_gain": 0.012134025614269515,
+  "auxiliary": {
+    "shield_cooler_electric_kW": 4.0,
+    "shield_warm_end_kW": 4.05,
+    "known_electric_kW": 45.26,
+    "known_warm_kW": 48.309999999999995,
+    "supply_margin_kW": 14.740000000000002,
+    "warm_margin_kW": 129.1942536400043
+  },
+  "open_checks": [
+    "engine and exhaust fit",
+    "nonmagnetic cartridge and partner fit",
+    "braking and trim",
+    "joint stiffness and shell stability",
+    "radiation and crew dose",
+    "independent cell isolation",
+    "life support and transient heat"
+  ],
+  "status": "conditional only",
+  "failed": [],
+  "dry_t": 619.9527272688505,
+  "cutoff_t": 869.7951448493795,
+  "extra_engine_t": 7.217388551150589,
+  "extra_storage_t": 3.3367280156190455,
+  "phases": {
+    "departure": {
+      "mass_t": 3541.6796071252948,
+      "working_t": 1587.035673608826,
+      "antimatter_t": 667.345603123809,
+      "partner_t": 667.345603123809,
+      "thrust_MN": 3.4732012319215273,
+      "total_engine_MN": 3.4732012319215273,
+      "jet_TW": 579.685381189352,
+      "source_TW": 644.0948679881689,
+      "nonjet_TW": 64.40948679881691,
+      "hot_load_MW": 74.56224574272224
+    },
+    "coast": {
+      "mass_t": 1793.877213278603,
+      "working_t": 712.3161238229337,
+      "antimatter_t": 230.80418109340937,
+      "partner_t": 230.80418109340937,
+      "thrust_MN": 0,
+      "total_engine_MN": 0,
+      "jet_TW": 0.0,
+      "source_TW": 0.0,
+      "nonjet_TW": 0.0,
+      "hot_load_MW": 5.0
+    },
+    "brake_onset": {
+      "mass_t": 1793.877213278603,
+      "working_t": 712.3161238229337,
+      "antimatter_t": 230.80418109340937,
+      "partner_t": 230.80418109340937,
+      "thrust_MN": 1.7591925973598612,
+      "total_engine_MN": 1.8720936596145312,
+      "jet_TW": 312.45679539720317,
+      "source_TW": 347.1742171080035,
+      "nonjet_TW": 34.717421710800366,
+      "hot_load_MW": 42.49481544766438
+    },
+    "before_cutoff": {
+      "mass_t": 869.7951448493795,
+      "working_t": 249.84241758052903,
+      "antimatter_t": 0.0,
+      "partner_t": 0.0,
+      "thrust_MN": 0.8529776557237168,
+      "total_engine_MN": 0.9077198616397903,
+      "jet_TW": 151.50056068496076,
+      "source_TW": 168.33395631662307,
+      "nonjet_TW": 16.833395631662313,
+      "hot_load_MW": 23.180067282195292
+    }
+  },
+  "working_capacity_m3": 2998.1090109663483,
+  "working_margin_m3": 1411.073337357522,
+  "ideal_frame_ratio": 3.002059841854342,
+  "hot": {
+    "departure": {
+      "capacity_MW": 166.3516944297316,
+      "margin_MW": 91.78944868700935,
+      "max_ppm": 0.27834356301806873
+    },
+    "braking_bank": {
+      "capacity_MW": 78.9845564515872,
+      "margin_MW": 36.489741003922816,
+      "max_ppm": 0.23678331705839878
+    },
+    "braking_three_fins": {
+      "capacity_MW": 59.20281724007037,
+      "margin_MW": 16.708001792405987,
+      "max_ppm": 0.17347299863063098
+    }
+  },
+  "cutoff_limits_t": {
+    "working_fluid": 1787.6465715798854,
+    "ideal_frame_2x": 1305.5885374961013,
+    "departure": 2017.5156642766126,
+    "braking_bank": 1716.2748296560546,
+    "braking_three_fins": 1257.3830997615491
+  },
+  "additional_fixed_t": 382.88495273948297,
+  "additional_engine_only_t_per_MN": 36.697592431944386,
+  "additional_storage_only_kg_per_t": 396.88698364581523,
+  "spec": {
+    "mission": {
+      "crew": 4,
+      "stores_years": 15,
+      "distance_ly": 4.37,
+      "cruise_c": 0.5,
+      "acceleration_g": 0.1
+    },
+    "hull": {
+      "nose_diameter_m": 19.5,
+      "length_m": 115,
+      "trapped_cells": 2,
+      "extra_retained_t": 99.24444979330549,
+      "extra_stores_t": 41.76359598492721,
+      "unallocated_bay_m3": 2108.9402393550226
+    },
+    "drive": {
+      "exhaust_c": 0.85,
+      "jet_efficiency": 0.9,
+      "extra_engine_t_per_MN": 1,
+      "required_engine_bay_m3": 81.18032496508684
+    },
+    "nonmagnetic_cartridges": {
+      "extra_storage_kg_per_t_antimatter": 5,
+      "required_combined_source_bay_m3": 1334.691206247618,
+      "standby_electric_kW": 2,
+      "warm_rejection_kW": 3
+    },
+    "radiation_shield_magnets": {
+      "extra_system_t": 16,
+      "cold_load_W": 50,
+      "electric_W_per_cold_W": 80
+    },
+    "thermal": {
+      "hot_base_MW": 5,
+      "deposition_ppm_of_jet": 0.12,
+      "other_warm_kW": 41.26,
+      "warm_capacity_kW": 177.5042536400043,
+      "extra_cooling_t_per_warm_MW": 70
+    },
+    "power": {
+      "other_electric_kW": 39.26,
+      "continuous_supply_kW": 60,
+      "extra_supply_t_per_electric_MW": 50
+    }
+  },
+  "services": {
+    "peak_Mbps": 2180,
+    "bus_margin_Mbps": 320,
+    "standby_kW": 3.3,
+    "repair_kW": 9.26,
+    "peak_waste_kW": 9.26,
+    "feedthrough_pairs": 2,
+    "bore_area_m2": 0.0018095573684677208,
+    "plant_energy_J": 2395221840000000.0,
+    "minimum_mass_equivalent_kg": 0.02665043714536851,
+    "reserve_t": 6,
+    "cold_capacity_W": 65,
+    "emergency_kW": 55
+  },
+  "ledger_t": {
+    "arms_and_headers": 12.013449832887485,
+    "shell": 13.435963460872829,
+    "decks": 7.87383649954517,
+    "equipment": 9.0,
+    "life_support": 6,
+    "spares": 3,
+    "loop_fill": 2,
+    "shelter": 16.0272,
+    "services": 3.534,
+    "feed_and_saddles": 14.399999999999999,
+    "source_lines": 2.8,
+    "valves": 0.36,
+    "hot_loop": 2.8,
+    "backup_power": 6
+  },
+  "installation_kg": {
+    "panels": 280,
+    "science": 100,
+    "service": 264,
+    "processors": 120,
+    "wiring": 180,
+    "robots": 1260,
+    "docks": 280,
+    "transfer_lock": 350,
+    "rails": 460,
+    "spares": 240
+  },
+  "food_t": 40.10445000000001,
+  "frame": {
+    "loads": {
+      "departure": {
+        "buckling_ratio": 2.973029649297774,
+        "stress_MPa": 141.04236427874037,
+        "lateral_Hz": 0.026874090013684692
+      },
+      "brake_onset": {
+        "buckling_ratio": 5.869698551470188,
+        "stress_MPa": 100.71736278385869,
+        "lateral_Hz": 0.037760874737319594
+      }
+    },
+    "arm_ratio": 2.286877755558959,
+    "coupling": 0.7887028951887669,
+    "expansion_m": 0.2116,
+    "fatigue_fraction": 0.3449784146967345
+  },
+  "energy": {
+    "departure": {
+      "source_TW": 644.0948679881689,
+      "jet_TW": 579.685381189352,
+      "escape_TW": 64.40941723657117,
+      "deposited_MW": 69.56224574272224,
+      "residual_TW": 0.0,
+      "auxiliary_MW": 5.04831
+    },
+    "coast": {
+      "source_TW": 0.0,
+      "jet_TW": 0.0,
+      "escape_TW": 0,
+      "deposited_MW": 0.0,
+      "residual_TW": 0.0,
+      "auxiliary_MW": 5.04831
+    },
+    "brake_onset": {
+      "source_TW": 347.1742171080035,
+      "jet_TW": 312.45679539720317,
+      "escape_TW": 34.71738421598492,
+      "deposited_MW": 37.49481544766438,
+      "residual_TW": 0.0,
+      "auxiliary_MW": 5.04831
+    },
+    "before_cutoff": {
+      "source_TW": 168.33395631662307,
+      "jet_TW": 151.50056068496076,
+      "escape_TW": 16.83337745159503,
+      "deposited_MW": 18.18006728219529,
+      "residual_TW": 0.0,
+      "auxiliary_MW": 5.04831
+    },
+    "shutdown": {
+      "source_TW": 0.0,
+      "jet_TW": 0.0,
+      "escape_TW": 0,
+      "deposited_MW": 0.0,
+      "residual_TW": 0.0,
+      "auxiliary_MW": 5.04831
+    }
+  },
+  "integrated": {
+    "departure": {
+      "source_J": 7.846877275659127e+22,
+      "jet_J": 7.0621895480932146e+22,
+      "escaped_J": 7.846868801031665e+21,
+      "deposit_J": 8474627457711857.0,
+      "residual_J": 0.0,
+      "hotel_heat_J": 847735753222569.0
+    },
+    "coast": {
+      "source_J": 0.0,
+      "jet_J": 0.0,
+      "escaped_J": 0,
+      "deposit_J": 0.0,
+      "residual_J": 0.0,
+      "hotel_heat_J": 378802791685178.6
+    },
+    "brake": {
+      "source_J": 4.148729060636239e+22,
+      "jet_J": 3.733856154572615e+22,
+      "escaped_J": 4.1487245800088525e+21,
+      "deposit_J": 4480627385487138.0,
+      "residual_J": 0.0,
+      "hotel_heat_J": 847735753222569.0
+    },
+    "shutdown": {
+      "source_J": 0.0,
+      "jet_J": 0.0,
+      "escaped_J": 0,
+      "deposit_J": 0.0,
+      "residual_J": 0.0,
+      "hotel_heat_J": 0.0
+    }
+  },
+  "assumptions": "fictional converter",
+  "open_evidence": [
+    "crew response",
+    "radiation transport",
+    "material endurance",
+    "installed hardware ratings",
+    "physical isolation",
+    "coast generator"
+  ]
+}

@@ -55,4 +55,4 @@ Holding arrival mass, 0.10 g, 0.50c cruise and 35° cant fixed, higher physical 
 
 Keep 0.50c as the control. Compare 0.60c next because it lowers departure power without raising initial braking power in this ideal model. 0.80c is not a universal improvement, and none of these figures demonstrates how to produce a directed jet. The **next go/no-go** is a source/jet/radiation/absorbed-heat ledger, separate for fore and aft operation. Until it closes, do not size the cartridges, label the drive viable or pick a fuel capacity. No change to the R5 Blender source.
 
-[Phase and fault limits](r5-layout.md#loaded-reference-and-drive-cooling) · [Earlier conceptual systems layout](systems-layout.md).
+[Phase and fault limits](r5-layout.md#loaded-reference-and-drive-cooling)

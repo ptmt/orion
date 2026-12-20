@@ -3,7 +3,6 @@
 - [Read the screenplay draft](screenplay.md)
 - [Flyby 02: current exterior plate and frame references](../film/README.md#flyby-02)
 - [Flyby 03: 115 m tracking candidate](../film/README.md#flyby-03) · [Flyby 04: 115 m locked-camera candidate](../film/README.md#flyby-04)
-- [Existing 20-second departure animatic](../docs/departure-animatic.md)
 - [Engineering baseline and open propulsion questions](../docs/r5-design-gates.md)
 
 The film starts in Earth orbit, not with a surface launch. The fixed port frame establishes Earth; the forward window shows the back of the shield. A distinct external optical feed supplies the clear view ahead. Use one fixed lens for stellar aberration: no zoom, warp streaks or sudden star movement at thrust cutoff. Keep shipboard hum separate from the receiver sound.

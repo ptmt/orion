@@ -16,7 +16,7 @@ For world placement use `(x_floor − h, u, −v)` for local floor coordinates `
 | Carry a trunk to either hatch station | With 0.16 m radial reserve and the authored taper, the empty rectangle fits only about `x = 18.85…40.09 m`. The two end faces are at 18.5 and 40.5 m. | Forward and aft transitions. The centerline rod still crosses the authored forward hatch; don't hide it and call that a fit. |
 | Move the 0.80 × 1.00 × 1.77 m equipment mock-up along an empty trunk | With the 1.77 m dimension along X, nominal cross-section clearances are 0.22 and 0.25 m per side. | Keep these distinct from entry into the trunk, landing and door clearance, restraint/handling, and getting the equipment to stores. |
 
-These are comparison dimensions, not a human-factors standard. Do not copy the longitudinal aisle, furnishings or camera roll from [H0](habitat-h0.md). Leave the film exterior untouched.
+These are comparison dimensions, not a human-factors standard. Do not copy the longitudinal aisle, furnishings or camera roll from H0. Leave the film exterior untouched.
 
 ## Separate fall protection, radiation shelter and pressure refuge
 

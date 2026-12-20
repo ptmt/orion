@@ -2,7 +2,7 @@
 
 **Keep the Ø17 × 115 m exterior for film continuity. Test Ø19 × 115 m as a separate engineering candidate.** Once the study charges frame stock, interfaces and a reverse disk, the earlier single-cell reserve disappears. Ø19 m is the first half-metre step tested that recovers it. No trial closes the common-slot fault. Structural integrity remains unproven.
 
-The [mission basis](mission-habitat-basis.md) takes precedence over the [older production backlog](exterior-design.md#production-backlog) and [R1 roadmap](roadmap.md). Keep the four crew, Ø12 × 22 m H1, 0.10 g, 0.50c, 4.37 ly and self-contained stop. Higher accelerations below are overload comparisons at fixed instantaneous mass.
+The [mission basis](mission-habitat-basis.md) takes precedence over the older production backlog and [R1 roadmap](roadmap.md). Keep the four crew, Ø12 × 22 m H1, 0.10 g, 0.50c, 4.37 ly and self-contained stop. Higher accelerations below are overload comparisons at fixed instantaneous mass.
 
 ## What changes the decision
 
@@ -18,7 +18,7 @@ The [mission basis](mission-habitat-basis.md) takes precedence over the [older p
 | 20 × 115 | 0 | +199 / −516 | +45.5 | 2.00 rounded, below 2 |
 | 21 × 115 | 0 | +364 / −444 | +83.2 | 1.85 |
 
-Each row uses the same braced concept with full assumed bending participation. Negative margins indicate an inventory that cannot be loaded. Associated force and temperature-budget rows describe demand only. Increasing diameter raises both capacity and departure load. At Ø19.5 m, half the assumed rail stiffness leaves a ratio of only 2.002. At Ø19 m, 25% participation gives 1.94 and 50% gives 2.08. The minimum effective share of the added H1 bending stiffness for a ratio of two is 31.8%. **The model has no shear web or measured joint stiffness to justify this share.** Two is a comparison target inherited from the [bridge exercise](cabin-bridge-sizing.md), with no certification meaning.
+Each row uses the same braced concept with full assumed bending participation. Negative margins indicate an inventory that cannot be loaded. Associated force and temperature-budget rows describe demand only. Increasing diameter raises both capacity and departure load. At Ø19.5 m, half the assumed rail stiffness leaves a ratio of only 2.002. At Ø19 m, 25% participation gives 1.94 and 50% gives 2.08. The minimum effective share of the added H1 bending stiffness for a ratio of two is 31.8%. **The model has no shear web or measured joint stiffness to justify this share.** Two is a comparison target inherited from the bridge exercise, with no certification meaning.
 
 ### Load path and failure of the first concept
 

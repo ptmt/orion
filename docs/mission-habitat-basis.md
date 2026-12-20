@@ -26,7 +26,7 @@ The old **Ø16 m × 100 m** [prototype](r5-separated-bays.md) is a control with 
 
 ## Interior blockout brief
 
-[Start with the H1 transverse deck basis](habitat-h1-basis.md). The [H0 packaging sketch](habitat-h0.md) is archived and must not be used as a deck plan.
+[Start with the H1 transverse deck basis](habitat-h1-basis.md). The H0 packaging sketch is archived and must not be used as a deck plan.
 
 | Zone | What to reserve in Blender |
 |---|---|

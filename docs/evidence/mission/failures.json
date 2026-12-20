@@ -1,0 +1,744 @@
+[
+  {
+    "cells": 0,
+    "fault": "none",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 0,
+    "fault": "none",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 0,
+    "fault": "none",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 0,
+    "fault": "branch",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 0,
+    "fault": "branch",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 0,
+    "fault": "branch",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 0,
+    "fault": "cell",
+    "inject": "departure",
+    "first": "inaccessible fluid",
+    "year": 12.399348467222175,
+    "stopped": false
+  },
+  {
+    "cells": 0,
+    "fault": "cell",
+    "inject": "coast",
+    "first": "inaccessible fluid",
+    "year": 12.399348467222175,
+    "stopped": false
+  },
+  {
+    "cells": 0,
+    "fault": "cell",
+    "inject": "brake",
+    "first": "inaccessible fluid",
+    "year": 12.75409589743425,
+    "stopped": false
+  },
+  {
+    "cells": 0,
+    "fault": "slot",
+    "inject": "departure",
+    "first": "inaccessible fluid",
+    "year": 11.955914179457084,
+    "stopped": false
+  },
+  {
+    "cells": 0,
+    "fault": "slot",
+    "inject": "coast",
+    "first": "inaccessible fluid",
+    "year": 12.399348467222175,
+    "stopped": false
+  },
+  {
+    "cells": 0,
+    "fault": "slot",
+    "inject": "brake",
+    "first": "inaccessible fluid",
+    "year": 12.75409589743425,
+    "stopped": false
+  },
+  {
+    "cells": 0,
+    "fault": "ring",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 0,
+    "fault": "ring",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 0,
+    "fault": "ring",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 0,
+    "fault": "pair",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 0,
+    "fault": "pair",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 0,
+    "fault": "pair",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 0,
+    "fault": "three fins",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 0,
+    "fault": "three fins",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 0,
+    "fault": "three fins",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 0,
+    "fault": "bus",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 0,
+    "fault": "bus",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 0,
+    "fault": "bus",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 0,
+    "fault": "ring and stuck valve",
+    "inject": "departure",
+    "first": "unisolated leak",
+    "year": 2.660605726590556,
+    "stopped": false
+  },
+  {
+    "cells": 0,
+    "fault": "ring and stuck valve",
+    "inject": "coast",
+    "first": "unisolated leak",
+    "year": 6.510078235046652,
+    "stopped": false
+  },
+  {
+    "cells": 0,
+    "fault": "ring and stuck valve",
+    "inject": "brake",
+    "first": "unisolated leak",
+    "year": 10.35955074350275,
+    "stopped": false
+  },
+  {
+    "cells": 0,
+    "fault": "both rings",
+    "inject": "departure",
+    "first": "flow",
+    "year": 7.698945016912194,
+    "stopped": false
+  },
+  {
+    "cells": 0,
+    "fault": "both rings",
+    "inject": "coast",
+    "first": "flow",
+    "year": 7.698945016912194,
+    "stopped": false
+  },
+  {
+    "cells": 0,
+    "fault": "both rings",
+    "inject": "brake",
+    "first": "inaccessible fluid",
+    "year": 10.35955074350275,
+    "stopped": false
+  },
+  {
+    "cells": 0,
+    "fault": "all power",
+    "inject": "departure",
+    "first": "power",
+    "year": 2.660605726590556,
+    "stopped": false
+  },
+  {
+    "cells": 0,
+    "fault": "all power",
+    "inject": "coast",
+    "first": "power",
+    "year": 6.510078235046652,
+    "stopped": false
+  },
+  {
+    "cells": 0,
+    "fault": "all power",
+    "inject": "brake",
+    "first": "power",
+    "year": 10.35955074350275,
+    "stopped": false
+  },
+  {
+    "cells": 1,
+    "fault": "none",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "none",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "none",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "branch",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "branch",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "branch",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "cell",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "cell",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "cell",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "slot",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "slot",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "slot",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "ring",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "ring",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "ring",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "pair",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "pair",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "pair",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "three fins",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "three fins",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "three fins",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "bus",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "bus",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "bus",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 1,
+    "fault": "ring and stuck valve",
+    "inject": "departure",
+    "first": "unisolated leak",
+    "year": 2.660605726590556,
+    "stopped": false
+  },
+  {
+    "cells": 1,
+    "fault": "ring and stuck valve",
+    "inject": "coast",
+    "first": "unisolated leak",
+    "year": 6.510078235046652,
+    "stopped": false
+  },
+  {
+    "cells": 1,
+    "fault": "ring and stuck valve",
+    "inject": "brake",
+    "first": "unisolated leak",
+    "year": 10.35955074350275,
+    "stopped": false
+  },
+  {
+    "cells": 1,
+    "fault": "both rings",
+    "inject": "departure",
+    "first": "flow",
+    "year": 7.698945016912194,
+    "stopped": false
+  },
+  {
+    "cells": 1,
+    "fault": "both rings",
+    "inject": "coast",
+    "first": "flow",
+    "year": 7.698945016912194,
+    "stopped": false
+  },
+  {
+    "cells": 1,
+    "fault": "both rings",
+    "inject": "brake",
+    "first": "inaccessible fluid",
+    "year": 10.35955074350275,
+    "stopped": false
+  },
+  {
+    "cells": 1,
+    "fault": "all power",
+    "inject": "departure",
+    "first": "power",
+    "year": 2.660605726590556,
+    "stopped": false
+  },
+  {
+    "cells": 1,
+    "fault": "all power",
+    "inject": "coast",
+    "first": "power",
+    "year": 6.510078235046652,
+    "stopped": false
+  },
+  {
+    "cells": 1,
+    "fault": "all power",
+    "inject": "brake",
+    "first": "power",
+    "year": 10.35955074350275,
+    "stopped": false
+  },
+  {
+    "cells": 2,
+    "fault": "none",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "none",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "none",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "branch",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "branch",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "branch",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "cell",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "cell",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "cell",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "slot",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "slot",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "slot",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "ring",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "ring",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "ring",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "pair",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "pair",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "pair",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "three fins",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "three fins",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "three fins",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "bus",
+    "inject": "departure",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "bus",
+    "inject": "coast",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "bus",
+    "inject": "brake",
+    "first": null,
+    "stopped": true
+  },
+  {
+    "cells": 2,
+    "fault": "ring and stuck valve",
+    "inject": "departure",
+    "first": "unisolated leak",
+    "year": 2.660605726590556,
+    "stopped": false
+  },
+  {
+    "cells": 2,
+    "fault": "ring and stuck valve",
+    "inject": "coast",
+    "first": "unisolated leak",
+    "year": 6.510078235046652,
+    "stopped": false
+  },
+  {
+    "cells": 2,
+    "fault": "ring and stuck valve",
+    "inject": "brake",
+    "first": "unisolated leak",
+    "year": 10.35955074350275,
+    "stopped": false
+  },
+  {
+    "cells": 2,
+    "fault": "both rings",
+    "inject": "departure",
+    "first": "flow",
+    "year": 7.698945016912194,
+    "stopped": false
+  },
+  {
+    "cells": 2,
+    "fault": "both rings",
+    "inject": "coast",
+    "first": "flow",
+    "year": 7.698945016912194,
+    "stopped": false
+  },
+  {
+    "cells": 2,
+    "fault": "both rings",
+    "inject": "brake",
+    "first": "inaccessible fluid",
+    "year": 10.35955074350275,
+    "stopped": false
+  },
+  {
+    "cells": 2,
+    "fault": "all power",
+    "inject": "departure",
+    "first": "power",
+    "year": 2.660605726590556,
+    "stopped": false
+  },
+  {
+    "cells": 2,
+    "fault": "all power",
+    "inject": "coast",
+    "first": "power",
+    "year": 6.510078235046652,
+    "stopped": false
+  },
+  {
+    "cells": 2,
+    "fault": "all power",
+    "inject": "brake",
+    "first": "power",
+    "year": 10.35955074350275,
+    "stopped": false
+  },
+  {
+    "cells": 2,
+    "fault": "ring",
+    "inject": "departure",
+    "rating_kg_s": 0.003,
+    "stopped": false,
+    "first": "flow"
+  },
+  {
+    "cells": 2,
+    "fault": "ring",
+    "inject": "departure",
+    "rating_kg_s": 0.005,
+    "stopped": true,
+    "first": null
+  }
+]

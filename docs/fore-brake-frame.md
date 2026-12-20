@@ -6,7 +6,7 @@
 
 ## Corrected clearance check
 
-The [original Blender fit](brake-fit.md) evaluated only mesh objects. Here the archive's visible curves, surfaces, and text are also converted to evaluated triangles before testing. The 45°/225° and 135°/315° housings overlap their common load rails, which are curves in the film model. Their plume envelopes still clear. Rotating both pairs to **30°/210° and 120°/300°** clears the four housing proxies and guarded plume envelopes against all 583 evaluated objects. All 3,201 aperture rays per outlet are intercepted by the nose absorber in the same 0°/1° sample. The four-outlet arrangement is a packaging study, not verified independent propulsion.
+The original Blender fit evaluated only mesh objects. Here the archive's visible curves, surfaces, and text are also converted to evaluated triangles before testing. The 45°/225° and 135°/315° housings overlap their common load rails, which are curves in the film model. Their plume envelopes still clear. Rotating both pairs to **30°/210° and 120°/300°** clears the four housing proxies and guarded plume envelopes against all 583 evaluated objects. All 3,201 aperture rays per outlet are intercepted by the nose absorber in the same 0°/1° sample. The four-outlet arrangement is a packaging study, not verified independent propulsion.
 
 ## Two routes to the fore rails
 

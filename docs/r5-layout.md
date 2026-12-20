@@ -20,7 +20,7 @@ In 41 x-sections of the ±0.20 m guarded brake proxy, the old centres overlap th
 
 ## Cargo and pointing
 
-The four stepped shoulder pods re-run at **153.67 m³ geometric / 122.93 m³ at 80% packing**, versus 55.61 m³ on the Ø8.60 m study. This keeps only cells whose padded envelopes avoid the visible R1 mesh. It fits the 90–120 m³ historical [four-person food reference](r1-heat-and-crew-audit.md) geometrically at **1°**, with only 2.93 m³ above its upper end. The same accepted cells fall to **116.8 / 102.8 / 83.6 m³** if the geometric incidence envelope is enlarged to **1.15° / 1.50° / 2.00°**; these are projections, not repeat clash or handling checks. Four is worth developing, not certified. Two is the fallback. No aft cargo pockets are needed for this particular comparison.
+The four stepped shoulder pods re-run at **153.67 m³ geometric / 122.93 m³ at 80% packing**, versus 55.61 m³ on the Ø8.60 m study. This keeps only cells whose padded envelopes avoid the visible R1 mesh. It fits the 90–120 m³ historical four-person food reference geometrically at **1°**, with only 2.93 m³ above its upper end. The same accepted cells fall to **116.8 / 102.8 / 83.6 m³** if the geometric incidence envelope is enlarged to **1.15° / 1.50° / 2.00°**; these are projections, not repeat clash or handling checks. Four is worth developing, not certified. Two is the fallback. No aft cargo pockets are needed for this particular comparison.
 
 At 730 m² the nominal hot geometry leaves **+458 mm** shadow at 1° before the 100 mm test guard; it does not fit the disk at 2°. Do not trade the whole new radius for area: the 870 m² candidate fails even at 1.15°. These are straight-ray screening bounds, not a flight attitude specification or validated dust/ion protection. Re-run the material and coil transport for the new obstacle geometries; preserving geometric shadow proves neither magnet deflection nor crew dose.
 
@@ -54,7 +54,7 @@ Reproduce with `F = Fx × (1, −tan35° cos30°, −tan35° sin30°)` and `M = 
 ## Cold and cabin checks, separate from the hot fins
 
 - **20 K magnets:** the R5 view test with 730 m² fins, cargo and the two warm envelopes gives **5.345 kW** direct-to-sky from the 275 K pair. Direct exchange with the 1200 K uniform hot-face control takes roughly **25–26 W** from this. In the separate 400 km, Earth-IR-only case it leaves **4.208 kW**, just **158 W** above the provisional 4.05 kW reference (about **2 W** of extra 20 K lift at the old 81 W/W warm-end factor). The theoretical full-Sun shadow with the nose pointed to the Sun is about **4.80°** including the 100 mm guard and solar half-angle; reflected Earth light and real startup remain unresolved. Keep orbit pre-burn as before.
-- **Cabin:** a Blender outward-ray control of the two lower-radius warm envelopes shows no sampled hull crosses at +50 mm and **6.17 kW per panel** at a 285 K emitting face in deep sky, direct only. This is headroom against the 5 kW illustrative load, not a verified cabin rating or redundant installed loop. Earth, hot structures, radiation onto the backs, piping, and the separate colder or active humidity-rejection path are unmodeled. A 285 K radiator alone cannot passively condense below the reference dew point. See the [earlier audit](r1-system-check.md).
+- **Cabin:** a Blender outward-ray control of the two lower-radius warm envelopes shows no sampled hull crosses at +50 mm and **6.17 kW per panel** at a 285 K emitting face in deep sky, direct only. This is headroom against the 5 kW illustrative load, not a verified cabin rating or redundant installed loop. Earth, hot structures, radiation onto the backs, piping, and the separate colder or active humidity-rejection path are unmodeled. A 285 K radiator alone cannot passively condense below the reference dew point. See the earlier audit.
 
 **Next decisions:** attach the fore package and size the pressure-neck/frame around real loads; allocate (do not duplicate) protected stores and service mass; run installed radiator/line and particle/heat routing, including a common failure and orbit. Do not claim four-person capacity, propulsion, antimatter containment, or shield survivability from this first closure.
 
@@ -69,4 +69,4 @@ blender -b "$scene" --python-exit-code 1 --python tools/check_r5_cold.py -- /tmp
 blender -b "$scene" --python-exit-code 1 --python tools/render_r5_layout.py -- /tmp/Orion-R5.png /tmp/r5.json
 ```
 
-[Measured Blender results](evidence/r5-layout/summary.json) · [Earlier R1 candidate](integration-r1.md).
+[Measured Blender results](evidence/r5-layout/summary.json) · Earlier R1 candidate.

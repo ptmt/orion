@@ -51,11 +51,11 @@ Each row names a JSON path and unit. **Open** means no defensible optimistic, no
 | `nonmagnetic_cartridges.required_combined_source_bay_m3` | m³ | Open. The [propellant ledger](r5-propellant-budget.md) supplies masses only. Require both packaged densities and separation. |
 | `nonmagnetic_cartridges.standby_electric_kW` | kW electric | Open. Fictional cartridge monitoring, metering and backup readiness need a duty cycle. |
 | `nonmagnetic_cartridges.warm_rejection_kW` | kW thermal | Open. Count total cartridge warm dissipation including relevant standby losses. Keep [drive deposition](r5-drive-radiation.md) separate. |
-| `radiation_shield_magnets.extra_system_t` | t | Open. [Bare winding fits](compact-d-dry-fit.md) omit installed cryostats, reserves, supports and switching hardware. Include dedicated cold equipment here. |
+| `radiation_shield_magnets.extra_system_t` | t | Open. Bare winding fits omit installed cryostats, reserves, supports and switching hardware. Include dedicated cold equipment here. |
 | `radiation_shield_magnets.cold_load_W` | W thermal | [R1 test](r1-magnets-and-loads.md) assumes 20 W active plus 10 W per cold spare at 20 K. One active with zero, one or three cold spares gives 20, 30 or 50 W. Readiness differs across cases. |
 | `radiation_shield_magnets.electric_W_per_cold_W` | W/W | [R1 sensitivity](r1-magnets-and-loads.md) uses 80 at a roughly 285 K warm end. At 50 W this draws 4 kW and rejects 4.05 kW. Other operating points remain open. |
 | `thermal.other_warm_kW` | kW thermal | Open. [H1 basis](habitat-h1-basis.md) needs cabin, pump and equipment dissipation. Exclude cartridge and shield warm ends already summed. |
-| `thermal.warm_capacity_kW` | kW thermal | Open. [Cold panel study](cryo-fin-area.md) cannot establish installed rejection at the required warm temperature on this hull. |
+| `thermal.warm_capacity_kW` | kW thermal | Open. Cold panel study cannot establish installed rejection at the required warm temperature on this hull. |
 | `thermal.extra_cooling_t_per_warm_MW` | t/MW thermal | Open. Price additional warm loop hardware against demand. The [hot fin allowance](radiator-mass-closure.md) uses area and a different temperature. |
 | `power.other_electric_kW` | kW electric | Open. [Mission basis](mission-habitat-basis.md) needs continuous habitat and service loads excluding shield cooler and cartridges. Track switching peaks separately. |
 | `power.continuous_supply_kW` | kW electric | Open. [Coast](ship-model.md) has zero jet output. Require delivered continuous power and endurance independent of peak propulsion power. |

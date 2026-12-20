@@ -134,7 +134,8 @@ def trajectory(spec, fore_brake=None):
     )
 
 
-def solve(spec, *, measured_sky=None, fore_brake=None):
+def solve(spec, *, measured_sky=None, fore_brake=None, frame_case="braced-Al10",
+          area_fraction=1., temperature_scale=1., usable_fraction=1.):
     missing = validate(spec)
     m, h, d = spec["mission"], spec["hull"], spec["drive"]
     store = spec["nonmagnetic_cartridges"]
@@ -150,7 +151,14 @@ def solve(spec, *, measured_sky=None, fore_brake=None):
     )
     if q is None:
         raise ValueError("no Blender measurements for this diameter and length")
-    hull = frame.screen(q, "braced-Al10")
+    if frame_case not in frame.CASES or not (
+        0 < area_fraction <= 1 and 0 < temperature_scale < float("inf")
+        and 0 < usable_fraction <= 1
+    ):
+        raise ValueError("invalid frame, panel or tank sensitivity")
+    hull = frame.screen(q, frame_case)
+    # Derating leaves installed mass and external guards unchanged.
+    capacity_m3 = q["capacity"] * usable_fraction
     a = 9.80665 * m["acceleration_g"]
     b = m["cruise_c"]
     brake_g = fore_brake.axial_g if fore_brake else m["acceleration_g"]
@@ -181,7 +189,7 @@ def solve(spec, *, measured_sky=None, fore_brake=None):
     if fore_brake:
         installed += brake_total * (2 if fore_brake.full_pair_backup else 1)
     tw_per_mn = C * energy / (gamma * beta) / 1e6
-    trapped = q["capacity"] * h["trapped_cells"] / 24
+    trapped = capacity_m3 * h["trapped_cells"] / 24
 
     # Only the radiation shielding system is assigned a magnetic cold stage.
     cold = shield["cold_load_W"]
@@ -257,6 +265,8 @@ def solve(spec, *, measured_sky=None, fore_brake=None):
     hot = thermal["hot_base_MW"]
     ppm = thermal["deposition_ppm_of_jet"]
     sky = q["braced_sky"] if measured_sky is None else measured_sky
+    sky = {key: value * area_fraction * temperature_scale**4
+           for key, value in sky.items() if key.endswith("_mw")}
     phases = {}
     for name, growth in [
         ("departure", trip_growth),
@@ -287,7 +297,7 @@ def solve(spec, *, measured_sky=None, fore_brake=None):
         )
     # A numerical solution can exceed the installed ship. Never add virtual tanks.
     limits = {
-        "working_fluid": (q["capacity"] - trapped) / w,
+        "working_fluid": (capacity_m3 - trapped) / w,
         "ideal_frame_2x": hull["euler_MN"] / (2 * frame_force),
     }
     heat = {}
@@ -334,8 +344,8 @@ def solve(spec, *, measured_sky=None, fore_brake=None):
         extra_engine_t=engine_gain * final,
         extra_storage_t=storage_gain * final,
         phases=phases,
-        working_capacity_m3=q["capacity"],
-        working_margin_m3=q["capacity"] - trapped - w * final,
+        working_capacity_m3=capacity_m3,
+        working_margin_m3=capacity_m3 - trapped - w * final,
         ideal_frame_ratio=hull["euler_MN"] / (frame_force * final),
         hot=heat,
         cutoff_limits_t=limits,

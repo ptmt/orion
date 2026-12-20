@@ -2,7 +2,7 @@
 
 ![Functional section showing the exchanger, supply and return, tube-to-fin interface and emitting face](evidence/radiator-heat-path/Orion-Heat-Path.svg)
 
-This sensitivity carries over the [35° phase-coupled departure case](integration-r1.md#first-linked-test-heat-during-acceleration-and-braking): **28.21 MW**, including a provisional 5 MW allowance. It is not a requirement for each source to reject at one temperature. Keep the **275 m²** footprint, previous sky view and emissivity, and subtract 1.1% for the drawn seams. The ship silhouette and material selections are unchanged.
+This sensitivity carries over the 35° phase-coupled departure case: **28.21 MW**, including a provisional 5 MW allowance. It is not a requirement for each source to reject at one temperature. Keep the **275 m²** footprint, previous sky view and emissivity, and subtract 1.1% for the drawn seams. The ship silhouette and material selections are unchanged.
 
 ## Fin surface versus coolant
 

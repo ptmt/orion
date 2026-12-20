@@ -1,0 +1,160 @@
+{
+  "cameras": 86,
+  "science": 4,
+  "coverage": {
+    "shield": {
+      "heads": 8,
+      "min_views_after_bus_loss": 2
+    },
+    "habitat": {
+      "heads": 16,
+      "min_views_after_bus_loss": 2
+    },
+    "tank": {
+      "heads": 18,
+      "min_views_after_bus_loss": 2
+    },
+    "fin": {
+      "heads": 32,
+      "min_views_after_bus_loss": 2
+    },
+    "drive": {
+      "heads": 8,
+      "min_views_after_bus_loss": 2
+    }
+  },
+  "original_bus_margin_Mbps": -630,
+  "services": {
+    "peak_Mbps": 3130,
+    "bus_margin_Mbps": 1870,
+    "standby_kW": 4.65,
+    "repair_kW": 10.61,
+    "peak_waste_kW": 10.61,
+    "feedthrough_pairs": 2,
+    "bore_area_m2": 0.0018095573684677208,
+    "plant_energy_J": 2395221840000000.0,
+    "minimum_mass_equivalent_kg": 0.02665043714536851,
+    "reserve_t": 6,
+    "cold_capacity_W": 65,
+    "emergency_kW": 55
+  },
+  "installation_kg": {
+    "panels": 280,
+    "science": 100,
+    "service": 492,
+    "processors": 120,
+    "wiring": 180,
+    "robots": 1260,
+    "docks": 280,
+    "transfer_lock": 350,
+    "rails": 460,
+    "spares": 960,
+    "masts": 328,
+    "dual_bus_upgrade": 80,
+    "bypass_rail": 460
+  },
+  "balance": {
+    "selected_design": true,
+    "diameter": 19.5,
+    "drive": "fictional converter",
+    "exhaust_c": 0.85,
+    "efficiency": 0.9,
+    "ppm": 0.12,
+    "cells": 2,
+    "departure_t": 3549.8326655015867,
+    "thrust_MN": 3.4811966509141135,
+    "years": 13.020156470093305,
+    "fluid_m3": 1407.9950762254737,
+    "bay_m3": 689.9962068079317,
+    "fixed_t": 380.90695273948313,
+    "arm_ratio": 2.2816253818283,
+    "failed": [],
+    "departure_MW": 91.62931419907166,
+    "braking_bank_MW": 36.403426753887864,
+    "braking_three_fins_MW": 16.621687542371035
+  },
+  "slot_stop": true,
+  "replacement_trials": [
+    {
+      "stock": 40,
+      "blocked": false,
+      "bypass": false,
+      "missions_with_stranded": 100,
+      "worst_stranded": 56,
+      "peak_spares_used": 40,
+      "mean_unavailable_camera_hours": 2072329.6476078713
+    },
+    {
+      "stock": 40,
+      "blocked": true,
+      "bypass": false,
+      "missions_with_stranded": 100,
+      "worst_stranded": 59,
+      "peak_spares_used": 40,
+      "mean_unavailable_camera_hours": 2152202.255403588
+    },
+    {
+      "stock": 40,
+      "blocked": true,
+      "bypass": true,
+      "missions_with_stranded": 100,
+      "worst_stranded": 56,
+      "peak_spares_used": 40,
+      "mean_unavailable_camera_hours": 2072332.9226078712
+    },
+    {
+      "stock": 120,
+      "blocked": false,
+      "bypass": false,
+      "missions_with_stranded": 4,
+      "worst_stranded": 7,
+      "peak_spares_used": 120,
+      "mean_unavailable_camera_hours": 1737.8272714329505
+    },
+    {
+      "stock": 120,
+      "blocked": true,
+      "bypass": false,
+      "missions_with_stranded": 100,
+      "worst_stranded": 14,
+      "peak_spares_used": 112,
+      "mean_unavailable_camera_hours": 802995.6086013387
+    },
+    {
+      "stock": 120,
+      "blocked": true,
+      "bypass": true,
+      "missions_with_stranded": 4,
+      "worst_stranded": 7,
+      "peak_spares_used": 120,
+      "mean_unavailable_camera_hours": 1746.4022714329506
+    },
+    {
+      "stock": 160,
+      "blocked": false,
+      "bypass": false,
+      "missions_with_stranded": 0,
+      "worst_stranded": 0,
+      "peak_spares_used": 128,
+      "mean_unavailable_camera_hours": 363.82499999999993
+    },
+    {
+      "stock": 160,
+      "blocked": true,
+      "bypass": false,
+      "missions_with_stranded": 100,
+      "worst_stranded": 14,
+      "peak_spares_used": 112,
+      "mean_unavailable_camera_hours": 802995.6086013387
+    },
+    {
+      "stock": 160,
+      "blocked": true,
+      "bypass": true,
+      "missions_with_stranded": 0,
+      "worst_stranded": 0,
+      "peak_spares_used": 128,
+      "mean_unavailable_camera_hours": 372.4149999999999
+    }
+  ]
+}

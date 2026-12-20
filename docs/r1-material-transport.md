@@ -51,7 +51,7 @@ for lo in spaced compact; do
 done
 ```
 
-See [R1.2](r1-layout-comparison.md) for the baseline CSV files.
+See R1.2 for the baseline CSV files.
 
 ## Geant4: graphite cylinder benchmark
 

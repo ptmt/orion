@@ -6,7 +6,15 @@ Orion is a sublight spacecraft study and a concept for a short film. The baselin
 
 ## Start here: current ship
 
-### Ship model
+### Selected mission design
+
+[Results, dashboard and reproduction commands](docs/mission-study.md) · [Roadmap and open checks](docs/roadmap.md) · [Blender cutaway](docs/evidence/mission/cutaway-19.5.png)
+
+**[Fictional direct converter](mission_design.json) · Ø19.5 × 115 m · 0.50c cruise.** The selected model assumes 0.85c exhaust, 90% jet efficiency and 0.12 ppm onboard deposition. It stops after a simulated shared-slot loss. Crew dose and installed hardware remain unverified.
+
+Run `python3 tools/mission.py` for the selected design or `python3 tools/mission.py --compare` for all six hull and drive combinations. Run `python3 tools/mission.py --serve 8931` and open [the comparison dashboard](http://127.0.0.1:8931/).
+
+### Reference ship model
 
 [Engineering TODOs](docs/roadmap.md#ship-model) · [Edit the inputs](ship_model.json) · [Read the equations](docs/ship-model.md) · [Inspect the solver](tools/ship_model.py)
 
@@ -15,7 +23,7 @@ The model calculates how engine and storage mass affect thrust, working fluid, a
 Run from the repository root with Python 3. The solver uses saved Blender measurements.
 
 ```sh
-python3 tools/ship_model.py          # Detailed balance for the selected hull
+python3 tools/ship_model.py          # Straight-braking reference control
 python3 tools/ship_model.py --sweep  # Compare all ten measured layouts
 ```
 
@@ -63,32 +71,20 @@ Keep the **current design basis**, **latest measured prototype** and **editable 
 
 [Dimensions, heat budgets and reproducible fit tests](docs/r5-layout.md). R5 retains the 56 m axial reference. Moving the fore brake envelopes outboard and using 730 m² of hot blades leaves +2.72 MW in the one-bank brake test; the combined bank-and-adjacent-blade fault still needs reduced thrust. The 123 m³ storage envelope supports a four-person fit trial, not validated capacity. The editable R1 source remains unchanged.
 
-## Editable baseline: Integration R1
-
-**R1 sizing check:** the four **275 m²** hot blades have **24.03 MW** nominal modeled rejection at 1200 K. With 35° nose-forward braking, carrying the extra braking reserve makes departure require **28.21 MW** in the reference test: **4.18 MW short**. The earlier +0.82 MW applies only to the straight-exhaust departure control. No drive, protection system or radiator loop is validated.
-
-![Blender fore quarter of the R1 hull, with a segmented nose screen, compact reserve D coil, protected bay, four hot radiator blades and aft drive envelope](models/integration-r1/Orion-R1-Fore.webp)
-
-[Integration R1 and subsystem gates](docs/integration-r1.md) · [Aft quarter](models/integration-r1/Orion-R1-Aft.webp) · [Editable Blender scene](models/integration-r1/Orion-Integration-R1.blend)
-
-The two views use the same hull. A/B/C coils are hidden pending repackaging; D is bare. The fore brake housings and aft drive mark reserved geometry. See the [earlier R0 blockout](docs/integrated-layout-r0.md) and [full-hull fit](docs/full-hull-integration.md) for what changed.
-
 ## Film previs
 
 [Flyby 02 · current opening reference](film/README.md#flyby-02) is the ten-second review clip with the 70.3 m film hull and Ø16 m shield. The [screenplay cut](plot/README.md#orbit-exterior-to-first-cabin-shot) still uses its frame 232.
 
 [Flyby 03 · tracking pass](film/README.md#flyby-03) and [Flyby 04 · locked-camera pass](film/README.md#flyby-04) are candidates using the [115 m split hull and Ø17 m shield](docs/r5-split-layout.md). Their render commands are in the film guide; they do not replace the current opening reference.
 
-[Habitat H1 · two-deck Blender cutaway and galley still](docs/habitat-h1-previs.md). During departure, decks stack along the axis and aft is down. The standalone H1 set checks the camera and furniture against the [deck basis](docs/habitat-h1-basis.md); it is not integrated into either exterior. [H0](docs/habitat-h0.md) remains archived.
+[Habitat H1 · two-deck Blender cutaway and galley still](docs/habitat-h1-previs.md). During departure, decks stack along the axis and aft is down. The standalone H1 set checks the camera and furniture against the [deck basis](docs/habitat-h1-basis.md); it is not integrated into either exterior.
 
 [Long-duration habitat · Blender stills](docs/film.md). Separate hangar views show the 12 m × 22 m crew module and the 16 m shield before assembly in orbit. The shield and aft structure shown here predate the split-bay layout.
-
-[Departure, a 20-second animatic](docs/departure-animatic.md): low Earth orbit, direct forward and port views, and an external optical feed approaching 0.50c. The film preview uses an older exterior, not the R1 scene above.
 
 ## Research tree
 
 - **Mission and visuals**
-  - **Baseline:** [0.10 g / 0.50c flight and starfield aberration](docs/cruise-and-aberration.md). The reference 4.37 light-year mission takes 13.02 years onboard. The animatic includes a fixed-window aberration shot.
+  - **Baseline:** [0.10 g / 0.50c flight and starfield aberration](docs/cruise-and-aberration.md). The reference 4.37 light-year mission takes 13.02 years onboard.
   - **Comparisons:** [flight equations and alternate profiles](docs/flight-acceleration.md) · [whole-ship priorities](docs/design-gates.md).
 - **Propulsion and heat**
   - **R5 drive trade:** [first arrival and onboard braking](docs/r5-propulsion-trade.md#first-arrival-requirement). Compare nose-forward and shielded flip; no proven drive.
@@ -98,31 +94,17 @@ The two views use the same hull. A/B/C coils are hidden pending repackaging; D i
   - **Separated-bay prototype:** [90/100 m Blender screen and render](docs/r5-separated-bays.md); tank and direct-sky checks pass conditionally, old brake path does not.
   - **Design objective:** [first-arrival gates and remaining speculative steps](docs/r5-design-gates.md).
   - **Current R5 drive:** [fictional cartridge boundary, thrust, jet power and heat limits](docs/r5-drive-gates.md). Storage and drive conversion are separate open problems. The [radiation and deposition check](docs/r5-drive-radiation.md) rejects the compact isotropic source control.
-  - **Tested as bounds:** [baseline load inputs](docs/capped-baseline-loads.md) · [radiator mass feedback](docs/radiator-mass-closure.md) · [panel shadow and sky view](docs/hot-wing-shadow.md).
-  - **Checked:** [fin temperature and heat-delivery paths](docs/radiator-heat-path.md) · [area and isolated-loss comparison](docs/r1-radiator-expansion.md). [Radiator reserve by flight phase](docs/r1-radiator-banks.md): the eight-blade trial clears nominal brake-onset heat with one isolated bank in the profile model, but not with both bank loss and adjacent blade damage. Routing and isolation are not installed.
+  - **Tested as bounds:** [baseline load inputs](docs/capped-baseline-loads.md) · [radiator mass feedback](docs/radiator-mass-closure.md) · [fin temperature and heat-delivery paths](docs/radiator-heat-path.md).
   - **Open:** a drive that meets the heat allowance at the required thrust; fitted hot and cold loops, plume and fault handling. [Brake geometry and load path](docs/fore-brake-frame.md) are a separate preliminary check.
 - **Protection**
-  - **Compared:** [nose screen requirements](docs/shield-r0.md) · [magnet variants](docs/r1-field-variants.md) · [coil packaging and refrigeration](docs/r1-magnets-and-loads.md) · [D coil dry-fit: bare windings only](docs/compact-d-dry-fit.md) · [cryo fin area](docs/cryo-fin-area.md) · [two-sided cold-panel check on R1](docs/r1-cold-view.md).
-  - **Simulated input:** [flight dust ledger and Blender shots](docs/dust-flight.md) · [density patches](docs/dust-patch-exposure.md). The [material-transport branch](docs/r1-material-transport.md) still needs a validated 140 MeV forward benchmark and a separate 145.15 MeV cruise evaluation. No crew dose or survival claim.
+  - **Compared:** [coil packaging and refrigeration](docs/r1-magnets-and-loads.md).
+  - **Simulated input:** [flight dust ledger and Blender shots](docs/dust-flight.md). The [material-transport branch](docs/r1-material-transport.md) still needs a validated 140 MeV forward benchmark and a separate 145.15 MeV cruise evaluation. No crew dose or survival claim.
 - **Habitat, loads and stores**
-  - **Current sizing gate:** [whole-ship thermal status and crew capacity](docs/r1-heat-and-crew-audit.md). [Integrated fit and thermal check](docs/r1-system-check.md): four berth envelopes fit a barrel slice; cargo, net habitable volume and one-bank heat margin still gate the complement. The [fixed-length storage trial](docs/r1-cargo-pods.md) retains 55.6 m³ effective at midships; the added interblade pockets miss one-bank braking heat.
-  - **Reserved:** [cabin envelope and load bridge](docs/cabin-bridge-cutaway.md) · [mass and stowage ledger](docs/mass-and-stowage.md) · [orientation under different braking modes](docs/design-gates.md#cabin-orientation-follows-the-braking-choice).
+  - **Reserved:** [mass and stowage ledger](docs/mass-and-stowage.md) · [orientation under different braking modes](docs/design-gates.md#cabin-orientation-follows-the-braking-choice).
   - **Open:** protected cargo volume, actual pressure-shell and structural mass, life support and prolonged coast operation.
-- **Archive and backlog:** [Layout A systems](docs/systems-layout.md) · [production backlog](docs/exterior-design.md#production-backlog) · [R1 roadmap](docs/roadmap.md#r1-open-checks) · [orbital render reference](references/Orion-Orbit-LEO.png).
+
+### Archived in git
+
+Superseded studies were removed from the working tree on 2026-12-20; recover any of them with `git show 7a247f2:<path>`. They covered Layout A and R0 (`systems-layout`, `integrated-layout-r0`, `shield-r0`, `full-hull-integration`, `exterior-design`), Integration R1 (`integration-r1`, `r1-*` heat, cargo, cold-view and radiator-bank checks), the R1.1–R1.5 magnetic traces, cryo fins, the compact D dry-fit, hot-wing shadow, the cabin bridge, aft transfer, the nose brake fit, H0, dust patches, the dust shot study and the departure animatic.
 
 Update [Start here](#start-here-current-ship) and the research status here when a new layout lands. Use English for documentation, captions and render labels. Keep visual hypotheses separate from verified geometry and numerical results.
-
-## Reproduce
-
-See [Integration R1](docs/integration-r1.md#reproduce) for the current two-camera scene and thermal comparison. For the original R0 on-axis field check with Blender 4.3:
-
-```sh
-blender -b models/shield-r0/Orion-Shield-R0.blend -P tools/probe.py -- /tmp/orion-field-probe.json
-```
-
-The [on-axis integral](tools/field-probe.json) is not aperture coverage. To regenerate the original R0 camera plates and comparison board (Pillow with DejaVu Sans):
-
-```sh
-blender -b -t 10 --python-exit-code 1 -P tools/build_r0.py
-python tools/assemble_r0.py renders
-```
