@@ -77,6 +77,15 @@ Four crew live on transverse decks in the Ø12 × 22 m habitat. The 0.45c compar
 
 Keep the **current design basis**, **latest measured prototype** and **editable source** separate whenever they diverge.
 
+## Optical protection and autonomous scout drones
+
+During departure and final approach, meteoroids can approach from angles that leave the hull exposed beyond the bow shield. Orion would use two complementary systems during these low-speed phases.
+
+- **Autonomous scout drones** would fly ahead and to either side of Orion, track objects crossing its path and relay predicted close approaches to the ship.
+- **Optical stations** at the bow and stern would combine those reports with onboard observations. Given enough warning, pulsed lasers could deflect a larger meteoroid by vaporizing a small patch of its surface.
+
+Both systems are proposals. Detection range, laser power and the drones’ ability to maintain formation remain unverified. At 0.50c the mission model assumes no active interception of interstellar dust.
+
 ## Previous R5 reference: Ø10 m × 56 m
 
 ![Blender view of the R5 working candidate: a 10 m circular nose screen, four stepped store pods, independent cold and cabin panels, and eight hot blades](docs/evidence/r5-layout/Orion-R5.webp)
