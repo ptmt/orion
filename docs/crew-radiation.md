@@ -2,6 +2,8 @@
 
 **Crew dose is unverified.** The selected Ø19.5 m ship carries the 20 cm D4 water shelter. Its mass and modeled water paths are consistent. The flight solver can reach the destination while the dose to each crew member remains unknown. The [machine-readable audit](evidence/mission/crew-radiation.json) reports a null dose rather than assigning zero to missing sources.
 
+The [layer transport study](shield-layers.md) adds Geant4 energy deposition and secondary neutron counts for individual walls, including the 20 cm water baseline. The estimates below still require a whole-ship exposure model.
+
 ## Dose budget
 
 Use [NASA-STD-3001 Volume 1, revision C](https://standards.nasa.gov/standard/NASA/NASA-STD-3001_VOL_1), [section 4.8](https://www.nasa.gov/reference/4-0-human-performance/), as comparison criteria for a fictional ship. These criteria do not certify a relativistic mission.

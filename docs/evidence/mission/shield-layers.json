@@ -1,0 +1,1358 @@
+{
+  "bare": {
+    "layers_cm": [],
+    "version": "$Name: geant4-11-04-patch-01 [MT]$",
+    "densities_g_cm3": {
+      "Galactic": 9.999999999999999e-26,
+      "TISSUE_SOFT_ICRP": 1.0299999999999998
+    },
+    "depth_cm": 0,
+    "inside_m3": 48.38399999999996,
+    "shelter_t": 0,
+    "column_g_cm2": 0,
+    "mono": {
+      "fluence_cm2": 1000000.0,
+      "seed": 42800,
+      "histories": 5000,
+      "rows": [
+        {
+          "particle": "proton",
+          "energy_MeV": 145.15,
+          "MeV": 138.81560798986578,
+          "MeV_se": 0.2789818589146776,
+          "primary": 1.0,
+          "primary_se": 0.0,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 1.4395283078049623,
+          "mGy_se": 0.002893062884550039
+        },
+        {
+          "particle": "proton",
+          "energy_MeV": 200,
+          "MeV": 86.6297424617989,
+          "MeV_se": 0.30342422326276414,
+          "primary": 1.0,
+          "primary_se": 0.0,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.8983569526325685,
+          "mGy_se": 0.0031465320433734624
+        },
+        {
+          "particle": "proton",
+          "energy_MeV": 1000,
+          "MeV": 49.475259309645836,
+          "MeV_se": 0.6607908014412109,
+          "primary": 1.0,
+          "primary_se": 0.0,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.5130621645760876,
+          "mGy_se": 0.0068524503691342505
+        },
+        {
+          "particle": "gamma",
+          "energy_MeV": 1,
+          "MeV": 0.39719228188082506,
+          "MeV_se": 0.005089094617663608,
+          "primary": 1.0,
+          "primary_se": 0.0,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.004118913872068605,
+          "mGy_se": 5.27742943989372e-05
+        },
+        {
+          "particle": "gamma",
+          "energy_MeV": 10,
+          "MeV": 1.949192523847805,
+          "MeV_se": 0.048866342661504844,
+          "primary": 1.0,
+          "primary_se": 0.0,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.020213273248391204,
+          "mGy_se": 0.0005067476530828507
+        },
+        {
+          "particle": "neutron",
+          "energy_MeV": 10,
+          "MeV": 4.712766256796991,
+          "MeV_se": 0.056457095035703606,
+          "primary": 1.0,
+          "primary_se": 0.0,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.04887174095885944,
+          "mGy_se": 0.0005854643267943153
+        }
+      ]
+    },
+    "solar_tail": {
+      "fluence_cm2": 3347608116.475633,
+      "seed": 53800,
+      "histories": 150000,
+      "rows": [
+        {
+          "particle": "proton",
+          "energy_MeV": null,
+          "MeV": 58.7426607828215,
+          "MeV_se": 0.06587481140670605,
+          "primary": 1.0,
+          "primary_se": 0.0,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 2039.2484289076062,
+          "mGy_se": 2.2868406686983893
+        }
+      ]
+    }
+  },
+  "water": {
+    "layers_cm": [
+      [
+        "WATER",
+        20
+      ]
+    ],
+    "version": "$Name: geant4-11-04-patch-01 [MT]$",
+    "densities_g_cm3": {
+      "Galactic": 9.999999999999999e-26,
+      "WATER": 1.0,
+      "TISSUE_SOFT_ICRP": 1.0299999999999998
+    },
+    "depth_cm": 20,
+    "inside_m3": 33.119999999999926,
+    "shelter_t": 16.027200000000033,
+    "column_g_cm2": 20.0,
+    "mono": {
+      "fluence_cm2": 1000000.0,
+      "seed": 42801,
+      "histories": 5000,
+      "rows": [
+        {
+          "particle": "proton",
+          "energy_MeV": 145.15,
+          "MeV": 0.14629175166210048,
+          "MeV_se": 0.029039399335578763,
+          "primary": 0.0,
+          "primary_se": 0.0,
+          "secondary_n": 0.026,
+          "secondary_n_se": 0.002320749270264853,
+          "mGy": 0.001517056480646913,
+          "mGy_se": 0.00030114075780491537
+        },
+        {
+          "particle": "proton",
+          "energy_MeV": 200,
+          "MeV": 68.415591638306,
+          "MeV_se": 0.47612822956661643,
+          "primary": 0.7932,
+          "primary_se": 0.005728290727863938,
+          "secondary_n": 0.0634,
+          "secondary_n_se": 0.0036385073515315977,
+          "mGy": 0.7094748370497065,
+          "mGy_se": 0.00493748559352376
+        },
+        {
+          "particle": "proton",
+          "energy_MeV": 1000,
+          "MeV": 52.18015471198387,
+          "MeV_se": 0.7257150923058513,
+          "primary": 0.7778,
+          "primary_se": 0.00587982537744919,
+          "secondary_n": 0.156,
+          "secondary_n_se": 0.006389128594169552,
+          "mGy": 0.5411121335795829,
+          "mGy_se": 0.007525720154262706
+        },
+        {
+          "particle": "gamma",
+          "energy_MeV": 1,
+          "MeV": 0.13958424741185207,
+          "MeV_se": 0.0038213021558888127,
+          "primary": 0.466,
+          "primary_se": 0.0070554061365133165,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.0014474991564902549,
+          "mGy_se": 3.962719110432933e-05
+        },
+        {
+          "particle": "gamma",
+          "energy_MeV": 10,
+          "MeV": 1.5254260082258713,
+          "MeV_se": 0.04290745743719014,
+          "primary": 0.7872,
+          "primary_se": 0.005788776553538728,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.0158187825713617,
+          "mGy_se": 0.00044495356459686453
+        },
+        {
+          "particle": "neutron",
+          "energy_MeV": 10,
+          "MeV": 1.0854235634036875,
+          "MeV_se": 0.03633446118575245,
+          "primary": 0.307,
+          "primary_se": 0.006523703836191996,
+          "secondary_n": 0.02,
+          "secondary_n_se": 0.001980097006924475,
+          "mGy": 0.011255924085944374,
+          "mGy_se": 0.00037679109851645635
+        }
+      ]
+    },
+    "solar_tail": {
+      "fluence_cm2": 3347608116.475633,
+      "seed": 53801,
+      "histories": 150000,
+      "rows": [
+        {
+          "particle": "proton",
+          "energy_MeV": null,
+          "MeV": 2.6253058029853,
+          "MeV_se": 0.03999689752476371,
+          "primary": 0.031186666666666668,
+          "primary_se": 0.00044880775332892297,
+          "secondary_n": 0.005606666666666667,
+          "secondary_n_se": 0.00020290019096486583,
+          "mGy": 91.13735508054135,
+          "mGy_se": 1.3884902275724815
+        }
+      ]
+    },
+    "departure_t": 3541.6796071252948,
+    "faults": {
+      "none": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 91.78944868700935
+      },
+      "slot": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 91.78944868700935
+      },
+      "three fins": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 3.896334410899108
+      }
+    }
+  },
+  "poly": {
+    "layers_cm": [
+      [
+        "POLYETHYLENE",
+        20
+      ]
+    ],
+    "version": "$Name: geant4-11-04-patch-01 [MT]$",
+    "densities_g_cm3": {
+      "Galactic": 9.999999999999999e-26,
+      "POLYETHYLENE": 0.9399999999999998,
+      "TISSUE_SOFT_ICRP": 1.0299999999999998
+    },
+    "depth_cm": 20,
+    "inside_m3": 33.119999999999926,
+    "shelter_t": 14.348160000000027,
+    "column_g_cm2": 18.799999999999997,
+    "mono": {
+      "fluence_cm2": 1000000.0,
+      "seed": 42802,
+      "histories": 5000,
+      "rows": [
+        {
+          "particle": "proton",
+          "energy_MeV": 145.15,
+          "MeV": 0.10191932407036282,
+          "MeV_se": 0.02010850771487483,
+          "primary": 0.0,
+          "primary_se": 0.0,
+          "secondary_n": 0.0206,
+          "secondary_n_se": 0.0020678450610814186,
+          "mGy": 0.0010569110652337158,
+          "mGy_se": 0.00020852673919340576
+        },
+        {
+          "particle": "proton",
+          "energy_MeV": 200,
+          "MeV": 68.0396150418839,
+          "MeV_se": 0.4759413256169188,
+          "primary": 0.796,
+          "primary_se": 0.0056994119573276145,
+          "secondary_n": 0.0584,
+          "secondary_n_se": 0.003583358214192205,
+          "mGy": 0.7055759314334067,
+          "mGy_se": 0.0049355473854913465
+        },
+        {
+          "particle": "proton",
+          "energy_MeV": 1000,
+          "MeV": 51.67565939835016,
+          "MeV_se": 0.7024617995726795,
+          "primary": 0.7742,
+          "primary_se": 0.005913532444588196,
+          "secondary_n": 0.1554,
+          "secondary_n_se": 0.0065497135624046415,
+          "mGy": 0.5358804791882145,
+          "mGy_se": 0.007284581757624197
+        },
+        {
+          "particle": "gamma",
+          "energy_MeV": 1,
+          "MeV": 0.14497138380504734,
+          "MeV_se": 0.00386638750456546,
+          "primary": 0.4874,
+          "primary_se": 0.007069529238126623,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.0015033641665442904,
+          "mGy_se": 4.009472956507669e-05
+        },
+        {
+          "particle": "gamma",
+          "energy_MeV": 10,
+          "MeV": 1.5843023855796012,
+          "MeV_se": 0.043810628307569426,
+          "primary": 0.8114,
+          "primary_se": 0.005532823006936188,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.016429335037968257,
+          "mGy_se": 0.0004543195145323411
+        },
+        {
+          "particle": "neutron",
+          "energy_MeV": 10,
+          "MeV": 0.9130100532577322,
+          "MeV_se": 0.03231943569722742,
+          "primary": 0.2542,
+          "primary_se": 0.0061582511162963805,
+          "secondary_n": 0.0288,
+          "secondary_n_se": 0.0023654240732285947,
+          "mGy": 0.009467983002826112,
+          "mGy_se": 0.0003351549818651345
+        }
+      ]
+    },
+    "solar_tail": {
+      "fluence_cm2": 3347608116.475633,
+      "seed": 53802,
+      "histories": 150000,
+      "rows": [
+        {
+          "particle": "proton",
+          "energy_MeV": null,
+          "MeV": 2.7114460712525688,
+          "MeV_se": 0.04090351352576622,
+          "primary": 0.03222,
+          "primary_se": 0.0004559391734327235,
+          "secondary_n": 0.004946666666666667,
+          "secondary_n_se": 0.00019164029757564002,
+          "mGy": 94.1277100353356,
+          "mGy_se": 1.4199633551262734
+        }
+      ]
+    },
+    "departure_t": 3534.758822931093,
+    "faults": {
+      "none": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 91.92538003717463
+      },
+      "slot": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 91.92538003717463
+      },
+      "three fins": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 3.993075584546041
+      }
+    }
+  },
+  "glycerol": {
+    "layers_cm": [
+      [
+        "GLYCEROL",
+        20
+      ]
+    ],
+    "version": "$Name: geant4-11-04-patch-01 [MT]$",
+    "densities_g_cm3": {
+      "Galactic": 9.999999999999999e-26,
+      "GLYCEROL": 1.2612999999999999,
+      "TISSUE_SOFT_ICRP": 1.0299999999999998
+    },
+    "depth_cm": 20,
+    "inside_m3": 33.119999999999926,
+    "shelter_t": 20.21510736000004,
+    "column_g_cm2": 25.226,
+    "mono": {
+      "fluence_cm2": 1000000.0,
+      "seed": 42803,
+      "histories": 5000,
+      "rows": [
+        {
+          "particle": "proton",
+          "energy_MeV": 145.15,
+          "MeV": 0.15315897900003675,
+          "MeV_se": 0.030432789682482565,
+          "primary": 0.0,
+          "primary_se": 0.0,
+          "secondary_n": 0.0238,
+          "secondary_n_se": 0.0021926407673640803,
+          "mGy": 0.0015882701452501979,
+          "mGy_se": 0.0003155903206259537
+        },
+        {
+          "particle": "proton",
+          "energy_MeV": 200,
+          "MeV": 24.02328145280353,
+          "MeV_se": 0.22228000955062896,
+          "primary": 0.7044,
+          "primary_se": 0.006453871589340753,
+          "secondary_n": 0.068,
+          "secondary_n_se": 0.003799748362394939,
+          "mGy": 0.2491232376419896,
+          "mGy_se": 0.0023050604369405474
+        },
+        {
+          "particle": "proton",
+          "energy_MeV": 1000,
+          "MeV": 51.396274816183734,
+          "MeV_se": 0.7273009291978805,
+          "primary": 0.7156,
+          "primary_se": 0.006380554074221195,
+          "secondary_n": 0.2126,
+          "secondary_n_se": 0.007718300488610277,
+          "mGy": 0.5329832400332183,
+          "mGy_se": 0.007542165402248107
+        },
+        {
+          "particle": "gamma",
+          "energy_MeV": 1,
+          "MeV": 0.11313786629632687,
+          "MeV_se": 0.0034446573654690793,
+          "primary": 0.408,
+          "primary_se": 0.006951033259356107,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.0011732481928840844,
+          "mGy_se": 3.57213562659583e-05
+        },
+        {
+          "particle": "gamma",
+          "energy_MeV": 10,
+          "MeV": 1.4891928298683001,
+          "MeV_se": 0.04295295319201657,
+          "primary": 0.7398,
+          "primary_se": 0.006205392282416418,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.015443041783400181,
+          "mGy_se": 0.00044542535900028913
+        },
+        {
+          "particle": "neutron",
+          "energy_MeV": 10,
+          "MeV": 0.9048760814860574,
+          "MeV_se": 0.032332134822202645,
+          "primary": 0.242,
+          "primary_se": 0.006057601745557755,
+          "secondary_n": 0.0282,
+          "secondary_n_se": 0.00234137745989028,
+          "mGy": 0.009383633103057872,
+          "mGy_se": 0.00033528667274738397
+        }
+      ]
+    },
+    "solar_tail": {
+      "fluence_cm2": 3347608116.475633,
+      "seed": 53803,
+      "histories": 150000,
+      "rows": [
+        {
+          "particle": "proton",
+          "energy_MeV": null,
+          "MeV": 1.924907817581459,
+          "MeV_se": 0.034772045863386614,
+          "primary": 0.02222,
+          "primary_se": 0.0003805821544498103,
+          "secondary_n": 0.0054,
+          "secondary_n_se": 0.00020435614491682498,
+          "mGy": 66.82307526564882,
+          "mGy_se": 1.2071097725547821
+        }
+      ]
+    },
+    "departure_t": 3558.941615811131,
+    "faults": {
+      "none": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 91.45040500620848
+      },
+      "slot": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 91.45040500620848
+      },
+      "three fins": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 3.6550399371932656
+      }
+    }
+  },
+  "al_out": {
+    "layers_cm": [
+      [
+        "Al",
+        1
+      ],
+      [
+        "WATER",
+        19
+      ]
+    ],
+    "version": "$Name: geant4-11-04-patch-01 [MT]$",
+    "densities_g_cm3": {
+      "Galactic": 9.999999999999999e-26,
+      "Al": 2.6989999999999994,
+      "WATER": 1.0,
+      "TISSUE_SOFT_ICRP": 1.0299999999999998
+    },
+    "depth_cm": 20,
+    "inside_m3": 33.119999999999926,
+    "shelter_t": 17.42958875200001,
+    "column_g_cm2": 21.698999999999998,
+    "mono": {
+      "fluence_cm2": 1000000.0,
+      "seed": 42804,
+      "histories": 5000,
+      "rows": [
+        {
+          "particle": "proton",
+          "energy_MeV": 145.15,
+          "MeV": 0.1302387738140702,
+          "MeV_se": 0.026142043043970466,
+          "primary": 0.0,
+          "primary_se": 0.0,
+          "secondary_n": 0.0242,
+          "secondary_n_se": 0.002245858583293886,
+          "mGy": 0.0013505858915580217,
+          "mGy_se": 0.00027109495488719556
+        },
+        {
+          "particle": "proton",
+          "energy_MeV": 200,
+          "MeV": 58.81493995342298,
+          "MeV_se": 0.4470937350085864,
+          "primary": 0.7604,
+          "primary_se": 0.006037023863745196,
+          "secondary_n": 0.0662,
+          "secondary_n_se": 0.003650503696128236,
+          "mGy": 0.6099153561390767,
+          "mGy_se": 0.004636395698631359
+        },
+        {
+          "particle": "proton",
+          "energy_MeV": 1000,
+          "MeV": 52.02901659782931,
+          "MeV_se": 0.7491359669656742,
+          "primary": 0.7724,
+          "primary_se": 0.0059301501950849295,
+          "secondary_n": 0.1482,
+          "secondary_n_se": 0.006485041491974439,
+          "mGy": 0.5395448199549534,
+          "mGy_se": 0.0077685963880996705
+        },
+        {
+          "particle": "gamma",
+          "energy_MeV": 1,
+          "MeV": 0.13227810053504904,
+          "MeV_se": 0.0037018182998707167,
+          "primary": 0.4542,
+          "primary_se": 0.007042044452999002,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.0013717338632178544,
+          "mGy_se": 3.8388134520171314e-05
+        },
+        {
+          "particle": "gamma",
+          "energy_MeV": 10,
+          "MeV": 1.4997927655577645,
+          "MeV_se": 0.04257005232453333,
+          "primary": 0.7594,
+          "primary_se": 0.006045629655179477,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.015552963914685376,
+          "mGy_se": 0.0004414546481716808
+        },
+        {
+          "particle": "neutron",
+          "energy_MeV": 10,
+          "MeV": 1.0893087155799226,
+          "MeV_se": 0.03624197381982147,
+          "primary": 0.3,
+          "primary_se": 0.006481388869705139,
+          "secondary_n": 0.0222,
+          "secondary_n_se": 0.002083818720544705,
+          "mGy": 0.011296213406567663,
+          "mGy_se": 0.0003758319975673637
+        }
+      ]
+    },
+    "solar_tail": {
+      "fluence_cm2": 3347608116.475633,
+      "seed": 53804,
+      "histories": 150000,
+      "rows": [
+        {
+          "particle": "proton",
+          "energy_MeV": null,
+          "MeV": 2.4215838000111303,
+          "MeV_se": 0.03879902437897529,
+          "primary": 0.028446666666666665,
+          "primary_se": 0.00042924459284660315,
+          "secondary_n": 0.005726666666666666,
+          "secondary_n_se": 0.0002057060622002747,
+          "mGy": 84.0651562907229,
+          "mGy_se": 1.346906123311171
+        }
+      ]
+    },
+    "departure_t": 3547.4600709075557,
+    "faults": {
+      "none": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 91.67591440759018
+      },
+      "slot": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 91.67591440759018
+      },
+      "three fins": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 3.8155330400099317
+      }
+    }
+  },
+  "al_in": {
+    "layers_cm": [
+      [
+        "WATER",
+        19
+      ],
+      [
+        "Al",
+        1
+      ]
+    ],
+    "version": "$Name: geant4-11-04-patch-01 [MT]$",
+    "densities_g_cm3": {
+      "Galactic": 9.999999999999999e-26,
+      "WATER": 1.0,
+      "Al": 2.6989999999999994,
+      "TISSUE_SOFT_ICRP": 1.0299999999999998
+    },
+    "depth_cm": 20,
+    "inside_m3": 33.119999999999926,
+    "shelter_t": 17.146356512000118,
+    "column_g_cm2": 21.698999999999998,
+    "mono": {
+      "fluence_cm2": 1000000.0,
+      "seed": 42805,
+      "histories": 5000,
+      "rows": [
+        {
+          "particle": "proton",
+          "energy_MeV": 145.15,
+          "MeV": 0.14806241600112466,
+          "MeV_se": 0.025125477757616595,
+          "primary": 0.0,
+          "primary_se": 0.0,
+          "secondary_n": 0.0322,
+          "secondary_n_se": 0.0026370481232926746,
+          "mGy": 0.0015354184031753375,
+          "mGy_se": 0.0002605530963193529
+        },
+        {
+          "particle": "proton",
+          "energy_MeV": 200,
+          "MeV": 59.96825907616472,
+          "MeV_se": 0.43937555045121257,
+          "primary": 0.7704,
+          "primary_se": 0.005948432126952147,
+          "secondary_n": 0.0766,
+          "secondary_n_se": 0.004136412694835702,
+          "mGy": 0.6218753622879583,
+          "mGy_se": 0.004556357543584601
+        },
+        {
+          "particle": "proton",
+          "energy_MeV": 1000,
+          "MeV": 52.41598107551487,
+          "MeV_se": 0.7370695222083075,
+          "primary": 0.756,
+          "primary_se": 0.006074551838284507,
+          "secondary_n": 0.1994,
+          "secondary_n_se": 0.007991289016173906,
+          "mGy": 0.5435576707273535,
+          "mGy_se": 0.0076434664473507725
+        },
+        {
+          "particle": "gamma",
+          "energy_MeV": 1,
+          "MeV": 0.13013305914416376,
+          "MeV_se": 0.0036575844146021193,
+          "primary": 0.4468,
+          "primary_se": 0.007031631444277747,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.0013494896224706746,
+          "mGy_se": 3.7929425799081455e-05
+        },
+        {
+          "particle": "gamma",
+          "energy_MeV": 10,
+          "MeV": 1.4630227353140883,
+          "MeV_se": 0.041723974681816295,
+          "primary": 0.7686,
+          "primary_se": 0.00596472326136889,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.015171655932239476,
+          "mGy_se": 0.00043268075930623725
+        },
+        {
+          "particle": "neutron",
+          "energy_MeV": 10,
+          "MeV": 1.0786454654787578,
+          "MeV_se": 0.03580995831083161,
+          "primary": 0.2934,
+          "primary_se": 0.006439843345646257,
+          "secondary_n": 0.0304,
+          "secondary_n_se": 0.0024446601548383925,
+          "mGy": 0.011185634700065498,
+          "mGy_se": 0.0003713519642079516
+        }
+      ]
+    },
+    "solar_tail": {
+      "fluence_cm2": 3347608116.475633,
+      "seed": 53805,
+      "histories": 150000,
+      "rows": [
+        {
+          "particle": "proton",
+          "energy_MeV": null,
+          "MeV": 2.4998848259206623,
+          "MeV_se": 0.039621567986183034,
+          "primary": 0.029013333333333332,
+          "primary_se": 0.0004333724159343083,
+          "secondary_n": 0.005886666666666667,
+          "secondary_n_se": 0.00021518044301102116,
+          "mGy": 86.7833723527805,
+          "mGy_se": 1.3754606820654607
+        }
+      ]
+    },
+    "departure_t": 3546.2926245037293,
+    "faults": {
+      "none": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 91.69884426083583
+      },
+      "slot": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 91.69884426083583
+      },
+      "three fins": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 3.83185201949361
+      }
+    }
+  },
+  "mixed": {
+    "layers_cm": [
+      [
+        "Al",
+        1
+      ],
+      [
+        "WATER",
+        14
+      ],
+      [
+        "POLYETHYLENE",
+        5
+      ]
+    ],
+    "version": "$Name: geant4-11-04-patch-01 [MT]$",
+    "densities_g_cm3": {
+      "Galactic": 9.999999999999999e-26,
+      "Al": 2.6989999999999994,
+      "WATER": 1.0,
+      "POLYETHYLENE": 0.9399999999999998,
+      "TISSUE_SOFT_ICRP": 1.0299999999999998
+    },
+    "depth_cm": 20,
+    "inside_m3": 33.119999999999926,
+    "shelter_t": 17.046788751999998,
+    "column_g_cm2": 21.398999999999997,
+    "mono": {
+      "fluence_cm2": 1000000.0,
+      "seed": 42806,
+      "histories": 5000,
+      "rows": [
+        {
+          "particle": "proton",
+          "energy_MeV": 145.15,
+          "MeV": 0.2035741205266059,
+          "MeV_se": 0.03998899799060077,
+          "primary": 0.0,
+          "primary_se": 0.0,
+          "secondary_n": 0.0308,
+          "secondary_n_se": 0.002524192209254623,
+          "mGy": 0.0021110789591898237,
+          "mGy_se": 0.000414688920372903
+        },
+        {
+          "particle": "proton",
+          "energy_MeV": 200,
+          "MeV": 58.68075478095852,
+          "MeV_se": 0.4471084106682121,
+          "primary": 0.7616,
+          "primary_se": 0.006026636878924446,
+          "secondary_n": 0.0722,
+          "secondary_n_se": 0.0039039057488649046,
+          "mGy": 0.6085238457963466,
+          "mGy_se": 0.004636547886326769
+        },
+        {
+          "particle": "proton",
+          "energy_MeV": 1000,
+          "MeV": 51.86135030024648,
+          "MeV_se": 0.7233885711465262,
+          "primary": 0.7526,
+          "primary_se": 0.0061029580712506585,
+          "secondary_n": 0.173,
+          "secondary_n_se": 0.007143136907618436,
+          "mGy": 0.5378061078235844,
+          "mGy_se": 0.0075015939546512036
+        },
+        {
+          "particle": "gamma",
+          "energy_MeV": 1,
+          "MeV": 0.13171445956504174,
+          "MeV_se": 0.0037174438380215306,
+          "primary": 0.4536,
+          "primary_se": 0.00704125868469379,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.0013658888639161663,
+          "mGy_se": 3.8550172527413446e-05
+        },
+        {
+          "particle": "gamma",
+          "energy_MeV": 10,
+          "MeV": 1.4511094982764128,
+          "MeV_se": 0.04201866112995832,
+          "primary": 0.7638,
+          "primary_se": 0.006007422893884441,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.015048114767080466,
+          "mGy_se": 0.0004357366799636457
+        },
+        {
+          "particle": "neutron",
+          "energy_MeV": 10,
+          "MeV": 1.094635992329849,
+          "MeV_se": 0.035904564224242645,
+          "primary": 0.298,
+          "primary_se": 0.006468969741303491,
+          "secondary_n": 0.022,
+          "secondary_n_se": 0.0020746230530297475,
+          "mGy": 0.01135145766761351,
+          "mGy_se": 0.00037233303465394115
+        }
+      ]
+    },
+    "solar_tail": {
+      "fluence_cm2": 3347608116.475633,
+      "seed": 53806,
+      "histories": 150000,
+      "rows": [
+        {
+          "particle": "proton",
+          "energy_MeV": null,
+          "MeV": 2.5175260371613404,
+          "MeV_se": 0.039447685461632714,
+          "primary": 0.02938,
+          "primary_se": 0.00043601992090041506,
+          "secondary_n": 0.005833333333333334,
+          "secondary_n_se": 0.0002078356522387526,
+          "mGy": 87.39578608799728,
+          "mGy_se": 1.3694243592248136
+        }
+      ]
+    },
+    "departure_t": 3545.882219165166,
+    "faults": {
+      "none": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 91.70690504559958
+      },
+      "slot": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 91.70690504559958
+      },
+      "three fins": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 3.837588810731347
+      }
+    }
+  },
+  "tungsten": {
+    "layers_cm": [
+      [
+        "W",
+        0.5
+      ],
+      [
+        "WATER",
+        14.5
+      ],
+      [
+        "POLYETHYLENE",
+        5
+      ]
+    ],
+    "version": "$Name: geant4-11-04-patch-01 [MT]$",
+    "densities_g_cm3": {
+      "Galactic": 9.999999999999999e-26,
+      "W": 19.3,
+      "WATER": 1.0,
+      "POLYETHYLENE": 0.9399999999999998,
+      "TISSUE_SOFT_ICRP": 1.0299999999999998
+    },
+    "depth_cm": 20.0,
+    "inside_m3": 33.119999999999926,
+    "shelter_t": 23.426400750000447,
+    "column_g_cm2": 28.849999999999998,
+    "mono": {
+      "fluence_cm2": 1000000.0,
+      "seed": 42807,
+      "histories": 5000,
+      "rows": [
+        {
+          "particle": "proton",
+          "energy_MeV": 145.15,
+          "MeV": 0.12698039644029463,
+          "MeV_se": 0.02456690870467161,
+          "primary": 0.0,
+          "primary_se": 0.0,
+          "secondary_n": 0.0244,
+          "secondary_n_se": 0.0022543168341824247,
+          "mGy": 0.0013167962728329893,
+          "mGy_se": 0.00025476069317952147
+        },
+        {
+          "particle": "proton",
+          "energy_MeV": 200,
+          "MeV": 26.93893995657487,
+          "MeV_se": 0.2515618700026847,
+          "primary": 0.6962,
+          "primary_se": 0.006504580994559576,
+          "secondary_n": 0.0646,
+          "secondary_n_se": 0.0036342825429401377,
+          "mGy": 0.27935883587801447,
+          "mGy_se": 0.0026087155347808864
+        },
+        {
+          "particle": "proton",
+          "energy_MeV": 1000,
+          "MeV": 49.65019275093625,
+          "MeV_se": 0.7212755587907315,
+          "primary": 0.723,
+          "primary_se": 0.006329471734867738,
+          "secondary_n": 0.1878,
+          "secondary_n_se": 0.007180288525446729,
+          "mGy": 0.5148762375349272,
+          "mGy_se": 0.00747968185740973
+        },
+        {
+          "particle": "gamma",
+          "energy_MeV": 1,
+          "MeV": 0.08928578107571919,
+          "MeV_se": 0.0031592143719954132,
+          "primary": 0.316,
+          "primary_se": 0.006575518800026355,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.0009259002730612083,
+          "mGy_se": 3.2761290929501844e-05
+        },
+        {
+          "particle": "gamma",
+          "energy_MeV": 10,
+          "MeV": 1.0171767391024382,
+          "MeV_se": 0.036011211794202844,
+          "primary": 0.5154,
+          "primary_se": 0.007068419944521128,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.01054819937888829,
+          "mGy_se": 0.000373438977985094
+        },
+        {
+          "particle": "neutron",
+          "energy_MeV": 10,
+          "MeV": 1.0786016687519684,
+          "MeV_se": 0.035985405822817444,
+          "primary": 0.2798,
+          "primary_se": 0.006349051432365014,
+          "secondary_n": 0.024,
+          "secondary_n_se": 0.002164656357815047,
+          "mGy": 0.011185180524710755,
+          "mGy_se": 0.0003731713681186127
+        }
+      ]
+    },
+    "solar_tail": {
+      "fluence_cm2": 3347608116.475633,
+      "seed": 53807,
+      "histories": 150000,
+      "rows": [
+        {
+          "particle": "proton",
+          "energy_MeV": null,
+          "MeV": 1.8750617537542142,
+          "MeV_se": 0.03403516995431522,
+          "primary": 0.02202,
+          "primary_se": 0.00037890423740474387,
+          "secondary_n": 0.006386666666666666,
+          "secondary_n_se": 0.0002186716204646262,
+          "mGy": 65.09267173961953,
+          "mGy_se": 1.1815291635076492
+        }
+      ]
+    },
+    "departure_t": 3572.1781489112714,
+    "faults": {
+      "none": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 91.19042582389022
+      },
+      "slot": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 91.19042582389022
+      },
+      "three fins": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 3.4700149875355137
+      }
+    }
+  },
+  "extra": {
+    "layers_cm": [
+      [
+        "Al",
+        1
+      ],
+      [
+        "WATER",
+        20
+      ],
+      [
+        "POLYETHYLENE",
+        2
+      ]
+    ],
+    "version": "$Name: geant4-11-04-patch-01 [MT]$",
+    "densities_g_cm3": {
+      "Galactic": 9.999999999999999e-26,
+      "Al": 2.6989999999999994,
+      "WATER": 1.0,
+      "POLYETHYLENE": 0.9399999999999998,
+      "TISSUE_SOFT_ICRP": 1.0299999999999998
+    },
+    "depth_cm": 23,
+    "inside_m3": 31.135104000000002,
+    "shelter_t": 19.369105071999936,
+    "column_g_cm2": 24.578999999999997,
+    "mono": {
+      "fluence_cm2": 1000000.0,
+      "seed": 42808,
+      "histories": 5000,
+      "rows": [
+        {
+          "particle": "proton",
+          "energy_MeV": 145.15,
+          "MeV": 0.08749653489494717,
+          "MeV_se": 0.02081158869009776,
+          "primary": 0.0,
+          "primary_se": 0.0,
+          "secondary_n": 0.0194,
+          "secondary_n_se": 0.0019711684608425093,
+          "mGy": 0.000907345655434628,
+          "mGy_se": 0.00021581774184914755
+        },
+        {
+          "particle": "proton",
+          "energy_MeV": 200,
+          "MeV": 33.304357113769875,
+          "MeV_se": 0.28160097793054817,
+          "primary": 0.7266,
+          "primary_se": 0.006303842930081366,
+          "secondary_n": 0.0566,
+          "secondary_n_se": 0.0034119812899933333,
+          "mGy": 0.3453686911202186,
+          "mGy_se": 0.002920223345966822
+        },
+        {
+          "particle": "proton",
+          "energy_MeV": 1000,
+          "MeV": 51.02168656054466,
+          "MeV_se": 0.7082740650778839,
+          "primary": 0.7432,
+          "primary_se": 0.006178866212950223,
+          "secondary_n": 0.174,
+          "secondary_n_se": 0.007062207512880593,
+          "mGy": 0.5290987316153818,
+          "mGy_se": 0.0073448553885824015
+        },
+        {
+          "particle": "gamma",
+          "energy_MeV": 1,
+          "MeV": 0.11748106993042211,
+          "MeV_se": 0.0035605442447745337,
+          "primary": 0.3964,
+          "primary_se": 0.006918307639597766,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.0012182875416171025,
+          "mGy_se": 3.6923111930750386e-05
+        },
+        {
+          "particle": "gamma",
+          "energy_MeV": 10,
+          "MeV": 1.3824023868763353,
+          "MeV_se": 0.040896567557995936,
+          "primary": 0.7196,
+          "primary_se": 0.006353207115160869,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.014335616848149468,
+          "mGy_se": 0.0004241004851276604
+        },
+        {
+          "particle": "neutron",
+          "energy_MeV": 10,
+          "MeV": 0.8723005800907853,
+          "MeV_se": 0.032589837547462266,
+          "primary": 0.2374,
+          "primary_se": 0.006017930798722971,
+          "secondary_n": 0.0164,
+          "secondary_n_se": 0.0017963444465564145,
+          "mGy": 0.009045822700622019,
+          "mGy_se": 0.00033795906941359166
+        }
+      ]
+    },
+    "solar_tail": {
+      "fluence_cm2": 3347608116.475633,
+      "seed": 53808,
+      "histories": 150000,
+      "rows": [
+        {
+          "particle": "proton",
+          "energy_MeV": null,
+          "MeV": 2.0092030099836373,
+          "MeV_se": 0.03536560144859271,
+          "primary": 0.023206666666666667,
+          "primary_se": 0.00038874386092197904,
+          "secondary_n": 0.0051066666666666665,
+          "secondary_n_se": 0.00019184412815979177,
+          "mGy": 69.74937850727653,
+          "mGy_se": 1.2277150239763321
+        }
+      ]
+    },
+    "departure_t": 3555.454504567177,
+    "faults": {
+      "none": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 91.51889547293395
+      },
+      "slot": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 91.51889547293395
+      },
+      "three fins": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 3.7037840137186038
+      }
+    }
+  },
+  "extra_water": {
+    "layers_cm": [
+      [
+        "WATER",
+        23
+      ]
+    ],
+    "version": "$Name: geant4-11-04-patch-01 [MT]$",
+    "densities_g_cm3": {
+      "Galactic": 9.999999999999999e-26,
+      "WATER": 1.0,
+      "TISSUE_SOFT_ICRP": 1.0299999999999998
+    },
+    "depth_cm": 23,
+    "inside_m3": 31.135104000000002,
+    "shelter_t": 18.111340799999954,
+    "column_g_cm2": 23.0,
+    "mono": {
+      "fluence_cm2": 1000000.0,
+      "seed": 42809,
+      "histories": 5000,
+      "rows": [
+        {
+          "particle": "proton",
+          "energy_MeV": 145.15,
+          "MeV": 0.0763384334310261,
+          "MeV_se": 0.019977002478497475,
+          "primary": 0.0,
+          "primary_se": 0.0,
+          "secondary_n": 0.0176,
+          "secondary_n_se": 0.0019643878853099132,
+          "mGy": 0.000791635303037893,
+          "mGy_se": 0.0002071630199897006
+        },
+        {
+          "particle": "proton",
+          "energy_MeV": 200,
+          "MeV": 44.29483724901125,
+          "MeV_se": 0.3549593529453289,
+          "primary": 0.742,
+          "primary_se": 0.006188284008656509,
+          "secondary_n": 0.0692,
+          "secondary_n_se": 0.003826904890405328,
+          "mGy": 0.4593407977164963,
+          "mGy_se": 0.0036809552188269584
+        },
+        {
+          "particle": "proton",
+          "energy_MeV": 1000,
+          "MeV": 52.75371677320154,
+          "MeV_se": 0.7455790863689344,
+          "primary": 0.7402,
+          "primary_se": 0.006202296808210684,
+          "secondary_n": 0.1714,
+          "secondary_n_se": 0.006980985233544439,
+          "mGy": 0.5470600153441902,
+          "mGy_se": 0.007731711268474917
+        },
+        {
+          "particle": "gamma",
+          "energy_MeV": 1,
+          "MeV": 0.11949592339502238,
+          "MeV_se": 0.0035307890484508058,
+          "primary": 0.4042,
+          "primary_se": 0.006940756934323876,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.0012391817237654293,
+          "mGy_se": 3.661454830427816e-05
+        },
+        {
+          "particle": "gamma",
+          "energy_MeV": 10,
+          "MeV": 1.4554562755238074,
+          "MeV_se": 0.04195559060538446,
+          "primary": 0.7388,
+          "primary_se": 0.0062131016832581406,
+          "secondary_n": 0.0,
+          "secondary_n_se": 0.0,
+          "mGy": 0.015093191174452495,
+          "mGy_se": 0.000435082633874543
+        },
+        {
+          "particle": "neutron",
+          "energy_MeV": 10,
+          "MeV": 0.8573731005877545,
+          "MeV_se": 0.03168290724373485,
+          "primary": 0.2466,
+          "primary_se": 0.006096320285566384,
+          "secondary_n": 0.0154,
+          "secondary_n_se": 0.0017416011698797916,
+          "mGy": 0.00889102361412189,
+          "mGy_se": 0.00032855413387120595
+        }
+      ]
+    },
+    "solar_tail": {
+      "fluence_cm2": 3347608116.475633,
+      "seed": 53809,
+      "histories": 150000,
+      "rows": [
+        {
+          "particle": "proton",
+          "energy_MeV": null,
+          "MeV": 2.2084747539977463,
+          "MeV_se": 0.03712213143494832,
+          "primary": 0.025553333333333334,
+          "primary_se": 0.0004074352831419334,
+          "secondary_n": 0.00502,
+          "secondary_n_se": 0.00019127936848398118,
+          "mGy": 76.6670867876152,
+          "mGy_se": 1.288692871545203
+        }
+      ]
+    },
+    "departure_t": 3550.270164054927,
+    "faults": {
+      "none": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 91.62072127558464
+      },
+      "slot": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 91.62072127558464
+      },
+      "three fins": {
+        "stopped": true,
+        "first": null,
+        "min_hot_MW": 3.7762525623204795
+      }
+    }
+  }
+}

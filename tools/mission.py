@@ -3,7 +3,7 @@
 import argparse
 import json
 from itertools import product
-from math import tanh, pi, sqrt, cos, sin, atanh, cosh
+from math import isfinite, tanh, pi, sqrt, cos, sin, atanh, cosh
 
 if __package__:
     from . import ship_model as model, fore_pickups, drive_fit, habitat_budget
@@ -64,6 +64,9 @@ def water_masses(depth_cm):
     ]
 
 
+D4_T = 15.264 * 1.05
+
+
 def inputs(
     d=DESIGN["nose_diameter_m"],
     cells=DESIGN["trapped_cells"],
@@ -75,7 +78,10 @@ def inputs(
     retrofit=False,
     sleeve_cm=0,
     habitat_field=None,
+    shelter_t=D4_T,
 ):
+    if not isfinite(shelter_t) or shelter_t <= 0:
+        raise ValueError("invalid shelter mass")
     if d not in GEOMETRY or robots not in (8, 11, 14):
         raise ValueError("unsupported installation")
     if retrofit:
@@ -102,7 +108,7 @@ def inputs(
         life_support=6,
         spares=3,
         loop_fill=2,
-        shelter=15.264 * 1.05,
+        shelter=shelter_t,
         services=sum(kg.values()) / 1000,
         feed_and_saddles=12 * 1.2,
         source_lines=4 * 0.7,
@@ -526,6 +532,7 @@ def flight(
             waste = r["food_t"] * year / 15
             x = (
                 r["dry_t"] * 50
+                + (r["ledger_t"]["shelter"] - D4_T) * (30.9 - 50)
                 + sleeve_moment
                 + r.get("winding_moment_t_m", 0)
                 + waste * (37 - 28)
