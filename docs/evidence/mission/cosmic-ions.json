@@ -1,0 +1,256 @@
+{
+  "bare": {
+    "fluence_cm2": 1000000.0,
+    "name": "bare",
+    "layers": [],
+    "densities": {
+      "Galactic": 9.999999999999999e-26,
+      "TISSUE_SOFT_ICRP": 1.0299999999999998
+    },
+    "seed": 64800,
+    "histories": 1500,
+    "version": "$Name: geant4-11-04-patch-01 [MT]$",
+    "rows": [
+      {
+        "particle": "alpha",
+        "energy_MeV": 4000,
+        "MeV": 173.6995175388053,
+        "MeV_se": 2.3070816516578176,
+        "primary": 1.0,
+        "primary_se": 0.0,
+        "secondary_n": 0.0,
+        "secondary_n_se": 0.0
+      },
+      {
+        "particle": "Fe56",
+        "energy_MeV": 56000,
+        "MeV": 18784.674572589935,
+        "MeV_se": 157.50963203030656,
+        "primary": 1.0,
+        "primary_se": 0.0,
+        "secondary_n": 0.0,
+        "secondary_n_se": 0.0
+      }
+    ]
+  },
+  "water": {
+    "fluence_cm2": 1000000.0,
+    "name": "water",
+    "layers": [
+      [
+        "WATER",
+        20
+      ]
+    ],
+    "densities": {
+      "Galactic": 9.999999999999999e-26,
+      "WATER": 1.0,
+      "TISSUE_SOFT_ICRP": 1.0299999999999998
+    },
+    "seed": 64801,
+    "histories": 1500,
+    "version": "$Name: geant4-11-04-patch-01 [MT]$",
+    "rows": [
+      {
+        "particle": "alpha",
+        "energy_MeV": 4000,
+        "MeV": 167.97920301388956,
+        "MeV_se": 2.6835140507828648,
+        "primary": 0.558,
+        "primary_se": 0.012827068610017058,
+        "secondary_n": 0.9106666666666666,
+        "secondary_n_se": 0.03638079271295028
+      },
+      {
+        "particle": "Fe56",
+        "energy_MeV": 56000,
+        "MeV": 11704.359278169533,
+        "MeV_se": 201.91074720396665,
+        "primary": 0.124,
+        "primary_se": 0.008512597108972961,
+        "secondary_n": 11.307333333333334,
+        "secondary_n_se": 0.23642632438845534
+      }
+    ]
+  },
+  "poly": {
+    "fluence_cm2": 1000000.0,
+    "name": "poly",
+    "layers": [
+      [
+        "POLYETHYLENE",
+        20
+      ]
+    ],
+    "densities": {
+      "Galactic": 9.999999999999999e-26,
+      "POLYETHYLENE": 0.9399999999999998,
+      "TISSUE_SOFT_ICRP": 1.0299999999999998
+    },
+    "seed": 64802,
+    "histories": 1500,
+    "version": "$Name: geant4-11-04-patch-01 [MT]$",
+    "rows": [
+      {
+        "particle": "alpha",
+        "energy_MeV": 4000,
+        "MeV": 174.05772826260787,
+        "MeV_se": 2.681038206338403,
+        "primary": 0.55,
+        "primary_se": 0.012849516464920116,
+        "secondary_n": 0.978,
+        "secondary_n_se": 0.03904732764049152
+      },
+      {
+        "particle": "Fe56",
+        "energy_MeV": 56000,
+        "MeV": 11777.763638282386,
+        "MeV_se": 196.60553509435164,
+        "primary": 0.094,
+        "primary_se": 0.007537497987878942,
+        "secondary_n": 11.675333333333333,
+        "secondary_n_se": 0.2346055289342267
+      }
+    ]
+  },
+  "glycerol": {
+    "fluence_cm2": 1000000.0,
+    "name": "glycerol",
+    "layers": [
+      [
+        "GLYCEROL",
+        20
+      ]
+    ],
+    "densities": {
+      "Galactic": 9.999999999999999e-26,
+      "GLYCEROL": 1.2612999999999999,
+      "TISSUE_SOFT_ICRP": 1.0299999999999998
+    },
+    "seed": 64803,
+    "histories": 1500,
+    "version": "$Name: geant4-11-04-patch-01 [MT]$",
+    "rows": [
+      {
+        "particle": "alpha",
+        "energy_MeV": 4000,
+        "MeV": 171.17822352069837,
+        "MeV_se": 2.6712633614537573,
+        "primary": 0.5053333333333333,
+        "primary_se": 0.01291351525681112,
+        "secondary_n": 1.1053333333333333,
+        "secondary_n_se": 0.040758634983260045
+      },
+      {
+        "particle": "Fe56",
+        "energy_MeV": 56000,
+        "MeV": 7603.726072349491,
+        "MeV_se": 109.87495028545742,
+        "primary": 0.07533333333333334,
+        "primary_se": 0.006816875727042002,
+        "secondary_n": 14.198666666666666,
+        "secondary_n_se": 0.2622788868997641
+      }
+    ]
+  },
+  "extra": {
+    "fluence_cm2": 1000000.0,
+    "name": "extra",
+    "layers": [
+      [
+        "Al",
+        1
+      ],
+      [
+        "WATER",
+        20
+      ],
+      [
+        "POLYETHYLENE",
+        2
+      ]
+    ],
+    "densities": {
+      "Galactic": 9.999999999999999e-26,
+      "Al": 2.6989999999999994,
+      "WATER": 1.0,
+      "POLYETHYLENE": 0.9399999999999998,
+      "TISSUE_SOFT_ICRP": 1.0299999999999998
+    },
+    "seed": 64808,
+    "histories": 1500,
+    "version": "$Name: geant4-11-04-patch-01 [MT]$",
+    "rows": [
+      {
+        "particle": "alpha",
+        "energy_MeV": 4000,
+        "MeV": 167.7560960988609,
+        "MeV_se": 2.7437478242314,
+        "primary": 0.5213333333333333,
+        "primary_se": 0.012902489763116112,
+        "secondary_n": 1.05,
+        "secondary_n_se": 0.038652244402253594
+      },
+      {
+        "particle": "Fe56",
+        "energy_MeV": 56000,
+        "MeV": 8404.485458887,
+        "MeV_se": 124.46195003372989,
+        "primary": 0.076,
+        "primary_se": 0.006844503742979279,
+        "secondary_n": 12.539333333333333,
+        "secondary_n_se": 0.24268958379374395
+      }
+    ]
+  },
+  "tungsten": {
+    "fluence_cm2": 1000000.0,
+    "name": "tungsten",
+    "layers": [
+      [
+        "W",
+        0.5
+      ],
+      [
+        "WATER",
+        14.5
+      ],
+      [
+        "POLYETHYLENE",
+        5
+      ]
+    ],
+    "densities": {
+      "Galactic": 9.999999999999999e-26,
+      "W": 19.3,
+      "WATER": 1.0,
+      "POLYETHYLENE": 0.9399999999999998,
+      "TISSUE_SOFT_ICRP": 1.0299999999999998
+    },
+    "seed": 64807,
+    "histories": 1500,
+    "version": "$Name: geant4-11-04-patch-01 [MT]$",
+    "rows": [
+      {
+        "particle": "alpha",
+        "energy_MeV": 4000,
+        "MeV": 167.66592193773852,
+        "MeV_se": 2.6705134830886132,
+        "primary": 0.5066666666666667,
+        "primary_se": 0.01291310197068736,
+        "secondary_n": 1.0746666666666667,
+        "secondary_n_se": 0.04015556437079442
+      },
+      {
+        "particle": "Fe56",
+        "energy_MeV": 56000,
+        "MeV": 7838.639691008103,
+        "MeV_se": 99.76336709278063,
+        "primary": 0.10466666666666667,
+        "primary_se": 0.007906709033190027,
+        "secondary_n": 11.503333333333334,
+        "secondary_n_se": 0.24804952568578567
+      }
+    ]
+  }
+}

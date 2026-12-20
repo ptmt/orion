@@ -6,7 +6,9 @@ from shield_layers import STACKS, SOURCES, spectrum_sampler
 import geant4_pybind as g
 
 
-def simulate(name, n, solar):
+def simulate(name, n, solar, ions=False):
+    if ions and solar:
+        raise ValueError("choose a single source")
     fluence, sample = spectrum_sampler()
     layers = STACKS[name]
     depth = sum(t for _, t in layers)
@@ -90,7 +92,7 @@ def simulate(name, n, solar):
             elif tr.GetParticleDefinition().GetParticleName() == "neutron":
                 current["secondary_n"] += 1
 
-    seed = (53800 if solar else 42800) + list(STACKS).index(name)
+    seed = (64800 if ions else 53800 if solar else 42800) + list(STACKS).index(name)
     g.HepRandom.setTheSeed(seed)
     run = g.G4RunManager()
     run.SetUserInitialization(Detector())
@@ -101,11 +103,18 @@ def simulate(name, n, solar):
     run.SetUserAction(Events())
     run.SetUserAction(Steps())
     rows = []
-    for particle, energy in ([("proton", None)] if solar else SOURCES):
+    sources = [("proton", None)] if solar else SOURCES
+    if ions:
+        sources = [("alpha", 4000), ("Fe56", 56000)]
+    for particle, energy in sources:
         samples.clear()
         beam.gun.SetParticleDefinition(
-            g.G4ParticleTable.GetParticleTable().FindParticle(particle)
+            g.G4IonTable.GetIonTable().GetIon(26, 56, 0.0)
+            if particle == "Fe56"
+            else g.G4ParticleTable.GetParticleTable().FindParticle(particle)
         )
+        if ions:
+            beam.gun.SetParticleCharge((26 if particle == "Fe56" else 2) * g.eplus)
         if not solar:
             beam.gun.SetParticleEnergy(energy * g.MeV)
         run.BeamOn(n)
@@ -131,6 +140,8 @@ def simulate(name, n, solar):
 
 
 if __name__ == "__main__":
-    result = simulate(sys.argv[1], int(sys.argv[2]), "--solar" in sys.argv)
+    result = simulate(
+        sys.argv[1], int(sys.argv[2]), "--solar" in sys.argv, "--ions" in sys.argv
+    )
     with open(sys.argv[3], "w") as f:
         json.dump(result, f)

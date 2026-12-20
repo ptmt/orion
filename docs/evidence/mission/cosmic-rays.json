@@ -1,0 +1,134 @@
+{
+  "p1": {
+    "rays": 16384,
+    "off": {
+      "habitat": 1248,
+      "winding": 329,
+      "escaped": 14807,
+      "unresolved": 0,
+      "new_crossings": 0,
+      "avoided_crossings": 0
+    },
+    "cases": {
+      "1": {
+        "habitat": 1168,
+        "winding": 288,
+        "escaped": 14928,
+        "unresolved": 0,
+        "new_crossings": 250,
+        "avoided_crossings": 330,
+        "entry_ratio": 0.9381981745418002,
+        "paired_se": 0.02034363548909307
+      },
+      "3": {
+        "habitat": 877,
+        "winding": 125,
+        "escaped": 15382,
+        "unresolved": 0,
+        "new_crossings": 271,
+        "avoided_crossings": 642,
+        "entry_ratio": 0.7426735868783564,
+        "paired_se": 0.022505013477511656
+      }
+    }
+  },
+  "He1": {
+    "rays": 16384,
+    "off": {
+      "habitat": 1244,
+      "winding": 331,
+      "escaped": 14809,
+      "unresolved": 0,
+      "new_crossings": 0,
+      "avoided_crossings": 0
+    },
+    "cases": {
+      "1": {
+        "habitat": 1269,
+        "winding": 312,
+        "escaped": 14803,
+        "unresolved": 0,
+        "new_crossings": 231,
+        "avoided_crossings": 206,
+        "entry_ratio": 1.0268296143917859,
+        "paired_se": 0.018501616467232782
+      },
+      "3": {
+        "habitat": 1064,
+        "winding": 247,
+        "escaped": 15073,
+        "unresolved": 0,
+        "new_crossings": 266,
+        "avoided_crossings": 446,
+        "entry_ratio": 0.8635883354541919,
+        "paired_se": 0.021700090058108197
+      }
+    }
+  },
+  "Fe1": {
+    "rays": 16384,
+    "off": {
+      "habitat": 1244,
+      "winding": 330,
+      "escaped": 14810,
+      "unresolved": 0,
+      "new_crossings": 0,
+      "avoided_crossings": 0
+    },
+    "cases": {
+      "1": {
+        "habitat": 1260,
+        "winding": 310,
+        "escaped": 14814,
+        "unresolved": 0,
+        "new_crossings": 223,
+        "avoided_crossings": 207,
+        "entry_ratio": 1.018031897272461,
+        "paired_se": 0.018393968623863402
+      },
+      "3": {
+        "habitat": 1093,
+        "winding": 239,
+        "escaped": 15052,
+        "unresolved": 0,
+        "new_crossings": 268,
+        "avoided_crossings": 419,
+        "entry_ratio": 0.8872371390473406,
+        "paired_se": 0.021612870941885527
+      }
+    }
+  },
+  "p10": {
+    "rays": 16384,
+    "off": {
+      "habitat": 1263,
+      "winding": 323,
+      "escaped": 14798,
+      "unresolved": 0,
+      "new_crossings": 0,
+      "avoided_crossings": 0
+    },
+    "cases": {
+      "1": {
+        "habitat": 1253,
+        "winding": 339,
+        "escaped": 14792,
+        "unresolved": 0,
+        "new_crossings": 99,
+        "avoided_crossings": 109,
+        "entry_ratio": 0.9961838126234536,
+        "paired_se": 0.01249416106829344
+      },
+      "3": {
+        "habitat": 1267,
+        "winding": 314,
+        "escaped": 14803,
+        "unresolved": 0,
+        "new_crossings": 218,
+        "avoided_crossings": 214,
+        "entry_ratio": 1.007080968464318,
+        "paired_se": 0.01785012891440434
+      }
+    }
+  }
+}
