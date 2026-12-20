@@ -10,7 +10,7 @@ Orion is a sublight spacecraft study and a concept for a short film. The baselin
 
 [Results, dashboard and reproduction commands](docs/mission-study.md) · [Roadmap and open checks](docs/roadmap.md) · [Blender cutaway](docs/evidence/mission/cutaway-19.5.png)
 
-**[Fictional direct converter](mission_design.json) · Ø19.5 × 115 m · 0.50c cruise.** The selected model assumes 0.85c exhaust, 90% jet efficiency and 0.12 ppm onboard deposition. It stops after a simulated shared-slot loss. Crew dose and installed hardware remain unverified. The [20 cm D4 water shelter](docs/water-study.md) stays aboard throughout the flight.
+**[Fictional direct converter](mission_design.json) · Ø19.5 × 115 m · 0.50c cruise.** The selected model assumes 0.85c exhaust, 90% jet efficiency and 0.12 ppm onboard deposition. It stops after a simulated shared-slot loss. [Crew dose](docs/crew-radiation.md) and installed hardware remain unverified. The [20 cm D4 water shelter](docs/water-study.md) stays aboard throughout the flight. The [habitat magnet trial](docs/habitat-magnets.md) compares charged particles arriving from the bow, sides and stern.
 
 Run `python3 tools/mission.py` for the selected design or `python3 tools/mission.py --compare` for all six hull and drive combinations. Run `python3 tools/mission.py --serve 8931` and open [the comparison dashboard](http://127.0.0.1:8931/).
 

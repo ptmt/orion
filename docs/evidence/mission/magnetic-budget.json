@@ -1,0 +1,168 @@
+{
+  "barrel": {
+    "cost": {
+      "warm_view": 0.9108217592592592,
+      "sky": {
+        "sky": [
+          0.4513810627074972,
+          0.4522600123100082,
+          0.4516502484409706,
+          0.4511344633764039,
+          0.45076894412119606,
+          0.45317365899405815,
+          0.45235218259349114,
+          0.4510705954808957
+        ],
+        "all_mw": 166.3516944297316,
+        "bank_mw": 78.9845564515872,
+        "damaged_bank_mw": 59.20281724007037
+      },
+      "diameter_m": 19.5,
+      "installed_t": 17.54,
+      "additional_moment_t_m": -380.88800000000003,
+      "control_kW": 2
+    },
+    "ideal_stored_GJ": 1.1563927056217032,
+    "ideal_60s_discharge_MW": 19.27321176036172,
+    "crew_point_T": {
+      "D1": 1.0653064718528179e-05,
+      "D2": 1.0743505379873057e-05,
+      "D3": 1.0744386269259231e-05,
+      "D4": 1.0743170753762707e-05,
+      "D5": 1.062291133607367e-05,
+      "D6": 7.286018852466908e-06,
+      "cot_-1.84_0.99": 0.0007415290208763059,
+      "cot_-1.84_2.15": 0.0007416244569414766,
+      "cot_1.84_0.99": 0.0007415290208762678,
+      "cot_1.84_2.15": 0.0007416244569414343,
+      "D4_1_1": 2.4164819843428014e-05,
+      "D4_1_2": 0.002423348657358929,
+      "D4_2_1": 2.4164819843463637e-05,
+      "D4_2_2": 0.0024233486573590067
+    },
+    "ship": {
+      "selected_design": true,
+      "diameter": 19.5,
+      "drive": "fictional converter",
+      "exhaust_c": 0.85,
+      "efficiency": 0.9,
+      "ppm": 0.12,
+      "cells": 2,
+      "departure_t": 3614.966451377308,
+      "thrust_MN": 3.545071075039928,
+      "years": 13.020156470093305,
+      "fluid_m3": 1383.4032246538684,
+      "bay_m3": 665.4503695551648,
+      "fixed_t": 365.104952739483,
+      "arm_ratio": 2.2405154846639723,
+      "failed": [],
+      "departure_MW": 90.35001936671995,
+      "braking_bank_MW": 35.71387277054488,
+      "braking_three_fins_MW": 15.932133559028053
+    },
+    "auxiliary": {
+      "shield_cooler_electric_kW": 4.0,
+      "shield_warm_end_kW": 4.05,
+      "known_electric_kW": 47.26,
+      "known_warm_kW": 50.309999999999995,
+      "supply_margin_kW": 12.740000000000002,
+      "warm_margin_kW": 111.54504384456223
+    },
+    "failures": {
+      "none": null,
+      "branch": null,
+      "cell": null,
+      "slot": null,
+      "ring": null,
+      "pair": null,
+      "three fins": null,
+      "bus": null,
+      "ring and stuck valve": "unisolated leak",
+      "both rings": "flow",
+      "all power": "power"
+    }
+  },
+  "wrap": {
+    "cost": {
+      "warm_view": 0.9106626157407407,
+      "sky": {
+        "sky": [
+          0.4513810627074972,
+          0.4522600123100082,
+          0.4516502484409706,
+          0.4511344633764039,
+          0.45076894412119606,
+          0.45317365899405815,
+          0.45235218259349114,
+          0.4510705954808957
+        ],
+        "all_mw": 166.3516944297316,
+        "bank_mw": 78.9845564515872,
+        "damaged_bank_mw": 59.20281724007037
+      },
+      "diameter_m": 19.5,
+      "installed_t": 27.35,
+      "additional_moment_t_m": -618.14,
+      "control_kW": 2
+    },
+    "ideal_stored_GJ": 4.214022072530639,
+    "ideal_60s_discharge_MW": 70.23370120884398,
+    "crew_point_T": {
+      "D1": 9.782619847371085e-06,
+      "D2": 1.0741950955844544e-05,
+      "D3": 1.0744376576522167e-05,
+      "D4": 1.0743170686018828e-05,
+      "D5": 1.0622943594598352e-05,
+      "D6": 7.389712812439289e-06,
+      "cot_-1.84_0.99": 0.0007415290217311354,
+      "cot_-1.84_2.15": 0.0007416244399038158,
+      "cot_1.84_0.99": 0.0007415290217310781,
+      "cot_1.84_2.15": 0.0007416244399037772,
+      "D4_1_1": 2.4164819693864516e-05,
+      "D4_1_2": 0.002423348644683084,
+      "D4_2_1": 2.4164819693904164e-05,
+      "D4_2_2": 0.0024233486446831316
+    },
+    "ship": {
+      "selected_design": true,
+      "diameter": 19.5,
+      "drive": "fictional converter",
+      "exhaust_c": 0.85,
+      "efficiency": 0.9,
+      "ppm": 0.12,
+      "cells": 2,
+      "departure_t": 3655.401993678335,
+      "thrust_MN": 3.5847247961305646,
+      "years": 13.020156470093305,
+      "fluid_m3": 1368.1364189382978,
+      "bay_m3": 650.2121298735015,
+      "fixed_t": 355.29495273948294,
+      "arm_ratio": 2.2157312177590156,
+      "failed": [],
+      "departure_MW": 89.55582354939493,
+      "braking_bank_MW": 35.285792491048944,
+      "braking_three_fins_MW": 15.504053279532116
+    },
+    "auxiliary": {
+      "shield_cooler_electric_kW": 4.0,
+      "shield_warm_end_kW": 4.05,
+      "known_electric_kW": 47.26,
+      "known_warm_kW": 50.309999999999995,
+      "supply_margin_kW": 12.740000000000002,
+      "warm_margin_kW": 111.51676368886154
+    },
+    "failures": {
+      "none": null,
+      "branch": null,
+      "cell": null,
+      "slot": null,
+      "ring": null,
+      "pair": null,
+      "three fins": null,
+      "bus": null,
+      "ring and stuck valve": "unisolated leak",
+      "both rings": "flow",
+      "all power": "power"
+    }
+  }
+}

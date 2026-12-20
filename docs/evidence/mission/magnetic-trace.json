@@ -1,0 +1,479 @@
+{
+  "samples_per_group": 1024,
+  "rigidity_GV": {
+    "proton_0.5c": 0.5417115917730886,
+    "alpha_0.5c": 1.0760019231860138,
+    "10_GV": 10
+  },
+  "off": {
+    "bow": {
+      "habitat": 184,
+      "winding": 49,
+      "escaped": 791,
+      "unresolved": 0,
+      "new_crossings": 0,
+      "avoided_crossings": 0
+    },
+    "side": {
+      "habitat": 231,
+      "winding": 57,
+      "escaped": 736,
+      "unresolved": 0,
+      "new_crossings": 0,
+      "avoided_crossings": 0
+    },
+    "stern": {
+      "habitat": 190,
+      "winding": 44,
+      "escaped": 790,
+      "unresolved": 0,
+      "new_crossings": 0,
+      "avoided_crossings": 0
+    },
+    "axial_bow": {
+      "habitat": 85,
+      "winding": 15,
+      "escaped": 924,
+      "unresolved": 0,
+      "new_crossings": 0,
+      "avoided_crossings": 0
+    },
+    "axial_stern": {
+      "habitat": 93,
+      "winding": 6,
+      "escaped": 925,
+      "unresolved": 0,
+      "new_crossings": 0,
+      "avoided_crossings": 0
+    }
+  },
+  "traces": {
+    "barrel": {
+      "proton_0.5c": {
+        "bow": {
+          "habitat": 241,
+          "winding": 35,
+          "escaped": 748,
+          "unresolved": 0,
+          "new_crossings": 85,
+          "avoided_crossings": 28
+        },
+        "side": {
+          "habitat": 96,
+          "winding": 25,
+          "escaped": 903,
+          "unresolved": 0,
+          "new_crossings": 5,
+          "avoided_crossings": 140
+        },
+        "stern": {
+          "habitat": 86,
+          "winding": 42,
+          "escaped": 896,
+          "unresolved": 0,
+          "new_crossings": 3,
+          "avoided_crossings": 107
+        },
+        "axial_bow": {
+          "habitat": 262,
+          "winding": 31,
+          "escaped": 731,
+          "unresolved": 0,
+          "new_crossings": 178,
+          "avoided_crossings": 1
+        },
+        "axial_stern": {
+          "habitat": 96,
+          "winding": 57,
+          "escaped": 871,
+          "unresolved": 0,
+          "new_crossings": 3,
+          "avoided_crossings": 0
+        }
+      },
+      "alpha_0.5c": {
+        "bow": {
+          "habitat": 246,
+          "winding": 42,
+          "escaped": 736,
+          "unresolved": 0,
+          "new_crossings": 78,
+          "avoided_crossings": 16
+        },
+        "side": {
+          "habitat": 187,
+          "winding": 49,
+          "escaped": 788,
+          "unresolved": 0,
+          "new_crossings": 12,
+          "avoided_crossings": 56
+        },
+        "stern": {
+          "habitat": 93,
+          "winding": 43,
+          "escaped": 888,
+          "unresolved": 0,
+          "new_crossings": 4,
+          "avoided_crossings": 101
+        },
+        "axial_bow": {
+          "habitat": 240,
+          "winding": 30,
+          "escaped": 754,
+          "unresolved": 0,
+          "new_crossings": 156,
+          "avoided_crossings": 1
+        },
+        "axial_stern": {
+          "habitat": 96,
+          "winding": 48,
+          "escaped": 880,
+          "unresolved": 0,
+          "new_crossings": 3,
+          "avoided_crossings": 0
+        }
+      },
+      "10_GV": {
+        "bow": {
+          "habitat": 201,
+          "winding": 55,
+          "escaped": 768,
+          "unresolved": 0,
+          "new_crossings": 22,
+          "avoided_crossings": 5
+        },
+        "side": {
+          "habitat": 230,
+          "winding": 64,
+          "escaped": 730,
+          "unresolved": 0,
+          "new_crossings": 3,
+          "avoided_crossings": 4
+        },
+        "stern": {
+          "habitat": 177,
+          "winding": 41,
+          "escaped": 806,
+          "unresolved": 0,
+          "new_crossings": 5,
+          "avoided_crossings": 18
+        },
+        "axial_bow": {
+          "habitat": 171,
+          "winding": 28,
+          "escaped": 825,
+          "unresolved": 0,
+          "new_crossings": 86,
+          "avoided_crossings": 0
+        },
+        "axial_stern": {
+          "habitat": 96,
+          "winding": 26,
+          "escaped": 902,
+          "unresolved": 0,
+          "new_crossings": 3,
+          "avoided_crossings": 0
+        }
+      }
+    },
+    "wrap": {
+      "proton_0.5c": {
+        "bow": {
+          "habitat": 150,
+          "winding": 23,
+          "escaped": 851,
+          "unresolved": 0,
+          "new_crossings": 63,
+          "avoided_crossings": 97
+        },
+        "side": {
+          "habitat": 120,
+          "winding": 19,
+          "escaped": 885,
+          "unresolved": 0,
+          "new_crossings": 23,
+          "avoided_crossings": 134
+        },
+        "stern": {
+          "habitat": 75,
+          "winding": 41,
+          "escaped": 908,
+          "unresolved": 0,
+          "new_crossings": 15,
+          "avoided_crossings": 130
+        },
+        "axial_bow": {
+          "habitat": 17,
+          "winding": 25,
+          "escaped": 982,
+          "unresolved": 0,
+          "new_crossings": 12,
+          "avoided_crossings": 80
+        },
+        "axial_stern": {
+          "habitat": 46,
+          "winding": 66,
+          "escaped": 912,
+          "unresolved": 0,
+          "new_crossings": 10,
+          "avoided_crossings": 57
+        }
+      },
+      "alpha_0.5c": {
+        "bow": {
+          "habitat": 162,
+          "winding": 36,
+          "escaped": 826,
+          "unresolved": 0,
+          "new_crossings": 58,
+          "avoided_crossings": 80
+        },
+        "side": {
+          "habitat": 214,
+          "winding": 43,
+          "escaped": 767,
+          "unresolved": 0,
+          "new_crossings": 34,
+          "avoided_crossings": 51
+        },
+        "stern": {
+          "habitat": 93,
+          "winding": 36,
+          "escaped": 895,
+          "unresolved": 0,
+          "new_crossings": 26,
+          "avoided_crossings": 123
+        },
+        "axial_bow": {
+          "habitat": 16,
+          "winding": 27,
+          "escaped": 981,
+          "unresolved": 0,
+          "new_crossings": 11,
+          "avoided_crossings": 80
+        },
+        "axial_stern": {
+          "habitat": 51,
+          "winding": 55,
+          "escaped": 918,
+          "unresolved": 0,
+          "new_crossings": 7,
+          "avoided_crossings": 49
+        }
+      },
+      "10_GV": {
+        "bow": {
+          "habitat": 189,
+          "winding": 49,
+          "escaped": 786,
+          "unresolved": 0,
+          "new_crossings": 30,
+          "avoided_crossings": 25
+        },
+        "side": {
+          "habitat": 236,
+          "winding": 69,
+          "escaped": 719,
+          "unresolved": 0,
+          "new_crossings": 12,
+          "avoided_crossings": 7
+        },
+        "stern": {
+          "habitat": 172,
+          "winding": 41,
+          "escaped": 811,
+          "unresolved": 0,
+          "new_crossings": 7,
+          "avoided_crossings": 25
+        },
+        "axial_bow": {
+          "habitat": 138,
+          "winding": 29,
+          "escaped": 857,
+          "unresolved": 0,
+          "new_crossings": 59,
+          "avoided_crossings": 6
+        },
+        "axial_stern": {
+          "habitat": 95,
+          "winding": 28,
+          "escaped": 901,
+          "unresolved": 0,
+          "new_crossings": 5,
+          "avoided_crossings": 3
+        }
+      }
+    },
+    "reverse": {
+      "proton_0.5c": {
+        "bow": {
+          "habitat": 33,
+          "winding": 40,
+          "escaped": 951,
+          "unresolved": 0,
+          "new_crossings": 22,
+          "avoided_crossings": 173
+        },
+        "side": {
+          "habitat": 111,
+          "winding": 21,
+          "escaped": 892,
+          "unresolved": 0,
+          "new_crossings": 17,
+          "avoided_crossings": 137
+        },
+        "stern": {
+          "habitat": 253,
+          "winding": 26,
+          "escaped": 745,
+          "unresolved": 0,
+          "new_crossings": 101,
+          "avoided_crossings": 38
+        },
+        "axial_bow": {
+          "habitat": 43,
+          "winding": 27,
+          "escaped": 954,
+          "unresolved": 0,
+          "new_crossings": 25,
+          "avoided_crossings": 67
+        },
+        "axial_stern": {
+          "habitat": 227,
+          "winding": 28,
+          "escaped": 769,
+          "unresolved": 0,
+          "new_crossings": 176,
+          "avoided_crossings": 42
+        }
+      },
+      "alpha_0.5c": {
+        "bow": {
+          "habitat": 61,
+          "winding": 41,
+          "escaped": 922,
+          "unresolved": 0,
+          "new_crossings": 37,
+          "avoided_crossings": 160
+        },
+        "side": {
+          "habitat": 201,
+          "winding": 28,
+          "escaped": 795,
+          "unresolved": 0,
+          "new_crossings": 29,
+          "avoided_crossings": 59
+        },
+        "stern": {
+          "habitat": 246,
+          "winding": 38,
+          "escaped": 740,
+          "unresolved": 0,
+          "new_crossings": 86,
+          "avoided_crossings": 30
+        },
+        "axial_bow": {
+          "habitat": 37,
+          "winding": 40,
+          "escaped": 947,
+          "unresolved": 0,
+          "new_crossings": 28,
+          "avoided_crossings": 76
+        },
+        "axial_stern": {
+          "habitat": 217,
+          "winding": 26,
+          "escaped": 781,
+          "unresolved": 0,
+          "new_crossings": 157,
+          "avoided_crossings": 33
+        }
+      },
+      "10_GV": {
+        "bow": {
+          "habitat": 169,
+          "winding": 41,
+          "escaped": 814,
+          "unresolved": 0,
+          "new_crossings": 13,
+          "avoided_crossings": 28
+        },
+        "side": {
+          "habitat": 222,
+          "winding": 63,
+          "escaped": 739,
+          "unresolved": 0,
+          "new_crossings": 2,
+          "avoided_crossings": 11
+        },
+        "stern": {
+          "habitat": 201,
+          "winding": 57,
+          "escaped": 766,
+          "unresolved": 0,
+          "new_crossings": 25,
+          "avoided_crossings": 14
+        },
+        "axial_bow": {
+          "habitat": 126,
+          "winding": 19,
+          "escaped": 879,
+          "unresolved": 0,
+          "new_crossings": 45,
+          "avoided_crossings": 4
+        },
+        "axial_stern": {
+          "habitat": 164,
+          "winding": 22,
+          "escaped": 838,
+          "unresolved": 0,
+          "new_crossings": 74,
+          "avoided_crossings": 3
+        }
+      }
+    }
+  },
+  "half_step_changed": 6,
+  "fine": {
+    "bow": {
+      "habitat": 151,
+      "winding": 23,
+      "escaped": 850,
+      "unresolved": 0,
+      "new_crossings": 62,
+      "avoided_crossings": 95
+    },
+    "side": {
+      "habitat": 119,
+      "winding": 19,
+      "escaped": 886,
+      "unresolved": 0,
+      "new_crossings": 22,
+      "avoided_crossings": 134
+    },
+    "stern": {
+      "habitat": 76,
+      "winding": 41,
+      "escaped": 907,
+      "unresolved": 0,
+      "new_crossings": 15,
+      "avoided_crossings": 129
+    },
+    "axial_bow": {
+      "habitat": 17,
+      "winding": 24,
+      "escaped": 983,
+      "unresolved": 0,
+      "new_crossings": 12,
+      "avoided_crossings": 80
+    },
+    "axial_stern": {
+      "habitat": 46,
+      "winding": 66,
+      "escaped": 912,
+      "unresolved": 0,
+      "new_crossings": 10,
+      "avoided_crossings": 57
+    }
+  }
+}

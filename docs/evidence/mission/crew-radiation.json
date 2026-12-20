@@ -1,0 +1,361 @@
+{
+  "status": "unverified",
+  "crew": 4,
+  "mission_days": 4755.61215070158,
+  "benchmark": "https://www.nasa.gov/reference/4-0-human-performance/",
+  "career_limit_mSv": 600,
+  "zero_prior_all_sources": {
+    "remaining_mSv": 600,
+    "headroom": true,
+    "mean_rate_must_be_below_mSv_day": 0.12616672280801622
+  },
+  "reference_SPE_limit_mSv": 250,
+  "GCR_free_space_design_limit_mSv_day": 1.3,
+  "nuclear_analogy_limit_mSv": 260.40312940186607,
+  "constant_rate_sensitivities_mSv_day": {
+    "0.1": {
+      "phase_mSv": {
+        "departure": 194.35724832744015,
+        "coast": 86.84671841527775,
+        "brake": 194.35724832744015
+      },
+      "mission_mSv": 475.561215070158,
+      "exceeds_or_equals_career_limit": false
+    },
+    "0.5": {
+      "phase_mSv": {
+        "departure": 971.7862416372006,
+        "coast": 434.23359207638873,
+        "brake": 971.7862416372006
+      },
+      "mission_mSv": 2377.80607535079,
+      "exceeds_or_equals_career_limit": true
+    },
+    "1.3": {
+      "phase_mSv": {
+        "departure": 2526.644228256722,
+        "coast": 1129.0073393986108,
+        "brake": 2526.644228256722
+      },
+      "mission_mSv": 6182.295795912054,
+      "exceeds_or_equals_career_limit": true
+    }
+  },
+  "cruise_stationary_proton_MeV": 145.15118354617724,
+  "water_t": 15.264000000000031,
+  "rays_per_point": 10000,
+  "projected_range_cm": {
+    "145": 14.87,
+    "150": 15.77,
+    "170": 19.61,
+    "175": 20.62,
+    "200": 25.96,
+    "250": 37.94
+  },
+  "range_source": "https://www.hep.ucl.ac.uk/pbt/wiki/Proton_ranges",
+  "geometry": {
+    "D1": {
+      "noseward_cm": 0,
+      "short_path_pct": {
+        "closed": {
+          "145": 97.88,
+          "150": 97.88,
+          "170": 97.91,
+          "175": 97.92,
+          "200": 97.94,
+          "250": 98.01
+        },
+        "both_open": {
+          "145": 97.88,
+          "150": 97.88,
+          "170": 97.91,
+          "175": 97.92,
+          "200": 97.95,
+          "250": 98.03
+        }
+      }
+    },
+    "D2": {
+      "noseward_cm": 0,
+      "short_path_pct": {
+        "closed": {
+          "145": 95.11,
+          "150": 95.12,
+          "170": 95.15,
+          "175": 95.16,
+          "200": 95.25,
+          "250": 95.44
+        },
+        "both_open": {
+          "145": 95.11,
+          "150": 95.12,
+          "170": 95.15,
+          "175": 95.16,
+          "200": 95.3,
+          "250": 95.49
+        }
+      }
+    },
+    "D3": {
+      "noseward_cm": 0,
+      "short_path_pct": {
+        "closed": {
+          "145": 81.45,
+          "150": 81.5,
+          "170": 81.74,
+          "175": 81.8,
+          "200": 82.13,
+          "250": 82.92
+        },
+        "both_open": {
+          "145": 81.45,
+          "150": 81.5,
+          "170": 81.74,
+          "175": 81.8,
+          "200": 82.24,
+          "250": 83.32
+        }
+      }
+    },
+    "D4": {
+      "noseward_cm": 20.0,
+      "short_path_pct": {
+        "closed": {
+          "145": 0.0,
+          "150": 0.0,
+          "170": 0.0,
+          "175": 9.07,
+          "200": 54.54,
+          "250": 89.45
+        },
+        "both_open": {
+          "145": 1.9,
+          "150": 1.92,
+          "170": 2.09,
+          "175": 11.27,
+          "200": 57.01,
+          "250": 91.26
+        }
+      }
+    },
+    "D5": {
+      "noseward_cm": 40.0,
+      "short_path_pct": {
+        "closed": {
+          "145": 81.42,
+          "150": 81.5,
+          "170": 81.74,
+          "175": 81.81,
+          "200": 82.12,
+          "250": 82.89
+        },
+        "both_open": {
+          "145": 81.42,
+          "150": 81.5,
+          "170": 81.74,
+          "175": 81.81,
+          "200": 82.21,
+          "250": 83.3
+        }
+      }
+    },
+    "D6": {
+      "noseward_cm": 40.0,
+      "short_path_pct": {
+        "closed": {
+          "145": 95.09,
+          "150": 95.11,
+          "170": 95.14,
+          "175": 95.16,
+          "200": 95.23,
+          "250": 95.41
+        },
+        "both_open": {
+          "145": 95.09,
+          "150": 95.11,
+          "170": 95.14,
+          "175": 95.16,
+          "200": 95.27,
+          "250": 95.48
+        }
+      }
+    },
+    "cot_-1.84_0.99": {
+      "noseward_cm": 20.0,
+      "short_path_pct": {
+        "closed": {
+          "145": 0.0,
+          "150": 0.0,
+          "170": 0.0,
+          "175": 8.54,
+          "200": 50.67,
+          "250": 83.7
+        },
+        "both_open": {
+          "145": 3.39,
+          "150": 3.43,
+          "170": 3.51,
+          "175": 11.14,
+          "200": 51.01,
+          "250": 84.1
+        }
+      }
+    },
+    "cot_-1.84_2.15": {
+      "noseward_cm": 20.0,
+      "short_path_pct": {
+        "closed": {
+          "145": 0.0,
+          "150": 0.0,
+          "170": 0.0,
+          "175": 8.36,
+          "200": 47.61,
+          "250": 80.0
+        },
+        "both_open": {
+          "145": 3.08,
+          "150": 3.11,
+          "170": 3.19,
+          "175": 10.82,
+          "200": 48.19,
+          "250": 80.38
+        }
+      }
+    },
+    "cot_1.84_0.99": {
+      "noseward_cm": 20.0,
+      "short_path_pct": {
+        "closed": {
+          "145": 0.0,
+          "150": 0.0,
+          "170": 0.0,
+          "175": 8.52,
+          "200": 50.75,
+          "250": 83.71
+        },
+        "both_open": {
+          "145": 3.39,
+          "150": 3.43,
+          "170": 3.55,
+          "175": 11.15,
+          "200": 51.08,
+          "250": 84.09
+        }
+      }
+    },
+    "cot_1.84_2.15": {
+      "noseward_cm": 20.0,
+      "short_path_pct": {
+        "closed": {
+          "145": 0.0,
+          "150": 0.0,
+          "170": 0.0,
+          "175": 8.33,
+          "200": 47.68,
+          "250": 79.99
+        },
+        "both_open": {
+          "145": 3.11,
+          "150": 3.13,
+          "170": 3.22,
+          "175": 10.79,
+          "200": 48.24,
+          "250": 80.38
+        }
+      }
+    },
+    "D4_1_1": {
+      "noseward_cm": 20.0,
+      "short_path_pct": {
+        "closed": {
+          "145": 0.0,
+          "150": 0.0,
+          "170": 0.0,
+          "175": 8.11,
+          "200": 43.34,
+          "250": 74.77
+        },
+        "both_open": {
+          "145": 27.67,
+          "150": 27.87,
+          "170": 28.65,
+          "175": 35.46,
+          "200": 61.7,
+          "250": 82.94
+        }
+      }
+    },
+    "D4_1_2": {
+      "noseward_cm": 20.0,
+      "short_path_pct": {
+        "closed": {
+          "145": 0.0,
+          "150": 0.0,
+          "170": 0.0,
+          "175": 8.12,
+          "200": 43.18,
+          "250": 74.8
+        },
+        "both_open": {
+          "145": 2.95,
+          "150": 2.97,
+          "170": 3.09,
+          "175": 9.8,
+          "200": 43.47,
+          "250": 75.14
+        }
+      }
+    },
+    "D4_2_1": {
+      "noseward_cm": 20.0,
+      "short_path_pct": {
+        "closed": {
+          "145": 0.0,
+          "150": 0.0,
+          "170": 0.0,
+          "175": 8.11,
+          "200": 43.41,
+          "250": 74.8
+        },
+        "both_open": {
+          "145": 27.67,
+          "150": 27.87,
+          "170": 28.65,
+          "175": 35.46,
+          "200": 61.77,
+          "250": 82.97
+        }
+      }
+    },
+    "D4_2_2": {
+      "noseward_cm": 20.0,
+      "short_path_pct": {
+        "closed": {
+          "145": 0.0,
+          "150": 0.0,
+          "170": 0.0,
+          "175": 8.09,
+          "200": 43.24,
+          "250": 74.75
+        },
+        "both_open": {
+          "145": 2.94,
+          "150": 2.97,
+          "170": 3.08,
+          "175": 9.77,
+          "200": 43.53,
+          "250": 75.11
+        }
+      }
+    }
+  },
+  "missing_evidence": [
+    "Prior spaceflight dose and occupancy by crewmember",
+    "Galactic ion spectra along the trajectory and reference solar event transport",
+    "Neutral and charged interstellar fluxes and shield cascades",
+    "Aft and fore converter emission spectra, angles, leakage and secondary production",
+    "Validated material and magnetic transport through changing inventory and penetrations",
+    "Organ absorbed doses, NASA effective dose and short-term organ limits"
+  ],
+  "mission_effective_dose_mSv": null
+}

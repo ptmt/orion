@@ -36,7 +36,7 @@ async function run(e){
  if(data.error)throw Error(data.error);
  const chosen=data.find(r=>r.selected_design);
  document.querySelector('#converter').textContent='Selected propulsion · '+chosen.drive+' · '+chosen.exhaust_c+'c exhaust · '+(chosen.efficiency*100)+'% efficiency · '+chosen.ppm+' ppm deposition.';
- message.textContent=data[0].years.toFixed(2)+' onboard years. Open evidence includes '+data[0].unknowns.join(', ')+'.';
+ message.textContent=chosen.years.toFixed(2)+' onboard years. Crew radiation dose is '+chosen.radiation_status+'. With zero prior exposure, the NASA career benchmark requires a mission average below '+chosen.zero_prior_mean_limit_mSv_day.toPrecision(6)+' mSv/day per person. This is a budget, not a predicted dose. Open evidence includes '+chosen.unknowns.join(', ')+'.';
  for(const r of data.sort((a,b)=>Number(b.selected_design)-Number(a.selected_design))){
  const name=(r.selected_design?'Selected · ':'')+'Ø'+r.diameter+' · '+r.drive;
  const tr=rows.insertRow();if(r.selected_design)tr.style.background='#164542';

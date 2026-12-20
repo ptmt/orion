@@ -25,7 +25,7 @@ Each point uses 10,000 approximately equal-solid-angle rays. Sum the actual path
 | D4 center | 100% | 97.86% | 98.30% | 98.40% |
 | Near port A, x = 30.9 m, y = −2.2 m, z = 1.55 m | 100% | 71.30% | 72.72% | 73.10% |
 
-Near the opening, closing both plugs restores 28.7 percentage points. The thicker sleeve recovers only 1.8 points while both plugs are open. At D4 center the pump gaps reduce directions crossing 10 cm of sleeve alone from 77.96% to 75.47%. Keep the plugs independently operable. The model omits joints, conduits, scatter and particle transport. These figures describe geometry only. Absolute crew dose remains unresolved.
+Near the opening, closing both plugs restores 28.7 percentage points. The thicker sleeve recovers only 1.8 points while both plugs are open. At D4 center the pump gaps reduce directions crossing 10 cm of sleeve alone from 77.96% to 75.47%. Keep the plugs independently operable. The model omits joints, conduits, scatter and particle transport. These figures describe geometry only. The [crew radiation audit](crew-radiation.md) checks proton ranges and explains why absolute dose remains unresolved.
 
 ## Reproduce
 

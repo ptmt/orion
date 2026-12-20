@@ -1,0 +1,92 @@
+{
+  "diameter_m": 19.5,
+  "zones": {
+    "fore": {
+      "contacts": [],
+      "shadow_m": 0.7656748008986565,
+      "winding_m": 250.79999999999995,
+      "MA_turn_per_coil": 5.0,
+      "peak_ideal_T": 7.741935483870967,
+      "energy_GJ": 2.097332901329846,
+      "peak_pressure_MPa": 23.848399381095657
+    },
+    "barrel": {
+      "contacts": [],
+      "shadow_m": 0.41831904877860104,
+      "winding_m": 501.6,
+      "MA_turn_per_coil": 5.0,
+      "peak_ideal_T": 1.6438356164383563,
+      "energy_GJ": 1.1563927056217032,
+      "peak_pressure_MPa": 1.0751694410411397
+    },
+    "aft": {
+      "contacts": [],
+      "shadow_m": 4.390024138502575,
+      "winding_m": 141.60000000000002,
+      "MA_turn_per_coil": 5.0,
+      "peak_ideal_T": 5.714285714285714,
+      "energy_GJ": 0.9602964655790899,
+      "peak_pressure_MPa": 12.99224025239962
+    },
+    "wide_aft": {
+      "contacts": [
+        "Working fluid 01A",
+        "Working fluid 02A",
+        "Working fluid 03A",
+        "Working fluid 04A",
+        "Working fluid 05A",
+        "Working fluid 06A",
+        "Working fluid 07A",
+        "Working fluid 08A",
+        "Working fluid 09A",
+        "Working fluid 10A",
+        "Working fluid 11A",
+        "Working fluid 12A"
+      ],
+      "shadow_m": 0.2900242816047278,
+      "winding_m": 240.0,
+      "MA_turn_per_coil": 5.0,
+      "peak_ideal_T": 5.714285714285714,
+      "energy_GJ": 1.7763793217479065,
+      "peak_pressure_MPa": 12.99224025239962
+    }
+  },
+  "scenarios": {
+    "barrel": {
+      "warm_view": 0.9108217592592592,
+      "sky": {
+        "sky": [
+          0.4513810627074972,
+          0.4522600123100082,
+          0.4516502484409706,
+          0.4511344633764039,
+          0.45076894412119606,
+          0.45317365899405815,
+          0.45235218259349114,
+          0.4510705954808957
+        ],
+        "all_mw": 166.3516944297316,
+        "bank_mw": 78.9845564515872,
+        "damaged_bank_mw": 59.20281724007037
+      }
+    },
+    "wrap": {
+      "warm_view": 0.9106626157407407,
+      "sky": {
+        "sky": [
+          0.4513810627074972,
+          0.4522600123100082,
+          0.4516502484409706,
+          0.4511344633764039,
+          0.45076894412119606,
+          0.45317365899405815,
+          0.45235218259349114,
+          0.4510705954808957
+        ],
+        "all_mw": 166.3516944297316,
+        "bank_mw": 78.9845564515872,
+        "damaged_bank_mw": 59.20281724007037
+      }
+    }
+  }
+}

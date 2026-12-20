@@ -8,15 +8,7 @@ if __package__:
 else:
     import habitat_columns as h, mission
 
-INSIDE = h.interior(0.2)
-PLUGS = [(a, b, (1.15, 1.35)) for a, b, _ in h.DOORS]
-
-
-def jacket(p, v):
-    """Water path with closed plugs, port A open and both ports open."""
-    closed = h.chord(p, v, h.OUTER) - h.chord(p, v, INSIDE)
-    one = closed - h.chord(p, v, PLUGS[0])
-    return closed, max(0, one), max(0, one - h.chord(p, v, PLUGS[1]))
+jacket = h.jacket
 
 
 def coverage(p, rays):

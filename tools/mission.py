@@ -74,6 +74,7 @@ def inputs(
     robots=14,
     retrofit=False,
     sleeve_cm=0,
+    habitat_field=None,
 ):
     if d not in GEOMETRY or robots not in (8, 11, 14):
         raise ValueError("unsupported installation")
@@ -109,6 +110,15 @@ def inputs(
         hot_loop=8 * 0.35,
         backup_power=6,
     )
+    if habitat_field:
+        if sleeve_cm or retrofit:
+            raise ValueError(
+                "combined sleeve, service retrofit and coil geometry has not been measured"
+            )
+        if d != habitat_field["diameter_m"]:
+            raise ValueError("no winding fit on this hull")
+        ledger["additional_windings"] = habitat_field["installed_t"]
+        probe = {**probe, "warm_view": habitat_field["warm_view"]}
     if sleeve_cm:
         fit = water_measurements(d)
         probe = {**probe, "warm_view": fit["warm_view"]}
@@ -130,6 +140,8 @@ def inputs(
     )
     # Worst sustained repair load, including simultaneous charging.
     electric = 30 + 8 * 0.25 + 4 * 0.12 + (cameras - 4) * 0.025 + robots * 0.12 + 4
+    if habitat_field:
+        electric += habitat_field["control_kW"]
     if retrofit:
         electric += 0.4
     warm = probe["warm_view"] * 2 * pi * 7 * 15 * 0.8 * 0.9 * SIGMA * 285**4 / 1000
@@ -277,6 +289,8 @@ def evaluate(*, drive_override=None, fiction=True, **options):
     g = GEOMETRY[d]
     if options.get("sleeve_cm"):
         g = {**g, "sky": water_measurements(d)["sky"]}
+    if options.get("habitat_field"):
+        g = {**g, "sky": options["habitat_field"]["sky"]}
     brake = model.ForeBrake(
         spec["mission"]["acceleration_g"], 20, full_pair_backup=True
     )
@@ -288,6 +302,8 @@ def evaluate(*, drive_override=None, fiction=True, **options):
         2 * r["phases"]["departure"]["antimatter_t"]
     )
     r = model.solve(spec, measured_sky=g["sky"], fore_brake=brake)
+    if options.get("habitat_field"):
+        r["winding_moment_t_m"] = options["habitat_field"]["additional_moment_t_m"]
     frame = structure(r)
     failed = r["failed"].copy()
     fit = HEADERS[d]
@@ -511,6 +527,7 @@ def flight(
             x = (
                 r["dry_t"] * 50
                 + sleeve_moment
+                + r.get("winding_moment_t_m", 0)
                 + waste * (37 - 28)
                 + source * (53.95 + 71.85)
                 + 51 * sum(cells[:12])
@@ -672,10 +689,18 @@ def summary(r):
 
 
 def mission_report(r, cameras):
+    if __package__:
+        from .crew_radiation import budget
+    else:
+        from crew_radiation import budget
     rows = GEOMETRY[r["nose_m"]]["camera"][str(cameras)]
     return dict(
         **summary(r),
         unknowns=r["open_evidence"],
+        radiation_status="unverified",
+        zero_prior_mean_limit_mSv_day=budget(r["onboard_years"])[
+            "mean_rate_must_be_below_mSv_day"
+        ],
         blind=sum(x["blind"] for x in rows.values()),
         bus_losses=sum(x["second_lost_after_bus"] for x in rows.values()),
         faults={f: flight(r, f)["first"] for f in FAULTS},
@@ -740,8 +765,10 @@ def selected(**options):
 
 def write():
     if __package__:
+        from .crew_radiation import audit
         from .mission_trials import trials
     else:
+        from crew_radiation import audit
         from mission_trials import trials
     import csv
 
@@ -787,6 +814,7 @@ def write():
     for name, value in [
         ("comparison", compare(cells=1) + compare()),
         ("candidate", r),
+        ("crew-radiation", audit(r)),
         ("service-review", service_review()),
         ("slot-flight", trace),
         ("failures", faults),

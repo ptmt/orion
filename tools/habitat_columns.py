@@ -49,6 +49,17 @@ def chord(p, v, box):
     return hi-lo
 
 
+SHELTER_INNER = interior(0.2)
+SHELTER_PLUGS = [(a, b, (1.15, 1.35)) for a, b, _ in DOORS]
+
+
+def jacket(p, v):
+    """Water path with closed plugs, port A open and both ports open."""
+    closed = chord(p, v, OUTER) - chord(p, v, SHELTER_INNER)
+    one = closed - chord(p, v, SHELTER_PLUGS[0])
+    return closed, max(0, one), max(0, one - chord(p, v, SHELTER_PLUGS[1]))
+
+
 def band_path(p, v, band=BAND):
     """Path through an uncapped annulus for points inside its inner radius."""
     a,b,r,R = band

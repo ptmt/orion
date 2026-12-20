@@ -6,6 +6,8 @@
 
 ## What is in the nose
 
+The [habitat coil trial](habitat-magnets.md) considers charged particles arriving outside the forward beam.
+
 Each channel has two closed, planar racetrack coils, one above and one below the axis. They lie in XY planes; the useful transverse field in the passage was checked along Z. An incoming particle moving along X is not deflected by a strictly axial B field, so the ring from the first layout is not a field model. A is the primary channel; B/C/D are candidate backups. Terminals, flanges, cryogenic and power feeds, and mounts are schematic. Visible lines do not count turns.
 
 **Blender mesh measurement:** each R0 pair's flanges span 9.43 m in Y and reach **r = 6.36 m** from the longitudinal axis. Both screen radii (4.10 and 4.605 m) are much smaller. Direct axial shadow alone would require a disk about 12.73 m in diameter before allowances. That is not a recommendation to enlarge the screen; the coil package and field map need a separate comparison. Simply squeezing the envelope changes the field, impacts, and loads. [Measurements of the source meshes](evidence/magnets-and-loads/review-mesh.json).
