@@ -17,6 +17,17 @@ def interior(depth):
 INNER = interior(.1)
 DOORS = tuple(((29.9, 31.9), (y-.45, y+.45), (1.15, 1.25)) for y in (-2.2, 2.2))
 BAND = (20.5, 37.6, 6.8, 6.9)
+# Allow 200 mm to either side of the warm pump stations at x=22 and 35 m.
+WATER_SECTIONS = tuple((a, b, *BAND[2:]) for a, b in (
+    (BAND[0], 21.8), (22.2, 34.8), (35.2, BAND[1])
+))
+
+
+def water_sections(depth_cm):
+    """Keep the outer surface fixed within the measured 10 cm envelope."""
+    if depth_cm not in (8, 10):
+        raise ValueError("use 8 or 10 cm of water")
+    return tuple((a, b, outer-depth_cm/100, outer) for a,b,_,outer in WATER_SECTIONS)
 
 
 def volume(box):

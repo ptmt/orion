@@ -52,6 +52,8 @@ This uses conservative mesh bounds. It tests straight translation to the inner a
 
 ## What can surround the crew?
 
+The [integrated water study](water-study.md) checks pump clearance, open plugs and retained sleeve mass on the selected converter hull.
+
 [Directional samples](evidence/habitat-h2/columns.csv) · [Blender band fit](evidence/habitat-h2/band.json) · [Coupled mass and heat](evidence/habitat-h2/budget.csv)
 
 **Keep three hazards separate.** A shelter can add material during a solar particle event near a star. Chronic galactic cosmic rays and the secondaries generated in material need a mission-integrated calculation. The [forward gas and dust problem](capped-baseline-loads.md) at relativistic cruise is directional, with an additional source of secondary particles. None of the following percentages is a dose reduction.

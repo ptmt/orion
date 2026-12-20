@@ -44,6 +44,26 @@ def installation(cameras, robots, retrofit=False):
     )
 
 
+def water_measurements(d):
+    fit = model.load(OUT / "water-fit.json")
+    if (
+        d != fit["diameter_m"]
+        or tuple(map(tuple, fit["sections_m"])) != habitat_budget.columns.WATER_SECTIONS
+    ):
+        raise ValueError("no matching Blender water sleeve measurement")
+    if fit["contacts"]:
+        raise ValueError("water sleeve intersects hardware")
+    return fit
+
+
+def water_masses(depth_cm):
+    # Water density proxy 1 t/m³, excluded from the working-fluid supply.
+    return [
+        pi * (b - a) * (outer**2 - inner**2)
+        for a, b, inner, outer in habitat_budget.columns.water_sections(depth_cm)
+    ]
+
+
 def inputs(
     d=DESIGN["nose_diameter_m"],
     cells=DESIGN["trapped_cells"],
@@ -53,6 +73,7 @@ def inputs(
     cameras=48,
     robots=14,
     retrofit=False,
+    sleeve_cm=0,
 ):
     if d not in GEOMETRY or robots not in (8, 11, 14):
         raise ValueError("unsupported installation")
@@ -88,6 +109,10 @@ def inputs(
         hot_loop=8 * 0.35,
         backup_power=6,
     )
+    if sleeve_cm:
+        fit = water_measurements(d)
+        probe = {**probe, "warm_view": fit["warm_view"]}
+        ledger["retained_sleeve"] = 1.05 * sum(water_masses(sleeve_cm))
     food = DAYS * 1.83 / 1000
     spec["hull"].update(
         nose_diameter_m=d,
@@ -250,6 +275,8 @@ def evaluate(*, drive_override=None, fiction=True, **options):
     h = spec["hull"]
     d = h["nose_diameter_m"]
     g = GEOMETRY[d]
+    if options.get("sleeve_cm"):
+        g = {**g, "sky": water_measurements(d)["sky"]}
     brake = model.ForeBrake(
         spec["mission"]["acceleration_g"], 20, full_pair_backup=True
     )
@@ -377,10 +404,20 @@ def feed_limits(cells, lost, rings, active, braking, rating):
     return per_cell * len(outlets), len(outlets), sum(map(len, outlets))
 
 
-def flight(r, fault="none", inject="departure", steps=60, ring_rating=0.005):
+def flight(
+    r,
+    fault="none",
+    inject="departure",
+    steps=60,
+    ring_rating=0.005,
+    *,
+    fault_fraction=0.5,
+):
     """Fixed launch manifest. Faults never resize the ship or replenish inventory."""
     if fault not in FAULTS or inject not in ("departure", "coast", "brake"):
         raise ValueError("unknown fault or phase")
+    if not 0 <= fault_fraction <= 1:
+        raise ValueError("invalid phase fraction")
     if steps < 2 or ring_rating <= 0:
         raise ValueError("invalid integration steps or ring rating")
     if r["failed"]:
@@ -401,6 +438,13 @@ def flight(r, fault="none", inject="departure", steps=60, ring_rating=0.005):
     time = 0
     trace = []
     axis = next(q["cell_axis_m"] for q in HULLS if q["D"] == r["nose_m"])
+    sleeve_moment = 0
+    if "retained_sleeve" in r["ledger_t"]:
+        sections = habitat_budget.columns.WATER_SECTIONS
+        center = sum((b - a) * (a + b) / 2 for a, b, _, _ in sections) / sum(
+            b - a for a, b, _, _ in sections
+        )
+        sleeve_moment = r["ledger_t"]["retained_sleeve"] * (center - 50)
     previous = initial["working_t"]
     base_heat = spec["thermal"]["hot_base_MW"]
     plant = r["services"]
@@ -413,7 +457,7 @@ def flight(r, fault="none", inject="departure", steps=60, ring_rating=0.005):
         duration = legs.get(phase + "_years", 0)
         for i in range(steps + 1 if duration else 1):
             t = i / steps
-            if phase == inject and i == steps // 2:
+            if phase == inject and i == round(steps * fault_fraction):
                 active = fault
                 lost = {"cell": {0}, "slot": {0, 12}}.get(active, set())
                 if active == "ring and stuck valve":
@@ -466,6 +510,7 @@ def flight(r, fault="none", inject="departure", steps=60, ring_rating=0.005):
             waste = r["food_t"] * year / 15
             x = (
                 r["dry_t"] * 50
+                + sleeve_moment
                 + waste * (37 - 28)
                 + source * (53.95 + 71.85)
                 + 51 * sum(cells[:12])

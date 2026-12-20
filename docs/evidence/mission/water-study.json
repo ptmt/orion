@@ -1,0 +1,1533 @@
+{
+  "rays_per_location": 10000,
+  "water_per_section_t": {
+    "8": [
+      4.4826757255542065,
+      43.44747241690997,
+      8.27570903179237
+    ],
+    "10": [
+      5.595176516043415,
+      54.2301723862669,
+      10.329556645003214
+    ]
+  },
+  "coverage": {
+    "D1": {
+      "percent": {
+        "uninterrupted_10cm": 56.92,
+        "segmented_10cm": 53.41,
+        "closed_20cm": 2.08,
+        "one_open_20cm": 2.08,
+        "both_open_20cm": 2.08,
+        "combined_closed_20cm": 4.99,
+        "combined_one_open_20cm": 4.99,
+        "combined_both_open_20cm": 4.99,
+        "thin_8cm": 53.4,
+        "thin_10cm": 17.84,
+        "thin_combined_both_open_20cm": 2.94
+      },
+      "noseward_closed_water_cm": 0
+    },
+    "D2": {
+      "percent": {
+        "uninterrupted_10cm": 72.55,
+        "segmented_10cm": 69.58,
+        "closed_20cm": 4.85,
+        "one_open_20cm": 4.85,
+        "both_open_20cm": 4.85,
+        "combined_closed_20cm": 6.04,
+        "combined_one_open_20cm": 6.04,
+        "combined_both_open_20cm": 6.04,
+        "thin_8cm": 69.56,
+        "thin_10cm": 18.46,
+        "thin_combined_both_open_20cm": 5.26
+      },
+      "noseward_closed_water_cm": 0
+    },
+    "D3": {
+      "percent": {
+        "uninterrupted_10cm": 78.73,
+        "segmented_10cm": 76.54,
+        "closed_20cm": 18.24,
+        "one_open_20cm": 18.24,
+        "both_open_20cm": 18.24,
+        "combined_closed_20cm": 18.94,
+        "combined_one_open_20cm": 18.94,
+        "combined_both_open_20cm": 18.94,
+        "thin_8cm": 76.55,
+        "thin_10cm": 20.99,
+        "thin_combined_both_open_20cm": 18.83
+      },
+      "noseward_closed_water_cm": 0
+    },
+    "D4": {
+      "percent": {
+        "uninterrupted_10cm": 77.96,
+        "segmented_10cm": 75.47,
+        "closed_20cm": 100.0,
+        "one_open_20cm": 98.92,
+        "both_open_20cm": 97.86,
+        "combined_closed_20cm": 100.0,
+        "combined_one_open_20cm": 99.2,
+        "combined_both_open_20cm": 98.4,
+        "thin_8cm": 75.48,
+        "thin_10cm": 20.43,
+        "thin_combined_both_open_20cm": 98.3
+      },
+      "noseward_closed_water_cm": 20.0
+    },
+    "D5": {
+      "percent": {
+        "uninterrupted_10cm": 69.85,
+        "segmented_10cm": 66.31,
+        "closed_20cm": 18.22,
+        "one_open_20cm": 18.22,
+        "both_open_20cm": 18.22,
+        "combined_closed_20cm": 19.14,
+        "combined_one_open_20cm": 19.14,
+        "combined_both_open_20cm": 19.14,
+        "thin_8cm": 66.32,
+        "thin_10cm": 17.29,
+        "thin_combined_both_open_20cm": 18.96
+      },
+      "noseward_closed_water_cm": 40.0
+    },
+    "D6": {
+      "percent": {
+        "uninterrupted_10cm": 51.88,
+        "segmented_10cm": 48.69,
+        "closed_20cm": 4.85,
+        "one_open_20cm": 4.85,
+        "both_open_20cm": 4.85,
+        "combined_closed_20cm": 6.62,
+        "combined_one_open_20cm": 6.62,
+        "combined_both_open_20cm": 6.62,
+        "thin_8cm": 48.72,
+        "thin_10cm": 18.02,
+        "thin_combined_both_open_20cm": 5.49
+      },
+      "noseward_closed_water_cm": 40.0
+    },
+    "cot_-1.84_0.99": {
+      "percent": {
+        "uninterrupted_10cm": 78.92,
+        "segmented_10cm": 76.45,
+        "closed_20cm": 100.0,
+        "one_open_20cm": 96.76,
+        "both_open_20cm": 96.48,
+        "combined_closed_20cm": 100.0,
+        "combined_one_open_20cm": 97.01,
+        "combined_both_open_20cm": 96.79,
+        "thin_8cm": 76.46,
+        "thin_10cm": 29.16,
+        "thin_combined_both_open_20cm": 96.74
+      },
+      "noseward_closed_water_cm": 20.0
+    },
+    "cot_-1.84_2.15": {
+      "percent": {
+        "uninterrupted_10cm": 80.07,
+        "segmented_10cm": 77.83,
+        "closed_20cm": 100.0,
+        "one_open_20cm": 97.08,
+        "both_open_20cm": 96.81,
+        "combined_closed_20cm": 100.0,
+        "combined_one_open_20cm": 97.23,
+        "combined_both_open_20cm": 97.03,
+        "thin_8cm": 77.79,
+        "thin_10cm": 29.84,
+        "thin_combined_both_open_20cm": 96.98
+      },
+      "noseward_closed_water_cm": 20.0
+    },
+    "cot_1.84_0.99": {
+      "percent": {
+        "uninterrupted_10cm": 79.0,
+        "segmented_10cm": 76.6,
+        "closed_20cm": 100.0,
+        "one_open_20cm": 99.71,
+        "both_open_20cm": 96.43,
+        "combined_closed_20cm": 100.0,
+        "combined_one_open_20cm": 99.78,
+        "combined_both_open_20cm": 96.78,
+        "thin_8cm": 76.61,
+        "thin_10cm": 29.33,
+        "thin_combined_both_open_20cm": 96.71
+      },
+      "noseward_closed_water_cm": 20.0
+    },
+    "cot_1.84_2.15": {
+      "percent": {
+        "uninterrupted_10cm": 80.13,
+        "segmented_10cm": 78.06,
+        "closed_20cm": 100.0,
+        "one_open_20cm": 99.72,
+        "both_open_20cm": 96.77,
+        "combined_closed_20cm": 100.0,
+        "combined_one_open_20cm": 99.78,
+        "combined_both_open_20cm": 97.0,
+        "thin_8cm": 77.99,
+        "thin_10cm": 30.15,
+        "thin_combined_both_open_20cm": 96.98
+      },
+      "noseward_closed_water_cm": 20.0
+    },
+    "D4_1_1": {
+      "percent": {
+        "uninterrupted_10cm": 78.14,
+        "segmented_10cm": 75.45,
+        "closed_20cm": 100.0,
+        "one_open_20cm": 71.3,
+        "both_open_20cm": 71.3,
+        "combined_closed_20cm": 100.0,
+        "combined_one_open_20cm": 73.1,
+        "combined_both_open_20cm": 73.1,
+        "thin_8cm": 75.57,
+        "thin_10cm": 21.29,
+        "thin_combined_both_open_20cm": 72.72
+      },
+      "noseward_closed_water_cm": 20.0
+    },
+    "D4_1_2": {
+      "percent": {
+        "uninterrupted_10cm": 80.01,
+        "segmented_10cm": 77.82,
+        "closed_20cm": 100.0,
+        "one_open_20cm": 97.17,
+        "both_open_20cm": 96.91,
+        "combined_closed_20cm": 100.0,
+        "combined_one_open_20cm": 97.37,
+        "combined_both_open_20cm": 97.18,
+        "thin_8cm": 77.81,
+        "thin_10cm": 36.82,
+        "thin_combined_both_open_20cm": 97.12
+      },
+      "noseward_closed_water_cm": 20.0
+    },
+    "D4_2_1": {
+      "percent": {
+        "uninterrupted_10cm": 78.14,
+        "segmented_10cm": 75.66,
+        "closed_20cm": 100.0,
+        "one_open_20cm": 100.0,
+        "both_open_20cm": 71.3,
+        "combined_closed_20cm": 100.0,
+        "combined_one_open_20cm": 100.0,
+        "combined_both_open_20cm": 73.1,
+        "thin_8cm": 75.57,
+        "thin_10cm": 21.34,
+        "thin_combined_both_open_20cm": 72.67
+      },
+      "noseward_closed_water_cm": 20.0
+    },
+    "D4_2_2": {
+      "percent": {
+        "uninterrupted_10cm": 80.06,
+        "segmented_10cm": 77.86,
+        "closed_20cm": 100.0,
+        "one_open_20cm": 99.75,
+        "both_open_20cm": 96.92,
+        "combined_closed_20cm": 100.0,
+        "combined_one_open_20cm": 99.81,
+        "combined_both_open_20cm": 97.19,
+        "thin_8cm": 77.86,
+        "thin_10cm": 36.81,
+        "thin_combined_both_open_20cm": 97.16
+      },
+      "noseward_closed_water_cm": 20.0
+    }
+  },
+  "balances": [
+    {
+      "three_fin_timing": [
+        {
+          "departure_pct": 0,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 5,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 10,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 15,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 20,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 25,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 30,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 35,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 40,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 45,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 50,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 55,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 60,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 65,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 70,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 75,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 80,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 85,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 90,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 95,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 100,
+          "stopped": true,
+          "first": null
+        }
+      ],
+      "sleeve_cm": 0,
+      "retrofit": false,
+      "sleeve_with_packaging_t": 0,
+      "shelter_with_packaging_t": 16.0272,
+      "summary": {
+        "selected_design": true,
+        "diameter": 19.5,
+        "drive": "fictional converter",
+        "exhaust_c": 0.85,
+        "efficiency": 0.9,
+        "ppm": 0.12,
+        "cells": 2,
+        "departure_t": 3541.6796071252948,
+        "thrust_MN": 3.4732012319215273,
+        "years": 13.020156470093305,
+        "fluid_m3": 1411.073337357522,
+        "bay_m3": 693.0687081423177,
+        "fixed_t": 382.88495273948297,
+        "arm_ratio": 2.286877755558959,
+        "failed": [],
+        "departure_MW": 91.78944868700935,
+        "braking_bank_MW": 36.489741003922816,
+        "braking_three_fins_MW": 16.708001792405987
+      },
+      "faults": {
+        "slot": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 91.78944868700935,
+            "peak_trim_mrad": 12.712248443753744
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 91.78944868700935,
+            "peak_trim_mrad": 7.10895533073954
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 91.78944868700935,
+            "peak_trim_mrad": 3.0347948583521864
+          }
+        },
+        "ring": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 91.78944868700935,
+            "peak_trim_mrad": 5.30486857164417e-15
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 91.78944868700935,
+            "peak_trim_mrad": 5.30486857164417e-15
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 91.78944868700935,
+            "peak_trim_mrad": 5.30486857164417e-15
+          }
+        },
+        "three fins": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 3.896334410899108,
+            "peak_trim_mrad": 5.30486857164417e-15
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 14.32701731777638,
+            "peak_trim_mrad": 5.30486857164417e-15
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 25.015604588390534,
+            "peak_trim_mrad": 5.30486857164417e-15
+          }
+        },
+        "bus": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 23.41491657927552,
+            "peak_trim_mrad": 5.30486857164417e-15
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 33.34726391665139,
+            "peak_trim_mrad": 5.30486857164417e-15
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 43.772694144125126,
+            "peak_trim_mrad": 5.30486857164417e-15
+          }
+        }
+      }
+    },
+    {
+      "three_fin_timing": [
+        {
+          "departure_pct": 0,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 5,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 10,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 15,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 20,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 25,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 30,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 35,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 40,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 45,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 50,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 55,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 60,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 65,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 70,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 75,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 80,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 85,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 90,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 95,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 100,
+          "stopped": true,
+          "first": null
+        }
+      ],
+      "sleeve_cm": 0,
+      "retrofit": true,
+      "sleeve_with_packaging_t": 0,
+      "shelter_with_packaging_t": 16.0272,
+      "summary": {
+        "selected_design": true,
+        "diameter": 19.5,
+        "drive": "fictional converter",
+        "exhaust_c": 0.85,
+        "efficiency": 0.9,
+        "ppm": 0.12,
+        "cells": 2,
+        "departure_t": 3549.8326655015867,
+        "thrust_MN": 3.4811966509141135,
+        "years": 13.020156470093305,
+        "fluid_m3": 1407.9950762254737,
+        "bay_m3": 689.9962068079317,
+        "fixed_t": 380.90695273948313,
+        "arm_ratio": 2.2816253818283,
+        "failed": [],
+        "departure_MW": 91.62931419907166,
+        "braking_bank_MW": 36.403426753887864,
+        "braking_three_fins_MW": 16.621687542371035
+      },
+      "faults": {
+        "slot": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 91.62931419907166,
+            "peak_trim_mrad": 12.71266501957523
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 91.62931419907166,
+            "peak_trim_mrad": 7.109192106580869
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 91.62931419907166,
+            "peak_trim_mrad": 3.034895937353587
+          }
+        },
+        "ring": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 91.62931419907166,
+            "peak_trim_mrad": 5.4332915893386546e-15
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 91.62931419907166,
+            "peak_trim_mrad": 5.4332915893386546e-15
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 91.62931419907166,
+            "peak_trim_mrad": 5.4332915893386546e-15
+          }
+        },
+        "three fins": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 3.7823680721140605,
+            "peak_trim_mrad": 5.4332915893386546e-15
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 14.240703067741428,
+            "peak_trim_mrad": 5.4332915893386546e-15
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 24.95550179815546,
+            "peak_trim_mrad": 5.4332915893386546e-15
+          }
+        },
+        "bus": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 23.300950240490472,
+            "peak_trim_mrad": 5.4332915893386546e-15
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 33.26094966661644,
+            "peak_trim_mrad": 5.4332915893386546e-15
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 43.712591353890055,
+            "peak_trim_mrad": 5.4332915893386546e-15
+          }
+        }
+      }
+    },
+    {
+      "three_fin_timing": [
+        {
+          "departure_pct": 0,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 5,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 10,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 15,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 20,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 25,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 30,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 35,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 40,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 45,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 50,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 55,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 60,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 65,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 70,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 75,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 80,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 85,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 90,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 95,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 100,
+          "stopped": true,
+          "first": null
+        }
+      ],
+      "sleeve_cm": 8,
+      "retrofit": false,
+      "sleeve_with_packaging_t": 59.01615003296938,
+      "shelter_with_packaging_t": 16.0272,
+      "summary": {
+        "selected_design": true,
+        "diameter": 19.5,
+        "drive": "fictional converter",
+        "exhaust_c": 0.85,
+        "efficiency": 0.9,
+        "ppm": 0.12,
+        "cells": 2,
+        "departure_t": 3784.936491029665,
+        "thrust_MN": 3.7117547439756065,
+        "years": 13.020156470093305,
+        "fluid_m3": 1319.2294946832815,
+        "bay_m3": 601.3967163694961,
+        "fixed_t": 323.86880270651363,
+        "arm_ratio": 2.139900716972995,
+        "failed": [],
+        "departure_MW": 87.01163222311428,
+        "braking_bank_MW": 33.91444538711476,
+        "braking_three_fins_MW": 14.132706175597932
+      },
+      "faults": {
+        "slot": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 87.01163222311428,
+            "peak_trim_mrad": 13.107982488898848
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 87.01163222311428,
+            "peak_trim_mrad": 7.333999689881392
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 87.01163222311428,
+            "peak_trim_mrad": 3.1308657199978724
+          }
+        },
+        "ring": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 87.01163222311428,
+            "peak_trim_mrad": 5.1318051643987114e-15
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 87.01163222311428,
+            "peak_trim_mrad": 5.1318051643987114e-15
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 87.01163222311428,
+            "peak_trim_mrad": 5.1318051643987114e-15
+          }
+        },
+        "three fins": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 0.49600349661861287,
+            "peak_trim_mrad": 5.1318051643987114e-15
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 11.751721700968325,
+            "peak_trim_mrad": 5.1318051643987114e-15
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 23.222361268919613,
+            "peak_trim_mrad": 5.1318051643987114e-15
+          }
+        },
+        "bus": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 20.014585664995025,
+            "peak_trim_mrad": 5.1318051643987114e-15
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 30.771968299843337,
+            "peak_trim_mrad": 5.1318051643987114e-15
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 41.97945082465421,
+            "peak_trim_mrad": 5.1318051643987114e-15
+          }
+        }
+      }
+    },
+    {
+      "three_fin_timing": [
+        {
+          "departure_pct": 0,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 5,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 10,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 15,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 20,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 25,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 30,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 35,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 40,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 45,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 50,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 55,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 60,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 65,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 70,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 75,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 80,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 85,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 90,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 95,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 100,
+          "stopped": true,
+          "first": null
+        }
+      ],
+      "sleeve_cm": 8,
+      "retrofit": true,
+      "sleeve_with_packaging_t": 59.01615003296938,
+      "shelter_with_packaging_t": 16.0272,
+      "summary": {
+        "selected_design": true,
+        "diameter": 19.5,
+        "drive": "fictional converter",
+        "exhaust_c": 0.85,
+        "efficiency": 0.9,
+        "ppm": 0.12,
+        "cells": 2,
+        "departure_t": 3793.0895494059564,
+        "thrust_MN": 3.7197501629681926,
+        "years": 13.020156470093305,
+        "fluid_m3": 1316.151233551233,
+        "bay_m3": 598.32421503511,
+        "fixed_t": 321.8908027065138,
+        "arm_ratio": 2.1353011062235776,
+        "failed": [],
+        "departure_MW": 86.8514977351766,
+        "braking_bank_MW": 33.82813113707981,
+        "braking_three_fins_MW": 14.046391925562979
+      },
+      "faults": {
+        "slot": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 86.85149773517658,
+            "peak_trim_mrad": 13.107519912011654
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 86.85149773517658,
+            "peak_trim_mrad": 7.333736499502832
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 86.85149773517658,
+            "peak_trim_mrad": 3.1307533646980428
+          }
+        },
+        "ring": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 86.85149773517658,
+            "peak_trim_mrad": 6.105718116184692e-15
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 86.85149773517658,
+            "peak_trim_mrad": 6.105718116184692e-15
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 86.85149773517658,
+            "peak_trim_mrad": 6.105718116184692e-15
+          }
+        },
+        "three fins": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 0.3820371578335866,
+            "peak_trim_mrad": 6.105718116184692e-15
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 11.665407450933373,
+            "peak_trim_mrad": 6.105718116184692e-15
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 23.162258478684535,
+            "peak_trim_mrad": 6.105718116184692e-15
+          }
+        },
+        "bus": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 19.90061932621,
+            "peak_trim_mrad": 6.105718116184692e-15
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 30.685654049808385,
+            "peak_trim_mrad": 6.105718116184692e-15
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 41.91934803441913,
+            "peak_trim_mrad": 6.105718116184692e-15
+          }
+        }
+      }
+    },
+    {
+      "three_fin_timing": [
+        {
+          "departure_pct": 0,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 5,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 10,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 15,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 20,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 25,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 30,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 35,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 40,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 45,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 50,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 55,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 60,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 65,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 70,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 75,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 80,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 85,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 90,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 95,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 100,
+          "stopped": true,
+          "first": null
+        }
+      ],
+      "sleeve_cm": 10,
+      "retrofit": false,
+      "sleeve_with_packaging_t": 73.66265082467922,
+      "shelter_with_packaging_t": 16.0272,
+      "summary": {
+        "selected_design": true,
+        "diameter": 19.5,
+        "drive": "fictional converter",
+        "exhaust_c": 0.85,
+        "efficiency": 0.9,
+        "ppm": 0.12,
+        "cells": 2,
+        "departure_t": 3845.307459666281,
+        "thrust_MN": 3.7709584399336338,
+        "years": 13.020156470093305,
+        "fluid_m3": 1296.4358879554543,
+        "bay_m3": 578.6457592276263,
+        "fixed_t": 309.2223019148038,
+        "arm_ratio": 2.106304475209519,
+        "failed": [],
+        "departure_MW": 85.82588404093042,
+        "braking_bank_MW": 33.27531407696671,
+        "braking_three_fins_MW": 13.49357486544988
+      },
+      "faults": {
+        "slot": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 85.82588404093042,
+            "peak_trim_mrad": 13.201924421377313
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 85.82588404093042,
+            "peak_trim_mrad": 7.387455935640627
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 85.82588404093042,
+            "peak_trim_mrad": 3.153686054664416
+          }
+        },
+        "ring": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 85.82588404093042,
+            "peak_trim_mrad": 5.464708524934837e-15
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 85.82588404093042,
+            "peak_trim_mrad": 5.464708524934837e-15
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 85.82588404093042,
+            "peak_trim_mrad": 5.464708524934837e-15
+          }
+        },
+        "three fins": {
+          "departure": {
+            "stopped": false,
+            "first": "hot",
+            "minimum_hot_margin_MW": -0.3478832936966185,
+            "peak_trim_mrad": 4.8566722369352025e-15
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 11.112590390820273,
+            "peak_trim_mrad": 5.464708524934837e-15
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 22.777318010698153,
+            "peak_trim_mrad": 5.464708524934837e-15
+          }
+        },
+        "bus": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 19.170698874679793,
+            "peak_trim_mrad": 5.464708524934837e-15
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 30.132836989695285,
+            "peak_trim_mrad": 5.464708524934837e-15
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 41.53440756643275,
+            "peak_trim_mrad": 5.464708524934837e-15
+          }
+        }
+      }
+    },
+    {
+      "three_fin_timing": [
+        {
+          "departure_pct": 0,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 5,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 10,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 15,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 20,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 25,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 30,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 35,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 40,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 45,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 50,
+          "stopped": false,
+          "first": "hot"
+        },
+        {
+          "departure_pct": 55,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 60,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 65,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 70,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 75,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 80,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 85,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 90,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 95,
+          "stopped": true,
+          "first": null
+        },
+        {
+          "departure_pct": 100,
+          "stopped": true,
+          "first": null
+        }
+      ],
+      "sleeve_cm": 10,
+      "retrofit": true,
+      "sleeve_with_packaging_t": 73.66265082467922,
+      "shelter_with_packaging_t": 16.0272,
+      "summary": {
+        "selected_design": true,
+        "diameter": 19.5,
+        "drive": "fictional converter",
+        "exhaust_c": 0.85,
+        "efficiency": 0.9,
+        "ppm": 0.12,
+        "cells": 2,
+        "departure_t": 3853.4605180425733,
+        "thrust_MN": 3.7789538589262204,
+        "years": 13.020156470093305,
+        "fluid_m3": 1293.3576268234058,
+        "bay_m3": 575.5732578932402,
+        "fixed_t": 307.2443019148038,
+        "arm_ratio": 2.1018480072467036,
+        "failed": [],
+        "departure_MW": 85.66574955299272,
+        "braking_bank_MW": 33.18899982693174,
+        "braking_three_fins_MW": 13.407260615414913
+      },
+      "faults": {
+        "slot": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 85.66574955299272,
+            "peak_trim_mrad": 13.201262374029907
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 85.66574955299272,
+            "peak_trim_mrad": 7.387079162209102
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 85.66574955299272,
+            "peak_trim_mrad": 3.1535252110496192
+          }
+        },
+        "ring": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 85.66574955299272,
+            "peak_trim_mrad": 5.568973444544818e-15
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 85.66574955299272,
+            "peak_trim_mrad": 5.568973444544818e-15
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 85.66574955299272,
+            "peak_trim_mrad": 5.568973444544818e-15
+          }
+        },
+        "three fins": {
+          "departure": {
+            "stopped": false,
+            "first": "hot",
+            "minimum_hot_margin_MW": -0.461849632481659,
+            "peak_trim_mrad": 3.72337179960841e-15
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 11.026276140785306,
+            "peak_trim_mrad": 5.568973444544818e-15
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 22.717215220463068,
+            "peak_trim_mrad": 5.568973444544818e-15
+          }
+        },
+        "bus": {
+          "departure": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 19.056732535894753,
+            "peak_trim_mrad": 5.568973444544818e-15
+          },
+          "coast": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 30.04652273966032,
+            "peak_trim_mrad": 5.568973444544818e-15
+          },
+          "brake": {
+            "stopped": true,
+            "first": null,
+            "minimum_hot_margin_MW": 41.47430477619766,
+            "peak_trim_mrad": 5.568973444544818e-15
+          }
+        }
+      }
+    }
+  ]
+}
