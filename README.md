@@ -6,6 +6,18 @@ Orion is a sublight spacecraft study and a concept for a short film. The baselin
 
 ## Start here: current ship
 
+[![Orion with experimental habitat windings, a 19.5 m bow screen, split tanks and eight radiator fins](docs/evidence/current/Orion.webp)](docs/evidence/current/Orion.png)
+
+[Full render · 5120 × 2160](docs/evidence/current/Orion.png) · [Editable Blender scene](models/current/Orion.blend) · [A2 drawing at 1:250](docs/evidence/current/Orion-A2.pdf) · [Baseline profile](docs/evidence/current/profile.png) · [Structure](docs/evidence/current/structure.png) · [Deck section](docs/evidence/current/decks.png)
+
+**Experimental configuration.** The main view combines [36 magnetic loops](docs/evidence/current/windings.png) with [82 service camera positions](docs/evidence/current/service.png). Orange windings run along the habitat and cyan windings sit at either end. Small spheres mark the space reserved for camera heads. Hide both Trial collections in Blender to inspect the baseline. The [magnet study](docs/habitat-magnets.md) and [service study](docs/mission-study.md#camera-and-rail-retrofit) evaluate these systems separately.
+
+**Camera coverage with windings.** The closest camera envelope clears a winding by 0.356 m, but the windings block 8 of 32 previously clear habitat sightlines. Some targets retain only one view on a branch, below the two-view requirement. The render preserves the studied camera positions.
+
+The ship measures 115 m nominally, with the axial structure ending at 114.75 m. The six furnished decks include both closed D4 water plugs. The drive, source bays and structural core show allocated volumes. Finishes and seams are illustrative. The forward deflector remains a mass allowance. The four science cameras, mounts, bypass rail, robots and optional water sleeve are omitted.
+
+Rebuild the [main view](tools/render_current.py) with Blender 5.2 using `blender -b --python-exit-code 1 -P tools/render_current.py -- --hero-only`. Omit `-- --hero-only` to render all six views. Run `python3 tools/current_sheet.py` with ReportLab installed to typeset the two orthographic views.
+
 ### Selected mission design
 
 [Results, dashboard and reproduction commands](docs/mission-study.md) · [Roadmap and open checks](docs/roadmap.md) · [Blender cutaway](docs/evidence/mission/cutaway-19.5.png)
@@ -47,15 +59,15 @@ Four crew live on transverse decks in the Ø12 × 22 m habitat. The 0.45c compar
 
 **Structural study.** The [frame and backlog review](docs/r5-frame-audit.md) compares 60 frame and hull combinations. Charging a trial braced frame and reverse disk leaves the Ø17 × 115 m layout 232 m³ short for one trapped cell. A separate Ø19 × 115 m trial recovers 44.6 m³ under ideal assumptions. Neither clears a shared-slot failure or establishes structural integrity.
 
-**Inputs for the next layout:** [mission and habitat design basis](docs/mission-habitat-basis.md). Hold four crew, 0.10 g, 0.50c and the Ø12 m × 22 m habitat envelope; solve the shield, hull and frame around them. The latest exterior below uses the enlarged habitat; the older 100 m study remains a compact-habitat control.
+**Inputs for the next layout:** [mission and habitat design basis](docs/mission-habitat-basis.md). Hold four crew, 0.10 g, 0.50c and the Ø12 m × 22 m habitat envelope; solve the shield, hull and frame around them. The earlier film exterior below uses the enlarged habitat; the older 100 m study remains a compact-habitat control.
 
 **Film exterior and reference mesh: Ø17 m shield × 115 m hull, with 24 axial working-fluid cells.** [Open the render, fit and fault checks](docs/r5-split-layout.md). Before the new frame and aft disk charges, the guarded single-half loss passes the provisional volume screen; a whole-slot loss still fails. The aft disk is a geometric control, not a validated brake.
 
-![Current 115 m split-bay model: nose screen, four-person habitat, working-fluid tanks, radiators and an optional aft disk](docs/evidence/split-layout/Orion-split-115.webp)
+![Earlier 115 m split-bay model: nose screen, four-person habitat, working-fluid tanks, radiators and an optional aft disk](docs/evidence/split-layout/Orion-split-115.webp)
 
 | If you want to… | Open this |
 |---|---|
-| Open the latest editable exterior | [115 m split-bay .blend](models/split-layout/Orion-split-115.blend) |
+| Open the Ø17 m film exterior | [115 m split-bay .blend](models/split-layout/Orion-split-115.blend) |
 | Re-run both hull comparisons | [Blender probe](tools/check_split_layout.py) · [results and command](docs/r5-split-layout.md) |
 | See the previous compact-habitat comparison | [90/100 m separated-bay study](docs/r5-separated-bays.md) |
 | Open the older detailed editable source | [Integration R1 .blend](models/integration-r1/Orion-Integration-R1.blend) |
