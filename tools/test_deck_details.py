@@ -44,3 +44,20 @@ class DeckDetails(unittest.TestCase):
         )
         for row in data["transfers"]:
             self.assertFalse(row["hits"], row)
+
+    def test_cabin_changeover(self):
+        design = json.loads((EVIDENCE.parents[2]/"mission_design.json").read_text())["interior"]
+        self.assertEqual((design["departure_down"], design["coast_down"],
+                          design["braking_down"]), ("+X", None, "-X"))
+        data = json.loads((EVIDENCE/"d2-changeover.json").read_text())
+        self.assertEqual(data["frames"], 240)
+        self.assertFalse(data["robot_hits"])
+        self.assertEqual([r["module"] for r in data["modules"]], ["Restrained bunk", "Desk"])
+        for row in data["modules"]:
+            self.assertEqual(row["hits"], {"lift": [], "turn": [], "lower": []})
+            self.assertLess(row["max_tip_error_m"], .00001)
+            self.assertGreater(row["front_margin_m"], .034)
+            start, end = row["initial_m"][2], row["final_m"][2]
+            self.assertAlmostEqual(start[0], 0, places=5)
+            self.assertAlmostEqual(end[1], design["clear_height_m"], places=5)
+            self.assertAlmostEqual(start[1], end[1]-end[0], places=5)

@@ -102,3 +102,35 @@ B=${B:-blender}
 "$B" -b models/deck-briefs/Orion-D2-D4.blend --python-exit-code 1 -P tools/check_h2_access.py -- docs/evidence/deck-briefs --rooms
 python3 -m unittest discover -s tools
 ```
+
+## D2 changeover during coast
+
+[Watch the 10-second changeover](evidence/deck-briefs/d2-changeover.mp4) · [Editable Blender scene](../models/deck-briefs/Orion-D2-changeover.blend) · [Clearance measurements](evidence/deck-briefs/d2-changeover.json)
+
+One captive robot on the left wall transfers the bunk first. It engages the socket, lifts the bunk to mid-height, rolls it through 180° and places its feet in the opposite tracks. Only then does the robot retract its spindle and travel to the desk. A flush task display replaces the projecting monitor arm. The right-hand lockers stay fixed. In the last view apparent down points toward the top of the image.
+
+| Departure | Coast | Braking |
+|---|---|---|
+| ![Bunk and desk on the aft floor](evidence/deck-briefs/d2-departure.png) | ![Robot rotating the bunk while the desk remains secured](evidence/deck-briefs/d2-roll.png) | ![Both modules on the noseward floor](evidence/deck-briefs/d2-braking.png) |
+
+This is a new D2 layout within a 3.39 × 2.75 m rectangular bay with 2.80 m clear height. It preserves the 2.16 × 0.94 m mattress. The camera looks through the privacy screen. The trial reserves its closed plane and a 0.90 m wide, 1.45 m deep clear approach inside the room. The detailed H2 cabin still needs the wall drive, tracks and revised fittings integrated with the trunk and curved liner.
+
+| Module | Axis above departure floor | Axis after changeover | Turning radius |
+|---|---:|---:|---:|
+| Bunk | 0.34 m | 2.46 m | 0.538 m |
+| Desk | 0.74 m | 2.06 m | 0.745 m |
+
+The probe encloses each straight lift in a swept box and the entire turn in a box spanning the maximum corner radius around the spindle. Both modules clear the fixed objects, the other parked module and the reserved approach. The desk’s turning envelope leaves **34.5 mm** at the screen plane. Keep handles and loose fabric out of this space. The robot clears the furnishings in all 240 sampled frames and its tip stays aligned with each rotating socket while engaged.
+
+Before accepting the layout, test spindle torque and cantilever loads, restraint of the bedding, latch engagement, utility isolation and emergency release during a stalled turn. Verify a loaded rescue carrier can reach the bunk from the trunk. The animation assumes an empty room, rigid parts and functioning mounts. Its duration is for review. The ship ledger has no added mass or power charge for this concept.
+
+### Reproduce the D2 study
+
+Run from the repository root with Blender 5.2. The last two commands make the optional review video.
+
+```sh
+blender -b --python-exit-code 1 -P tools/cabin_changeover.py
+blender -b models/deck-briefs/Orion-D2-changeover.blend --python-exit-code 1 -P tools/check_cabin_changeover.py
+blender -b --python-exit-code 1 -P tools/cabin_changeover.py -- --preview
+ffmpeg -y -framerate 24 -i /tmp/orion-d2/frame-%04d.png -c:v libx264 -pix_fmt yuv420p -crf 17 -movflags +faststart docs/evidence/deck-briefs/d2-changeover.mp4
+```
