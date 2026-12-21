@@ -1,0 +1,1272 @@
+{
+  "baseline_retrofit": {
+    "extra_retained_t": 0,
+    "extra_electric_and_warm_kW": 0,
+    "temperature_scale": 1.0,
+    "first_static_failure": [],
+    "departure_t": 3549.8326655015862,
+    "working_margin_m3": 1407.995076225474,
+    "rear_arm_ratio": 2.2816253818283005,
+    "warm_margin_kW": 127.8442536400043,
+    "power_margin_kW": 13.390000000000008,
+    "hot": {
+      "departure": {
+        "capacity_MW": 166.3516944297316,
+        "margin_MW": 91.62931419907167,
+        "max_ppm": 0.2777042789920904
+      },
+      "braking_bank": {
+        "capacity_MW": 78.9845564515872,
+        "margin_MW": 36.40342675388787,
+        "max_ppm": 0.23623948629553768
+      },
+      "braking_three_fins": {
+        "capacity_MW": 59.20281724007037,
+        "margin_MW": 16.621687542371042,
+        "max_ppm": 0.17307457548852323
+      }
+    },
+    "slot": {
+      "stops": true,
+      "first": null,
+      "year": null,
+      "hot_margin_MW": 91.62931419907167
+    },
+    "bus": {
+      "stops": true,
+      "first": null,
+      "year": null,
+      "hot_margin_MW": 23.30095024049048
+    },
+    "bank_plus_one_fin": {
+      "departure0": {
+        "stops": false,
+        "first": "hot",
+        "year": 0.0,
+        "hot_margin_MW": -15.519562990589556
+      },
+      "departure0.5": {
+        "stops": true,
+        "first": null,
+        "year": null,
+        "hot_margin_MW": 3.7823680721140676
+      },
+      "coast0": {
+        "stops": true,
+        "first": null,
+        "year": null,
+        "hot_margin_MW": 14.240703067741435
+      },
+      "brake0": {
+        "stops": true,
+        "first": null,
+        "year": null,
+        "hot_margin_MW": 14.240703067741435
+      }
+    }
+  },
+  "near-axis": [
+    {
+      "extra_retained_t": 0.35,
+      "extra_electric_and_warm_kW": 1,
+      "temperature_scale": 1,
+      "first_static_failure": [],
+      "departure_t": 3665.492330839691,
+      "working_margin_m3": 1364.3267206312937,
+      "rear_arm_ratio": 2.2096317710740436,
+      "warm_margin_kW": 109.16676368886158,
+      "power_margin_kW": 10.390000000000008,
+      "hot": {
+        "departure": {
+          "capacity_MW": 166.3516944297316,
+          "margin_MW": 89.35763890507164,
+          "max_ppm": 0.2689416951228106
+        },
+        "braking_bank": {
+          "capacity_MW": 78.9845564515872,
+          "margin_MW": 35.17896878827567,
+          "max_ppm": 0.22878526801912719
+        },
+        "braking_three_fins": {
+          "capacity_MW": 59.20281724007037,
+          "margin_MW": 15.39722957675884,
+          "max_ppm": 0.167613440756057
+        }
+      },
+      "slot": {
+        "stops": true,
+        "first": null,
+        "year": null,
+        "hot_margin_MW": 89.35763890507164
+      },
+      "bus": {
+        "stops": true,
+        "first": null,
+        "year": null,
+        "hot_margin_MW": 21.684218457725805
+      },
+      "bank_plus_one_fin": {
+        "departure0": {
+          "stops": false,
+          "first": "hot",
+          "year": 0.0,
+          "hot_margin_MW": -17.79123828458959
+        },
+        "departure0.5": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 2.1656362893493935
+        },
+        "coast0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 13.016245102129233
+        },
+        "brake0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 13.016245102129233
+        }
+      }
+    },
+    {
+      "extra_retained_t": 0.35,
+      "extra_electric_and_warm_kW": 1,
+      "temperature_scale": 0.97,
+      "first_static_failure": [],
+      "departure_t": 3665.492330839691,
+      "working_margin_m3": 1364.3267206312937,
+      "rear_arm_ratio": 2.2096317710740436,
+      "warm_margin_kW": 109.16676368886158,
+      "power_margin_kW": 10.390000000000008,
+      "hot": {
+        "departure": {
+          "capacity_MW": 147.26995900995843,
+          "margin_MW": 70.27590348529847,
+          "max_ppm": 0.2371361768243108
+        },
+        "braking_bank": {
+          "capacity_MW": 69.92445992762926,
+          "margin_MW": 26.11887226431773,
+          "max_ppm": 0.2007683857003252
+        },
+        "braking_three_fins": {
+          "capacity_MW": 52.411828434378336,
+          "margin_MW": 8.606240771066808,
+          "max_ppm": 0.1466134068497672
+        }
+      },
+      "slot": {
+        "stops": true,
+        "first": null,
+        "year": null,
+        "hot_margin_MW": 70.27590348529847
+      },
+      "bus": {
+        "stops": true,
+        "first": null,
+        "year": null,
+        "hot_margin_MW": 12.744648657243403
+      },
+      "bank_plus_one_fin": {
+        "departure0": {
+          "stops": false,
+          "first": "hot",
+          "year": 0.0,
+          "hot_margin_MW": -24.58222709028162
+        },
+        "departure0.5": {
+          "stops": false,
+          "first": "hot",
+          "year": 2.6606057265905556,
+          "hot_margin_MW": -4.535011797814455
+        },
+        "coast0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 6.486673543564649
+        },
+        "brake0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 6.486673543564649
+        }
+      }
+    },
+    {
+      "extra_retained_t": 0.35,
+      "extra_electric_and_warm_kW": 1,
+      "temperature_scale": 1,
+      "first_static_failure": [
+        "braking_three_fins"
+      ],
+      "departure_t": 3665.492330839691,
+      "working_margin_m3": 1364.3267206312937,
+      "rear_arm_ratio": 2.2096317710740436,
+      "warm_margin_kW": 109.16676368886158,
+      "power_margin_kW": 10.390000000000008,
+      "hot": {
+        "departure": {
+          "capacity_MW": 166.3516944297316,
+          "margin_MW": 89.35763890507164,
+          "max_ppm": 0.2689416951228106
+        },
+        "braking_bank": {
+          "capacity_MW": 78.9845564515872,
+          "margin_MW": 35.17896878827567,
+          "max_ppm": 0.22878526801912719
+        },
+        "braking_three_fins": {
+          "capacity_MW": 39.45177419601583,
+          "margin_MW": -4.353813467295694,
+          "max_ppm": 0.10653653642335024
+        }
+      },
+      "slot": {
+        "stops": false,
+        "first": "braking_three_fins",
+        "year": null,
+        "hot_margin_MW": null
+      },
+      "bus": {
+        "stops": false,
+        "first": "braking_three_fins",
+        "year": null,
+        "hot_margin_MW": null
+      },
+      "bank_plus_two_fins": {
+        "departure0": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        },
+        "departure0.5": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        },
+        "coast0": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        },
+        "brake0": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        }
+      }
+    },
+    {
+      "extra_retained_t": 5,
+      "extra_electric_and_warm_kW": 5,
+      "temperature_scale": 1,
+      "first_static_failure": [],
+      "departure_t": 3686.637522685182,
+      "working_margin_m3": 1356.3431616791147,
+      "rear_arm_ratio": 2.1969581389581254,
+      "warm_margin_kW": 105.16676368886158,
+      "power_margin_kW": 6.390000000000008,
+      "hot": {
+        "departure": {
+          "capacity_MW": 166.3516944297316,
+          "margin_MW": 88.94232549601176,
+          "max_ppm": 0.2673991448439642
+        },
+        "braking_bank": {
+          "capacity_MW": 78.9845564515872,
+          "margin_MW": 34.9551102934934,
+          "max_ppm": 0.22747304018172296
+        },
+        "braking_three_fins": {
+          "capacity_MW": 59.20281724007037,
+          "margin_MW": 15.173371081976569,
+          "max_ppm": 0.1666520719372185
+        }
+      },
+      "slot": {
+        "stops": true,
+        "first": null,
+        "year": null,
+        "hot_margin_MW": 88.94232549601176
+      },
+      "bus": {
+        "stops": false,
+        "first": "power",
+        "year": 5.0551508805220555,
+        "hot_margin_MW": 21.38864347392029
+      },
+      "bank_plus_one_fin": {
+        "departure0": {
+          "stops": false,
+          "first": "hot",
+          "year": 0.0,
+          "hot_margin_MW": -18.206551693649466
+        },
+        "departure0.5": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 1.870061305543878
+        },
+        "coast0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 12.792386607346963
+        },
+        "brake0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 12.792386607346963
+        }
+      }
+    },
+    {
+      "extra_retained_t": 5,
+      "extra_electric_and_warm_kW": 5,
+      "temperature_scale": 0.97,
+      "first_static_failure": [],
+      "departure_t": 3686.637522685182,
+      "working_margin_m3": 1356.3431616791147,
+      "rear_arm_ratio": 2.1969581389581254,
+      "warm_margin_kW": 105.16676368886158,
+      "power_margin_kW": 6.390000000000008,
+      "hot": {
+        "departure": {
+          "capacity_MW": 147.26995900995843,
+          "margin_MW": 69.8605900762386,
+          "max_ppm": 0.2357760512568793
+        },
+        "braking_bank": {
+          "capacity_MW": 69.92445992762926,
+          "margin_MW": 25.89501376953546,
+          "max_ppm": 0.1996168523569954
+        },
+        "braking_three_fins": {
+          "capacity_MW": 52.411828434378336,
+          "margin_MW": 8.382382276284538,
+          "max_ppm": 0.14577248647289726
+        }
+      },
+      "slot": {
+        "stops": true,
+        "first": null,
+        "year": null,
+        "hot_margin_MW": 69.8605900762386
+      },
+      "bus": {
+        "stops": false,
+        "first": "power",
+        "year": 5.0551508805220555,
+        "hot_margin_MW": 12.449073673437887
+      },
+      "bank_plus_one_fin": {
+        "departure0": {
+          "stops": false,
+          "first": "hot",
+          "year": 0.0,
+          "hot_margin_MW": -24.997540499341497
+        },
+        "departure0.5": {
+          "stops": false,
+          "first": "hot",
+          "year": 2.6606057265905556,
+          "hot_margin_MW": -4.830586781619971
+        },
+        "coast0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 6.262815048782379
+        },
+        "brake0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 6.262815048782379
+        }
+      }
+    },
+    {
+      "extra_retained_t": 5,
+      "extra_electric_and_warm_kW": 5,
+      "temperature_scale": 1,
+      "first_static_failure": [
+        "braking_three_fins"
+      ],
+      "departure_t": 3686.637522685182,
+      "working_margin_m3": 1356.3431616791147,
+      "rear_arm_ratio": 2.1969581389581254,
+      "warm_margin_kW": 105.16676368886158,
+      "power_margin_kW": 6.390000000000008,
+      "hot": {
+        "departure": {
+          "capacity_MW": 166.3516944297316,
+          "margin_MW": 88.94232549601176,
+          "max_ppm": 0.2673991448439642
+        },
+        "braking_bank": {
+          "capacity_MW": 78.9845564515872,
+          "margin_MW": 34.9551102934934,
+          "max_ppm": 0.22747304018172296
+        },
+        "braking_three_fins": {
+          "capacity_MW": 39.45177419601583,
+          "margin_MW": -4.5776719620779645,
+          "max_ppm": 0.10592548218019128
+        }
+      },
+      "slot": {
+        "stops": false,
+        "first": "braking_three_fins",
+        "year": null,
+        "hot_margin_MW": null
+      },
+      "bus": {
+        "stops": false,
+        "first": "braking_three_fins",
+        "year": null,
+        "hot_margin_MW": null
+      },
+      "bank_plus_two_fins": {
+        "departure0": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        },
+        "departure0.5": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        },
+        "coast0": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        },
+        "brake0": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        }
+      }
+    },
+    {
+      "extra_retained_t": 20,
+      "extra_electric_and_warm_kW": 5,
+      "temperature_scale": 1,
+      "first_static_failure": [],
+      "departure_t": 3748.465569017027,
+      "working_margin_m3": 1332.9994220528602,
+      "rear_arm_ratio": 2.1607210101640493,
+      "warm_margin_kW": 105.16676368886158,
+      "power_margin_kW": 6.390000000000008,
+      "hot": {
+        "departure": {
+          "capacity_MW": 166.3516944297316,
+          "margin_MW": 87.72795880285423,
+          "max_ppm": 0.26298860234007676
+        },
+        "braking_bank": {
+          "capacity_MW": 78.9845564515872,
+          "margin_MW": 34.30055329120604,
+          "max_ppm": 0.2237210479575315
+        },
+        "braking_three_fins": {
+          "capacity_MW": 59.20281724007037,
+          "margin_MW": 14.518814079689214,
+          "max_ppm": 0.16390327463994617
+        }
+      },
+      "slot": {
+        "stops": true,
+        "first": null,
+        "year": null,
+        "hot_margin_MW": 87.72795880285423
+      },
+      "bus": {
+        "stops": false,
+        "first": "power",
+        "year": 5.0551508805220555,
+        "hot_margin_MW": 20.524389135307672
+      },
+      "bank_plus_one_fin": {
+        "departure0": {
+          "stops": false,
+          "first": "hot",
+          "year": 0.0,
+          "hot_margin_MW": -19.420918386806996
+        },
+        "departure0.5": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 1.0058069669312601
+        },
+        "coast0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 12.137829605059608
+        },
+        "brake0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 12.137829605059608
+        }
+      }
+    },
+    {
+      "extra_retained_t": 20,
+      "extra_electric_and_warm_kW": 5,
+      "temperature_scale": 0.97,
+      "first_static_failure": [],
+      "departure_t": 3748.465569017027,
+      "working_margin_m3": 1332.9994220528602,
+      "rear_arm_ratio": 2.1607210101640493,
+      "warm_margin_kW": 105.16676368886158,
+      "power_margin_kW": 6.390000000000008,
+      "hot": {
+        "departure": {
+          "capacity_MW": 147.26995900995843,
+          "margin_MW": 68.64622338308106,
+          "max_ppm": 0.231887107273629
+        },
+        "braking_bank": {
+          "capacity_MW": 69.92445992762926,
+          "margin_MW": 25.240456767248105,
+          "max_ppm": 0.19632432645035303
+        },
+        "braking_three_fins": {
+          "capacity_MW": 52.411828434378336,
+          "margin_MW": 7.727825273997183,
+          "max_ppm": 0.14336808182208488
+        }
+      },
+      "slot": {
+        "stops": true,
+        "first": null,
+        "year": null,
+        "hot_margin_MW": 68.64622338308106
+      },
+      "bus": {
+        "stops": false,
+        "first": "power",
+        "year": 5.0551508805220555,
+        "hot_margin_MW": 11.58481933482527
+      },
+      "bank_plus_one_fin": {
+        "departure0": {
+          "stops": false,
+          "first": "hot",
+          "year": 0.0,
+          "hot_margin_MW": -26.211907192499027
+        },
+        "departure0.5": {
+          "stops": false,
+          "first": "hot",
+          "year": 2.6606057265905556,
+          "hot_margin_MW": -5.694841120232589
+        },
+        "coast0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 5.608258046495024
+        },
+        "brake0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 5.608258046495024
+        }
+      }
+    },
+    {
+      "extra_retained_t": 20,
+      "extra_electric_and_warm_kW": 5,
+      "temperature_scale": 1,
+      "first_static_failure": [
+        "braking_three_fins"
+      ],
+      "departure_t": 3748.465569017027,
+      "working_margin_m3": 1332.9994220528602,
+      "rear_arm_ratio": 2.1607210101640493,
+      "warm_margin_kW": 105.16676368886158,
+      "power_margin_kW": 6.390000000000008,
+      "hot": {
+        "departure": {
+          "capacity_MW": 166.3516944297316,
+          "margin_MW": 87.72795880285423,
+          "max_ppm": 0.26298860234007676
+        },
+        "braking_bank": {
+          "capacity_MW": 78.9845564515872,
+          "margin_MW": 34.30055329120604,
+          "max_ppm": 0.2237210479575315
+        },
+        "braking_three_fins": {
+          "capacity_MW": 39.45177419601583,
+          "margin_MW": -5.232228964365319,
+          "max_ppm": 0.10417832310953258
+        }
+      },
+      "slot": {
+        "stops": false,
+        "first": "braking_three_fins",
+        "year": null,
+        "hot_margin_MW": null
+      },
+      "bus": {
+        "stops": false,
+        "first": "braking_three_fins",
+        "year": null,
+        "hot_margin_MW": null
+      },
+      "bank_plus_two_fins": {
+        "departure0": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        },
+        "departure0.5": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        },
+        "coast0": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        },
+        "brake0": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        }
+      }
+    }
+  ],
+  "side": [
+    {
+      "extra_retained_t": 0.35,
+      "extra_electric_and_warm_kW": 1,
+      "temperature_scale": 1,
+      "first_static_failure": [],
+      "departure_t": 3665.492330839691,
+      "working_margin_m3": 1364.3267206312937,
+      "rear_arm_ratio": 2.2096317710740436,
+      "warm_margin_kW": 109.16676368886158,
+      "power_margin_kW": 10.390000000000008,
+      "hot": {
+        "departure": {
+          "capacity_MW": 166.3516944297316,
+          "margin_MW": 89.35763890507164,
+          "max_ppm": 0.2689416951228106
+        },
+        "braking_bank": {
+          "capacity_MW": 78.9845564515872,
+          "margin_MW": 35.17896878827567,
+          "max_ppm": 0.22878526801912719
+        },
+        "braking_three_fins": {
+          "capacity_MW": 59.20281724007037,
+          "margin_MW": 15.39722957675884,
+          "max_ppm": 0.167613440756057
+        }
+      },
+      "slot": {
+        "stops": true,
+        "first": null,
+        "year": null,
+        "hot_margin_MW": 89.35763890507164
+      },
+      "bus": {
+        "stops": true,
+        "first": null,
+        "year": null,
+        "hot_margin_MW": 21.684218457725805
+      },
+      "bank_plus_one_fin": {
+        "departure0": {
+          "stops": false,
+          "first": "hot",
+          "year": 0.0,
+          "hot_margin_MW": -17.79123828458959
+        },
+        "departure0.5": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 2.1656362893493935
+        },
+        "coast0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 13.016245102129233
+        },
+        "brake0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 13.016245102129233
+        }
+      }
+    },
+    {
+      "extra_retained_t": 0.35,
+      "extra_electric_and_warm_kW": 1,
+      "temperature_scale": 0.97,
+      "first_static_failure": [],
+      "departure_t": 3665.492330839691,
+      "working_margin_m3": 1364.3267206312937,
+      "rear_arm_ratio": 2.2096317710740436,
+      "warm_margin_kW": 109.16676368886158,
+      "power_margin_kW": 10.390000000000008,
+      "hot": {
+        "departure": {
+          "capacity_MW": 147.26995900995843,
+          "margin_MW": 70.27590348529847,
+          "max_ppm": 0.2371361768243108
+        },
+        "braking_bank": {
+          "capacity_MW": 69.92445992762926,
+          "margin_MW": 26.11887226431773,
+          "max_ppm": 0.2007683857003252
+        },
+        "braking_three_fins": {
+          "capacity_MW": 52.411828434378336,
+          "margin_MW": 8.606240771066808,
+          "max_ppm": 0.1466134068497672
+        }
+      },
+      "slot": {
+        "stops": true,
+        "first": null,
+        "year": null,
+        "hot_margin_MW": 70.27590348529847
+      },
+      "bus": {
+        "stops": true,
+        "first": null,
+        "year": null,
+        "hot_margin_MW": 12.744648657243403
+      },
+      "bank_plus_one_fin": {
+        "departure0": {
+          "stops": false,
+          "first": "hot",
+          "year": 0.0,
+          "hot_margin_MW": -24.58222709028162
+        },
+        "departure0.5": {
+          "stops": false,
+          "first": "hot",
+          "year": 2.6606057265905556,
+          "hot_margin_MW": -4.535011797814455
+        },
+        "coast0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 6.486673543564649
+        },
+        "brake0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 6.486673543564649
+        }
+      }
+    },
+    {
+      "extra_retained_t": 0.35,
+      "extra_electric_and_warm_kW": 1,
+      "temperature_scale": 1,
+      "first_static_failure": [
+        "braking_three_fins"
+      ],
+      "departure_t": 3665.492330839691,
+      "working_margin_m3": 1364.3267206312937,
+      "rear_arm_ratio": 2.2096317710740436,
+      "warm_margin_kW": 109.16676368886158,
+      "power_margin_kW": 10.390000000000008,
+      "hot": {
+        "departure": {
+          "capacity_MW": 166.3516944297316,
+          "margin_MW": 89.35763890507164,
+          "max_ppm": 0.2689416951228106
+        },
+        "braking_bank": {
+          "capacity_MW": 78.9845564515872,
+          "margin_MW": 35.17896878827567,
+          "max_ppm": 0.22878526801912719
+        },
+        "braking_three_fins": {
+          "capacity_MW": 39.45177419601583,
+          "margin_MW": -4.353813467295694,
+          "max_ppm": 0.10653653642335024
+        }
+      },
+      "slot": {
+        "stops": false,
+        "first": "braking_three_fins",
+        "year": null,
+        "hot_margin_MW": null
+      },
+      "bus": {
+        "stops": false,
+        "first": "braking_three_fins",
+        "year": null,
+        "hot_margin_MW": null
+      },
+      "bank_plus_two_fins": {
+        "departure0": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        },
+        "departure0.5": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        },
+        "coast0": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        },
+        "brake0": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        }
+      }
+    },
+    {
+      "extra_retained_t": 5,
+      "extra_electric_and_warm_kW": 5,
+      "temperature_scale": 1,
+      "first_static_failure": [],
+      "departure_t": 3686.637522685182,
+      "working_margin_m3": 1356.3431616791147,
+      "rear_arm_ratio": 2.1969581389581254,
+      "warm_margin_kW": 105.16676368886158,
+      "power_margin_kW": 6.390000000000008,
+      "hot": {
+        "departure": {
+          "capacity_MW": 166.3516944297316,
+          "margin_MW": 88.94232549601176,
+          "max_ppm": 0.2673991448439642
+        },
+        "braking_bank": {
+          "capacity_MW": 78.9845564515872,
+          "margin_MW": 34.9551102934934,
+          "max_ppm": 0.22747304018172296
+        },
+        "braking_three_fins": {
+          "capacity_MW": 59.20281724007037,
+          "margin_MW": 15.173371081976569,
+          "max_ppm": 0.1666520719372185
+        }
+      },
+      "slot": {
+        "stops": true,
+        "first": null,
+        "year": null,
+        "hot_margin_MW": 88.94232549601176
+      },
+      "bus": {
+        "stops": false,
+        "first": "power",
+        "year": 5.0551508805220555,
+        "hot_margin_MW": 21.38864347392029
+      },
+      "bank_plus_one_fin": {
+        "departure0": {
+          "stops": false,
+          "first": "hot",
+          "year": 0.0,
+          "hot_margin_MW": -18.206551693649466
+        },
+        "departure0.5": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 1.870061305543878
+        },
+        "coast0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 12.792386607346963
+        },
+        "brake0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 12.792386607346963
+        }
+      }
+    },
+    {
+      "extra_retained_t": 5,
+      "extra_electric_and_warm_kW": 5,
+      "temperature_scale": 0.97,
+      "first_static_failure": [],
+      "departure_t": 3686.637522685182,
+      "working_margin_m3": 1356.3431616791147,
+      "rear_arm_ratio": 2.1969581389581254,
+      "warm_margin_kW": 105.16676368886158,
+      "power_margin_kW": 6.390000000000008,
+      "hot": {
+        "departure": {
+          "capacity_MW": 147.26995900995843,
+          "margin_MW": 69.8605900762386,
+          "max_ppm": 0.2357760512568793
+        },
+        "braking_bank": {
+          "capacity_MW": 69.92445992762926,
+          "margin_MW": 25.89501376953546,
+          "max_ppm": 0.1996168523569954
+        },
+        "braking_three_fins": {
+          "capacity_MW": 52.411828434378336,
+          "margin_MW": 8.382382276284538,
+          "max_ppm": 0.14577248647289726
+        }
+      },
+      "slot": {
+        "stops": true,
+        "first": null,
+        "year": null,
+        "hot_margin_MW": 69.8605900762386
+      },
+      "bus": {
+        "stops": false,
+        "first": "power",
+        "year": 5.0551508805220555,
+        "hot_margin_MW": 12.449073673437887
+      },
+      "bank_plus_one_fin": {
+        "departure0": {
+          "stops": false,
+          "first": "hot",
+          "year": 0.0,
+          "hot_margin_MW": -24.997540499341497
+        },
+        "departure0.5": {
+          "stops": false,
+          "first": "hot",
+          "year": 2.6606057265905556,
+          "hot_margin_MW": -4.830586781619971
+        },
+        "coast0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 6.262815048782379
+        },
+        "brake0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 6.262815048782379
+        }
+      }
+    },
+    {
+      "extra_retained_t": 5,
+      "extra_electric_and_warm_kW": 5,
+      "temperature_scale": 1,
+      "first_static_failure": [
+        "braking_three_fins"
+      ],
+      "departure_t": 3686.637522685182,
+      "working_margin_m3": 1356.3431616791147,
+      "rear_arm_ratio": 2.1969581389581254,
+      "warm_margin_kW": 105.16676368886158,
+      "power_margin_kW": 6.390000000000008,
+      "hot": {
+        "departure": {
+          "capacity_MW": 166.3516944297316,
+          "margin_MW": 88.94232549601176,
+          "max_ppm": 0.2673991448439642
+        },
+        "braking_bank": {
+          "capacity_MW": 78.9845564515872,
+          "margin_MW": 34.9551102934934,
+          "max_ppm": 0.22747304018172296
+        },
+        "braking_three_fins": {
+          "capacity_MW": 39.45177419601583,
+          "margin_MW": -4.5776719620779645,
+          "max_ppm": 0.10592548218019128
+        }
+      },
+      "slot": {
+        "stops": false,
+        "first": "braking_three_fins",
+        "year": null,
+        "hot_margin_MW": null
+      },
+      "bus": {
+        "stops": false,
+        "first": "braking_three_fins",
+        "year": null,
+        "hot_margin_MW": null
+      },
+      "bank_plus_two_fins": {
+        "departure0": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        },
+        "departure0.5": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        },
+        "coast0": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        },
+        "brake0": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        }
+      }
+    },
+    {
+      "extra_retained_t": 20,
+      "extra_electric_and_warm_kW": 5,
+      "temperature_scale": 1,
+      "first_static_failure": [],
+      "departure_t": 3748.465569017027,
+      "working_margin_m3": 1332.9994220528602,
+      "rear_arm_ratio": 2.1607210101640493,
+      "warm_margin_kW": 105.16676368886158,
+      "power_margin_kW": 6.390000000000008,
+      "hot": {
+        "departure": {
+          "capacity_MW": 166.3516944297316,
+          "margin_MW": 87.72795880285423,
+          "max_ppm": 0.26298860234007676
+        },
+        "braking_bank": {
+          "capacity_MW": 78.9845564515872,
+          "margin_MW": 34.30055329120604,
+          "max_ppm": 0.2237210479575315
+        },
+        "braking_three_fins": {
+          "capacity_MW": 59.20281724007037,
+          "margin_MW": 14.518814079689214,
+          "max_ppm": 0.16390327463994617
+        }
+      },
+      "slot": {
+        "stops": true,
+        "first": null,
+        "year": null,
+        "hot_margin_MW": 87.72795880285423
+      },
+      "bus": {
+        "stops": false,
+        "first": "power",
+        "year": 5.0551508805220555,
+        "hot_margin_MW": 20.524389135307672
+      },
+      "bank_plus_one_fin": {
+        "departure0": {
+          "stops": false,
+          "first": "hot",
+          "year": 0.0,
+          "hot_margin_MW": -19.420918386806996
+        },
+        "departure0.5": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 1.0058069669312601
+        },
+        "coast0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 12.137829605059608
+        },
+        "brake0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 12.137829605059608
+        }
+      }
+    },
+    {
+      "extra_retained_t": 20,
+      "extra_electric_and_warm_kW": 5,
+      "temperature_scale": 0.97,
+      "first_static_failure": [],
+      "departure_t": 3748.465569017027,
+      "working_margin_m3": 1332.9994220528602,
+      "rear_arm_ratio": 2.1607210101640493,
+      "warm_margin_kW": 105.16676368886158,
+      "power_margin_kW": 6.390000000000008,
+      "hot": {
+        "departure": {
+          "capacity_MW": 147.26995900995843,
+          "margin_MW": 68.64622338308106,
+          "max_ppm": 0.231887107273629
+        },
+        "braking_bank": {
+          "capacity_MW": 69.92445992762926,
+          "margin_MW": 25.240456767248105,
+          "max_ppm": 0.19632432645035303
+        },
+        "braking_three_fins": {
+          "capacity_MW": 52.411828434378336,
+          "margin_MW": 7.727825273997183,
+          "max_ppm": 0.14336808182208488
+        }
+      },
+      "slot": {
+        "stops": true,
+        "first": null,
+        "year": null,
+        "hot_margin_MW": 68.64622338308106
+      },
+      "bus": {
+        "stops": false,
+        "first": "power",
+        "year": 5.0551508805220555,
+        "hot_margin_MW": 11.58481933482527
+      },
+      "bank_plus_one_fin": {
+        "departure0": {
+          "stops": false,
+          "first": "hot",
+          "year": 0.0,
+          "hot_margin_MW": -26.211907192499027
+        },
+        "departure0.5": {
+          "stops": false,
+          "first": "hot",
+          "year": 2.6606057265905556,
+          "hot_margin_MW": -5.694841120232589
+        },
+        "coast0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 5.608258046495024
+        },
+        "brake0": {
+          "stops": true,
+          "first": null,
+          "year": null,
+          "hot_margin_MW": 5.608258046495024
+        }
+      }
+    },
+    {
+      "extra_retained_t": 20,
+      "extra_electric_and_warm_kW": 5,
+      "temperature_scale": 1,
+      "first_static_failure": [
+        "braking_three_fins"
+      ],
+      "departure_t": 3748.465569017027,
+      "working_margin_m3": 1332.9994220528602,
+      "rear_arm_ratio": 2.1607210101640493,
+      "warm_margin_kW": 105.16676368886158,
+      "power_margin_kW": 6.390000000000008,
+      "hot": {
+        "departure": {
+          "capacity_MW": 166.3516944297316,
+          "margin_MW": 87.72795880285423,
+          "max_ppm": 0.26298860234007676
+        },
+        "braking_bank": {
+          "capacity_MW": 78.9845564515872,
+          "margin_MW": 34.30055329120604,
+          "max_ppm": 0.2237210479575315
+        },
+        "braking_three_fins": {
+          "capacity_MW": 39.45177419601583,
+          "margin_MW": -5.232228964365319,
+          "max_ppm": 0.10417832310953258
+        }
+      },
+      "slot": {
+        "stops": false,
+        "first": "braking_three_fins",
+        "year": null,
+        "hot_margin_MW": null
+      },
+      "bus": {
+        "stops": false,
+        "first": "braking_three_fins",
+        "year": null,
+        "hot_margin_MW": null
+      },
+      "bank_plus_two_fins": {
+        "departure0": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        },
+        "departure0.5": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        },
+        "coast0": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        },
+        "brake0": {
+          "stops": false,
+          "first": "braking_three_fins",
+          "year": null,
+          "hot_margin_MW": null
+        }
+      }
+    }
+  ]
+}

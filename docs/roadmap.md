@@ -40,6 +40,8 @@ These are fictional premises for Orion. The status column identifies where each 
 
 ### Next · compare designs and build geometry
 
+[Exterior integration trial](exterior-integration.md): reserve a thinner deflector behind the shield cameras, rotate the habitat camera ring, and trial two near-axis robot locks. Check independent capture and root transport paths before freezing their mounts.
+
 - [x] **Extend the [solver sweep](../tools/ship_model.py).** Vary hull length, shield diameter, tank layout, radiator area and temperature, and frame sections and materials. Report the first failing constraint and remaining margins for each design. Run speed and acceleration sensitivities separately from the baseline.
 - [x] **Build an interactive dashboard.** Let a reader edit assumptions and compare mass, thrust, heat and fault margins. Display unknowns and reproduce the command-line results for the same inputs.
 - [x] **Drive Blender from the same model.** Generate the engineering cutaway, H1 interior and cinematic exterior from shared dimensions. Change one input and verify the resulting geometry, guarded clearances, radiator views and solver inputs agree.

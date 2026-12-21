@@ -1,0 +1,5639 @@
+{
+  "base": "7506dcbed06e7fd20c4abec9f3cd3c5663ade7e6",
+  "nose": [
+    {
+      "bounds_m": [
+        0.42,
+        1.55,
+        7.5,
+        9.3
+      ],
+      "contacts": [],
+      "shadow_m": 0.4177239360229965,
+      "plume_analytic_m": 0.3846550641526685,
+      "shield_camera_min": 0
+    },
+    {
+      "bounds_m": [
+        0.42,
+        2.0,
+        7.5,
+        9.5
+      ],
+      "contacts": [],
+      "shadow_m": 0.20986912471644814,
+      "plume_analytic_m": 0.10530792283385992,
+      "shield_camera_min": 0
+    },
+    {
+      "bounds_m": [
+        0.42,
+        3.0,
+        7.5,
+        9.5
+      ],
+      "contacts": [
+        "Plume 30",
+        "Plume 120",
+        "Plume 210",
+        "Plume 300"
+      ],
+      "shadow_m": 0.19241405978823067,
+      "plume_analytic_m": -0.07101905787460505,
+      "shield_camera_min": 0
+    },
+    {
+      "bounds_m": [
+        0.42,
+        4.0,
+        7.5,
+        9.5
+      ],
+      "contacts": [
+        "Plume 30",
+        "Plume 120",
+        "Plume 210",
+        "Plume 300"
+      ],
+      "shadow_m": 0.1749589948600132,
+      "plume_analytic_m": -0.24734603858307003,
+      "shield_camera_min": 0
+    },
+    {
+      "bounds_m": [
+        1.45,
+        2.0,
+        7.5,
+        9.3
+      ],
+      "contacts": [],
+      "shadow_m": 0.40986915597297724,
+      "plume_analytic_m": 0.3053079228338592,
+      "shield_camera_min": 2
+    },
+    {
+      "bounds_m": [
+        1.45,
+        2.0,
+        7.5,
+        9.5
+      ],
+      "contacts": [],
+      "shadow_m": 0.20986912471644814,
+      "plume_analytic_m": 0.10530792283385992,
+      "shield_camera_min": 2
+    }
+  ],
+  "nose_selected": {
+    "bounds_m": [
+      1.45,
+      2.0,
+      7.5,
+      9.3
+    ],
+    "contacts": [],
+    "shadow_m": 0.40986915597297724,
+    "plume_analytic_m": 0.3053079228338592,
+    "shield_camera_min": 2
+  },
+  "locks": [
+    {
+      "region": "near-axis",
+      "x_m": 11.8,
+      "inner_r_m": 1.45,
+      "az_deg": 0,
+      "shadow_m": 6.806024674518769,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "near-axis",
+      "x_m": 11.8,
+      "inner_r_m": 1.45,
+      "az_deg": 15,
+      "shadow_m": 6.806024566250298,
+      "body": [
+        "Arm 30 13"
+      ],
+      "exit": [
+        "Arm 30 13"
+      ]
+    },
+    {
+      "region": "near-axis",
+      "x_m": 11.8,
+      "inner_r_m": 1.45,
+      "az_deg": 45,
+      "shadow_m": 6.806024647038548,
+      "body": [
+        "Arm 30 13"
+      ],
+      "exit": [
+        "Arm 30 13"
+      ]
+    },
+    {
+      "region": "near-axis",
+      "x_m": 11.8,
+      "inner_r_m": 1.45,
+      "az_deg": 75,
+      "shadow_m": 6.806024566250298,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "near-axis",
+      "x_m": 11.8,
+      "inner_r_m": 1.45,
+      "az_deg": 90,
+      "shadow_m": 6.806024674518769,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "near-axis",
+      "x_m": 11.8,
+      "inner_r_m": 1.45,
+      "az_deg": 135,
+      "shadow_m": 6.806024647038548,
+      "body": [
+        "Arm 120 13"
+      ],
+      "exit": [
+        "Arm 120 13"
+      ]
+    },
+    {
+      "region": "near-axis",
+      "x_m": 11.8,
+      "inner_r_m": 1.45,
+      "az_deg": 180,
+      "shadow_m": 6.806024674518769,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "near-axis",
+      "x_m": 11.8,
+      "inner_r_m": 1.45,
+      "az_deg": 195,
+      "shadow_m": 6.806024566250298,
+      "body": [
+        "Arm 210 13"
+      ],
+      "exit": [
+        "Arm 210 13"
+      ]
+    },
+    {
+      "region": "near-axis",
+      "x_m": 11.8,
+      "inner_r_m": 1.45,
+      "az_deg": 225,
+      "shadow_m": 6.806024647038548,
+      "body": [
+        "Arm 210 13"
+      ],
+      "exit": [
+        "Arm 210 13"
+      ]
+    },
+    {
+      "region": "near-axis",
+      "x_m": 11.8,
+      "inner_r_m": 1.45,
+      "az_deg": 255,
+      "shadow_m": 6.806024566250298,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "near-axis",
+      "x_m": 11.8,
+      "inner_r_m": 1.45,
+      "az_deg": 270,
+      "shadow_m": 6.806024674518769,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "near-axis",
+      "x_m": 11.8,
+      "inner_r_m": 1.45,
+      "az_deg": 315,
+      "shadow_m": 6.806024647038548,
+      "body": [
+        "Arm 300 13"
+      ],
+      "exit": [
+        "Arm 300 13"
+      ]
+    },
+    {
+      "region": "near-axis",
+      "x_m": 13.1,
+      "inner_r_m": 1.45,
+      "az_deg": 0,
+      "shadow_m": 6.783333086782796,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "near-axis",
+      "x_m": 13.1,
+      "inner_r_m": 1.45,
+      "az_deg": 15,
+      "shadow_m": 6.783332978514325,
+      "body": [
+        "Arm 30 13"
+      ],
+      "exit": []
+    },
+    {
+      "region": "near-axis",
+      "x_m": 13.1,
+      "inner_r_m": 1.45,
+      "az_deg": 45,
+      "shadow_m": 6.783333059302575,
+      "body": [
+        "Arm 30 13"
+      ],
+      "exit": []
+    },
+    {
+      "region": "near-axis",
+      "x_m": 13.1,
+      "inner_r_m": 1.45,
+      "az_deg": 75,
+      "shadow_m": 6.783332978514325,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "near-axis",
+      "x_m": 13.1,
+      "inner_r_m": 1.45,
+      "az_deg": 90,
+      "shadow_m": 6.783333086782796,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "near-axis",
+      "x_m": 13.1,
+      "inner_r_m": 1.45,
+      "az_deg": 135,
+      "shadow_m": 6.783333059302575,
+      "body": [
+        "Arm 120 13"
+      ],
+      "exit": []
+    },
+    {
+      "region": "near-axis",
+      "x_m": 13.1,
+      "inner_r_m": 1.45,
+      "az_deg": 180,
+      "shadow_m": 6.783333086782796,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "near-axis",
+      "x_m": 13.1,
+      "inner_r_m": 1.45,
+      "az_deg": 195,
+      "shadow_m": 6.783332978514325,
+      "body": [
+        "Arm 210 13"
+      ],
+      "exit": []
+    },
+    {
+      "region": "near-axis",
+      "x_m": 13.1,
+      "inner_r_m": 1.45,
+      "az_deg": 225,
+      "shadow_m": 6.783333059302575,
+      "body": [
+        "Arm 210 13"
+      ],
+      "exit": []
+    },
+    {
+      "region": "near-axis",
+      "x_m": 13.1,
+      "inner_r_m": 1.45,
+      "az_deg": 255,
+      "shadow_m": 6.783332978514325,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "near-axis",
+      "x_m": 13.1,
+      "inner_r_m": 1.45,
+      "az_deg": 270,
+      "shadow_m": 6.783333086782796,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "near-axis",
+      "x_m": 13.1,
+      "inner_r_m": 1.45,
+      "az_deg": 315,
+      "shadow_m": 6.783333059302575,
+      "body": [
+        "Arm 300 13"
+      ],
+      "exit": []
+    },
+    {
+      "region": "near-axis",
+      "x_m": 16.0,
+      "inner_r_m": 1.45,
+      "az_deg": 0,
+      "shadow_m": 6.732713405149544,
+      "body": [
+        "fore 1",
+        "fore 0 3",
+        "fore 11 3"
+      ],
+      "exit": [
+        "fore 1"
+      ]
+    },
+    {
+      "region": "near-axis",
+      "x_m": 16.0,
+      "inner_r_m": 1.45,
+      "az_deg": 15,
+      "shadow_m": 6.732713296881074,
+      "body": [
+        "fore 1",
+        "fore 2",
+        "fore 0 3"
+      ],
+      "exit": [
+        "fore 1",
+        "fore 2",
+        "fore 0 1"
+      ]
+    },
+    {
+      "region": "near-axis",
+      "x_m": 16.0,
+      "inner_r_m": 1.45,
+      "az_deg": 45,
+      "shadow_m": 6.732713377669323,
+      "body": [
+        "fore 2",
+        "fore 3",
+        "fore 1 3"
+      ],
+      "exit": [
+        "fore 2",
+        "fore 3",
+        "fore 1 1"
+      ]
+    },
+    {
+      "region": "near-axis",
+      "x_m": 16.0,
+      "inner_r_m": 1.45,
+      "az_deg": 75,
+      "shadow_m": 6.732713296881074,
+      "body": [
+        "fore 3",
+        "fore 4",
+        "fore 2 3"
+      ],
+      "exit": [
+        "fore 3",
+        "fore 4",
+        "fore 2 1"
+      ]
+    },
+    {
+      "region": "near-axis",
+      "x_m": 16.0,
+      "inner_r_m": 1.45,
+      "az_deg": 90,
+      "shadow_m": 6.732713405149544,
+      "body": [
+        "fore 4",
+        "fore 2 3",
+        "fore 3 3"
+      ],
+      "exit": [
+        "fore 4"
+      ]
+    },
+    {
+      "region": "near-axis",
+      "x_m": 16.0,
+      "inner_r_m": 1.45,
+      "az_deg": 135,
+      "shadow_m": 6.732713377669323,
+      "body": [
+        "fore 5",
+        "fore 6",
+        "fore 4 3"
+      ],
+      "exit": [
+        "fore 5",
+        "fore 6",
+        "fore 4 1"
+      ]
+    },
+    {
+      "region": "near-axis",
+      "x_m": 16.0,
+      "inner_r_m": 1.45,
+      "az_deg": 180,
+      "shadow_m": 6.732713405149544,
+      "body": [
+        "fore 7",
+        "fore 5 3",
+        "fore 6 3"
+      ],
+      "exit": [
+        "fore 7"
+      ]
+    },
+    {
+      "region": "near-axis",
+      "x_m": 16.0,
+      "inner_r_m": 1.45,
+      "az_deg": 195,
+      "shadow_m": 6.732713296881074,
+      "body": [
+        "fore 7",
+        "fore 8",
+        "fore 6 3"
+      ],
+      "exit": [
+        "fore 7",
+        "fore 8",
+        "fore 6 1"
+      ]
+    },
+    {
+      "region": "near-axis",
+      "x_m": 16.0,
+      "inner_r_m": 1.45,
+      "az_deg": 225,
+      "shadow_m": 6.732713377669323,
+      "body": [
+        "fore 8",
+        "fore 9",
+        "fore 7 3"
+      ],
+      "exit": [
+        "fore 8",
+        "fore 9",
+        "fore 7 1"
+      ]
+    },
+    {
+      "region": "near-axis",
+      "x_m": 16.0,
+      "inner_r_m": 1.45,
+      "az_deg": 255,
+      "shadow_m": 6.732713296881074,
+      "body": [
+        "fore 9",
+        "fore 10",
+        "fore 8 3"
+      ],
+      "exit": [
+        "fore 9",
+        "fore 10",
+        "fore 8 1"
+      ]
+    },
+    {
+      "region": "near-axis",
+      "x_m": 16.0,
+      "inner_r_m": 1.45,
+      "az_deg": 270,
+      "shadow_m": 6.732713405149544,
+      "body": [
+        "fore 10",
+        "fore 8 3",
+        "fore 9 3"
+      ],
+      "exit": [
+        "fore 10"
+      ]
+    },
+    {
+      "region": "near-axis",
+      "x_m": 16.0,
+      "inner_r_m": 1.45,
+      "az_deg": 315,
+      "shadow_m": 6.732713377669323,
+      "body": [
+        "fore 11",
+        "fore 12",
+        "fore 10 3"
+      ],
+      "exit": [
+        "fore 11",
+        "fore 12",
+        "fore 10 1"
+      ]
+    },
+    {
+      "region": "side",
+      "x_m": 11.8,
+      "inner_r_m": 6.65,
+      "az_deg": 0,
+      "shadow_m": 1.650203955433966,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 11.8,
+      "inner_r_m": 6.65,
+      "az_deg": 15,
+      "shadow_m": 1.650203855749261,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 11.8,
+      "inner_r_m": 6.65,
+      "az_deg": 45,
+      "shadow_m": 1.6502043068354944,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 11.8,
+      "inner_r_m": 6.65,
+      "az_deg": 75,
+      "shadow_m": 1.650203855749261,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 11.8,
+      "inner_r_m": 6.65,
+      "az_deg": 90,
+      "shadow_m": 1.650203955433966,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 11.8,
+      "inner_r_m": 6.65,
+      "az_deg": 135,
+      "shadow_m": 1.6502043068354944,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 11.8,
+      "inner_r_m": 6.65,
+      "az_deg": 180,
+      "shadow_m": 1.650203955433966,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 11.8,
+      "inner_r_m": 6.65,
+      "az_deg": 195,
+      "shadow_m": 1.650203855749261,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 11.8,
+      "inner_r_m": 6.65,
+      "az_deg": 225,
+      "shadow_m": 1.6502043068354944,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 11.8,
+      "inner_r_m": 6.65,
+      "az_deg": 255,
+      "shadow_m": 1.650203855749261,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 11.8,
+      "inner_r_m": 6.65,
+      "az_deg": 270,
+      "shadow_m": 1.650203955433966,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 11.8,
+      "inner_r_m": 6.65,
+      "az_deg": 315,
+      "shadow_m": 1.6502043068354944,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 13.1,
+      "inner_r_m": 6.65,
+      "az_deg": 0,
+      "shadow_m": 1.6275123676979941,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 13.1,
+      "inner_r_m": 6.65,
+      "az_deg": 15,
+      "shadow_m": 1.6275122680132892,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 13.1,
+      "inner_r_m": 6.65,
+      "az_deg": 45,
+      "shadow_m": 1.6275127190995224,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 13.1,
+      "inner_r_m": 6.65,
+      "az_deg": 75,
+      "shadow_m": 1.6275122680132892,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 13.1,
+      "inner_r_m": 6.65,
+      "az_deg": 90,
+      "shadow_m": 1.6275123676979941,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 13.1,
+      "inner_r_m": 6.65,
+      "az_deg": 135,
+      "shadow_m": 1.6275127190995224,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 13.1,
+      "inner_r_m": 6.65,
+      "az_deg": 180,
+      "shadow_m": 1.6275123676979941,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 13.1,
+      "inner_r_m": 6.65,
+      "az_deg": 195,
+      "shadow_m": 1.6275122680132892,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 13.1,
+      "inner_r_m": 6.65,
+      "az_deg": 225,
+      "shadow_m": 1.6275127190995224,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 13.1,
+      "inner_r_m": 6.65,
+      "az_deg": 255,
+      "shadow_m": 1.6275122680132892,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 13.1,
+      "inner_r_m": 6.65,
+      "az_deg": 270,
+      "shadow_m": 1.6275123676979941,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 13.1,
+      "inner_r_m": 6.65,
+      "az_deg": 315,
+      "shadow_m": 1.6275127190995224,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 16.0,
+      "inner_r_m": 6.65,
+      "az_deg": 0,
+      "shadow_m": 1.5768926860647419,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 16.0,
+      "inner_r_m": 6.65,
+      "az_deg": 15,
+      "shadow_m": 1.576892586380037,
+      "body": [],
+      "exit": [
+        "fore 0 1"
+      ]
+    },
+    {
+      "region": "side",
+      "x_m": 16.0,
+      "inner_r_m": 6.65,
+      "az_deg": 45,
+      "shadow_m": 1.5768930374662702,
+      "body": [],
+      "exit": [
+        "fore 1 1"
+      ]
+    },
+    {
+      "region": "side",
+      "x_m": 16.0,
+      "inner_r_m": 6.65,
+      "az_deg": 75,
+      "shadow_m": 1.576892586380037,
+      "body": [],
+      "exit": [
+        "fore 2 1"
+      ]
+    },
+    {
+      "region": "side",
+      "x_m": 16.0,
+      "inner_r_m": 6.65,
+      "az_deg": 90,
+      "shadow_m": 1.5768926860647419,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 16.0,
+      "inner_r_m": 6.65,
+      "az_deg": 135,
+      "shadow_m": 1.5768930374662702,
+      "body": [],
+      "exit": [
+        "fore 4 1"
+      ]
+    },
+    {
+      "region": "side",
+      "x_m": 16.0,
+      "inner_r_m": 6.65,
+      "az_deg": 180,
+      "shadow_m": 1.5768926860647419,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 16.0,
+      "inner_r_m": 6.65,
+      "az_deg": 195,
+      "shadow_m": 1.576892586380037,
+      "body": [],
+      "exit": [
+        "fore 6 1"
+      ]
+    },
+    {
+      "region": "side",
+      "x_m": 16.0,
+      "inner_r_m": 6.65,
+      "az_deg": 225,
+      "shadow_m": 1.5768930374662702,
+      "body": [],
+      "exit": [
+        "fore 7 1"
+      ]
+    },
+    {
+      "region": "side",
+      "x_m": 16.0,
+      "inner_r_m": 6.65,
+      "az_deg": 255,
+      "shadow_m": 1.576892586380037,
+      "body": [],
+      "exit": [
+        "fore 8 1"
+      ]
+    },
+    {
+      "region": "side",
+      "x_m": 16.0,
+      "inner_r_m": 6.65,
+      "az_deg": 270,
+      "shadow_m": 1.5768926860647419,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 16.0,
+      "inner_r_m": 6.65,
+      "az_deg": 315,
+      "shadow_m": 1.5768930374662702,
+      "body": [],
+      "exit": [
+        "fore 10 1"
+      ]
+    },
+    {
+      "region": "side",
+      "x_m": 20.0,
+      "inner_r_m": 6.65,
+      "az_deg": 0,
+      "shadow_m": 1.507072426351872,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 20.0,
+      "inner_r_m": 6.65,
+      "az_deg": 15,
+      "shadow_m": 1.5070723266671653,
+      "body": [
+        "barrel 0 3"
+      ],
+      "exit": [
+        "barrel 0 1"
+      ]
+    },
+    {
+      "region": "side",
+      "x_m": 20.0,
+      "inner_r_m": 6.65,
+      "az_deg": 45,
+      "shadow_m": 1.5070727777533985,
+      "body": [
+        "barrel 1 3"
+      ],
+      "exit": [
+        "barrel 1 1"
+      ]
+    },
+    {
+      "region": "side",
+      "x_m": 20.0,
+      "inner_r_m": 6.65,
+      "az_deg": 75,
+      "shadow_m": 1.5070723266671653,
+      "body": [
+        "barrel 2 3"
+      ],
+      "exit": [
+        "barrel 2 1"
+      ]
+    },
+    {
+      "region": "side",
+      "x_m": 20.0,
+      "inner_r_m": 6.65,
+      "az_deg": 90,
+      "shadow_m": 1.507072426351872,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 20.0,
+      "inner_r_m": 6.65,
+      "az_deg": 135,
+      "shadow_m": 1.5070727777533985,
+      "body": [
+        "barrel 4 3"
+      ],
+      "exit": [
+        "barrel 4 1"
+      ]
+    },
+    {
+      "region": "side",
+      "x_m": 20.0,
+      "inner_r_m": 6.65,
+      "az_deg": 180,
+      "shadow_m": 1.507072426351872,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 20.0,
+      "inner_r_m": 6.65,
+      "az_deg": 195,
+      "shadow_m": 1.5070723266671653,
+      "body": [
+        "barrel 6 3"
+      ],
+      "exit": [
+        "barrel 6 1"
+      ]
+    },
+    {
+      "region": "side",
+      "x_m": 20.0,
+      "inner_r_m": 6.65,
+      "az_deg": 225,
+      "shadow_m": 1.5070727777533985,
+      "body": [
+        "barrel 7 3"
+      ],
+      "exit": [
+        "barrel 7 1"
+      ]
+    },
+    {
+      "region": "side",
+      "x_m": 20.0,
+      "inner_r_m": 6.65,
+      "az_deg": 255,
+      "shadow_m": 1.5070723266671653,
+      "body": [
+        "barrel 8 3"
+      ],
+      "exit": [
+        "barrel 8 1"
+      ]
+    },
+    {
+      "region": "side",
+      "x_m": 20.0,
+      "inner_r_m": 6.65,
+      "az_deg": 270,
+      "shadow_m": 1.507072426351872,
+      "body": [],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 20.0,
+      "inner_r_m": 6.65,
+      "az_deg": 315,
+      "shadow_m": 1.5070727777533985,
+      "body": [
+        "barrel 10 3"
+      ],
+      "exit": [
+        "barrel 10 1"
+      ]
+    },
+    {
+      "region": "side",
+      "x_m": 38.8,
+      "inner_r_m": 6.65,
+      "az_deg": 0,
+      "shadow_m": 1.1789171857256449,
+      "body": [
+        "Header A",
+        "Header B"
+      ],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 38.8,
+      "inner_r_m": 6.65,
+      "az_deg": 15,
+      "shadow_m": 1.1789170860409381,
+      "body": [
+        "Header A",
+        "Tap A 1",
+        "Header B",
+        "Tap B 1",
+        "Valve Tap A 1"
+      ],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 38.8,
+      "inner_r_m": 6.65,
+      "az_deg": 45,
+      "shadow_m": 1.1789175371271714,
+      "body": [
+        "Header A",
+        "Tap A 2",
+        "Header B",
+        "Tap B 2",
+        "Valve Tap A 2"
+      ],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 38.8,
+      "inner_r_m": 6.65,
+      "az_deg": 75,
+      "shadow_m": 1.1789170860409381,
+      "body": [
+        "Header A",
+        "Tap A 3",
+        "Header B",
+        "Tap B 3",
+        "Valve Tap A 3"
+      ],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 38.8,
+      "inner_r_m": 6.65,
+      "az_deg": 90,
+      "shadow_m": 1.1789171857256449,
+      "body": [
+        "Header A",
+        "Header B"
+      ],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 38.8,
+      "inner_r_m": 6.65,
+      "az_deg": 135,
+      "shadow_m": 1.1789175371271714,
+      "body": [
+        "Header A",
+        "Tap A 5",
+        "Header B",
+        "Tap B 5",
+        "Valve Tap A 5"
+      ],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 38.8,
+      "inner_r_m": 6.65,
+      "az_deg": 180,
+      "shadow_m": 1.1789171857256449,
+      "body": [
+        "Header A",
+        "Header B"
+      ],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 38.8,
+      "inner_r_m": 6.65,
+      "az_deg": 195,
+      "shadow_m": 1.1789170860409381,
+      "body": [
+        "Header A",
+        "Tap A 7",
+        "Header B",
+        "Tap B 7",
+        "Valve Tap A 7"
+      ],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 38.8,
+      "inner_r_m": 6.65,
+      "az_deg": 225,
+      "shadow_m": 1.1789175371271714,
+      "body": [
+        "Header A",
+        "Tap A 8",
+        "Header B",
+        "Tap B 8",
+        "Valve Tap A 8"
+      ],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 38.8,
+      "inner_r_m": 6.65,
+      "az_deg": 255,
+      "shadow_m": 1.1789170860409381,
+      "body": [
+        "Header A",
+        "Tap A 9",
+        "Header B",
+        "Tap B 9",
+        "Valve Tap A 9"
+      ],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 38.8,
+      "inner_r_m": 6.65,
+      "az_deg": 270,
+      "shadow_m": 1.1789171857256449,
+      "body": [
+        "Header A",
+        "Header B"
+      ],
+      "exit": []
+    },
+    {
+      "region": "side",
+      "x_m": 38.8,
+      "inner_r_m": 6.65,
+      "az_deg": 315,
+      "shadow_m": 1.1789175371271714,
+      "body": [
+        "Header A",
+        "Tap A 11",
+        "Header B",
+        "Tap B 11",
+        "Valve Tap A 11"
+      ],
+      "exit": []
+    }
+  ],
+  "opposed_pairs": {
+    "near-axis": [
+      {
+        "region": "near-axis",
+        "x_m": 11.8,
+        "inner_r_m": 1.45,
+        "az_deg": 0,
+        "shadow_m": 6.806024674518769,
+        "body": [],
+        "exit": []
+      },
+      {
+        "region": "near-axis",
+        "x_m": 11.8,
+        "inner_r_m": 1.45,
+        "az_deg": 180,
+        "shadow_m": 6.806024674518769,
+        "body": [],
+        "exit": []
+      }
+    ],
+    "side": [
+      {
+        "region": "side",
+        "x_m": 11.8,
+        "inner_r_m": 6.65,
+        "az_deg": 45,
+        "shadow_m": 1.6502043068354944,
+        "body": [],
+        "exit": []
+      },
+      {
+        "region": "side",
+        "x_m": 11.8,
+        "inner_r_m": 6.65,
+        "az_deg": 225,
+        "shadow_m": 1.6502043068354944,
+        "body": [],
+        "exit": []
+      }
+    ]
+  },
+  "thermal": {
+    "baseline": {
+      "sky": {
+        "sky": [
+          0.4513810627074972,
+          0.4522600123100082,
+          0.4516502484409706,
+          0.4511344633764039,
+          0.45076894412119606,
+          0.45317365899405815,
+          0.45235218259349114,
+          0.4510705954808957
+        ],
+        "all_mw": 166.3516944297316,
+        "bank_mw": 78.9845564515872,
+        "damaged_bank_mw": 59.20281724007037
+      },
+      "warm_view": 0.9988859953703704
+    },
+    "wrap": {
+      "sky": {
+        "sky": [
+          0.4513810627074972,
+          0.4522600123100082,
+          0.4516502484409706,
+          0.4511344633764039,
+          0.45076894412119606,
+          0.45317365899405815,
+          0.45235218259349114,
+          0.4510705954808957
+        ],
+        "all_mw": 166.3516944297316,
+        "bank_mw": 78.9845564515872,
+        "damaged_bank_mw": 59.20281724007037
+      },
+      "warm_view": 0.9106626157407407
+    },
+    "near-axis": {
+      "sky": {
+        "sky": [
+          0.4513810627074972,
+          0.4522600123100082,
+          0.4516502484409706,
+          0.4511344633764039,
+          0.45076894412119606,
+          0.45317365899405815,
+          0.45235218259349114,
+          0.4510705954808957
+        ],
+        "all_mw": 166.3516944297316,
+        "bank_mw": 78.9845564515872,
+        "damaged_bank_mw": 59.20281724007037
+      },
+      "warm_view": 0.9106626157407407
+    },
+    "side": {
+      "sky": {
+        "sky": [
+          0.4513810627074972,
+          0.4522600123100082,
+          0.4516502484409706,
+          0.4511344633764039,
+          0.45076894412119606,
+          0.45317365899405815,
+          0.45235218259349114,
+          0.4510705954808957
+        ],
+        "all_mw": 166.3516944297316,
+        "bank_mw": 78.9845564515872,
+        "damaged_bank_mw": 59.20281724007037
+      },
+      "warm_view": 0.9106626157407407
+    }
+  },
+  "cameras": {
+    "blocked": [
+      {
+        "head": 3,
+        "target": 2,
+        "bus": 0,
+        "windings": [
+          "barrel 2 3"
+        ]
+      },
+      {
+        "head": 4,
+        "target": 2,
+        "bus": 1,
+        "windings": [
+          "barrel 2 1"
+        ]
+      },
+      {
+        "head": 7,
+        "target": 4,
+        "bus": 0,
+        "windings": [
+          "barrel 5 3"
+        ]
+      },
+      {
+        "head": 8,
+        "target": 4,
+        "bus": 1,
+        "windings": [
+          "barrel 5 1"
+        ]
+      },
+      {
+        "head": 11,
+        "target": 6,
+        "bus": 0,
+        "windings": [
+          "barrel 8 3"
+        ]
+      },
+      {
+        "head": 12,
+        "target": 6,
+        "bus": 1,
+        "windings": [
+          "barrel 8 1"
+        ]
+      },
+      {
+        "head": 15,
+        "target": 0,
+        "bus": 0,
+        "windings": [
+          "barrel 11 3"
+        ]
+      },
+      {
+        "head": 16,
+        "target": 0,
+        "bus": 1,
+        "windings": [
+          "barrel 11 1"
+        ]
+      }
+    ],
+    "historical_remaining": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "recast_control": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "moves": [
+      {
+        "dx_m": 0,
+        "az_shift_deg": 0,
+        "head_clear": true,
+        "shadow_m": 0.17578000608113836,
+        "by_bus": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0,
+        "az_shift_deg": -2.5,
+        "head_clear": true,
+        "shadow_m": 0.1757801476791641,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0,
+        "az_shift_deg": 2.5,
+        "head_clear": true,
+        "shadow_m": 0.17577996854729744,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0,
+        "az_shift_deg": -5.0,
+        "head_clear": true,
+        "shadow_m": 0.1757797148451395,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0,
+        "az_shift_deg": 5.0,
+        "head_clear": true,
+        "shadow_m": 0.17577991134804588,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "dx_m": 0,
+        "az_shift_deg": -7.5,
+        "head_clear": true,
+        "shadow_m": 0.17578003046114038,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0,
+        "az_shift_deg": 7.5,
+        "head_clear": true,
+        "shadow_m": 0.17578015030685595,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0,
+        "az_shift_deg": -10.0,
+        "head_clear": true,
+        "shadow_m": 0.17578012419594874,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0,
+        "az_shift_deg": 10.0,
+        "head_clear": true,
+        "shadow_m": 0.17577981755564093,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -0.25,
+        "az_shift_deg": 0,
+        "head_clear": true,
+        "shadow_m": 0.18014377231319273,
+        "by_bus": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -0.25,
+        "az_shift_deg": -2.5,
+        "head_clear": true,
+        "shadow_m": 0.18014391391121848,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -0.25,
+        "az_shift_deg": 2.5,
+        "head_clear": true,
+        "shadow_m": 0.1801437347793518,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -0.25,
+        "az_shift_deg": -5.0,
+        "head_clear": true,
+        "shadow_m": 0.18014348107719386,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -0.25,
+        "az_shift_deg": 5.0,
+        "head_clear": true,
+        "shadow_m": 0.18014367758010025,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "dx_m": -0.25,
+        "az_shift_deg": -7.5,
+        "head_clear": true,
+        "shadow_m": 0.18014379669319475,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -0.25,
+        "az_shift_deg": 7.5,
+        "head_clear": true,
+        "shadow_m": 0.18014391653891032,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -0.25,
+        "az_shift_deg": -10.0,
+        "head_clear": true,
+        "shadow_m": 0.1801438904280031,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -0.25,
+        "az_shift_deg": 10.0,
+        "head_clear": true,
+        "shadow_m": 0.1801435837876953,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0.25,
+        "az_shift_deg": 0,
+        "head_clear": true,
+        "shadow_m": 0.171416239849084,
+        "by_bus": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0.25,
+        "az_shift_deg": -2.5,
+        "head_clear": true,
+        "shadow_m": 0.17141638144710974,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0.25,
+        "az_shift_deg": 2.5,
+        "head_clear": true,
+        "shadow_m": 0.17141620231524307,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0.25,
+        "az_shift_deg": -5.0,
+        "head_clear": true,
+        "shadow_m": 0.17141594861308512,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0.25,
+        "az_shift_deg": 5.0,
+        "head_clear": true,
+        "shadow_m": 0.17141614511599151,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "dx_m": 0.25,
+        "az_shift_deg": -7.5,
+        "head_clear": true,
+        "shadow_m": 0.171416264229086,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0.25,
+        "az_shift_deg": 7.5,
+        "head_clear": true,
+        "shadow_m": 0.1714163840748016,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0.25,
+        "az_shift_deg": -10.0,
+        "head_clear": true,
+        "shadow_m": 0.17141635796389437,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0.25,
+        "az_shift_deg": 10.0,
+        "head_clear": true,
+        "shadow_m": 0.17141605132358656,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -0.5,
+        "az_shift_deg": 0,
+        "head_clear": true,
+        "shadow_m": 0.18450753854524715,
+        "by_bus": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -0.5,
+        "az_shift_deg": -2.5,
+        "head_clear": true,
+        "shadow_m": 0.1845076801432729,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -0.5,
+        "az_shift_deg": 2.5,
+        "head_clear": true,
+        "shadow_m": 0.18450750101140623,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -0.5,
+        "az_shift_deg": -5.0,
+        "head_clear": true,
+        "shadow_m": 0.18450724730924828,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -0.5,
+        "az_shift_deg": 5.0,
+        "head_clear": true,
+        "shadow_m": 0.18450744381215467,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "dx_m": -0.5,
+        "az_shift_deg": -7.5,
+        "head_clear": true,
+        "shadow_m": 0.18450756292524917,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -0.5,
+        "az_shift_deg": 7.5,
+        "head_clear": true,
+        "shadow_m": 0.18450768277096474,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -0.5,
+        "az_shift_deg": -10.0,
+        "head_clear": true,
+        "shadow_m": 0.18450765666005753,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -0.5,
+        "az_shift_deg": 10.0,
+        "head_clear": true,
+        "shadow_m": 0.18450735001974972,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0.5,
+        "az_shift_deg": 0,
+        "head_clear": true,
+        "shadow_m": 0.16705247361702963,
+        "by_bus": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0.5,
+        "az_shift_deg": -2.5,
+        "head_clear": true,
+        "shadow_m": 0.16705261521505538,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0.5,
+        "az_shift_deg": 2.5,
+        "head_clear": true,
+        "shadow_m": 0.1670524360831887,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0.5,
+        "az_shift_deg": -5.0,
+        "head_clear": true,
+        "shadow_m": 0.16705218238103076,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0.5,
+        "az_shift_deg": 5.0,
+        "head_clear": true,
+        "shadow_m": 0.16705237888393715,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "dx_m": 0.5,
+        "az_shift_deg": -7.5,
+        "head_clear": true,
+        "shadow_m": 0.16705249799703165,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0.5,
+        "az_shift_deg": 7.5,
+        "head_clear": true,
+        "shadow_m": 0.16705261784274722,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0.5,
+        "az_shift_deg": -10.0,
+        "head_clear": true,
+        "shadow_m": 0.16705259173184,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 0.5,
+        "az_shift_deg": 10.0,
+        "head_clear": true,
+        "shadow_m": 0.1670522850915322,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -1.0,
+        "az_shift_deg": 0,
+        "head_clear": true,
+        "shadow_m": 0.19323507100935594,
+        "by_bus": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -1.0,
+        "az_shift_deg": -2.5,
+        "head_clear": true,
+        "shadow_m": 0.1932352126073817,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -1.0,
+        "az_shift_deg": 2.5,
+        "head_clear": true,
+        "shadow_m": 0.19323503347551502,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -1.0,
+        "az_shift_deg": -5.0,
+        "head_clear": true,
+        "shadow_m": 0.19323477977335707,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -1.0,
+        "az_shift_deg": 5.0,
+        "head_clear": true,
+        "shadow_m": 0.19323497627626346,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "dx_m": -1.0,
+        "az_shift_deg": -7.5,
+        "head_clear": true,
+        "shadow_m": 0.19323509538935796,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -1.0,
+        "az_shift_deg": 7.5,
+        "head_clear": true,
+        "shadow_m": 0.19323521523507353,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -1.0,
+        "az_shift_deg": -10.0,
+        "head_clear": true,
+        "shadow_m": 0.19323518912416632,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -1.0,
+        "az_shift_deg": 10.0,
+        "head_clear": true,
+        "shadow_m": 0.1932348824838585,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 1.0,
+        "az_shift_deg": 0,
+        "head_clear": true,
+        "shadow_m": 0.15832494115292078,
+        "by_bus": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 1.0,
+        "az_shift_deg": -2.5,
+        "head_clear": true,
+        "shadow_m": 0.15832508275094653,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 1.0,
+        "az_shift_deg": 2.5,
+        "head_clear": true,
+        "shadow_m": 0.15832490361907986,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 1.0,
+        "az_shift_deg": -5.0,
+        "head_clear": true,
+        "shadow_m": 0.1583246499169219,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 1.0,
+        "az_shift_deg": 5.0,
+        "head_clear": true,
+        "shadow_m": 0.1583248464198283,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "dx_m": 1.0,
+        "az_shift_deg": -7.5,
+        "head_clear": true,
+        "shadow_m": 0.1583249655329228,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 1.0,
+        "az_shift_deg": 7.5,
+        "head_clear": true,
+        "shadow_m": 0.15832508537863837,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 1.0,
+        "az_shift_deg": -10.0,
+        "head_clear": true,
+        "shadow_m": 0.15832505926773116,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 1.0,
+        "az_shift_deg": 10.0,
+        "head_clear": true,
+        "shadow_m": 0.15832475262742335,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -2.0,
+        "az_shift_deg": 0,
+        "head_clear": true,
+        "shadow_m": 0.21069013593757357,
+        "by_bus": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -2.0,
+        "az_shift_deg": -2.5,
+        "head_clear": true,
+        "shadow_m": 0.21069027753559932,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -2.0,
+        "az_shift_deg": 2.5,
+        "head_clear": true,
+        "shadow_m": 0.21069009840373265,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -2.0,
+        "az_shift_deg": -5.0,
+        "head_clear": true,
+        "shadow_m": 0.2106898447015747,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -2.0,
+        "az_shift_deg": 5.0,
+        "head_clear": true,
+        "shadow_m": 0.2106900412044811,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "dx_m": -2.0,
+        "az_shift_deg": -7.5,
+        "head_clear": true,
+        "shadow_m": 0.2106901603175756,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -2.0,
+        "az_shift_deg": 7.5,
+        "head_clear": true,
+        "shadow_m": 0.21069028016329117,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -2.0,
+        "az_shift_deg": -10.0,
+        "head_clear": true,
+        "shadow_m": 0.21069025405238395,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -2.0,
+        "az_shift_deg": 10.0,
+        "head_clear": true,
+        "shadow_m": 0.21068994741207614,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 2.0,
+        "az_shift_deg": 0,
+        "head_clear": true,
+        "shadow_m": 0.1408698762247032,
+        "by_bus": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 2.0,
+        "az_shift_deg": -2.5,
+        "head_clear": true,
+        "shadow_m": 0.14087001782272895,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 2.0,
+        "az_shift_deg": 2.5,
+        "head_clear": true,
+        "shadow_m": 0.14086983869086228,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 2.0,
+        "az_shift_deg": -5.0,
+        "head_clear": true,
+        "shadow_m": 0.14086958498870433,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 2.0,
+        "az_shift_deg": 5.0,
+        "head_clear": true,
+        "shadow_m": 0.14086978149161072,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "dx_m": 2.0,
+        "az_shift_deg": -7.5,
+        "head_clear": true,
+        "shadow_m": 0.14086990060470522,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 2.0,
+        "az_shift_deg": 7.5,
+        "head_clear": true,
+        "shadow_m": 0.1408700204504208,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 2.0,
+        "az_shift_deg": -10.0,
+        "head_clear": true,
+        "shadow_m": 0.14086999433951358,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 2.0,
+        "az_shift_deg": 10.0,
+        "head_clear": true,
+        "shadow_m": 0.14086968769920577,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -3.0,
+        "az_shift_deg": 0,
+        "head_clear": true,
+        "shadow_m": 0.22814520086579115,
+        "by_bus": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -3.0,
+        "az_shift_deg": -2.5,
+        "head_clear": true,
+        "shadow_m": 0.2281453424638169,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -3.0,
+        "az_shift_deg": 2.5,
+        "head_clear": true,
+        "shadow_m": 0.22814516333195023,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -3.0,
+        "az_shift_deg": -5.0,
+        "head_clear": true,
+        "shadow_m": 0.22814490962979228,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -3.0,
+        "az_shift_deg": 5.0,
+        "head_clear": true,
+        "shadow_m": 0.22814510613269867,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "dx_m": -3.0,
+        "az_shift_deg": -7.5,
+        "head_clear": true,
+        "shadow_m": 0.22814522524579317,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -3.0,
+        "az_shift_deg": 7.5,
+        "head_clear": true,
+        "shadow_m": 0.22814534509150874,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -3.0,
+        "az_shift_deg": -10.0,
+        "head_clear": true,
+        "shadow_m": 0.22814531898060153,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": -3.0,
+        "az_shift_deg": 10.0,
+        "head_clear": true,
+        "shadow_m": 0.22814501234029372,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 3.0,
+        "az_shift_deg": 0,
+        "head_clear": true,
+        "shadow_m": 0.12341481129648563,
+        "by_bus": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 3.0,
+        "az_shift_deg": -2.5,
+        "head_clear": true,
+        "shadow_m": 0.12341495289451138,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 3.0,
+        "az_shift_deg": 2.5,
+        "head_clear": true,
+        "shadow_m": 0.1234147737626447,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 3.0,
+        "az_shift_deg": -5.0,
+        "head_clear": true,
+        "shadow_m": 0.12341452006048675,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 3.0,
+        "az_shift_deg": 5.0,
+        "head_clear": true,
+        "shadow_m": 0.12341471656339315,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "dx_m": 3.0,
+        "az_shift_deg": -7.5,
+        "head_clear": true,
+        "shadow_m": 0.12341483567648764,
+        "by_bus": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 3.0,
+        "az_shift_deg": 7.5,
+        "head_clear": true,
+        "shadow_m": 0.12341495552220322,
+        "by_bus": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 3.0,
+        "az_shift_deg": -10.0,
+        "head_clear": true,
+        "shadow_m": 0.123414929411296,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "dx_m": 3.0,
+        "az_shift_deg": 10.0,
+        "head_clear": true,
+        "shadow_m": 0.12341462277098819,
+        "by_bus": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      }
+    ],
+    "selected": {
+      "dx_m": 0,
+      "az_shift_deg": 7.5,
+      "head_clear": true,
+      "shadow_m": 0.17578015030685595,
+      "by_bus": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    "combined_zone_views": {
+      "habitat": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "shield": [
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "tank": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "fin": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "drive": [
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    }
+  }
+}
