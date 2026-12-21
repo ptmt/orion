@@ -56,7 +56,9 @@ Present-day [T-cell therapies](https://www.cancer.gov/about-cancer/treatment/typ
 | Temporary outage | Preserve independent monitoring and shelter access. Check whether crew can operate the ship throughout the interruption, including during braking. |
 | Permanent loss | Rely on physical protection alone. Record any dependence on therapy as an unresolved mission risk. |
 
-No availability, latency, adverse-effect rate or treatment mass has been assigned. A treatment cannot undo the energy already deposited or protect avionics. All three scenarios retain the same [physical exposure budget](crew-radiation.md). The present model cannot verify a safe 13-year voyage.
+Successful repair also gives the crew temporary tolerance to more intense radiation. The [D4 medical study](medical-support.md) assumes a 24-hour benefit and at least 72 hours between completed cycles. If everyone loses consciousness, indoor robots retrieve all four people and initiate repair at their berths. The trial budgets mass and power and compares outages. The size of the tolerance increase and clinical outcomes remain unspecified.
+
+A treatment cannot undo the energy already deposited or protect avionics. All three scenarios retain the same [physical exposure budget](crew-radiation.md). The present model cannot verify a safe 13-year voyage.
 
 ## Reproduce
 

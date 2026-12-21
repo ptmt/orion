@@ -79,6 +79,7 @@ def inputs(
     sleeve_cm=0,
     habitat_field=None,
     shelter_t=D4_T,
+    medical=None,
 ):
     if not isfinite(shelter_t) or shelter_t <= 0:
         raise ValueError("invalid shelter mass")
@@ -129,6 +130,8 @@ def inputs(
         fit = water_measurements(d)
         probe = {**probe, "warm_view": fit["warm_view"]}
         ledger["retained_sleeve"] = 1.05 * sum(water_masses(sleeve_cm))
+    if medical:
+        ledger["medical"] = medical["installed_kg"] / 1000
     food = DAYS * 1.83 / 1000
     spec["hull"].update(
         nose_diameter_m=d,
@@ -150,6 +153,8 @@ def inputs(
         electric += habitat_field["control_kW"]
     if retrofit:
         electric += 0.4
+    if medical:
+        electric += medical["peak_kW"]
     warm = probe["warm_view"] * 2 * pi * 7 * 15 * 0.8 * 0.9 * SIGMA * 285**4 / 1000
     spec["thermal"].update(
         other_warm_kW=electric + 2,

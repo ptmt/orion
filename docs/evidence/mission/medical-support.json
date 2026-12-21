@@ -1,0 +1,504 @@
+{
+  "payload": {
+    "installed_kg": 737,
+    "packed_m3": 2.882,
+    "standby_kW": 0.55,
+    "peak_kW": 6.9,
+    "routine_crew_hours": 391.5,
+    "full_crew_cycles": 16
+  },
+  "limits": {
+    "enhanced_min": 1440,
+    "minimum_finish_interval_min": 4320
+  },
+  "ship": {
+    "electric_kW": 52.16,
+    "warm_kW": 55.209999999999994,
+    "emergency_margin_kW": 2.8400000000000034,
+    "warm_margin_kW": 122.2942536400043,
+    "fluid_margin_m3": 1408.6378071898498,
+    "failed": []
+  },
+  "after_cycle": [
+    {
+      "hour": 0,
+      "enhanced": true
+    },
+    {
+      "hour": 12,
+      "enhanced": true
+    },
+    {
+      "hour": 24,
+      "enhanced": false
+    },
+    {
+      "hour": 48,
+      "enhanced": false
+    },
+    {
+      "hour": 71,
+      "enhanced": false
+    }
+  ],
+  "cases": [
+    {
+      "case": "available",
+      "crew_operators": 0,
+      "kits_left": 60,
+      "patients": [
+        {
+          "crew_id": 1,
+          "berth_min": 10,
+          "start_min": 10,
+          "finish_min": 70,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 1,
+          "status": "cycle scheduled",
+          "benefit_end_min": 1510
+        },
+        {
+          "crew_id": 2,
+          "berth_min": 13,
+          "start_min": 13,
+          "finish_min": 73,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 2,
+          "status": "cycle scheduled",
+          "benefit_end_min": 1513
+        },
+        {
+          "crew_id": 3,
+          "berth_min": 19,
+          "start_min": 19,
+          "finish_min": 79,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 1,
+          "status": "cycle scheduled",
+          "benefit_end_min": 1519
+        },
+        {
+          "crew_id": 4,
+          "berth_min": 22,
+          "start_min": 22,
+          "finish_min": 82,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 2,
+          "status": "cycle scheduled",
+          "benefit_end_min": 1522
+        }
+      ]
+    },
+    {
+      "case": "48 h outage",
+      "crew_operators": 0,
+      "kits_left": 60,
+      "patients": [
+        {
+          "crew_id": 1,
+          "berth_min": 10,
+          "start_min": 2880,
+          "finish_min": 2940,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 1,
+          "status": "cycle scheduled",
+          "benefit_end_min": 4380
+        },
+        {
+          "crew_id": 2,
+          "berth_min": 13,
+          "start_min": 2880,
+          "finish_min": 2940,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 2,
+          "status": "cycle scheduled",
+          "benefit_end_min": 4380
+        },
+        {
+          "crew_id": 3,
+          "berth_min": 19,
+          "start_min": 2880,
+          "finish_min": 2940,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 1,
+          "status": "cycle scheduled",
+          "benefit_end_min": 4380
+        },
+        {
+          "crew_id": 4,
+          "berth_min": 22,
+          "start_min": 2880,
+          "finish_min": 2940,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 2,
+          "status": "cycle scheduled",
+          "benefit_end_min": 4380
+        }
+      ]
+    },
+    {
+      "case": "permanent loss",
+      "crew_operators": 0,
+      "kits_left": 64,
+      "patients": [
+        {
+          "crew_id": 1,
+          "berth_min": 10,
+          "start_min": null,
+          "finish_min": null,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 1,
+          "status": "monitor only"
+        },
+        {
+          "crew_id": 2,
+          "berth_min": 13,
+          "start_min": null,
+          "finish_min": null,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 2,
+          "status": "monitor only"
+        },
+        {
+          "crew_id": 3,
+          "berth_min": 19,
+          "start_min": null,
+          "finish_min": null,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 1,
+          "status": "monitor only"
+        },
+        {
+          "crew_id": 4,
+          "berth_min": 22,
+          "start_min": null,
+          "finish_min": null,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 2,
+          "status": "monitor only"
+        }
+      ]
+    },
+    {
+      "case": "one carrier",
+      "crew_operators": 0,
+      "kits_left": 60,
+      "patients": [
+        {
+          "crew_id": 1,
+          "berth_min": 10,
+          "start_min": 10,
+          "finish_min": 70,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 1,
+          "status": "cycle scheduled",
+          "benefit_end_min": 1510
+        },
+        {
+          "crew_id": 2,
+          "berth_min": 19,
+          "start_min": 19,
+          "finish_min": 79,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 1,
+          "status": "cycle scheduled",
+          "benefit_end_min": 1519
+        },
+        {
+          "crew_id": 3,
+          "berth_min": 28,
+          "start_min": 28,
+          "finish_min": 88,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 1,
+          "status": "cycle scheduled",
+          "benefit_end_min": 1528
+        },
+        {
+          "crew_id": 4,
+          "berth_min": 37,
+          "start_min": 37,
+          "finish_min": 97,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 1,
+          "status": "cycle scheduled",
+          "benefit_end_min": 1537
+        }
+      ]
+    },
+    {
+      "case": "one trunk",
+      "crew_operators": 0,
+      "kits_left": 60,
+      "patients": [
+        {
+          "crew_id": 1,
+          "berth_min": 10,
+          "start_min": 10,
+          "finish_min": 70,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 1,
+          "status": "cycle scheduled",
+          "benefit_end_min": 1510
+        },
+        {
+          "crew_id": 2,
+          "berth_min": 19,
+          "start_min": 19,
+          "finish_min": 79,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 1,
+          "status": "cycle scheduled",
+          "benefit_end_min": 1519
+        },
+        {
+          "crew_id": 3,
+          "berth_min": 28,
+          "start_min": 28,
+          "finish_min": 88,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 1,
+          "status": "cycle scheduled",
+          "benefit_end_min": 1528
+        },
+        {
+          "crew_id": 4,
+          "berth_min": 37,
+          "start_min": 37,
+          "finish_min": 97,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 1,
+          "status": "cycle scheduled",
+          "benefit_end_min": 1537
+        }
+      ]
+    },
+    {
+      "case": "closed plugs",
+      "crew_operators": 0,
+      "kits_left": 64,
+      "patients": [
+        {
+          "crew_id": 1,
+          "berth_min": null,
+          "start_min": null,
+          "finish_min": null,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "status": "access blocked"
+        },
+        {
+          "crew_id": 2,
+          "berth_min": null,
+          "start_min": null,
+          "finish_min": null,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "status": "access blocked"
+        },
+        {
+          "crew_id": 3,
+          "berth_min": null,
+          "start_min": null,
+          "finish_min": null,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "status": "access blocked"
+        },
+        {
+          "crew_id": 4,
+          "berth_min": null,
+          "start_min": null,
+          "finish_min": null,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "status": "access blocked"
+        }
+      ]
+    },
+    {
+      "case": "last two kits",
+      "crew_operators": 0,
+      "kits_left": 0,
+      "patients": [
+        {
+          "crew_id": 1,
+          "berth_min": 10,
+          "start_min": 10,
+          "finish_min": 70,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 1,
+          "status": "cycle scheduled",
+          "benefit_end_min": 1510
+        },
+        {
+          "crew_id": 2,
+          "berth_min": 13,
+          "start_min": 13,
+          "finish_min": 73,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 2,
+          "status": "cycle scheduled",
+          "benefit_end_min": 1513
+        },
+        {
+          "crew_id": 3,
+          "berth_min": 19,
+          "start_min": null,
+          "finish_min": null,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 1,
+          "status": "monitor only"
+        },
+        {
+          "crew_id": 4,
+          "berth_min": 22,
+          "start_min": null,
+          "finish_min": null,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 2,
+          "status": "monitor only"
+        }
+      ]
+    },
+    {
+      "case": "repeat after 30 h",
+      "crew_operators": 0,
+      "kits_left": 56,
+      "patients": [
+        {
+          "crew_id": 1,
+          "berth_min": 10,
+          "start_min": 2460,
+          "finish_min": 2520,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 1,
+          "status": "cycle scheduled",
+          "benefit_end_min": 3960
+        },
+        {
+          "crew_id": 2,
+          "berth_min": 13,
+          "start_min": 2460,
+          "finish_min": 2520,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 2,
+          "status": "cycle scheduled",
+          "benefit_end_min": 3960
+        },
+        {
+          "crew_id": 3,
+          "berth_min": 19,
+          "start_min": 2460,
+          "finish_min": 2520,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 1,
+          "status": "cycle scheduled",
+          "benefit_end_min": 3960
+        },
+        {
+          "crew_id": 4,
+          "berth_min": 22,
+          "start_min": 2460,
+          "finish_min": 2520,
+          "exposure_mSv": null,
+          "cancer_outcome": null,
+          "tissue_outcome": null,
+          "fit_for_duty": null,
+          "carrier": 2,
+          "status": "cycle scheduled",
+          "benefit_end_min": 3960
+        }
+      ]
+    }
+  ]
+}

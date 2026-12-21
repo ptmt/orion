@@ -23,9 +23,10 @@ These are fictional premises for Orion. The status column identifies where each 
 | [Direct converter](../mission_design.json) | Converts annihilation energy into directed exhaust at 0.85c | Selected, with 90% jet efficiency and 0.12 ppm onboard deposition |
 | [Nonmagnetic antimatter cartridges](r5-drive-gates.md) | Store and meter antimatter separately from shielding magnets | Selected, with an independent hardware and standby budget |
 | [Room-temperature superconducting windings](habitat-magnets.md) | Sustain multi-mega-ampere-turn currents around the crew compartment | Experimental layout only. Structural loads, quench protection and stored energy still matter |
-| [Universal cancer and radiation-repair cell therapy](cosmic-rays.md#biological-protection) | Cures every cancer and restores radiation-injured tissues during and after flight | Fictional medical capability. No dose reduction, safety credit or medical payload allowance assigned |
+| [Universal cancer and radiation-repair cell therapy](cosmic-rays.md#biological-protection) | Clears cancers, repairs tissue and temporarily increases tolerance to intense radiation | [Autonomous D4 rescue](medical-support.md) has a trial payload and outage schedule. Physical exposure is unchanged. |
 
-- [ ] **Plan medical support for four people.** Compare full availability, a treatment outage and complete loss. Allocate storage, consumables, monitoring, power, heat, staff time and backup equipment. Track cancer, tissue injury and crew performance separately from measured exposure.
+- [x] **[Plan medical support for four people](medical-support.md).** The 15-year trial budgets equipment, kits, monitoring, crew time, power and heat. It compares normal service, outages and permanent loss with all four crew unconscious. Treatment outcomes and measured exposure remain separate.
+- [ ] **Demonstrate autonomous rescue.** Retrieve all four crew without a conscious operator, move the D4 plugs and transfer each person into a repair berth. Repeat with one trunk blocked, reversed thrust, coast and a failed controller.
 
 ### First · mass, power and heat
 
