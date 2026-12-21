@@ -43,6 +43,21 @@ The trial assumes a telescoping link between two equal spherical robots. At 1.30
 
 Reversing the motion covers the same volume. This assumes a clear path between the pair and excludes coupling, braking loads, failed drives and traffic. Next, fit the door and handover mechanism, route independent supports and services, and test recovery under both thrust directions.
 
+## Recovery loads under thrust
+
+**Reject the single-anchor tow at the square turn.** The [six load cases](evidence/mission/robot-recovery.json) use the installation allowance of 90 kg per robot and the earlier exchange trial’s 200 N anchor allowance. Both robots move toward the lock, 1.30 m apart along the route. Test both signs of 0.10 g ship acceleration with travel acceleration of −0.10, 0 and +0.10 m/s². The force ranges below include all six combinations.
+
+| Position | Force at rescuer attachment |
+|---|---:|
+| Both on axial straight | 158.5–194.5 N |
+| Disabled robot 0.65 m before turn | 181.7–213.8 N |
+| 0.30 m before turn | 305.3–381.4 N |
+| 0.10 m before turn | 956.9–1,190.7 N |
+
+The rescuer has turned radially inward while the disabled robot still travels axially. Its passive rail supplies only a transverse reaction. For remaining axial distance *d*, the straight telescoping link must transmit axial force *F* and radial force *F* × (1.30 m − *d*) / *d*. The rescuer’s attachment reacts both components in addition to its own load. One thrust direction requires compression. Even an ideal link that can push and pull loses axial leverage as *d* approaches zero. The straight run alone leaves just 5.48 N in the worst case.
+
+**Next trial** — Fit a separately powered carriage to the disabled robot before releasing its brake. With each attachment moving one robot and the link unloaded, peak demand is 97.26 N per attachment on the straight segments. This assumes a stop at each change of direction. It excludes carriage mass, friction, shock, joint moments and any shared support failure. Check pickup, brake release, support independence and door transfer under load before crediting recovery.
+
 ## Reproduce
 
 ```sh
@@ -50,7 +65,8 @@ blender -b --python-exit-code 1 -P tools/probe_robot_routes.py
 python3 tools/draw_robot_routes.py
 blender -b --python-exit-code 1 -P tools/probe_robot_tow.py
 blender -b --python-exit-code 1 -P tools/render_robot_tow.py
-python3 -m unittest discover -s tools -p 'test_robot_routes.py'
+python3 tools/robot_recovery.py
+python3 -m unittest discover -s tools -p 'test_robot*.py'
 ```
 
 The static corridor study ran in Blender 4.3.2. The tow sweep and comparison render ran in Blender 5.2.2. The selected hardware, engine and mission remain unchanged.
