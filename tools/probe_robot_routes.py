@@ -150,7 +150,7 @@ def local_heads(locks, lower_radius, selected, tree):
             yield extra
 
 
-def main():
+def route_scene():
     report,q,parts = build(19.5)
     _,_,_,plumes,_,_,_ = network(q,19.5)
     prev = json.loads((OUT/"exterior-integration.json").read_text())
@@ -166,13 +166,10 @@ def main():
     tree = layout.tree(obstacles)
     for az in (0,180):
         assert not any(inside(layout.tree([p]),point(11.8,3.27,az)) for p in obstacles)
-    rows = [routing((tree,names),x,r) for x,r in product((19,22,26,28,30,32,34,36,38),
-                                                         (7.5,7.7,7.9,8.0,8.1,8.3,8.5))]
-    valid = [r for r in rows if r["single_fault_pass"]]
-    # Compare all stations, but prioritize next to the eight prior habitat
-    # sample targets at x=30. These two holds do not reach all eight targets.
-    selected = (max([r for r in valid if r["x_m"] == 30],
-                    key=lambda r:r["continuous_centerline_physical_radius_m"],default=None))
+    return report,prev,locks,obstacles,(tree,names)
+
+
+def service_heads(report,prev):
     historical = report["service_layout"]
     turn = prev["cameras"]["selected"]
     for h in historical["habitat"]["sensors"]:
@@ -180,6 +177,19 @@ def main():
         u,v = basis(turn["az_shift_deg"])
         p = Vector((x+turn["dx_m"],y*u.y+z*v.y,y*u.z+z*v.z))
         h.update(position=list(p),axis=list((30*X-p).normalized()))
+    return historical
+
+
+def main():
+    report,prev,locks,_,(tree,names) = route_scene()
+    rows = [routing((tree,names),x,r) for x,r in product((19,22,26,28,30,32,34,36,38),
+                                                         (7.5,7.7,7.9,8.0,8.1,8.3,8.5))]
+    valid = [r for r in rows if r["single_fault_pass"]]
+    # Compare all stations, but prioritize next to the eight prior habitat
+    # sample targets at x=30. These two holds do not reach all eight targets.
+    selected = (max([r for r in valid if r["x_m"] == 30],
+                    key=lambda r:r["continuous_centerline_physical_radius_m"],default=None))
+    historical = service_heads(report,prev)
     base_lock_views = lock_views(historical,locks,tree)
     candidate = None
     if selected:

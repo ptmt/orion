@@ -23,14 +23,34 @@ The existing service cameras, including the rotated habitat trial, give **zero**
 
 At the existing per-head assumptions, the eight local heads add **80 kg**, **0.20 kW** electrical and warm load, and **200 Mb/s** carried by each surviving service bus. This would leave an illustrative **1,670 Mb/s** of 5 Gb/s bus headroom before cabling and other additions. These are incremental assumptions, not a revision of the 86-camera flight and service budgets.
 
-**Next fit:** add mouth/capture hardware and a representative disabled-robot plus tow envelope. Test swept bends and two support/branch routings; if those fail, rework the path before making the reservation look like a real rail.
+## Tow through the bends
+
+**Carry 1.30 m along the route into the next trial.** It is the shortest tested spacing that keeps both guarded robots apart on all four lock-to-hold paths used by the single-blockage study. At 1.00 m the bodies still clear each other, but their guards overlap by 93 mm halfway around the first square turn.
+
+![Blender comparison of guarded robot pairs at the radial-to-axial turn](evidence/mission/robot-tow.png)
+
+The figure shows the exact gap at one pose. The [12 swept cases](evidence/mission/robot-tow.json) give conservative lower bounds over the whole motion. Values below are rounded down to millimetres.
+
+| Along-route spacing | Guard-to-guard margin | Clearance to hardware | Shadow margin |
+|---|---:|---:|---:|
+| 1.00 m | −153 mm | 57 mm | 612 mm |
+| 1.30 m | 59 mm | 56 mm | 612 mm |
+| 1.80 m | 412 mm | 56 mm | 611 mm |
+
+Two 100 mm thick side guides extend 550 mm from each closed lock face with a 1 m clear opening. They set the tightest hardware clearance. Both marks retain two views per bus. The sweep includes bounding cubes around the eight local heads and the original route obstacles. It stops with the nearer robot at the released centerline endpoint, 620 mm outside the face. The other robot remains farther out. Transferring both through the door still needs a handover mechanism.
+
+The trial assumes a telescoping link between two equal spherical robots. At 1.30 m spacing the center distance must shorten to 0.919 m at a square bend. The entire connecting chord sweeps a 0.40 m radius capsule. Both centers advance equally along the polygonal route, so every point interpolated between them moves at most the distance advanced. The probe deducts half the sampling interval along the chord and half the motion step from obstacle clearance, and a full motion step from pair separation. Both intervals are at most 60 mm. Shadow margins include the 150 mm screen allowance.
+
+Reversing the motion covers the same volume. This assumes a clear path between the pair and excludes coupling, braking loads, failed drives and traffic. Next, fit the door and handover mechanism, route independent supports and services, and test recovery under both thrust directions.
 
 ## Reproduce
 
 ```sh
 blender -b --python-exit-code 1 -P tools/probe_robot_routes.py
 python3 tools/draw_robot_routes.py
+blender -b --python-exit-code 1 -P tools/probe_robot_tow.py
+blender -b --python-exit-code 1 -P tools/render_robot_tow.py
 python3 -m unittest discover -s tools -p 'test_robot_routes.py'
 ```
 
-The check ran in Blender 4.3.2 and does not change the selected hardware, engine or mission. The figure is vector artwork drawn from the geometric study, not a Blender beauty render.
+The static corridor study ran in Blender 4.3.2. The tow sweep and comparison render ran in Blender 5.2.2. The selected hardware, engine and mission remain unchanged.

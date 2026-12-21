@@ -1,0 +1,222 @@
+{
+  "radius_m": 0.4,
+  "step_m": 0.06,
+  "lock_views": [
+    {
+      "point": [
+        11.800000190734863,
+        2.680000066757202,
+        0.0
+      ],
+      "by_bus": [
+        [
+          {
+            "head_index": 83,
+            "pixels": 75.29573238304512
+          },
+          {
+            "head_index": 84,
+            "pixels": 75.29573238304512
+          }
+        ],
+        [
+          {
+            "head_index": 85,
+            "pixels": 75.29576965505518
+          },
+          {
+            "head_index": 86,
+            "pixels": 75.29576965505518
+          }
+        ]
+      ]
+    },
+    {
+      "point": [
+        11.800000190734863,
+        -2.680000066757202,
+        3.282053617867809e-16
+      ],
+      "by_bus": [
+        [
+          {
+            "head_index": 87,
+            "pixels": 75.29573238304512
+          },
+          {
+            "head_index": 88,
+            "pixels": 75.29573238304512
+          }
+        ],
+        [
+          {
+            "head_index": 89,
+            "pixels": 75.29576965505518
+          },
+          {
+            "head_index": 90,
+            "pixels": 75.29576965505518
+          }
+        ]
+      ]
+    }
+  ],
+  "trials": [
+    {
+      "path": [
+        "feed-A",
+        "A-P"
+      ],
+      "spacing_m": 1.0,
+      "mesh_margin_m": 0.05706672472457247,
+      "shadow_margin_m": 0.6121425659923723,
+      "pair_margin_m": -0.1528862836307997,
+      "obstacle": "Guide 0/1",
+      "station_m": 0.029996532408673626,
+      "passes": false
+    },
+    {
+      "path": [
+        "feed-A",
+        "Q-A"
+      ],
+      "spacing_m": 1.0,
+      "mesh_margin_m": 0.05706672472457247,
+      "shadow_margin_m": 0.6121425659923723,
+      "pair_margin_m": -0.1528862836307997,
+      "obstacle": "Guide 0/1",
+      "station_m": 0.029996532408673626,
+      "passes": false
+    },
+    {
+      "path": [
+        "feed-B",
+        "B-Q"
+      ],
+      "spacing_m": 1.0,
+      "mesh_margin_m": 0.05706672472457247,
+      "shadow_margin_m": 0.6121425659923723,
+      "pair_margin_m": -0.1528862836307997,
+      "obstacle": "Guide 180/-1",
+      "station_m": 0.029996532408673626,
+      "passes": false
+    },
+    {
+      "path": [
+        "feed-B",
+        "P-B"
+      ],
+      "spacing_m": 1.0,
+      "mesh_margin_m": 0.05706672472457247,
+      "shadow_margin_m": 0.6121425659923723,
+      "pair_margin_m": -0.1528862836307997,
+      "obstacle": "Guide 180/-1",
+      "station_m": 0.029996532408673626,
+      "passes": false
+    },
+    {
+      "path": [
+        "feed-A",
+        "A-P"
+      ],
+      "spacing_m": 1.3,
+      "mesh_margin_m": 0.05696661804915454,
+      "shadow_margin_m": 0.6121305578498908,
+      "pair_margin_m": 0.05917514963114934,
+      "obstacle": "Guide 0/1",
+      "station_m": 0.029996501991205855,
+      "passes": true
+    },
+    {
+      "path": [
+        "feed-A",
+        "Q-A"
+      ],
+      "spacing_m": 1.3,
+      "mesh_margin_m": 0.05696661804915454,
+      "shadow_margin_m": 0.6121305578498908,
+      "pair_margin_m": 0.05917514963114934,
+      "obstacle": "Guide 0/1",
+      "station_m": 0.029996501991205855,
+      "passes": true
+    },
+    {
+      "path": [
+        "feed-B",
+        "B-Q"
+      ],
+      "spacing_m": 1.3,
+      "mesh_margin_m": 0.05696661804915454,
+      "shadow_margin_m": 0.6121305578498908,
+      "pair_margin_m": 0.05917514963114934,
+      "obstacle": "Guide 180/-1",
+      "station_m": 0.029996501991205855,
+      "passes": true
+    },
+    {
+      "path": [
+        "feed-B",
+        "P-B"
+      ],
+      "spacing_m": 1.3,
+      "mesh_margin_m": 0.05696661804915454,
+      "shadow_margin_m": 0.6121305578498908,
+      "pair_margin_m": 0.05917514963114934,
+      "obstacle": "Guide 180/-1",
+      "station_m": 0.029996501991205855,
+      "passes": true
+    },
+    {
+      "path": [
+        "feed-A",
+        "A-P"
+      ],
+      "spacing_m": 1.8,
+      "mesh_margin_m": 0.05663965717300912,
+      "shadow_margin_m": 0.6118116648543377,
+      "pair_margin_m": 0.41250122814611534,
+      "obstacle": "Guide 0/1",
+      "station_m": 0.029978658603180313,
+      "passes": true
+    },
+    {
+      "path": [
+        "feed-A",
+        "Q-A"
+      ],
+      "spacing_m": 1.8,
+      "mesh_margin_m": 0.05663965717300912,
+      "shadow_margin_m": 0.6118116648543377,
+      "pair_margin_m": 0.41250122814611534,
+      "obstacle": "Guide 0/1",
+      "station_m": 0.029978658603180313,
+      "passes": true
+    },
+    {
+      "path": [
+        "feed-B",
+        "B-Q"
+      ],
+      "spacing_m": 1.8,
+      "mesh_margin_m": 0.05663965717300912,
+      "shadow_margin_m": 0.6118116648543377,
+      "pair_margin_m": 0.41250122814611534,
+      "obstacle": "Guide 180/-1",
+      "station_m": 0.029978658603180313,
+      "passes": true
+    },
+    {
+      "path": [
+        "feed-B",
+        "P-B"
+      ],
+      "spacing_m": 1.8,
+      "mesh_margin_m": 0.05663965717300912,
+      "shadow_margin_m": 0.6118116648543377,
+      "pair_margin_m": 0.41250122814611534,
+      "obstacle": "Guide 180/-1",
+      "station_m": 0.029978658603180313,
+      "passes": true
+    }
+  ]
+}
