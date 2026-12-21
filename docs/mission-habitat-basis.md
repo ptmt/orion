@@ -37,3 +37,26 @@ The old **Ø16 m × 100 m** [prototype](r5-separated-bays.md) is a control with 
 | Service and stores | Accessible life-support racks, workshop, daily lockers, bulk food and spares, and segregated waste; reserve room to remove a rack, not just stand in front of it |
 
 Start with transverse decks: under aft thrust, apparent down is toward the stern. Keep a continuous axial passage with handholds and restraints for coast; keep exits and racks usable independently of the final braking attitude. Don't cut detailed rooms until the pressure boundaries, circulation and service clearances are visible. First interior deliverables: one labeled cutaway with four human scale references, one eye-level frame from the galley toward its vertical passage, and one frame at the flight station where the nose shield blocks any direct forward view. Keep the wide-orbit exterior and the interior on the same habitat dimensions.
+
+## Reversible interiors
+
+Use this layout for detailed interior design on all six H2 decks. The [selected mission](../mission_design.json) spends [5.32 years accelerating, 2.38 years coasting and 5.32 years braking](mission-study.md#flight-and-failure-results). The bow stays forward. Apparent down changes from aft (+X) to noseward (−X) across the weightless coast. Deck numbers stay fixed.
+
+Keep 2.80 m clear between structural faces before fittings. Both faces need walking surfaces, flush load-rated mounts, recessed lights, ventilation and protected utility connections. Keep controls, restraints and handholds reachable in all three phases. Guard trunk openings against falls in either direction. A ceiling fitting must also work as a floor fitting or move before braking.
+
+| Deck | Keep available in every orientation | Move or turn during coast |
+|---|---|---|
+| D1 | Flight computers, communication links, emergency controls | Seats, work surfaces and operator displays, one station at a time |
+| D2 | Privacy screens, retained storage and ventilation | Restrained bunk, task light, desk and personal controls |
+| D3 | Sealed food stores and galley services | Table, seats and preparation surfaces |
+| D4 | Water jacket, plugs, four restrained repair berths and autonomous retrieval from either trunk | No changeover required for emergency care |
+| D5 | Waste collection, sanitation, water recovery and isolation valves | Exercise stations and adjustable user supports |
+| D6 | Process racks, life support, distribution and isolation controls | Operator stations and workbench |
+
+### Changeover and acceptance
+
+Work one room at a time in coast. Secure loose articles, isolate the module’s utilities and engage a captive robot grip before releasing its mounts. Move one module at a time. Engage and verify the opposite latches before releasing the grip. Reconnect and test services. Load-test each installation for braking and record the mass shift and new attachment loads in the ship ledger.
+
+For each room deliver departure and braking layouts, the swept volume of the load and handling robot, and a recoverable intermediate pose. Check the largest occupant, closed screens, blocked access, power loss and a failed latch. Demonstrate a way to park or retrieve a stalled module without blocking a trunk. Preserve crew escape, fire response, ventilation, sanitation, emergency controls and [unattended medical rescue](medical-support.md) even if all four people lose consciousness during changeover. Keep rescue resources independent of a furniture move.
+
+The paired surfaces and changeover procedure are design requirements. Existing departure renders establish only one orientation. Weigh actuators, catches, duplicate connections and reinforcement before assigning a mass allowance.

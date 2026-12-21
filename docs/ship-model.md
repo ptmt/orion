@@ -1,5 +1,7 @@
 # Orion ship model
 
+**Detailed interior design follows the [reversible interior requirements](mission-habitat-basis.md#reversible-interiors).** Show both walking surfaces and the changeover during coast. Keep essential services available throughout.
+
 [Edit the inputs](../ship_model.json) · [Run the solver](../tools/ship_model.py) · [Measured hull inputs](evidence/split-frame/inputs.json) · [Regression tests](../tools/test_ship_model.py)
 
 **How much hardware can we add before Orion can no longer stop?** The Ø19 × 115 m control has **10.19 t** of additional fixed mass available. This is a shared allowance for everything missing from the dry mass estimate. A heavier drive raises the working fluid and energy inventory, which in turn raises the required thrust and drive mass. The solver closes this loop before checking each limit.

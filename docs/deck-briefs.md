@@ -1,5 +1,7 @@
 # Orion interior · a cabin, a shared meal and a medical watch
 
+**Detailed interior design follows the [reversible interior requirements](mission-habitat-basis.md#reversible-interiors).** Show both walking surfaces and the changeover during coast. Keep essential services available throughout.
+
 These three rooms sit one above another during departure. Start in a private cabin on D2. Go one level aft for dinner and one more for the shelter. Going to medical should be possible without crossing a dining table, clearing a workstation or asking someone to move their personal belongings.
 
 [Jump to the five rendered views](#blender-review) · [Six-deck plan](evidence/habitat-h2/plans.png) · [H2 dimensions, access and radiation calculations](habitat-h2.md)

@@ -4,5 +4,13 @@
   "jet_efficiency": 0.90,
   "deposition_ppm_of_jet": 0.12,
   "nose_diameter_m": 19.5,
-  "trapped_cells": 2
+  "trapped_cells": 2,
+  "interior": {
+    "design_basis": "docs/mission-habitat-basis.md#reversible-interiors",
+    "departure_down": "+X",
+    "coast_down": null,
+    "braking_down": "-X",
+    "changeover": "robot-assisted, one room at a time during coast",
+    "clear_height_m": 2.8
+  }
 }
