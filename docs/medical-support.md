@@ -45,8 +45,33 @@ The trial adds **737 kg and 2.882 m³**, with 0.55 kW standby and 6.90 kW peak e
 
 Charging all peak loads alongside the 48-camera ship’s repair load gives 52.16 kW electrical demand, leaving **2.84 kW** on the 55 kW emergency feed. Warm rejection reaches 55.21 kW. The static solver retains 1,409 m³ of working-fluid margin. The trial adds the entire package to retained mass with no credit against deck allowances. The baseline flight configuration stays unchanged.
 
-## Next demonstration
+## D4 transfer geometry
 
-The [D4 access test](habitat-h2.md#two-ways-into-medical) cleared a 0.80 m wide box only with gates and plugs removed. A 0.95 m box failed. Fit the loaded carrier, test retrieval from cabins and workstations, move each 360 kg water plug, and demonstrate upper and lower berth handoffs with one trunk closed under both thrust directions and in coast. Test common power loss and controller failure before depending on automatic recovery.
+[Animated Blender assembly](../models/deck-briefs/Orion-D4-rescue.blend) · [Clearance results](evidence/deck-briefs/rescue.json) · [Blender probe](../tools/rescue_d4.py)
+
+**Either trunk reaches all four berths in the furnished D4 model.** The trial starts with a person already secured inside a rigid pod. The two example transfers in the animation run in sequence. Frame 45 shows the entries open, frame 131 shows the lower berth handoff, frame 251 shows the upper handoff and frame 330 shows the plugs closed again. Playback time is illustrative.
+
+| Gates and water plugs closed | Gates lowered and plugs parked |
+|---|---|
+| ![Both gates and the two 360 kg water plugs blocking entry](evidence/deck-briefs/rescue-closed.png) | ![Gates stacked below the openings and plugs parked toward the spine](evidence/deck-briefs/rescue-open.png) |
+
+The [earlier access check](habitat-h2.md#two-ways-into-medical) removed the gates and plugs. Here the original 1.24 m gate bars would overlap the trunk posts during retraction. The trial shortens them to 1.10 m and stacks them below the opening. Each powered slide pulls the complete plug assembly 335 mm toward the trunk and shifts it 960 mm toward the spine. Both closed entries obstruct the pod as expected. The rail and motor boxes reserve space. Drive linkages, seals, gate guides and load paths still need design.
+
+![D4 cutaway with one carrier inserting a pod at upper left and the first pod already at lower right](evidence/deck-briefs/rescue.png)
+
+The 1.84 × 0.68 × 0.16 m carrier moves a 1.80 × 0.40 × 0.60 m pod down the trunk in ship XYZ. In the aisle the pod turns 90°, moves to the berth height and extends 1 m into the berth. The drive stays outside. The berth positions leave the pod suspended above the existing bedding. A positive docking latch must support it before the carrier releases.
+
+The probe sweeps bounding boxes along each straight segment and encloses the full turn in a box spanning the pod’s diagonal. For each trunk it keeps the opposite entry closed and adds each delivered pod as an obstacle for later deliveries. All eight paths clear. The check uses nominal dimensions without a motion allowance. A 1.80 m external length also leaves the usable patient size unresolved.
+
+### Next demonstration
+
+Fit the patient and restraints, retrieve someone from a cabin and a workstation, and verify loaded docking and release at every berth. Repeat under both thrust directions and in coast with one controller disabled. Check power loss, plug seals and crew monitoring throughout. The geometric result alone cannot verify the 22-minute schedule.
+
+Regenerate the Blender evidence from the repository root with Blender 5.2.
+
+```sh
+blender -b models/deck-briefs/Orion-D2-D4.blend --python-exit-code 1 -P tools/rescue_d4.py
+python3 -m unittest discover -s tools -p 'test_deck_details.py'
+```
 
 Run `python3 tools/medical_support.py` to regenerate the report and `python3 -m unittest discover -s tools -p 'test_medical_support.py'` to check the assumptions.

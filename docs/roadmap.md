@@ -26,7 +26,9 @@ These are fictional premises for Orion. The status column identifies where each 
 | [Universal cancer and radiation-repair cell therapy](cosmic-rays.md#biological-protection) | Clears cancers, repairs tissue and temporarily increases tolerance to intense radiation | [Autonomous D4 rescue](medical-support.md) has a trial payload and outage schedule. Physical exposure is unchanged. |
 
 - [x] **[Plan medical support for four people](medical-support.md).** The 15-year trial budgets equipment, kits, monitoring, crew time, power and heat. It compares normal service, outages and permanent loss with all four crew unconscious. Treatment outcomes and measured exposure remain separate.
-- [ ] **Demonstrate autonomous rescue.** Retrieve all four crew without a conscious operator, move the D4 plugs and transfer each person into a repair berth. Repeat with one trunk blocked, reversed thrust, coast and a failed controller.
+- [x] **[Check D4 rescue geometry in Blender](medical-support.md#d4-transfer-geometry).** Two retracting gates and sliding water plugs clear the carrier. Each trunk reaches all four berth positions with the other entry closed.
+- [ ] **Demonstrate autonomous rescue under load.** Retrieve all four crew from cabins and workstations without a conscious operator. Verify patient fit, powered docking, release and plug sealing with one trunk blocked. Repeat under both thrust directions, in coast and with a failed controller.
+
 
 ### First · mass, power and heat
 

@@ -28,3 +28,19 @@ class DeckDetails(unittest.TestCase):
                 self.assertFalse(opened)
             else:
                 self.assertIn("Jacket wall",opened)
+
+    def test_rescue_entries_and_berths(self):
+        data = json.loads((EVIDENCE/"rescue.json").read_text())
+        self.assertEqual(len(data["drives"]), 4)
+        self.assertTrue(all(not drive["hits"] for drive in data["drives"]))
+        self.assertEqual({row["side"] for row in data["entries"]}, {-1, 1})
+        for row in data["entries"]:
+            self.assertFalse(row["motion_hits"])
+            for part in ("Closed plug", "Gate proxy"):
+                self.assertTrue(any(hit.startswith(part) for hit in row["closed_hits"]))
+        self.assertCountEqual(
+            [(r["source"], r["target"], r["height_m"]) for r in data["transfers"]],
+            [(s, t, h) for s in (-1, 1) for t in (-1, 1) for h in (1.075, 2.235)],
+        )
+        for row in data["transfers"]:
+            self.assertFalse(row["hits"], row)

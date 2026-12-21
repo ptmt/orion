@@ -1,0 +1,153 @@
+{
+  "pod_xyz_m": [
+    1.8,
+    0.4,
+    0.6
+  ],
+  "sled_xyz_m": [
+    1.84,
+    0.68,
+    0.16
+  ],
+  "drives": [
+    {
+      "name": "Slide rail",
+      "position": [
+        29.79,
+        -1.72,
+        0.97
+      ],
+      "size": [
+        0.06,
+        1.94,
+        0.08
+      ],
+      "hits": []
+    },
+    {
+      "name": "Plug motor",
+      "position": [
+        29.79,
+        -1.22,
+        1.055
+      ],
+      "size": [
+        0.14,
+        0.32,
+        0.08
+      ],
+      "hits": []
+    },
+    {
+      "name": "Slide rail",
+      "position": [
+        29.79,
+        1.72,
+        0.97
+      ],
+      "size": [
+        0.06,
+        1.94,
+        0.08
+      ],
+      "hits": []
+    },
+    {
+      "name": "Plug motor",
+      "position": [
+        29.79,
+        1.22,
+        1.055
+      ],
+      "size": [
+        0.14,
+        0.32,
+        0.08
+      ],
+      "hits": []
+    }
+  ],
+  "entries": [
+    {
+      "side": -1,
+      "motion_hits": [],
+      "closed_hits": [
+        "Closed plug.001",
+        "Gate proxy.022",
+        "Gate proxy.023",
+        "LATCHED.001",
+        "Plug catch.002",
+        "Plug catch.003",
+        "Plug centre.001",
+        "Plug status.001"
+      ]
+    },
+    {
+      "side": 1,
+      "motion_hits": [],
+      "closed_hits": [
+        "Closed plug",
+        "Gate proxy.019",
+        "Gate proxy.020",
+        "LATCHED",
+        "Plug catch",
+        "Plug catch.001",
+        "Plug centre",
+        "Plug status"
+      ]
+    }
+  ],
+  "transfers": [
+    {
+      "source": -1,
+      "target": -1,
+      "height_m": 1.075,
+      "hits": {}
+    },
+    {
+      "source": -1,
+      "target": -1,
+      "height_m": 2.235,
+      "hits": {}
+    },
+    {
+      "source": -1,
+      "target": 1,
+      "height_m": 1.075,
+      "hits": {}
+    },
+    {
+      "source": -1,
+      "target": 1,
+      "height_m": 2.235,
+      "hits": {}
+    },
+    {
+      "source": 1,
+      "target": -1,
+      "height_m": 1.075,
+      "hits": {}
+    },
+    {
+      "source": 1,
+      "target": -1,
+      "height_m": 2.235,
+      "hits": {}
+    },
+    {
+      "source": 1,
+      "target": 1,
+      "height_m": 1.075,
+      "hits": {}
+    },
+    {
+      "source": 1,
+      "target": 1,
+      "height_m": 2.235,
+      "hits": {}
+    }
+  ],
+  "gate_span_m": 1.1,
+  "plug_pull_m": 0.335,
+  "plug_slide_m": 0.96
+}
