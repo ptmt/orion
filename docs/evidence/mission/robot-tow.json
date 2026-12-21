@@ -1,0 +1,371 @@
+{
+  "base": "1de66ae46d26f0e39acf0b61cc0fc3a882965462",
+  "scope": "maintenance-only fictional exterior fit",
+  "center_separation_m": 0.7,
+  "body_radius_m": 0.3,
+  "guard_each_m": 0.1,
+  "coupler_radius_m": 0.05,
+  "sampled_tows": {
+    "feed-A/A-P/0.03": {
+      "poses": 1162,
+      "body_gap_m": 0.12985018491744993,
+      "body_limiter": "barrel 0 1",
+      "coupler_gap_m": 0.3660552422205607,
+      "coupler_limiter": "barrel 0 1",
+      "shadow_gap_m": 0.6711275793065002
+    },
+    "feed-A/A-P/0.015": {
+      "poses": 2324,
+      "body_gap_m": 0.12985018491744993,
+      "body_limiter": "barrel 0 1",
+      "coupler_gap_m": 0.3727878263656129,
+      "coupler_limiter": "barrel 0 1",
+      "shadow_gap_m": 0.6711275793065002
+    },
+    "feed-A/A-P/park": {
+      "poses": 2431,
+      "body_gap_m": 0.12985018491744993,
+      "body_limiter": "barrel 0 1",
+      "coupler_gap_m": 0.3727878263656129,
+      "coupler_limiter": "barrel 0 1",
+      "shadow_gap_m": 0.6431996695043104
+    },
+    "feed-A/Q-A/0.03": {
+      "poses": 1162,
+      "body_gap_m": 0.12985018491744993,
+      "body_limiter": "barrel 11 1",
+      "coupler_gap_m": 0.3660552422205607,
+      "coupler_limiter": "barrel 11 1",
+      "shadow_gap_m": 0.6711275793065002
+    },
+    "feed-A/Q-A/0.015": {
+      "poses": 2324,
+      "body_gap_m": 0.12985018491744993,
+      "body_limiter": "barrel 11 1",
+      "coupler_gap_m": 0.3727878263656129,
+      "coupler_limiter": "barrel 11 1",
+      "shadow_gap_m": 0.6711275793065002
+    },
+    "feed-A/Q-A/park": {
+      "poses": 2431,
+      "body_gap_m": 0.12985018491744993,
+      "body_limiter": "barrel 11 1",
+      "coupler_gap_m": 0.3727878263656129,
+      "coupler_limiter": "barrel 11 1",
+      "shadow_gap_m": 0.6431996695043104
+    },
+    "feed-B/B-Q/0.03": {
+      "poses": 1162,
+      "body_gap_m": 0.12985018491744993,
+      "body_limiter": "barrel 6 1",
+      "coupler_gap_m": 0.3660552422205607,
+      "coupler_limiter": "barrel 6 1",
+      "shadow_gap_m": 0.6711275793065002
+    },
+    "feed-B/B-Q/0.015": {
+      "poses": 2324,
+      "body_gap_m": 0.12985018491744993,
+      "body_limiter": "barrel 6 1",
+      "coupler_gap_m": 0.3727878263656129,
+      "coupler_limiter": "barrel 6 1",
+      "shadow_gap_m": 0.6711275793065002
+    },
+    "feed-B/B-Q/park": {
+      "poses": 2431,
+      "body_gap_m": 0.12985018491744993,
+      "body_limiter": "barrel 6 1",
+      "coupler_gap_m": 0.3727878263656129,
+      "coupler_limiter": "barrel 6 1",
+      "shadow_gap_m": 0.6431996695043104
+    },
+    "feed-B/P-B/0.03": {
+      "poses": 1162,
+      "body_gap_m": 0.12985018491744993,
+      "body_limiter": "barrel 5 1",
+      "coupler_gap_m": 0.3660552422205607,
+      "coupler_limiter": "barrel 5 1",
+      "shadow_gap_m": 0.6711275793065002
+    },
+    "feed-B/P-B/0.015": {
+      "poses": 2324,
+      "body_gap_m": 0.12985018491744993,
+      "body_limiter": "barrel 5 1",
+      "coupler_gap_m": 0.3727878263656129,
+      "coupler_limiter": "barrel 5 1",
+      "shadow_gap_m": 0.6711275793065002
+    },
+    "feed-B/P-B/park": {
+      "poses": 2431,
+      "body_gap_m": 0.12985018491744993,
+      "body_limiter": "barrel 5 1",
+      "coupler_gap_m": 0.3727878263656129,
+      "coupler_limiter": "barrel 5 1",
+      "shadow_gap_m": 0.6431996695043104
+    }
+  },
+  "parking": [
+    {
+      "hold": "P",
+      "offset_m": 0,
+      "park_position": [
+        30.0,
+        4.898587410340671e-16,
+        8.0
+      ],
+      "route_gap_m": -0.8,
+      "blocked": [
+        "A-P",
+        "P-B"
+      ],
+      "holds": {
+        "P": null,
+        "Q": [
+          "feed-A",
+          "Q-A"
+        ]
+      },
+      "spur_body_gap_m": null,
+      "spur_limiter": null
+    },
+    {
+      "hold": "P",
+      "offset_m": 0.6,
+      "park_position": [
+        30.600000381469727,
+        4.898587410340671e-16,
+        8.0
+      ],
+      "route_gap_m": -0.19999961555016443,
+      "blocked": [
+        "A-P",
+        "P-B"
+      ],
+      "holds": {
+        "P": null,
+        "Q": [
+          "feed-A",
+          "Q-A"
+        ]
+      },
+      "spur_body_gap_m": 0.5427270454439307,
+      "spur_limiter": "Warm panel"
+    },
+    {
+      "hold": "P",
+      "offset_m": 0.85,
+      "park_position": [
+        30.850000381469727,
+        4.898587410340671e-16,
+        8.0
+      ],
+      "route_gap_m": 0.050000366042563194,
+      "blocked": [],
+      "holds": {
+        "P": [
+          "feed-A",
+          "A-P"
+        ],
+        "Q": [
+          "feed-A",
+          "Q-A"
+        ]
+      },
+      "spur_body_gap_m": 0.5416664446568983,
+      "spur_limiter": "Warm panel"
+    },
+    {
+      "hold": "P",
+      "offset_m": 1.0,
+      "park_position": [
+        31.0,
+        4.898587410340671e-16,
+        8.0
+      ],
+      "route_gap_m": 0.19999999999999996,
+      "blocked": [],
+      "holds": {
+        "P": [
+          "feed-A",
+          "A-P"
+        ],
+        "Q": [
+          "feed-A",
+          "Q-A"
+        ]
+      },
+      "spur_body_gap_m": 0.5405880254857681,
+      "spur_limiter": "Warm panel"
+    },
+    {
+      "hold": "P",
+      "offset_m": 1.6,
+      "park_position": [
+        31.600000381469727,
+        4.898587410340671e-16,
+        8.0
+      ],
+      "route_gap_m": 0.8000003546475971,
+      "blocked": [],
+      "holds": {
+        "P": [
+          "feed-A",
+          "A-P"
+        ],
+        "Q": [
+          "feed-A",
+          "Q-A"
+        ]
+      },
+      "spur_body_gap_m": 0.5403701539944726,
+      "spur_limiter": "Warm panel"
+    },
+    {
+      "hold": "Q",
+      "offset_m": 0,
+      "park_position": [
+        30.0,
+        -1.469576117223083e-15,
+        -8.0
+      ],
+      "route_gap_m": -0.8,
+      "blocked": [
+        "B-Q",
+        "Q-A"
+      ],
+      "holds": {
+        "P": [
+          "feed-A",
+          "A-P"
+        ],
+        "Q": null
+      },
+      "spur_body_gap_m": null,
+      "spur_limiter": null
+    },
+    {
+      "hold": "Q",
+      "offset_m": 0.6,
+      "park_position": [
+        30.600000381469727,
+        -1.469576117223083e-15,
+        -8.0
+      ],
+      "route_gap_m": -0.19999961555016443,
+      "blocked": [
+        "B-Q",
+        "Q-A"
+      ],
+      "holds": {
+        "P": [
+          "feed-A",
+          "A-P"
+        ],
+        "Q": null
+      },
+      "spur_body_gap_m": 0.5427270454439307,
+      "spur_limiter": "Warm panel"
+    },
+    {
+      "hold": "Q",
+      "offset_m": 0.85,
+      "park_position": [
+        30.850000381469727,
+        -1.469576117223083e-15,
+        -8.0
+      ],
+      "route_gap_m": 0.050000366042563194,
+      "blocked": [],
+      "holds": {
+        "P": [
+          "feed-A",
+          "A-P"
+        ],
+        "Q": [
+          "feed-A",
+          "Q-A"
+        ]
+      },
+      "spur_body_gap_m": 0.5416664446568983,
+      "spur_limiter": "Warm panel"
+    },
+    {
+      "hold": "Q",
+      "offset_m": 1.0,
+      "park_position": [
+        31.0,
+        -1.469576117223083e-15,
+        -8.0
+      ],
+      "route_gap_m": 0.19999999999999996,
+      "blocked": [],
+      "holds": {
+        "P": [
+          "feed-A",
+          "A-P"
+        ],
+        "Q": [
+          "feed-A",
+          "Q-A"
+        ]
+      },
+      "spur_body_gap_m": 0.5405880254857681,
+      "spur_limiter": "Warm panel"
+    },
+    {
+      "hold": "Q",
+      "offset_m": 1.6,
+      "park_position": [
+        31.600000381469727,
+        -1.469576117223083e-15,
+        -8.0
+      ],
+      "route_gap_m": 0.8000003546475971,
+      "blocked": [],
+      "holds": {
+        "P": [
+          "feed-A",
+          "A-P"
+        ],
+        "Q": [
+          "feed-A",
+          "Q-A"
+        ]
+      },
+      "spur_body_gap_m": 0.5403701539944726,
+      "spur_limiter": "Warm panel"
+    }
+  ],
+  "straight_tandem_parking": [
+    {
+      "hold": "P",
+      "lead_offset_m": 1.0,
+      "trail_offset_m": 0.30000000000000004,
+      "clear_to_ring_m": -0.5
+    },
+    {
+      "hold": "P",
+      "lead_offset_m": 1.6,
+      "trail_offset_m": 0.9000000000000001,
+      "clear_to_ring_m": 0.10000000000000009
+    },
+    {
+      "hold": "Q",
+      "lead_offset_m": 1.0,
+      "trail_offset_m": 0.30000000000000004,
+      "clear_to_ring_m": -0.5
+    },
+    {
+      "hold": "Q",
+      "lead_offset_m": 1.6,
+      "trail_offset_m": 0.9000000000000001,
+      "clear_to_ring_m": 0.10000000000000009
+    }
+  ],
+  "mouth": {
+    "aperture_m": 0.84,
+    "diametral_gap_m": 0.039999999999999925,
+    "pocket_end_reserve_m": 0.040000000000000036,
+    "straight_tandem_depth_required_m": 1.5,
+    "depth_deficit_m": 0.30000000000000004
+  }
+}

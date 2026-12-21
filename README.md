@@ -57,6 +57,8 @@ Four crew live on transverse decks in the Ø12 × 22 m habitat. The 0.45c compar
 
 ### Structure and exterior
 
+[Static service access and tow study](docs/robot-tow.md): trial near-axis locks, a protected exterior route and off-ring recovery parking. These are geometry studies, not additions to the current hero Blender scene.
+
 **Structural study.** The [frame and backlog review](docs/r5-frame-audit.md) compares 60 frame and hull combinations. Charging a trial braced frame and reverse disk leaves the Ø17 × 115 m layout 232 m³ short for one trapped cell. A separate Ø19 × 115 m trial recovers 44.6 m³ under ideal assumptions. Neither clears a shared-slot failure or establishes structural integrity.
 
 **Inputs for the next layout:** [mission and habitat design basis](docs/mission-habitat-basis.md). Hold four crew, 0.10 g, 0.50c and the Ø12 m × 22 m habitat envelope; solve the shield, hull and frame around them. The earlier film exterior below uses the enlarged habitat; the older 100 m study remains a compact-habitat control.

@@ -23,7 +23,7 @@ The existing service cameras, including the rotated habitat trial, give **zero**
 
 At the existing per-head assumptions, the eight local heads add **80 kg**, **0.20 kW** electrical and warm load, and **200 Mb/s** carried by each surviving service bus. This would leave an illustrative **1,670 Mb/s** of 5 Gb/s bus headroom before cabling and other additions. These are incremental assumptions, not a revision of the 86-camera flight and service budgets.
 
-**Next fit:** add mouth/capture hardware and a representative disabled-robot plus tow envelope. Test swept bends and two support/branch routings; if those fail, rework the path before making the reservation look like a real rail.
+**Follow-up:** the [tandem fit and parking trial](robot-tow.md) keeps the route, adds off-ring recovery space, and rejects closing the nominal bay around an aligned pair. Fit actual capture hardware and independently routed supports before detailing rails.
 
 ## Reproduce
 
