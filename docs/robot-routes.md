@@ -41,7 +41,7 @@ Two 100 mm thick side guides extend 550 mm from each closed lock face with a 1 m
 
 The trial assumes a telescoping link between two equal spherical robots. At 1.30 m spacing the center distance must shorten to 0.919 m at a square bend. The entire connecting chord sweeps a 0.40 m radius capsule. Both centers advance equally along the polygonal route, so every point interpolated between them moves at most the distance advanced. The probe deducts half the sampling interval along the chord and half the motion step from obstacle clearance, and a full motion step from pair separation. Both intervals are at most 60 mm. Shadow margins include the 150 mm screen allowance.
 
-Reversing the motion covers the same volume. This assumes a clear path between the pair and excludes coupling, braking loads, failed drives and traffic. Next, fit the door and handover mechanism, route independent supports and services, and test recovery under both thrust directions.
+Reversing the motion covers the same volume. This assumes a clear path between the pair and excludes coupling, braking loads, failed drives and traffic. The [parking trial](robot-parking.md) reserves a 2.20 m aft spur at P and Q for this pair and finds the present lock bay too shallow for two robots. Next, fit the door and handover mechanism, route independent supports and services, and test recovery under both thrust directions.
 
 ## Recovery loads under thrust
 
@@ -65,6 +65,7 @@ blender -b --python-exit-code 1 -P tools/probe_robot_routes.py
 python3 tools/draw_robot_routes.py
 blender -b --python-exit-code 1 -P tools/probe_robot_tow.py
 blender -b --python-exit-code 1 -P tools/render_robot_tow.py
+blender -b --python-exit-code 1 -P tools/probe_robot_parking.py
 python3 tools/robot_recovery.py
 python3 -m unittest discover -s tools -p 'test_robot*.py'
 ```
