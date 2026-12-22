@@ -1,0 +1,534 @@
+{
+  "hardware": {
+    "installed_m": 903.697299195378,
+    "longest_m": 113.41173756296733,
+    "pipe_t": 8.473992846960844,
+    "fluid_t": 10.348332862226043,
+    "jacket_t": 5.422183795172268,
+    "mass_t": 24.244509504359154
+  },
+  "baseline": {
+    "departure": {
+      "capacity_MW": 166.3516944297316,
+      "load_MW": 74.56224574272224,
+      "peak_K": 1063.6929727656027,
+      "tip_K": 1022.7817045823103,
+      "peak_cd_m2": 9.914213918300652,
+      "wien_um": 2.72425415434098
+    },
+    "coast": {
+      "capacity_MW": 161.92573172145373,
+      "load_MW": 5.101988300741596,
+      "peak_K": 547.7082086240515,
+      "tip_K": 526.6425082923572,
+      "peak_cd_m2": 1.8204968119717873e-08,
+      "wien_um": 5.290718587694269
+    },
+    "brake": {
+      "capacity_MW": 159.9480316853082,
+      "load_MW": 42.59680374840596,
+      "peak_K": 933.8838833385108,
+      "tip_K": 897.9652724408758,
+      "peak_cd_m2": 0.46068355201640576,
+      "wien_um": 3.1029232345683675
+    },
+    "bank": {
+      "capacity_MW": 75.94406766505736,
+      "load_MW": 42.59680374840597,
+      "peak_K": 1125.030099428744,
+      "tip_K": 1081.759710989177,
+      "peak_cd_m2": 33.39797713051984,
+      "wien_um": 2.5757266418662037
+    },
+    "damaged": {
+      "capacity_MW": 56.92382106618235,
+      "load_MW": 42.59680374840597,
+      "peak_K": 1209.1052150779499,
+      "tip_K": 1162.6011683441825,
+      "peak_cd_m2": 145.68401665346474,
+      "wien_um": 2.396623522803335
+    }
+  },
+  "base": {
+    "fluid_margin_m3": 1373.3428362084544,
+    "fins": {
+      "departure": {
+        "capacity_MW": 166.3516944297316,
+        "load_MW": 76.5250273983246,
+        "peak_K": 1070.6250942158467,
+        "tip_K": 1029.4472059767759,
+        "peak_cd_m2": 11.44876728481645,
+        "wien_um": 2.706615056620171
+      },
+      "coast": {
+        "capacity_MW": 161.92573172145373,
+        "load_MW": 5.101988300741596,
+        "peak_K": 547.7082086240515,
+        "tip_K": 526.6425082923572,
+        "peak_cd_m2": 1.8204968119717873e-08,
+        "wien_um": 5.290718587694269
+      },
+      "brake": {
+        "capacity_MW": 159.9480316853082,
+        "load_MW": 43.654764645946,
+        "peak_K": 939.6292770232089,
+        "tip_K": 903.4896894453932,
+        "peak_cd_m2": 0.5367710195342784,
+        "wien_um": 3.0839503098288676
+      },
+      "bank": {
+        "capacity_MW": 75.94406766505736,
+        "load_MW": 43.654764645946,
+        "peak_K": 1131.9514532968997,
+        "tip_K": 1088.4148589393265,
+        "peak_cd_m2": 38.00228240565841,
+        "wien_um": 2.5599772777887355
+      },
+      "damaged": {
+        "capacity_MW": 56.92382106618235,
+        "load_MW": 43.654764645946,
+        "peak_K": 1216.5438116645091,
+        "tip_K": 1169.753665062028,
+        "peak_cd_m2": 164.41135317571957,
+        "wien_um": 2.38196929055534
+      }
+    },
+    "cases": {
+      "reference": {
+        "onset": {
+          "unused_head_kPa": 20.978364658845273,
+          "line_loss_kW": 50.728328644920076,
+          "bay_kW": 10.104359290434994,
+          "feed_kW": 12.31259654915815,
+          "propulsion_to_habitat_kW": 26.430367527095854,
+          "fin_kW": 43548.251735530306,
+          "warm_margin_kW": 91.1106223834093,
+          "all_leak_margin_kW": 50.4866530289242,
+          "unresolved_kW": 7.066720993156342,
+          "winding_kW": 0.0,
+          "pump": {
+            "kg_s": 45.896162315719536,
+            "velocity_m_s": 2.0040057891617926,
+            "loss_kPa": 31.33927513404812,
+            "pump_kW": 4.566198280664335
+          },
+          "electric_margin_kW": 7.864118214262009,
+          "emergency_margin_kW": 3.056591839684816,
+          "narrow_pump_kW": 7.912102289970447,
+          "half_delta_pump_kW": 36.52958624531468
+        },
+        "cutoff": {
+          "unused_head_kPa": 79.81932766959267,
+          "line_loss_kW": 50.728328644920076,
+          "bay_kW": 10.104359290434994,
+          "feed_kW": 12.31259654915815,
+          "propulsion_to_habitat_kW": 25.44131765501609,
+          "fin_kW": 23586.52663393291,
+          "warm_margin_kW": 91.42775321022809,
+          "all_leak_margin_kW": 50.803783855743,
+          "unresolved_kW": 3.932452955883454,
+          "winding_kW": 0.0,
+          "pump": {
+            "kg_s": 22.253618505176906,
+            "velocity_m_s": 0.9716799415034786,
+            "loss_kPa": 7.367794070937221,
+            "pump_kW": 0.5205081856487024
+          },
+          "electric_margin_kW": 10.313444873323304,
+          "emergency_margin_kW": 5.63894878507564,
+          "narrow_pump_kW": 0.9019130914788673,
+          "half_delta_pump_kW": 4.164065485189619
+        }
+      },
+      "thin": {
+        "onset": {
+          "unused_head_kPa": 20.978364658845273,
+          "line_loss_kW": 175.18148729063813,
+          "bay_kW": 34.893652834640285,
+          "feed_kW": 12.31259654915815,
+          "propulsion_to_habitat_kW": 51.21346308479846,
+          "fin_kW": 43423.7985768846,
+          "warm_margin_kW": 66.32752682570668,
+          "all_leak_margin_kW": -73.96030763029117,
+          "unresolved_kW": 7.0471801190437295,
+          "winding_kW": 0.0,
+          "pump": {
+            "kg_s": 45.896162315719536,
+            "velocity_m_s": 2.0040057891617926,
+            "loss_kPa": 31.33927513404812,
+            "pump_kW": 4.566198280664335
+          },
+          "electric_margin_kW": 7.864118214262009,
+          "emergency_margin_kW": 3.056591839684816,
+          "narrow_pump_kW": 7.912102289970447,
+          "half_delta_pump_kW": 36.52958624531468
+        },
+        "cutoff": {
+          "unused_head_kPa": 79.81932766959267,
+          "line_loss_kW": 175.18148729063813,
+          "bay_kW": 34.893652834640285,
+          "feed_kW": 12.31259654915815,
+          "propulsion_to_habitat_kW": 50.2244132127187,
+          "fin_kW": 23462.073475287183,
+          "warm_margin_kW": 66.64465765252547,
+          "all_leak_margin_kW": -73.64317680347239,
+          "unresolved_kW": 3.912912081770838,
+          "winding_kW": 0.0,
+          "pump": {
+            "kg_s": 22.253618505176906,
+            "velocity_m_s": 0.9716799415034786,
+            "loss_kPa": 7.367794070937221,
+            "pump_kW": 0.5205081856487024
+          },
+          "electric_margin_kW": 10.313444873323304,
+          "emergency_margin_kW": 5.63894878507564,
+          "narrow_pump_kW": 0.9019130914788673,
+          "half_delta_pump_kW": 4.164065485189619
+        }
+      },
+      "aged": {
+        "onset": {
+          "unused_head_kPa": 20.978364658845273,
+          "line_loss_kW": 159.54937677892687,
+          "bay_kW": 31.779959454680416,
+          "feed_kW": 12.31259654915815,
+          "propulsion_to_habitat_kW": 48.10054821147526,
+          "fin_kW": 43439.43068739631,
+          "warm_margin_kW": 69.44044169902989,
+          "all_leak_margin_kW": -58.328975625216586,
+          "unresolved_kW": 7.0496345774676685,
+          "winding_kW": 0.0,
+          "pump": {
+            "kg_s": 45.896162315719536,
+            "velocity_m_s": 2.0040057891617926,
+            "loss_kPa": 31.33927513404812,
+            "pump_kW": 4.566198280664335
+          },
+          "electric_margin_kW": 7.864118214262009,
+          "emergency_margin_kW": 3.056591839684816,
+          "narrow_pump_kW": 7.912102289970447,
+          "half_delta_pump_kW": 36.52958624531468
+        },
+        "cutoff": {
+          "unused_head_kPa": 79.81932766959267,
+          "line_loss_kW": 159.54937677892687,
+          "bay_kW": 31.779959454680416,
+          "feed_kW": 12.31259654915815,
+          "propulsion_to_habitat_kW": 47.111498339395496,
+          "fin_kW": 23477.705585798903,
+          "warm_margin_kW": 69.75757252584867,
+          "all_leak_margin_kW": -58.0118447983978,
+          "unresolved_kW": 3.915366540194779,
+          "winding_kW": 0.0,
+          "pump": {
+            "kg_s": 22.253618505176906,
+            "velocity_m_s": 0.9716799415034786,
+            "loss_kPa": 7.367794070937221,
+            "pump_kW": 0.5205081856487024
+          },
+          "electric_margin_kW": 10.313444873323304,
+          "emergency_margin_kW": 5.63894878507564,
+          "narrow_pump_kW": 0.9019130914788673,
+          "half_delta_pump_kW": 4.164065485189619
+        }
+      },
+      "bare_feeds": {
+        "onset": {
+          "unused_head_kPa": 20.978364658845273,
+          "line_loss_kW": 50.728328644920076,
+          "bay_kW": 10.104359290434994,
+          "feed_kW": 197.0015447865304,
+          "propulsion_to_habitat_kW": 211.1098580371198,
+          "fin_kW": 43358.34424838187,
+          "warm_margin_kW": -93.56886812661467,
+          "all_leak_margin_kW": -134.19283748109976,
+          "unresolved_kW": 7.036902880544396,
+          "winding_kW": 0.0,
+          "pump": {
+            "kg_s": 45.896162315719536,
+            "velocity_m_s": 2.0040057891617926,
+            "loss_kPa": 31.33927513404812,
+            "pump_kW": 4.566198280664335
+          },
+          "electric_margin_kW": 7.864118214262009,
+          "emergency_margin_kW": 3.056591839684816,
+          "narrow_pump_kW": 7.912102289970447,
+          "half_delta_pump_kW": 36.52958624531468
+        },
+        "cutoff": {
+          "unused_head_kPa": 79.81932766959267,
+          "line_loss_kW": 50.728328644920076,
+          "bay_kW": 10.104359290434994,
+          "feed_kW": 197.0015447865304,
+          "propulsion_to_habitat_kW": 210.12080816504005,
+          "fin_kW": 23396.619146784462,
+          "warm_margin_kW": -93.25173729979588,
+          "all_leak_margin_kW": -133.87570665428098,
+          "unresolved_kW": 3.902634843271505,
+          "winding_kW": 0.0,
+          "pump": {
+            "kg_s": 22.253618505176906,
+            "velocity_m_s": 0.9716799415034786,
+            "loss_kPa": 7.367794070937221,
+            "pump_kW": 0.5205081856487024
+          },
+          "electric_margin_kW": 10.313444873323304,
+          "emergency_margin_kW": 5.63894878507564,
+          "narrow_pump_kW": 0.9019130914788673,
+          "half_delta_pump_kW": 4.164065485189619
+        }
+      },
+      "bare_return": {
+        "onset": {
+          "line_loss_kW": 41563.03547751721,
+          "invalid": "loss exceeds source"
+        },
+        "cutoff": {
+          "line_loss_kW": 41563.03547751721,
+          "invalid": "loss exceeds source"
+        }
+      }
+    }
+  },
+  "wrap": {
+    "fluid_margin_m3": 1330.4059177892304,
+    "fins": {
+      "departure": {
+        "capacity_MW": 166.3516944297316,
+        "load_MW": 78.75865253593898,
+        "peak_K": 1078.3534060290165,
+        "tip_K": 1036.8782750279006,
+        "peak_cd_m2": 13.413246402317062,
+        "wien_um": 2.687217366587542
+      },
+      "coast": {
+        "capacity_MW": 161.92573172145373,
+        "load_MW": 5.101988300741596,
+        "peak_K": 547.7082086240515,
+        "tip_K": 526.6425082923572,
+        "peak_cd_m2": 1.8204968119717873e-08,
+        "wien_um": 5.290718587694269
+      },
+      "brake": {
+        "capacity_MW": 159.9480316853082,
+        "load_MW": 44.85871315881985,
+        "peak_K": 946.0418094054847,
+        "tip_K": 909.6555859668123,
+        "peak_cd_m2": 0.6353004974508515,
+        "wien_um": 3.0630464438152347
+      },
+      "bank": {
+        "capacity_MW": 75.94406766505736,
+        "load_MW": 44.85871315881985,
+        "peak_K": 1139.676494998906,
+        "tip_K": 1095.8427836527942,
+        "peak_cd_m2": 43.81707312048605,
+        "wien_um": 2.542625045542228
+      },
+      "damaged": {
+        "capacity_MW": 56.92382106618235,
+        "load_MW": 44.85871315881985,
+        "peak_K": 1224.8461568313924,
+        "tip_K": 1177.736689260954,
+        "peak_cd_m2": 187.85762435989434,
+        "wien_um": 2.365823645555918
+      }
+    },
+    "cases": {
+      "reference": {
+        "onset": {
+          "unused_head_kPa": 4.095154700081274,
+          "line_loss_kW": 50.728328644920076,
+          "bay_kW": 10.104359290434994,
+          "feed_kW": 12.31259654915815,
+          "propulsion_to_habitat_kW": 26.21612203833589,
+          "fin_kW": 44752.23218007396,
+          "warm_margin_kW": 73.82379093893584,
+          "all_leak_margin_kW": 33.19982158445075,
+          "unresolved_kW": 7.67277259485129,
+          "winding_kW": 0.47555445234748434,
+          "pump": {
+            "kg_s": 47.32943435485507,
+            "velocity_m_s": 2.066588047000975,
+            "loss_kPa": 33.32720016328917,
+            "pump_kW": 5.0074842297127296
+          },
+          "electric_margin_kW": 5.422832265213615,
+          "emergency_margin_kW": 0.6153058906364217,
+          "narrow_pump_kW": 8.67674266548423,
+          "half_delta_pump_kW": 40.059873837701836
+        },
+        "cutoff": {
+          "unused_head_kPa": 49.258998902612035,
+          "line_loss_kW": 50.728328644920076,
+          "bay_kW": 10.104359290434994,
+          "feed_kW": 12.31259654915815,
+          "propulsion_to_habitat_kW": 25.253179045873605,
+          "fin_kW": 24170.315671939097,
+          "warm_margin_kW": 74.92263032243784,
+          "all_leak_margin_kW": 34.29866096795275,
+          "unresolved_kW": 4.242993971798423,
+          "winding_kW": 0.4470915592101162,
+          "pump": {
+            "kg_s": 22.948567441291658,
+            "velocity_m_s": 1.0020241276157191,
+            "loss_kPa": 7.835150835931363,
+            "pump_kW": 0.5708110710192495
+          },
+          "electric_margin_kW": 8.263141987952757,
+          "emergency_margin_kW": 3.5886458997050927,
+          "narrow_pump_kW": 0.9890756608788368,
+          "half_delta_pump_kW": 4.566488568153996
+        }
+      },
+      "thin": {
+        "onset": {
+          "unused_head_kPa": 4.095154700081274,
+          "line_loss_kW": 175.18148729063813,
+          "bay_kW": 34.893652834640285,
+          "feed_kW": 12.31259654915815,
+          "propulsion_to_habitat_kW": 50.99956393619779,
+          "fin_kW": 44627.77902142822,
+          "warm_margin_kW": 49.04034904107396,
+          "all_leak_margin_kW": -91.24748541492389,
+          "unresolved_kW": 7.6520336717813295,
+          "winding_kW": 0.4753823451020905,
+          "pump": {
+            "kg_s": 47.32943435485507,
+            "velocity_m_s": 2.066588047000975,
+            "loss_kPa": 33.32720016328917,
+            "pump_kW": 5.0074842297127296
+          },
+          "electric_margin_kW": 5.422832265213615,
+          "emergency_margin_kW": 0.6153058906364217,
+          "narrow_pump_kW": 8.67674266548423,
+          "half_delta_pump_kW": 40.059873837701836
+        },
+        "cutoff": {
+          "unused_head_kPa": 49.258998902612035,
+          "line_loss_kW": 175.18148729063813,
+          "bay_kW": 34.893652834640285,
+          "feed_kW": 12.31259654915815,
+          "propulsion_to_habitat_kW": 50.03662094373551,
+          "fin_kW": 24045.862513293378,
+          "warm_margin_kW": 50.13918842457594,
+          "all_leak_margin_kW": -90.14864603142192,
+          "unresolved_kW": 4.222255048728465,
+          "winding_kW": 0.4469194519647223,
+          "pump": {
+            "kg_s": 22.948567441291658,
+            "velocity_m_s": 1.0020241276157191,
+            "loss_kPa": 7.835150835931363,
+            "pump_kW": 0.5708110710192495
+          },
+          "electric_margin_kW": 8.263141987952757,
+          "emergency_margin_kW": 3.5886458997050927,
+          "narrow_pump_kW": 0.9890756608788368,
+          "half_delta_pump_kW": 4.566488568153996
+        }
+      },
+      "aged": {
+        "onset": {
+          "unused_head_kPa": 4.095154700081274,
+          "line_loss_kW": 159.54937677892687,
+          "bay_kW": 31.779959454680416,
+          "feed_kW": 12.31259654915815,
+          "propulsion_to_habitat_kW": 47.88660556034156,
+          "fin_kW": 44643.41113193993,
+          "warm_margin_kW": 52.15330741693018,
+          "all_leak_margin_kW": -75.61610990731629,
+          "unresolved_kW": 7.654638612795694,
+          "winding_kW": 0.47540396286984454,
+          "pump": {
+            "kg_s": 47.32943435485507,
+            "velocity_m_s": 2.066588047000975,
+            "loss_kPa": 33.32720016328917,
+            "pump_kW": 5.0074842297127296
+          },
+          "electric_margin_kW": 5.422832265213615,
+          "emergency_margin_kW": 0.6153058906364217,
+          "narrow_pump_kW": 8.67674266548423,
+          "half_delta_pump_kW": 40.059873837701836
+        },
+        "cutoff": {
+          "unused_head_kPa": 49.258998902612035,
+          "line_loss_kW": 159.54937677892687,
+          "bay_kW": 31.779959454680416,
+          "feed_kW": 12.31259654915815,
+          "propulsion_to_habitat_kW": 46.923662567879276,
+          "fin_kW": 24061.49462380509,
+          "warm_margin_kW": 53.25214680043218,
+          "all_leak_margin_kW": -74.51727052381429,
+          "unresolved_kW": 4.22485998974283,
+          "winding_kW": 0.4469410697324764,
+          "pump": {
+            "kg_s": 22.948567441291658,
+            "velocity_m_s": 1.0020241276157191,
+            "loss_kPa": 7.835150835931363,
+            "pump_kW": 0.5708110710192495
+          },
+          "electric_margin_kW": 8.263141987952757,
+          "emergency_margin_kW": 3.5886458997050927,
+          "narrow_pump_kW": 0.9890756608788368,
+          "half_delta_pump_kW": 4.566488568153996
+        }
+      },
+      "bare_feeds": {
+        "onset": {
+          "unused_head_kPa": 4.095154700081274,
+          "line_loss_kW": 50.728328644920076,
+          "bay_kW": 10.104359290434994,
+          "feed_kW": 197.0015447865304,
+          "propulsion_to_habitat_kW": 210.89614104108804,
+          "fin_kW": 44562.32469292551,
+          "warm_margin_kW": -110.85622806381632,
+          "all_leak_margin_kW": -151.4801974183014,
+          "unresolved_kW": 7.641126336859621,
+          "winding_kW": 0.47529182779983564,
+          "pump": {
+            "kg_s": 47.32943435485507,
+            "velocity_m_s": 2.066588047000975,
+            "loss_kPa": 33.32720016328917,
+            "pump_kW": 5.0074842297127296
+          },
+          "electric_margin_kW": 5.422832265213615,
+          "emergency_margin_kW": 0.6153058906364217,
+          "narrow_pump_kW": 8.67674266548423,
+          "half_delta_pump_kW": 40.059873837701836
+        },
+        "cutoff": {
+          "unused_head_kPa": 49.258998902612035,
+          "line_loss_kW": 50.728328644920076,
+          "bay_kW": 10.104359290434994,
+          "feed_kW": 197.0015447865304,
+          "propulsion_to_habitat_kW": 209.93319804862577,
+          "fin_kW": 23980.408184790656,
+          "warm_margin_kW": -109.75738868031434,
+          "all_leak_margin_kW": -150.38135803479943,
+          "unresolved_kW": 4.211347713806755,
+          "winding_kW": 0.4468289346624675,
+          "pump": {
+            "kg_s": 22.948567441291658,
+            "velocity_m_s": 1.0020241276157191,
+            "loss_kPa": 7.835150835931363,
+            "pump_kW": 0.5708110710192495
+          },
+          "electric_margin_kW": 8.263141987952757,
+          "emergency_margin_kW": 3.5886458997050927,
+          "narrow_pump_kW": 0.9890756608788368,
+          "half_delta_pump_kW": 4.566488568153996
+        }
+      },
+      "bare_return": {
+        "onset": {
+          "line_loss_kW": 41563.03547751721,
+          "invalid": "loss exceeds source"
+        },
+        "cutoff": {
+          "line_loss_kW": 41563.03547751721,
+          "invalid": "loss exceeds source"
+        }
+      }
+    }
+  }
+}

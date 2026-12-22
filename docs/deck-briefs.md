@@ -48,7 +48,7 @@ The first views show departure with feet toward the stern. Preserve both overhea
 
 [NASA photograph ISS034-E-010836, ICV Echo ultrasound scan](https://images.nasa.gov/details/iss034e010836). The most useful feature is how the probe and coiled cable sit next to the controls. Give the operator a place to park a tool before using both hands.
 
-**When all four crew are unconscious.** The [autonomous rescue trial](medical-support.md) needs two indoor robots to reach all four berths without a helper. Keep the aisle clear for one loaded carrier at a time and provide a docking point at each berth. The current render omits the carriers and powered transfer hardware.
+**When all four crew are unconscious.** The [autonomous rescue trial](medical-support.md) uses three indoor robots to reach all four berths by minute 19 even with one trunk unavailable. Keep the aisle clear for one loaded carrier at a time and provide a docking point at each berth. The current render omits the carriers and powered transfer hardware.
 
 **At the bedside.** The central cabinet carries a compact diagnostic display, grouped physical controls and a docked probe. Route the short cable against the cabinet with a visible return loop. Put a sealed care kit at each berth and give the lower berths a second restraint point. Distinguish the four stations by number, including in low light. No cable should cross an entry. Keep the upper bunk lamps shielded from the lower occupants.
 

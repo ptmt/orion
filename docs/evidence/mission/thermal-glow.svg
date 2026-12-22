@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000" font-family="Helvetica Neue,Arial,sans-serif"><title>When the radiators glow</title>
+<rect x="0" y="0" width="1440" height="1000" rx="0" fill="#0a1421"/>
+<text x="60" y="54" text-anchor="start" font-size="19" fill="#72e3c2" font-weight="600">ORION    /    THERMAL SYSTEMS     +     115 M</text>
+<text x="1380" y="54" text-anchor="end" font-size="19" fill="#abbfd2" font-weight="600">DESIGN STUDY     /     02</text>
+<text x="60" y="123" text-anchor="start" font-size="52" fill="#f3f6fa" font-weight="700">When the radiators glow</text>
+<text x="60" y="168" text-anchor="start" font-size="24" fill="#abbfd2" font-weight="450">At the same braking power, three surviving fins run much hotter than eight. Most emitted energy remains infrared.</text>
+<path d="M60 198L1380 198" stroke="#30465b" stroke-width="2"/>
+<text x="60" y="246" text-anchor="start" font-size="18" fill="#77c9fa" font-weight="650">PHASE</text>
+<text x="361" y="246" text-anchor="start" font-size="18" fill="#77c9fa" font-weight="650">HOT LOAD  /  CAPACITY</text>
+<text x="828" y="246" text-anchor="start" font-size="18" fill="#77c9fa" font-weight="650">PEAK FACE</text>
+<text x="1055" y="246" text-anchor="start" font-size="18" fill="#77c9fa" font-weight="650">VISIBLE GLOW IN DARKNESS</text>
+<path d="M98 297L131.25966317040633 310.7766035651432" stroke="#cc441e" stroke-width="8"/>
+<path d="M98 297L111.77660356514323 330.2596631704063" stroke="#cc441e" stroke-width="8"/>
+<path d="M98 297L84.22339643485677 330.2596631704063" stroke="#cc441e" stroke-width="8"/>
+<path d="M98 297L64.74033682959367 310.77660356514326" stroke="#cc441e" stroke-width="8"/>
+<path d="M98 297L64.74033682959367 283.2233964348568" stroke="#cc441e" stroke-width="8"/>
+<path d="M98 297L84.22339643485675 263.7403368295937" stroke="#cc441e" stroke-width="8"/>
+<path d="M98 297L111.77660356514323 263.7403368295937" stroke="#cc441e" stroke-width="8"/>
+<path d="M98 297L131.25966317040633 283.22339643485674" stroke="#cc441e" stroke-width="8"/>
+<circle cx="98" cy="297" r="10" fill="#abbfd2"/>
+<text x="152" y="295" text-anchor="start" font-size="24" fill="#f3f6fa" font-weight="650">Departure</text>
+<text x="152" y="322" text-anchor="start" font-size="19" fill="#abbfd2" font-weight="450">8 active fins</text>
+<text x="361" y="295" text-anchor="start" font-size="23" fill="#f3f6fa" font-weight="450">76.53  /  166.35 MW</text>
+<rect x="361" y="310" width="399.2440666313558" height="12" rx="3" fill="#30465b"/>
+<rect x="361" y="310" width="183.66006575597902" height="12" rx="3" fill="#ffac63"/>
+<text x="828" y="295" text-anchor="start" font-size="27" fill="#f3f6fa" font-weight="650">1,071 K</text>
+<text x="828" y="322" text-anchor="start" font-size="19" fill="#abbfd2" font-weight="450">2.71 µm peak</text>
+<text x="1055" y="295" text-anchor="start" font-size="24" fill="#f3f6fa" font-weight="600">Red</text>
+<text x="1055" y="322" text-anchor="start" font-size="19" fill="#abbfd2" font-weight="450">11.45 cd/m²</text>
+<path d="M98 376L131.25966317040633 389.7766035651432" stroke="#253548" stroke-width="8"/>
+<path d="M98 376L111.77660356514323 409.2596631704063" stroke="#253548" stroke-width="8"/>
+<path d="M98 376L84.22339643485677 409.2596631704063" stroke="#253548" stroke-width="8"/>
+<path d="M98 376L64.74033682959367 389.77660356514326" stroke="#253548" stroke-width="8"/>
+<path d="M98 376L64.74033682959367 362.2233964348568" stroke="#253548" stroke-width="8"/>
+<path d="M98 376L84.22339643485675 342.7403368295937" stroke="#253548" stroke-width="8"/>
+<path d="M98 376L111.77660356514323 342.7403368295937" stroke="#253548" stroke-width="8"/>
+<path d="M98 376L131.25966317040633 362.22339643485674" stroke="#253548" stroke-width="8"/>
+<circle cx="98" cy="376" r="10" fill="#abbfd2"/>
+<text x="152" y="374" text-anchor="start" font-size="24" fill="#f3f6fa" font-weight="650">Coast</text>
+<text x="152" y="401" text-anchor="start" font-size="19" fill="#abbfd2" font-weight="450">8 active fins</text>
+<text x="361" y="374" text-anchor="start" font-size="23" fill="#f3f6fa" font-weight="450">5.10  /  161.93 MW</text>
+<rect x="361" y="389" width="388.62175613148895" height="12" rx="3" fill="#30465b"/>
+<rect x="361" y="389" width="12.24477192177983" height="12" rx="3" fill="#ffac63"/>
+<text x="828" y="374" text-anchor="start" font-size="27" fill="#f3f6fa" font-weight="650">548 K</text>
+<text x="828" y="401" text-anchor="start" font-size="19" fill="#abbfd2" font-weight="450">5.29 µm peak</text>
+<text x="1055" y="374" text-anchor="start" font-size="24" fill="#f3f6fa" font-weight="600">Dark</text>
+<text x="1055" y="401" text-anchor="start" font-size="19" fill="#abbfd2" font-weight="450">&lt;0.001 cd/m²</text>
+<path d="M98 455L131.25966317040633 468.7766035651432" stroke="#75211c" stroke-width="8"/>
+<path d="M98 455L111.77660356514323 488.2596631704063" stroke="#75211c" stroke-width="8"/>
+<path d="M98 455L84.22339643485677 488.2596631704063" stroke="#75211c" stroke-width="8"/>
+<path d="M98 455L64.74033682959367 468.77660356514326" stroke="#75211c" stroke-width="8"/>
+<path d="M98 455L64.74033682959367 441.2233964348568" stroke="#75211c" stroke-width="8"/>
+<path d="M98 455L84.22339643485675 421.7403368295937" stroke="#75211c" stroke-width="8"/>
+<path d="M98 455L111.77660356514323 421.7403368295937" stroke="#75211c" stroke-width="8"/>
+<path d="M98 455L131.25966317040633 441.22339643485674" stroke="#75211c" stroke-width="8"/>
+<circle cx="98" cy="455" r="10" fill="#abbfd2"/>
+<text x="152" y="453" text-anchor="start" font-size="24" fill="#f3f6fa" font-weight="650">Shared brake</text>
+<text x="152" y="480" text-anchor="start" font-size="19" fill="#abbfd2" font-weight="450">8 active fins</text>
+<text x="361" y="453" text-anchor="start" font-size="23" fill="#f3f6fa" font-weight="450">43.65  /  159.95 MW</text>
+<rect x="361" y="468" width="383.8752760447397" height="12" rx="3" fill="#30465b"/>
+<rect x="361" y="468" width="104.7714351502704" height="12" rx="3" fill="#ffac63"/>
+<text x="828" y="453" text-anchor="start" font-size="27" fill="#f3f6fa" font-weight="650">940 K</text>
+<text x="828" y="480" text-anchor="start" font-size="19" fill="#abbfd2" font-weight="450">3.08 µm peak</text>
+<text x="1055" y="453" text-anchor="start" font-size="24" fill="#f3f6fa" font-weight="600">Faint red</text>
+<text x="1055" y="480" text-anchor="start" font-size="19" fill="#abbfd2" font-weight="450">0.54 cd/m²</text>
+<path d="M98 534L131.25966317040633 547.7766035651432" stroke="#ec5526" stroke-width="8"/>
+<path d="M98 534L111.77660356514323 567.2596631704063" stroke="#30465b" stroke-width="8"/>
+<path d="M98 534L84.22339643485677 567.2596631704063" stroke="#ec5526" stroke-width="8"/>
+<path d="M98 534L64.74033682959367 547.7766035651432" stroke="#30465b" stroke-width="8"/>
+<path d="M98 534L64.74033682959367 520.2233964348568" stroke="#ec5526" stroke-width="8"/>
+<path d="M98 534L84.22339643485675 500.7403368295937" stroke="#30465b" stroke-width="8"/>
+<path d="M98 534L111.77660356514323 500.7403368295937" stroke="#ec5526" stroke-width="8"/>
+<path d="M98 534L131.25966317040633 520.2233964348568" stroke="#30465b" stroke-width="8"/>
+<circle cx="98" cy="534" r="10" fill="#abbfd2"/>
+<text x="152" y="532" text-anchor="start" font-size="24" fill="#f3f6fa" font-weight="650">Single bank</text>
+<text x="152" y="559" text-anchor="start" font-size="19" fill="#abbfd2" font-weight="450">4 active fins</text>
+<text x="361" y="532" text-anchor="start" font-size="23" fill="#f3f6fa" font-weight="450">43.65  /  75.94 MW</text>
+<rect x="361" y="547" width="182.26576239613766" height="12" rx="3" fill="#30465b"/>
+<rect x="361" y="547" width="104.7714351502704" height="12" rx="3" fill="#ffac63"/>
+<text x="828" y="532" text-anchor="start" font-size="27" fill="#f3f6fa" font-weight="650">1,132 K</text>
+<text x="828" y="559" text-anchor="start" font-size="19" fill="#abbfd2" font-weight="450">2.56 µm peak</text>
+<text x="1055" y="532" text-anchor="start" font-size="24" fill="#f3f6fa" font-weight="600">Red-orange</text>
+<text x="1055" y="559" text-anchor="start" font-size="19" fill="#abbfd2" font-weight="450">38.00 cd/m²</text>
+<path d="M98 613L131.25966317040633 626.7766035651432" stroke="#ff863d" stroke-width="8"/>
+<path d="M98 613L111.77660356514323 646.2596631704063" stroke="#30465b" stroke-width="8"/>
+<path d="M98 613L84.22339643485677 646.2596631704063" stroke="#ff863d" stroke-width="8"/>
+<path d="M98 613L64.74033682959367 626.7766035651432" stroke="#30465b" stroke-width="8"/>
+<path d="M98 613L64.74033682959367 599.2233964348568" stroke="#ff863d" stroke-width="8"/>
+<path d="M98 613L84.22339643485675 579.7403368295937" stroke="#30465b" stroke-width="8"/>
+<path d="M98 613L111.77660356514323 579.7403368295937" stroke="#30465b" stroke-width="8"/>
+<path d="M98 613L131.25966317040633 599.2233964348568" stroke="#30465b" stroke-width="8"/>
+<circle cx="98" cy="613" r="10" fill="#abbfd2"/>
+<text x="152" y="611" text-anchor="start" font-size="24" fill="#f3f6fa" font-weight="650">Damaged brake</text>
+<text x="152" y="638" text-anchor="start" font-size="19" fill="#abbfd2" font-weight="450">3 active fins</text>
+<text x="361" y="611" text-anchor="start" font-size="23" fill="#f3f6fa" font-weight="450">43.65  /  56.92 MW</text>
+<rect x="361" y="626" width="136.61717055883764" height="12" rx="3" fill="#30465b"/>
+<rect x="361" y="626" width="104.7714351502704" height="12" rx="3" fill="#ffac63"/>
+<text x="828" y="611" text-anchor="start" font-size="27" fill="#f3f6fa" font-weight="650">1,217 K</text>
+<text x="828" y="638" text-anchor="start" font-size="19" fill="#abbfd2" font-weight="450">2.38 µm peak</text>
+<text x="1055" y="611" text-anchor="start" font-size="24" fill="#f3f6fa" font-weight="600">Bright orange-red</text>
+<text x="1055" y="638" text-anchor="start" font-size="19" fill="#abbfd2" font-weight="450">164.41 cd/m²</text>
+<path d="M60 665L1380 665" stroke="#30465b" stroke-width="2"/>
+<text x="60" y="718" text-anchor="start" font-size="32" fill="#f3f6fa" font-weight="650">SpaceX Starmind AI1</text>
+<text x="60" y="755" text-anchor="start" font-size="21" fill="#abbfd2" font-weight="450">Published compute payload</text>
+<text x="60" y="818" text-anchor="start" font-size="22" fill="#f3f6fa" font-weight="450">Average</text>
+<rect x="175" y="801" width="175" height="19" rx="4" fill="#77c9fa"/>
+<text x="454" y="818" text-anchor="start" font-size="22" fill="#77c9fa" font-weight="600">175 kW</text>
+<text x="60" y="872" text-anchor="start" font-size="22" fill="#f3f6fa" font-weight="450">Peak</text>
+<rect x="175" y="855" width="250" height="19" rx="4" fill="#77c9fa"/>
+<text x="454" y="872" text-anchor="start" font-size="22" fill="#77c9fa" font-weight="600">250 kW</text>
+<path d="M618 700L618 894" stroke="#30465b" stroke-width="2"/>
+<text x="671" y="751" text-anchor="start" font-size="62" fill="#ffac63" font-weight="700">306×</text>
+<text x="880" y="723" text-anchor="start" font-size="25" fill="#f3f6fa" font-weight="600">Orion departure heat load</text>
+<text x="880" y="753" text-anchor="start" font-size="23" fill="#abbfd2" font-weight="450">divided by AI1 peak compute power</text>
+<text x="671" y="814" text-anchor="start" font-size="23" fill="#f3f6fa" font-weight="450">AI1 targets open sky for cooling. Orion’s fins</text>
+<text x="671" y="848" text-anchor="start" font-size="23" fill="#f3f6fa" font-weight="450">see open sky in about 45% of weighted directions.</text>
+<text x="671" y="885" text-anchor="start" font-size="20" fill="#abbfd2" font-weight="450">SpaceX gives no radiator rating in the cited AI1 spec.</text>
+<path d="M60 923L1380 923" stroke="#30465b" stroke-width="2"/>
+<text x="60" y="965" text-anchor="start" font-size="19" fill="#abbfd2" font-weight="450">Orion model with brake loop mass, before heat diversion. Illustrative colors. Power scale only. Sources include SpaceX AI1 and CIE V(λ).</text>
+</svg>

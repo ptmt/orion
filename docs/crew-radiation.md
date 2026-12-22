@@ -14,6 +14,25 @@ Use [NASA-STD-3001 Volume 1, revision C](https://standards.nasa.gov/standard/NAS
 - **Galactic cosmic rays, V1 4033.** The free-space design criterion is below 1.3 mSv/day using NASA's reference environment and crew location weighting. Satisfying this daily criterion alone cannot establish career compliance. Even a hypothetical constant 0.5 mSv/day would accumulate 2,378 mSv over this mission.
 - **Organ exposure.** The short-term and career organ checks in Table 4.8-1 require organ-specific dosimetry. The existing [unit-field sensitivities](mission-study.md#r1-controls-and-remaining-evidence) assume arbitrary fields and attenuation. They cannot supply NASA effective dose or organ measurements.
 
+## Exposure during rescue
+
+**With one trunk unavailable, the last arrival has 6.44 mSv of career margin in this fictional stress test.** The [nine cases](evidence/mission/crew-exposure.json) use the [autonomous rescue schedule](medical-support.md#all-four-unconscious-at-minute-zero). All four people are assumed unconscious at the alarm. The calculation cannot establish what caused that condition, whether anyone recovers or when they can resume duty.
+
+Assume zero prior exposure and a constant 0.1 mSv/day background over the selected flight. That uses 475.56 mSv per person, leaving just under 124.44 mSv for a single additional event. Start a 60-minute burst at the alarm. For illustration, add 4 mSv/min through berth handoff, 2 mSv/min inside D4 while any entry remains open and 1 mSv/min after sealing. These invented effective dose rates test sensitivity to timing. The water path counts below provide no such attenuation factors.
+
+| Rescue access | Burst dose by transfer order (mSv) | Highest mission total (mSv) | People at or above 600 mSv |
+|---|---|---:|---:|
+| Three carriers, either or both trunks | 100, 106, 112, 118 | 593.56 | 0 |
+| One trunk and one carrier lost | 103, 109, 121, 127 | 602.56 | 1 |
+| Only one carrier available | 118, 136, 154, 172 | 647.56 | 3 |
+| Both entries blocked | 240 each | 715.56 | 4 |
+
+The fourth patient spends 19 minutes outside, one minute inside while the plug closes and 40 minutes behind the sealed plug. That adds 4 × 19 + 2 × 1 + 40 = 118 mSv. Each minute of delay to both handoff and seal adds 3 mSv for this patient during the burst. A delay to sealing alone adds 1 mSv per minute for everyone already inside. Prior exposure further reduces each person's margin.
+
+The first cycle finishes at minute 70, after the entire burst. If each scheduled cycle succeeds, only the first two people have temporary tolerance at minute 75 under normal service. All four have it at hour 12 and nobody retains it at hour 30. A 48-hour outage shifts the benefit to hours 49–73. Permanent loss leaves everyone without it. The report samples these windows without adding a second burst or subtracting any dose for treatment.
+
+Regenerate with `python3 tools/crew_exposure.py`. The [calculation](../tools/crew_exposure.py) accepts individual prior doses. Replace the illustrative rates with time-resolved transport at crew locations and measure transfer and sealing delays before using this as a design constraint.
+
 ## What the water can establish
 
 The [geometry calculation](../tools/crew_radiation.py) checks 10,000 directions per point through the jacket alone. It uses [UCL's liquid-water projected ranges from NIST PSTAR](https://www.hep.ucl.ac.uk/pbt/wiki/Proton_ranges) and the [NIST range definitions](https://pml.nist.gov/PhysRefData/Star/Text/programs.html). At 0.50c a stationary interstellar proton has about 145.15 MeV of kinetic energy in the ship frame before any interaction. This does not describe the spectrum after hitting the nose, or the full cosmic-ray field.

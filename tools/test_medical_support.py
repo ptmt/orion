@@ -6,7 +6,7 @@ import medical_support as med
 
 class MedicalSupport(unittest.TestCase):
     def test_unattended_transfer(self):
-        for options, times in [({}, [10, 13, 19, 22]), (dict(entries=1), [10, 19, 28, 37]),
+        for options, times in [({}, [10, 13, 16, 19]), (dict(entries=1), [10, 13, 16, 19]),
                                (dict(carriers=1), [10, 19, 28, 37])]:
             case = med.rescue("test", **options)
             self.assertEqual(case["crew_operators"], 0)
@@ -16,6 +16,25 @@ class MedicalSupport(unittest.TestCase):
                 self.assertEqual(r["finish_min"], r["berth_min"]+60)
                 self.assertIsNone(r["fit_for_duty"])
                 self.assertIsNone(r["exposure_mSv"])
+
+    def test_single_trunk_schedule(self):
+        for count, seal in enumerate([None, 38, 23, 20, 20]):
+            case = med.rescue("blocked trunk", carriers=count, entries=1)
+            self.assertEqual(case["reseal_min"], seal)
+            self.assertEqual(case["meets_target"], count >= 3)
+        case = med.rescue("blocked trunk", entries=1)
+        self.assertLessEqual(case["reseal_min"], 21)
+        self.assertEqual([r["carrier"] for r in case["patients"]], [1, 2, 3, 1])
+        free = {i: 1 for i in range(1, 4)}
+        aisle = 0
+        for row in case["patients"]:
+            self.assertGreaterEqual(row["pickup_start_min"], free[row["carrier"]])
+            self.assertGreaterEqual(row["transfer_start_min"], row["pickup_start_min"] + 6)
+            self.assertGreaterEqual(row["transfer_start_min"], aisle)
+            self.assertEqual(row["berth_min"], row["transfer_start_min"] + 3)
+            free[row["carrier"]] = aisle = row["berth_min"]
+        self.assertEqual(case["reseal_min"], aisle + 1)
+        self.assertFalse(med.rescue("blocked", entries=0)["meets_target"])
 
     def test_outages_and_stock(self):
         for r in med.rescue("temporary", online_min=2880)["patients"]:
@@ -42,9 +61,11 @@ class MedicalSupport(unittest.TestCase):
         base = med.mission.inputs()[0]
         trial = med.mission.inputs(medical=budget)[0]
         self.assertAlmostEqual(trial["hull"]["extra_retained_t"]-
-                               base["hull"]["extra_retained_t"], .737)
+                               base["hull"]["extra_retained_t"], .827)
         for group, key in (("thermal", "other_warm_kW"), ("power", "other_electric_kW")):
-            self.assertAlmostEqual(trial[group][key]-base[group][key], 6.9)
+            self.assertAlmostEqual(trial[group][key]-base[group][key], 7.65)
         report = json.loads((med.mission.OUT/"medical-support.json").read_text())
-        self.assertEqual(report["cases"], med.study()["cases"])
+        self.assertEqual(report, med.study())
+        self.assertGreater(report["ship"]["emergency_margin_kW"], 0)
+        self.assertFalse(report["ship"]["failed"])
         self.assertEqual(report["payload"], budget)

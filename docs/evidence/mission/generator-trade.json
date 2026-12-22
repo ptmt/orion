@@ -1,0 +1,419 @@
+{
+  "years": 15,
+  "full_output_GWh": 13.149,
+  "coast_mean_kW": 40.15256118440005,
+  "end_rating_kW": 92.5,
+  "end_margin_over_overlap_kW": 25.950699732220272,
+  "cases": {
+    "antimatter": {
+      "source_kW": 166.66666666666669,
+      "net_kW": 100.0,
+      "efficiency": 0.6,
+      "waste_kW": 66.66666666666669,
+      "main_loop_kW": 61.666666666666686,
+      "local_losses_kW": 5,
+      "fuel_consumed": {
+        "antimatter_g": 0.43890706761147097,
+        "ordinary_matter_g": 0.43890706761147097
+      },
+      "module_kg": {
+        "converters": 900,
+        "cartridges_and_feeds": 300,
+        "local_shield": 600,
+        "mounts": 200
+      },
+      "conditioning_and_switchgear_kg": 684,
+      "diameter_m": 2.0,
+      "length_m": 3.0,
+      "envelope_m3": 9.42477796076938,
+      "radiator": {
+        "surface_K": 400,
+        "sky_fraction": 0.6,
+        "lost_panels": 2,
+        "panel_count": 8,
+        "width_m": 2.0,
+        "length_m": 4.2,
+        "total_emitting_m2": 134.4,
+        "mass_kg": 672.0,
+        "remaining_capacity_kW": 63.03863931339164
+      },
+      "subtotal_kg": 3356.0,
+      "extra_crew_shield_kg": null,
+      "loaded_fuel_inventory_kg": null,
+      "alternatives": [
+        {
+          "surface_K": 350,
+          "sky_fraction": 0.6,
+          "lost_panels": 2,
+          "panel_count": 8,
+          "width_m": 2.0,
+          "length_m": 7.4,
+          "total_emitting_m2": 236.8,
+          "mass_kg": 1184.0,
+          "remaining_capacity_kW": 62.04193463674763
+        },
+        {
+          "surface_K": 450,
+          "sky_fraction": 0.6,
+          "lost_panels": 2,
+          "panel_count": 8,
+          "width_m": 2.0,
+          "length_m": 2.6,
+          "total_emitting_m2": 83.2,
+          "mass_kg": 416.0,
+          "remaining_capacity_kW": 64.0744304479433
+        },
+        {
+          "surface_K": 400,
+          "sky_fraction": 0.45,
+          "lost_panels": 2,
+          "panel_count": 8,
+          "width_m": 2.0,
+          "length_m": 5.5,
+          "total_emitting_m2": 176.0,
+          "mass_kg": 880.0,
+          "remaining_capacity_kW": 61.91294932565251
+        },
+        {
+          "surface_K": 400,
+          "sky_fraction": 0.6,
+          "lost_panels": 0,
+          "panel_count": 8,
+          "width_m": 2.0,
+          "length_m": 3.1,
+          "total_emitting_m2": 99.2,
+          "mass_kg": 496.0,
+          "remaining_capacity_kW": 62.038025990956854
+        }
+      ],
+      "coast_shunt_kW": 59.84743881559995,
+      "coast_plant_plus_shunt_kW": 126.51410548226664
+    },
+    "fission_dual": {
+      "source_kW": 554,
+      "net_kW": 100.0,
+      "efficiency": 0.18050541516245489,
+      "waste_kW": 454.0,
+      "main_loop_kW": 449.0,
+      "local_losses_kW": 5,
+      "fuel_consumed": {
+        "u235_equivalent_fissioned_kg": 3.1980933658536586
+      },
+      "module_kg": {
+        "converters": 1280,
+        "reactor_shield_and_exchanger": 1297
+      },
+      "conditioning_and_switchgear_kg": 684,
+      "diameter_m": 2.4,
+      "length_m": 6.0,
+      "envelope_m3": 27.143360527015815,
+      "radiator": {
+        "surface_K": 400,
+        "sky_fraction": 0.6,
+        "lost_panels": 2,
+        "panel_count": 8,
+        "width_m": 2.0,
+        "length_m": 30.0,
+        "total_emitting_m2": 960.0,
+        "mass_kg": 4800.0,
+        "remaining_capacity_kW": 450.2759950956546
+      },
+      "subtotal_kg": 8061.0,
+      "extra_crew_shield_kg": null,
+      "loaded_fuel_inventory_kg": null,
+      "alternatives": [
+        {
+          "surface_K": 350,
+          "sky_fraction": 0.6,
+          "lost_panels": 2,
+          "panel_count": 8,
+          "width_m": 2.0,
+          "length_m": 53.6,
+          "total_emitting_m2": 1715.2,
+          "mass_kg": 8576.0,
+          "remaining_capacity_kW": 449.38482385536116
+        },
+        {
+          "surface_K": 450,
+          "sky_fraction": 0.6,
+          "lost_panels": 2,
+          "panel_count": 8,
+          "width_m": 2.0,
+          "length_m": 18.3,
+          "total_emitting_m2": 585.6,
+          "mass_kg": 2928.0,
+          "remaining_capacity_kW": 450.9854143066778
+        },
+        {
+          "surface_K": 400,
+          "sky_fraction": 0.45,
+          "lost_panels": 2,
+          "panel_count": 8,
+          "width_m": 2.0,
+          "length_m": 39.9,
+          "total_emitting_m2": 1276.8,
+          "mass_kg": 6384.0,
+          "remaining_capacity_kW": 449.1503051079155
+        },
+        {
+          "surface_K": 400,
+          "sky_fraction": 0.6,
+          "lost_panels": 0,
+          "panel_count": 8,
+          "width_m": 2.0,
+          "length_m": 22.5,
+          "total_emitting_m2": 720.0,
+          "mass_kg": 3600.0,
+          "remaining_capacity_kW": 450.27599509565454
+        }
+      ],
+      "coast_shunt_kW": 59.84743881559995,
+      "coast_plant_plus_shunt_kW": 513.8474388156
+    },
+    "fission_one_running": {
+      "source_kW": 496,
+      "net_kW": 100.0,
+      "efficiency": 0.20161290322580644,
+      "waste_kW": 396.0,
+      "main_loop_kW": 391.0,
+      "local_losses_kW": 5,
+      "fuel_consumed": {
+        "u235_equivalent_fissioned_kg": 2.863274926829268
+      },
+      "module_kg": {
+        "converters": 1280,
+        "reactor_shield_and_exchanger": 1297
+      },
+      "conditioning_and_switchgear_kg": 684,
+      "diameter_m": 2.4,
+      "length_m": 6.0,
+      "envelope_m3": 27.143360527015815,
+      "radiator": {
+        "surface_K": 400,
+        "sky_fraction": 0.6,
+        "lost_panels": 2,
+        "panel_count": 8,
+        "width_m": 2.0,
+        "length_m": 26.1,
+        "total_emitting_m2": 835.2,
+        "mass_kg": 4176.0,
+        "remaining_capacity_kW": 391.7401157332195
+      },
+      "subtotal_kg": 7437.0,
+      "extra_crew_shield_kg": null,
+      "loaded_fuel_inventory_kg": null,
+      "alternatives": [
+        {
+          "surface_K": 350,
+          "sky_fraction": 0.6,
+          "lost_panels": 2,
+          "panel_count": 8,
+          "width_m": 2.0,
+          "length_m": 46.7,
+          "total_emitting_m2": 1494.4,
+          "mass_kg": 7472.0,
+          "remaining_capacity_kW": 391.53491182920465
+        },
+        {
+          "surface_K": 450,
+          "sky_fraction": 0.6,
+          "lost_panels": 2,
+          "panel_count": 8,
+          "width_m": 2.0,
+          "length_m": 15.9,
+          "total_emitting_m2": 508.8,
+          "mass_kg": 2544.0,
+          "remaining_capacity_kW": 391.839786200884
+        },
+        {
+          "surface_K": 400,
+          "sky_fraction": 0.45,
+          "lost_panels": 2,
+          "panel_count": 8,
+          "width_m": 2.0,
+          "length_m": 34.8,
+          "total_emitting_m2": 1113.6,
+          "mass_kg": 5568.0,
+          "remaining_capacity_kW": 391.7401157332195
+        },
+        {
+          "surface_K": 400,
+          "sky_fraction": 0.6,
+          "lost_panels": 0,
+          "panel_count": 8,
+          "width_m": 2.0,
+          "length_m": 19.6,
+          "total_emitting_m2": 627.2,
+          "mass_kg": 3136.0,
+          "remaining_capacity_kW": 392.2404223944369
+        }
+      ]
+    }
+  },
+  "antimatter_efficiency_sweep": [
+    {
+      "source_kW": 333.33333333333337,
+      "net_kW": 100.0,
+      "efficiency": 0.3,
+      "waste_kW": 233.33333333333337,
+      "main_loop_kW": 228.33333333333337,
+      "local_losses_kW": 5,
+      "fuel_consumed": {
+        "antimatter_g": 0.8778141352229419,
+        "ordinary_matter_g": 0.8778141352229419
+      },
+      "module_kg": {
+        "converters": 900,
+        "cartridges_and_feeds": 300,
+        "local_shield": 600,
+        "mounts": 200
+      },
+      "conditioning_and_switchgear_kg": 684,
+      "diameter_m": 2.0,
+      "length_m": 3.0,
+      "envelope_m3": 9.42477796076938,
+      "radiator": {
+        "surface_K": 400,
+        "sky_fraction": 0.6,
+        "lost_panels": 2,
+        "panel_count": 8,
+        "width_m": 2.0,
+        "length_m": 15.3,
+        "total_emitting_m2": 489.6,
+        "mass_kg": 2448.0,
+        "remaining_capacity_kW": 229.64075749878384
+      },
+      "subtotal_kg": 5132.0,
+      "extra_crew_shield_kg": null,
+      "loaded_fuel_inventory_kg": null,
+      "alternatives": [
+        {
+          "surface_K": 350,
+          "sky_fraction": 0.6,
+          "lost_panels": 2,
+          "panel_count": 8,
+          "width_m": 2.0,
+          "length_m": 27.3,
+          "total_emitting_m2": 873.6,
+          "mass_kg": 4368.0,
+          "remaining_capacity_kW": 228.88443453827165
+        },
+        {
+          "surface_K": 450,
+          "sky_fraction": 0.6,
+          "lost_panels": 2,
+          "panel_count": 8,
+          "width_m": 2.0,
+          "length_m": 9.3,
+          "total_emitting_m2": 297.6,
+          "mass_kg": 1488.0,
+          "remaining_capacity_kW": 229.18930890995102
+        },
+        {
+          "surface_K": 400,
+          "sky_fraction": 0.45,
+          "lost_panels": 2,
+          "panel_count": 8,
+          "width_m": 2.0,
+          "length_m": 20.3,
+          "total_emitting_m2": 649.6,
+          "mass_kg": 3248.0,
+          "remaining_capacity_kW": 228.51506751104472
+        },
+        {
+          "surface_K": 400,
+          "sky_fraction": 0.6,
+          "lost_panels": 0,
+          "panel_count": 8,
+          "width_m": 2.0,
+          "length_m": 11.5,
+          "total_emitting_m2": 368.0,
+          "mass_kg": 1840.0,
+          "remaining_capacity_kW": 230.1410641600012
+        }
+      ]
+    },
+    {
+      "source_kW": 125.0,
+      "net_kW": 100.0,
+      "efficiency": 0.8,
+      "waste_kW": 25.0,
+      "main_loop_kW": 20.0,
+      "local_losses_kW": 5,
+      "fuel_consumed": {
+        "antimatter_g": 0.32918030070860316,
+        "ordinary_matter_g": 0.32918030070860316
+      },
+      "module_kg": {
+        "converters": 900,
+        "cartridges_and_feeds": 300,
+        "local_shield": 600,
+        "mounts": 200
+      },
+      "conditioning_and_switchgear_kg": 684,
+      "diameter_m": 2.0,
+      "length_m": 3.0,
+      "envelope_m3": 9.42477796076938,
+      "radiator": {
+        "surface_K": 400,
+        "sky_fraction": 0.6,
+        "lost_panels": 2,
+        "panel_count": 8,
+        "width_m": 2.0,
+        "length_m": 1.4,
+        "total_emitting_m2": 44.8,
+        "mass_kg": 224.0,
+        "remaining_capacity_kW": 21.012879771130546
+      },
+      "subtotal_kg": 2908.0,
+      "extra_crew_shield_kg": null,
+      "loaded_fuel_inventory_kg": null,
+      "alternatives": [
+        {
+          "surface_K": 350,
+          "sky_fraction": 0.6,
+          "lost_panels": 2,
+          "panel_count": 8,
+          "width_m": 2.0,
+          "length_m": 2.4,
+          "total_emitting_m2": 76.8,
+          "mass_kg": 384.0,
+          "remaining_capacity_kW": 20.121708530837065
+        },
+        {
+          "surface_K": 450,
+          "sky_fraction": 0.6,
+          "lost_panels": 2,
+          "panel_count": 8,
+          "width_m": 2.0,
+          "length_m": 0.9,
+          "total_emitting_m2": 28.8,
+          "mass_kg": 144.0,
+          "remaining_capacity_kW": 22.17961053967268
+        },
+        {
+          "surface_K": 400,
+          "sky_fraction": 0.45,
+          "lost_panels": 2,
+          "panel_count": 8,
+          "width_m": 2.0,
+          "length_m": 1.8,
+          "total_emitting_m2": 57.6,
+          "mass_kg": 288.0,
+          "remaining_capacity_kW": 20.26241977930446
+        },
+        {
+          "surface_K": 400,
+          "sky_fraction": 0.6,
+          "lost_panels": 0,
+          "panel_count": 8,
+          "width_m": 2.0,
+          "length_m": 1.0,
+          "total_emitting_m2": 32.0,
+          "mass_kg": 160.0,
+          "remaining_capacity_kW": 20.012266448695758
+        }
+      ]
+    }
+  ]
+}

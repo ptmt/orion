@@ -359,6 +359,9 @@ if "--draft" not in sys.argv:
     s.render.image_settings.file_format = "PNG"
     folder = ROOT / "models/current"
     folder.mkdir(exist_ok=True)
+    # Store the three phase stills as camera and shader settings in the scene.
+    from render_radiators import install
+    install(s)
     bpy.ops.file.pack_all()
     bpy.ops.wm.save_as_mainfile(
         filepath=str(folder / "Orion.blend"), compress=True, relative_remap=False

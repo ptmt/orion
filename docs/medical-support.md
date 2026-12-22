@@ -7,25 +7,35 @@ For this planning run, assume 24 hours of enhanced tolerance after a completed c
 ## When nobody answers
 
 1. Independent crew monitors detect that all four people are unresponsive. The ship maintains autonomous flight and suspends routine work. Rescue starts without a conscious operator or a ground command.
-2. Two dedicated indoor robots locate the crew, secure each person in a restrained carrier and bring them to D4. Each uses an available trunk. The shared aisle admits one transfer at a time. Neither robot comes from the exterior maintenance fleet.
-3. Each robot docks its patient at a numbered berth. The berth takes over monitoring and automatically initiates the fictional repair cycle as soon as the unit and a kit are available. The robot returns for the next person. Close the water plugs once transfer is complete.
+2. Three dedicated indoor robots retrieve the crew in parallel. Each brings a restrained patient to a waiting point outside the working trunk. Keep the trunk clear until the previous carrier has exited. The first carrier returns for the fourth person.
+3. Admit one carrier at a time. Each berth takes over monitoring and automatically initiates the fictional repair cycle as soon as the unit and a kit are available. Close the water plugs after the final transfer.
 4. Keep the ship under automatic control until crew readiness is independently confirmed. If therapy fails, continue monitoring and retry when available. If both entries are blocked, report the failed retrieval and keep tracking the crew at their locations.
 
 ### All four unconscious at minute zero
 
-The [eight scheduled cases](evidence/mission/medical-support.json) assume one minute to dispatch, six minutes per retrieval including repositioning, three minutes for the aisle and berth handoff, and one hour per automated cycle. Four berths can run concurrently. All times are elapsed from the alarm.
+**With either trunk unavailable, all four patients reach their berths by minute 19 and D4 seals at minute 20.** That leaves one minute against the 21-minute target. The [nine scheduled cases](evidence/mission/medical-support.json) reserve one minute to dispatch, six per retrieval and three per transfer. Opening the working entry happens during retrieval. Each transfer reserves the entire trunk and shared aisle through docking and empty carrier exit. Allow one further minute to close and verify the plug.
 
-| Case | Last berth occupied | Last scheduled cycle ends |
-|---|---:|---:|
-| Full availability | 22 min | 82 min |
-| One carrier or one trunk available | 37 min | 97 min |
-| Therapy offline for 48 h | 22 min | 49 h |
-| Permanent therapy loss | 22 min | None |
-| Both plugs stuck closed | No transfers | None |
-| Two kits left | 22 min | 73 min for the second person. Two remain under observation. |
-| Previous cycle ended 30 h ago | 22 min | 42 h |
+| Patient | Carrier | Retrieval | Wait outside trunk | Exclusive transfer | Cycle ends if available |
+|---|---|---|---|---|---|
+| 1 | A | 1–7 | None | 7–10 | 70 min |
+| 2 | B | 1–7 | 7–10 | 10–13 | 73 min |
+| 3 | C | 1–7 | 7–13 | 13–16 | 76 min |
+| 4 | A | 10–16 | None | 16–19 | 79 min |
 
-The schedule assumes the monitors, flight computer, carriers and entry drives survive a treatment outage. It makes no prediction of survival while waiting. The two-kit case uses arrival order solely to count stock. A completed cycle does not establish consciousness or fitness for duty. Each record keeps exposure, cancer outcome, tissue recovery and crew performance separate and unknown. The [physical dose audit](crew-radiation.md) is unchanged.
+The previous schedule assigned one carrier per trunk. Losing a trunk left a single carrier and delayed the fourth handoff to minute 37. Sharing the remaining trunk with two carriers brings that down to 22. Three carriers keep the aisle busy from minute 7 through minute 19. A fourth cannot shorten that sequence. These times assume space for two waiting carriers clear of the return path and a fresh pod available for carrier A’s second pickup.
+
+| Case | Last berth occupied | D4 sealed | Last scheduled cycle ends |
+|---|---:|---:|---:|
+| Full availability or one trunk available | 19 min | 20 min | 79 min |
+| One trunk and one carrier lost | 22 min | 23 min | 82 min |
+| Only one carrier available | 37 min | 38 min | 97 min |
+| Therapy offline for 48 h | 19 min | 20 min | 49 h |
+| Permanent therapy loss | 19 min | 20 min | None |
+| Both plugs stuck closed | No transfers | Already closed | None |
+| Two kits left | 19 min | 20 min | 73 min for the second person. Two remain under observation. |
+| Previous cycle ended 30 h ago | 19 min | 20 min | 42 h |
+
+The schedule assumes the monitors, flight computer, carriers and entry drives survive a treatment outage. It makes no prediction of survival while waiting. The two-kit case uses arrival order solely to count stock. A completed cycle does not establish consciousness or fitness for duty. Each record keeps exposure, cancer outcome, tissue recovery and crew performance separate and unknown. The [rescue exposure trial](crew-radiation.md#exposure-during-rescue) compares individual dose budgets and temporary tolerance across these schedules using hypothetical rates.
 
 ## Incremental installation
 
@@ -33,7 +43,7 @@ All figures are fictional allowances per unit. Store 32 kits in each of two cabi
 
 | Item | Count | kg each | Packed m³ each | Standby W each | Peak W each |
 |---|---:|---:|---:|---:|---:|
-| Indoor carrier | 2 | 90 | 0.35 | 50 | 750 |
+| Indoor carrier | 3 | 90 | 0.35 | 50 | 750 |
 | D4 berth module | 4 | 45 | 0.15 | 25 | 800 |
 | Monitor and controller | 2 | 12 | 0.04 | 50 | 100 |
 | Spare module | 1 | 45 | 0.15 | 0 | 0 |
@@ -41,9 +51,9 @@ All figures are fictional allowances per unit. Store 32 kits in each of two cabi
 | Single-use kit | 64 | 2 | 0.008 | 0 | 0 |
 | Powered entry mechanism | 2 | 60 | 0.12 | 25 | 800 |
 
-The trial adds **737 kg and 2.882 m³**, with 0.55 kW standby and 6.90 kW peak electrical demand and equal warm heat. Kits cover 16 full-crew events if no kits are lost or used individually. Allow 30 minutes per week for inventory and automatic equipment checks, or 391.5 crew-hours over 15 years. The rescue sequence requires zero crew operators.
+The trial adds **827 kg and 3.232 m³**, with 0.60 kW standby and 7.65 kW peak electrical demand and equal warm heat. Kits cover 16 full-crew events if no kits are lost or used individually. Allow 30 minutes per week for inventory and automatic equipment checks, or 391.5 crew-hours over 15 years. The rescue sequence requires zero crew operators.
 
-Charging all peak loads alongside the 48-camera ship’s repair load gives 52.16 kW electrical demand, leaving **2.84 kW** on the 55 kW emergency feed. Warm rejection reaches 55.21 kW. The static solver retains 1,409 m³ of working-fluid margin. The trial adds the entire package to retained mass with no credit against deck allowances. The baseline flight configuration stays unchanged.
+Charging all peak loads alongside the 48-camera ship’s repair load gives 52.91 kW electrical demand, leaving **2.09 kW** on the 55 kW emergency feed. Warm rejection reaches 55.96 kW. The static solver retains 1,408 m³ of working-fluid margin. The trial adds the entire package to retained mass with no credit against deck allowances. The baseline flight configuration stays unchanged.
 
 ## D4 transfer geometry
 
@@ -65,7 +75,7 @@ The probe sweeps bounding boxes along each straight segment and encloses the ful
 
 ### Next demonstration
 
-Fit the patient and restraints, retrieve someone from a cabin and a workstation, and verify loaded docking and release at every berth. Repeat under both thrust directions and in coast with one controller disabled. Check power loss, plug seals and crew monitoring throughout. The geometric result alone cannot verify the 22-minute schedule.
+Fit the patient and restraints, retrieve someone from a cabin and a workstation, and verify loaded docking and release at every berth. Repeat under both thrust directions and in coast with one controller disabled. Check power loss, plug seals and crew monitoring throughout. Time the full sequence with two waiting carriers, the empty return path and a pod reload. Verify the seal by minute 21 with each trunk blocked in turn. The geometry probe covers individual loaded paths only.
 
 Regenerate the Blender evidence from the repository root with Blender 5.2.
 

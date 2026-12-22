@@ -1,0 +1,3 @@
+[cie1931-10nm.csv](cie1931-10nm.csv) contains wavelength in nm followed by the CIE 1931 x̄, ȳ and z̄ color-matching functions. Every tenth row from 380 through 780 nm was retained from the [1 nm table](https://www.cie.co.at/datatable/cie-1931-colour-matching-functions-2-degree-observer). Values are unchanged.
+
+CIE 2019, *Colour-matching functions of CIE 1931 standard colorimetric observer*, International Commission on Illumination (CIE), Vienna, AT. [DOI 10.25039/CIE.DS.xvudnb9b](https://doi.org/10.25039/CIE.DS.xvudnb9b). The original and this subset are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

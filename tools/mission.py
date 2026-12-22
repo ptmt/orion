@@ -80,7 +80,10 @@ def inputs(
     habitat_field=None,
     shelter_t=D4_T,
     medical=None,
+    brake_loop_t=0,
 ):
+    if not isfinite(brake_loop_t) or brake_loop_t < 0:
+        raise ValueError("invalid brake coolant loop mass")
     if not isfinite(shelter_t) or shelter_t <= 0:
         raise ValueError("invalid shelter mass")
     if d not in GEOMETRY or robots not in (8, 11, 14):
@@ -117,6 +120,8 @@ def inputs(
         hot_loop=8 * 0.35,
         backup_power=6,
     )
+    if brake_loop_t:
+        ledger["brake_loop"] = brake_loop_t
     if habitat_field:
         if sleeve_cm or retrofit:
             raise ValueError(

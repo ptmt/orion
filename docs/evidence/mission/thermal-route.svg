@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000" font-family="Helvetica Neue,Arial,sans-serif"><title>Keeping the brake loop out of the cabin</title>
+<rect x="0" y="0" width="1440" height="1000" rx="0" fill="#0a1421"/>
+<text x="60" y="54" text-anchor="start" font-size="19" fill="#72e3c2" font-weight="600">ORION    /    THERMAL SYSTEMS     +     115 M</text>
+<text x="1380" y="54" text-anchor="end" font-size="19" fill="#abbfd2" font-weight="600">DESIGN STUDY     /     01</text>
+<text x="60" y="123" text-anchor="start" font-size="52" fill="#f3f6fa" font-weight="700">Keeping the brake loop out of the cabin</text>
+<text x="60" y="168" text-anchor="start" font-size="24" fill="#abbfd2" font-weight="450">Two active circuits run inside a hollow spine. A second pair stays isolated for backup.</text>
+<path d="M60 198L1380 198" stroke="#30465b" stroke-width="2"/>
+<text x="60" y="247" text-anchor="start" font-size="19" fill="#77c9fa" font-weight="650">BOW OUTLETS</text>
+<text x="319" y="247" text-anchor="start" font-size="19" fill="#77c9fa" font-weight="650">HABITAT</text>
+<text x="630" y="247" text-anchor="start" font-size="19" fill="#77c9fa" font-weight="650">FLUID CELLS</text>
+<text x="1090" y="247" text-anchor="start" font-size="19" fill="#77c9fa" font-weight="650">AFT RADIATORS</text>
+<rect x="65" y="266" width="10" height="210" rx="4" fill="#abbfd2"/>
+<rect x="74" y="355" width="1286" height="32" rx="5" fill="#30465b"/>
+<rect x="280" y="296" width="252" height="150" rx="34" fill="#224158"/>
+<path d="M343 303L343 439" stroke="#406078" stroke-width="2"/>
+<path d="M385 303L385 439" stroke="#406078" stroke-width="2"/>
+<path d="M427 303L427 439" stroke="#406078" stroke-width="2"/>
+<path d="M469 303L469 439" stroke="#406078" stroke-width="2"/>
+<path d="M511 303L511 439" stroke="#406078" stroke-width="2"/>
+<path d="M296 306L296 436" stroke="#77c9fa" stroke-width="3"/>
+<path d="M507 306L507 436" stroke="#77c9fa" stroke-width="3"/>
+<rect x="540" y="291" width="222" height="31" rx="15" fill="#294258"/>
+<path d="M560 297L742 297" stroke="#48667c" stroke-width="2"/>
+<rect x="767" y="291" width="222" height="31" rx="15" fill="#294258"/>
+<path d="M787 297L969 297" stroke="#48667c" stroke-width="2"/>
+<rect x="540" y="325" width="222" height="31" rx="15" fill="#294258"/>
+<path d="M560 331L742 331" stroke="#48667c" stroke-width="2"/>
+<rect x="767" y="325" width="222" height="31" rx="15" fill="#294258"/>
+<path d="M787 331L969 331" stroke="#48667c" stroke-width="2"/>
+<rect x="540" y="389" width="222" height="31" rx="15" fill="#294258"/>
+<path d="M560 395L742 395" stroke="#48667c" stroke-width="2"/>
+<rect x="767" y="389" width="222" height="31" rx="15" fill="#294258"/>
+<path d="M787 395L969 395" stroke="#48667c" stroke-width="2"/>
+<rect x="540" y="423" width="222" height="31" rx="15" fill="#294258"/>
+<path d="M560 429L742 429" stroke="#48667c" stroke-width="2"/>
+<rect x="767" y="423" width="222" height="31" rx="15" fill="#294258"/>
+<path d="M787 429L969 429" stroke="#48667c" stroke-width="2"/>
+<path d="M992 280L1314 287" stroke="#ffac63" stroke-width="4"/>
+<path d="M992 280 L1314 287 V371 H992Z" fill="#563830"/>
+<path d="M992 462L1314 455" stroke="#ffac63" stroke-width="4"/>
+<path d="M992 462 L1314 455 V371 H992Z" fill="#563830"/>
+<path d="M1000 292L1000 450" stroke="#ae6240" stroke-width="3"/>
+<path d="M1020 292L1020 450" stroke="#ae6240" stroke-width="3"/>
+<path d="M1040 292L1040 450" stroke="#ae6240" stroke-width="3"/>
+<path d="M1060 292L1060 450" stroke="#ae6240" stroke-width="3"/>
+<path d="M1080 292L1080 450" stroke="#ae6240" stroke-width="3"/>
+<path d="M1100 292L1100 450" stroke="#ae6240" stroke-width="3"/>
+<path d="M1120 292L1120 450" stroke="#ae6240" stroke-width="3"/>
+<path d="M1140 292L1140 450" stroke="#ae6240" stroke-width="3"/>
+<path d="M1160 292L1160 450" stroke="#ae6240" stroke-width="3"/>
+<path d="M1180 292L1180 450" stroke="#ae6240" stroke-width="3"/>
+<path d="M1200 292L1200 450" stroke="#ae6240" stroke-width="3"/>
+<path d="M1220 292L1220 450" stroke="#ae6240" stroke-width="3"/>
+<path d="M1240 292L1240 450" stroke="#ae6240" stroke-width="3"/>
+<path d="M1260 292L1260 450" stroke="#ae6240" stroke-width="3"/>
+<path d="M1280 292L1280 450" stroke="#ae6240" stroke-width="3"/>
+<path d="M1300 292L1300 450" stroke="#ae6240" stroke-width="3"/>
+<rect x="1316" y="332" width="51" height="78" rx="6" fill="#3e5a71"/>
+<rect x="130" y="271" width="21" height="200" rx="4" fill="#30465b"/>
+<rect x="129" y="351" width="1185" height="40" rx="4" fill="#091522"/>
+<rect x="116" y="270" width="51" height="20" rx="4" fill="#ffac63"/>
+<rect x="116" y="452" width="51" height="20" rx="4" fill="#ffac63"/>
+<path d="M134 282L134 361" stroke="#ffac63" stroke-width="6"/>
+<path d="M134 361L1296 361" stroke="#ffac63" stroke-width="6"/>
+<path d="M146 282L146 381" stroke="#72e3c2" stroke-width="6"/>
+<path d="M146 381L1296 381" stroke="#72e3c2" stroke-width="6"/>
+<path d="M1296 358L1296 384" stroke="#abbfd2" stroke-width="7"/>
+<path d="M238 352l19 9 -19 9Z" fill="#ffac63"/>
+<path d="M238 372l-19 9 19 9Z" fill="#72e3c2"/>
+<path d="M706 352l19 9 -19 9Z" fill="#ffac63"/>
+<path d="M706 372l-19 9 19 9Z" fill="#72e3c2"/>
+<path d="M1050 352l19 9 -19 9Z" fill="#ffac63"/>
+<path d="M1050 372l-19 9 19 9Z" fill="#72e3c2"/>
+<text x="197" y="491" text-anchor="start" font-size="22" fill="#ffac63" font-weight="600">1,500 K to the fins  →</text>
+<text x="485" y="491" text-anchor="start" font-size="22" fill="#72e3c2" font-weight="600">←  1,300 K back to the bow</text>
+<text x="1380" y="491" text-anchor="end" font-size="22" fill="#abbfd2" font-weight="500">904 m installed    /    +24.2 t</text>
+<path d="M60 522L1380 522" stroke="#30465b" stroke-width="2"/>
+<text x="60" y="576" text-anchor="start" font-size="30" fill="#f3f6fa" font-weight="650">Inside each jacket</text>
+<text x="680" y="576" text-anchor="start" font-size="30" fill="#f3f6fa" font-weight="650">Propulsion heat reaching the habitat</text>
+<text x="680" y="610" text-anchor="start" font-size="20" fill="#abbfd2" font-weight="450">Three fins operating at brake onset   /   600 K feed surfaces</text>
+<circle cx="197" cy="745" r="130" fill="#77c9fa"/>
+<circle cx="197" cy="745" r="125" fill="#122739"/>
+<circle cx="197" cy="745" r="121" fill="#52788b"/>
+<circle cx="197" cy="745" r="120" fill="#112233"/>
+<circle cx="197" cy="745" r="119" fill="#52788b"/>
+<circle cx="197" cy="745" r="118" fill="#112233"/>
+<circle cx="197" cy="745" r="117" fill="#52788b"/>
+<circle cx="197" cy="745" r="116" fill="#112233"/>
+<circle cx="197" cy="745" r="115" fill="#52788b"/>
+<circle cx="197" cy="745" r="114" fill="#112233"/>
+<circle cx="197" cy="745" r="113" fill="#52788b"/>
+<circle cx="197" cy="745" r="112" fill="#112233"/>
+<circle cx="197" cy="745" r="111" fill="#52788b"/>
+<circle cx="197" cy="745" r="110" fill="#112233"/>
+<circle cx="197" cy="745" r="109" fill="#52788b"/>
+<circle cx="197" cy="745" r="108" fill="#112233"/>
+<circle cx="197" cy="745" r="107" fill="#52788b"/>
+<circle cx="197" cy="745" r="106" fill="#112233"/>
+<circle cx="197" cy="745" r="105" fill="#52788b"/>
+<circle cx="197" cy="745" r="104" fill="#112233"/>
+<circle cx="197" cy="745" r="103" fill="#52788b"/>
+<circle cx="197" cy="745" r="102" fill="#112233"/>
+<circle cx="197" cy="745" r="101" fill="#52788b"/>
+<circle cx="197" cy="745" r="100" fill="#112233"/>
+<circle cx="197" cy="745" r="99" fill="#52788b"/>
+<circle cx="197" cy="745" r="98" fill="#112233"/>
+<circle cx="197" cy="745" r="97" fill="#52788b"/>
+<circle cx="197" cy="745" r="96" fill="#112233"/>
+<circle cx="197" cy="745" r="95" fill="#52788b"/>
+<circle cx="197" cy="745" r="94" fill="#112233"/>
+<circle cx="197" cy="745" r="93" fill="#52788b"/>
+<circle cx="197" cy="745" r="92" fill="#112233"/>
+<circle cx="197" cy="745" r="91" fill="#52788b"/>
+<circle cx="197" cy="745" r="90" fill="#112233"/>
+<circle cx="197" cy="745" r="89" fill="#52788b"/>
+<circle cx="197" cy="745" r="88" fill="#112233"/>
+<circle cx="197" cy="745" r="87" fill="#52788b"/>
+<circle cx="197" cy="745" r="86" fill="#112233"/>
+<circle cx="197" cy="745" r="86" fill="#abbfd2"/>
+<circle cx="197" cy="745" r="81" fill="#633827"/>
+<text x="197" y="743" text-anchor="middle" font-size="30" fill="#ffac63" font-weight="700">180 mm</text>
+<text x="197" y="770" text-anchor="middle" font-size="19" fill="#f3f6fa" font-weight="500">flow bore</text>
+<text x="354" y="664" text-anchor="start" font-size="23" fill="#f3f6fa" font-weight="650">280 mm outside</text>
+<text x="354" y="692" text-anchor="start" font-size="20" fill="#abbfd2" font-weight="450">20 mm fit guard</text>
+<text x="354" y="748" text-anchor="start" font-size="23" fill="#f3f6fa" font-weight="650">40 foil shields</text>
+<text x="354" y="776" text-anchor="start" font-size="20" fill="#abbfd2" font-weight="450">Vacuum between layers</text>
+<text x="354" y="832" text-anchor="start" font-size="23" fill="#f3f6fa" font-weight="650">2 mm pipe wall</text>
+<text x="354" y="860" text-anchor="start" font-size="20" fill="#abbfd2" font-weight="450">Trial dimensions</text>
+<text x="680" y="655" text-anchor="start" font-size="21" fill="#f3f6fa" font-weight="450">40 shields + bare feeds</text>
+<rect x="937" y="638" width="310" height="19" rx="4" fill="#30465b"/>
+<rect x="937" y="638" width="297.47298177957794" height="19" rx="4" fill="#ff8479"/>
+<text x="1380" y="655" text-anchor="end" font-size="23" fill="#ff8479" font-weight="650">211.1 kW</text>
+<text x="680" y="723" text-anchor="start" font-size="21" fill="#f3f6fa" font-weight="450">10 shields + clad feeds</text>
+<rect x="937" y="706" width="310" height="19" rx="4" fill="#30465b"/>
+<rect x="937" y="706" width="72.16442525585238" height="19" rx="4" fill="#ffac63"/>
+<text x="1380" y="723" text-anchor="end" font-size="23" fill="#ffac63" font-weight="650">51.2 kW</text>
+<text x="680" y="791" text-anchor="start" font-size="21" fill="#f3f6fa" font-weight="450">40 shields + clad feeds</text>
+<rect x="937" y="774" width="310" height="19" rx="4" fill="#30465b"/>
+<rect x="937" y="774" width="37.24279060636234" height="19" rx="4" fill="#72e3c2"/>
+<text x="1380" y="791" text-anchor="end" font-size="23" fill="#72e3c2" font-weight="650">26.4 kW</text>
+<text x="680" y="852" text-anchor="start" font-size="24" fill="#72e3c2" font-weight="650">91.1 kW warm margin after pump heat</text>
+<text x="680" y="888" text-anchor="start" font-size="20" fill="#abbfd2" font-weight="450">With windings on emergency power, only 0.6 kW electric remains.</text>
+<path d="M60 923L1380 923" stroke="#30465b" stroke-width="2"/>
+<text x="60" y="965" text-anchor="start" font-size="19" fill="#abbfd2" font-weight="450">Schematic spacing. Assumes a clear spine bore and ideal vacuum gaps. Housings, bends, supports and exchanger fit still need testing.</text>
+</svg>

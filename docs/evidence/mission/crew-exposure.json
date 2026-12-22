@@ -1,0 +1,537 @@
+{
+  "status": "hypothetical sensitivity only",
+  "selected_onboard_years": 13.020156470093305,
+  "assumptions": {
+    "duration_min": 60,
+    "outside_mSv_min": 4,
+    "open_mSv_min": 2,
+    "sealed_mSv_min": 1,
+    "background_mSv_day": 0.1,
+    "prior_mSv": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "probe_minutes": [
+      75,
+      720,
+      1800,
+      3000
+    ]
+  },
+  "career_limit_mSv": 600,
+  "cases": [
+    {
+      "case": "available",
+      "reseal_min": 20,
+      "crew": [
+        {
+          "crew_id": 1,
+          "prior_mSv": 0,
+          "outside_min": 10,
+          "open_D4_min": 10,
+          "sealed_D4_min": 40,
+          "burst_mSv": 100,
+          "mission_mSv": 575.5612150701579,
+          "career_margin_mSv": 24.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            75,
+            720
+          ]
+        },
+        {
+          "crew_id": 2,
+          "prior_mSv": 0,
+          "outside_min": 13,
+          "open_D4_min": 7,
+          "sealed_D4_min": 40,
+          "burst_mSv": 106,
+          "mission_mSv": 581.5612150701579,
+          "career_margin_mSv": 18.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            75,
+            720
+          ]
+        },
+        {
+          "crew_id": 3,
+          "prior_mSv": 0,
+          "outside_min": 16,
+          "open_D4_min": 4,
+          "sealed_D4_min": 40,
+          "burst_mSv": 112,
+          "mission_mSv": 587.5612150701579,
+          "career_margin_mSv": 12.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            720
+          ]
+        },
+        {
+          "crew_id": 4,
+          "prior_mSv": 0,
+          "outside_min": 19,
+          "open_D4_min": 1,
+          "sealed_D4_min": 40,
+          "burst_mSv": 118,
+          "mission_mSv": 593.5612150701579,
+          "career_margin_mSv": 6.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            720
+          ]
+        }
+      ]
+    },
+    {
+      "case": "48 h outage",
+      "reseal_min": 20,
+      "crew": [
+        {
+          "crew_id": 1,
+          "prior_mSv": 0,
+          "outside_min": 10,
+          "open_D4_min": 10,
+          "sealed_D4_min": 40,
+          "burst_mSv": 100,
+          "mission_mSv": 575.5612150701579,
+          "career_margin_mSv": 24.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            3000
+          ]
+        },
+        {
+          "crew_id": 2,
+          "prior_mSv": 0,
+          "outside_min": 13,
+          "open_D4_min": 7,
+          "sealed_D4_min": 40,
+          "burst_mSv": 106,
+          "mission_mSv": 581.5612150701579,
+          "career_margin_mSv": 18.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            3000
+          ]
+        },
+        {
+          "crew_id": 3,
+          "prior_mSv": 0,
+          "outside_min": 16,
+          "open_D4_min": 4,
+          "sealed_D4_min": 40,
+          "burst_mSv": 112,
+          "mission_mSv": 587.5612150701579,
+          "career_margin_mSv": 12.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            3000
+          ]
+        },
+        {
+          "crew_id": 4,
+          "prior_mSv": 0,
+          "outside_min": 19,
+          "open_D4_min": 1,
+          "sealed_D4_min": 40,
+          "burst_mSv": 118,
+          "mission_mSv": 593.5612150701579,
+          "career_margin_mSv": 6.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            3000
+          ]
+        }
+      ]
+    },
+    {
+      "case": "permanent loss",
+      "reseal_min": 20,
+      "crew": [
+        {
+          "crew_id": 1,
+          "prior_mSv": 0,
+          "outside_min": 10,
+          "open_D4_min": 10,
+          "sealed_D4_min": 40,
+          "burst_mSv": 100,
+          "mission_mSv": 575.5612150701579,
+          "career_margin_mSv": 24.438784929842086,
+          "enhanced_at_minutes_if_successful": []
+        },
+        {
+          "crew_id": 2,
+          "prior_mSv": 0,
+          "outside_min": 13,
+          "open_D4_min": 7,
+          "sealed_D4_min": 40,
+          "burst_mSv": 106,
+          "mission_mSv": 581.5612150701579,
+          "career_margin_mSv": 18.438784929842086,
+          "enhanced_at_minutes_if_successful": []
+        },
+        {
+          "crew_id": 3,
+          "prior_mSv": 0,
+          "outside_min": 16,
+          "open_D4_min": 4,
+          "sealed_D4_min": 40,
+          "burst_mSv": 112,
+          "mission_mSv": 587.5612150701579,
+          "career_margin_mSv": 12.438784929842086,
+          "enhanced_at_minutes_if_successful": []
+        },
+        {
+          "crew_id": 4,
+          "prior_mSv": 0,
+          "outside_min": 19,
+          "open_D4_min": 1,
+          "sealed_D4_min": 40,
+          "burst_mSv": 118,
+          "mission_mSv": 593.5612150701579,
+          "career_margin_mSv": 6.438784929842086,
+          "enhanced_at_minutes_if_successful": []
+        }
+      ]
+    },
+    {
+      "case": "one carrier",
+      "reseal_min": 38,
+      "crew": [
+        {
+          "crew_id": 1,
+          "prior_mSv": 0,
+          "outside_min": 10,
+          "open_D4_min": 28,
+          "sealed_D4_min": 22,
+          "burst_mSv": 118,
+          "mission_mSv": 593.5612150701579,
+          "career_margin_mSv": 6.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            75,
+            720
+          ]
+        },
+        {
+          "crew_id": 2,
+          "prior_mSv": 0,
+          "outside_min": 19,
+          "open_D4_min": 19,
+          "sealed_D4_min": 22,
+          "burst_mSv": 136,
+          "mission_mSv": 611.5612150701579,
+          "career_margin_mSv": -11.561215070157914,
+          "enhanced_at_minutes_if_successful": [
+            720
+          ]
+        },
+        {
+          "crew_id": 3,
+          "prior_mSv": 0,
+          "outside_min": 28,
+          "open_D4_min": 10,
+          "sealed_D4_min": 22,
+          "burst_mSv": 154,
+          "mission_mSv": 629.5612150701579,
+          "career_margin_mSv": -29.561215070157914,
+          "enhanced_at_minutes_if_successful": [
+            720
+          ]
+        },
+        {
+          "crew_id": 4,
+          "prior_mSv": 0,
+          "outside_min": 37,
+          "open_D4_min": 1,
+          "sealed_D4_min": 22,
+          "burst_mSv": 172,
+          "mission_mSv": 647.5612150701579,
+          "career_margin_mSv": -47.561215070157914,
+          "enhanced_at_minutes_if_successful": [
+            720
+          ]
+        }
+      ]
+    },
+    {
+      "case": "one trunk",
+      "reseal_min": 20,
+      "crew": [
+        {
+          "crew_id": 1,
+          "prior_mSv": 0,
+          "outside_min": 10,
+          "open_D4_min": 10,
+          "sealed_D4_min": 40,
+          "burst_mSv": 100,
+          "mission_mSv": 575.5612150701579,
+          "career_margin_mSv": 24.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            75,
+            720
+          ]
+        },
+        {
+          "crew_id": 2,
+          "prior_mSv": 0,
+          "outside_min": 13,
+          "open_D4_min": 7,
+          "sealed_D4_min": 40,
+          "burst_mSv": 106,
+          "mission_mSv": 581.5612150701579,
+          "career_margin_mSv": 18.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            75,
+            720
+          ]
+        },
+        {
+          "crew_id": 3,
+          "prior_mSv": 0,
+          "outside_min": 16,
+          "open_D4_min": 4,
+          "sealed_D4_min": 40,
+          "burst_mSv": 112,
+          "mission_mSv": 587.5612150701579,
+          "career_margin_mSv": 12.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            720
+          ]
+        },
+        {
+          "crew_id": 4,
+          "prior_mSv": 0,
+          "outside_min": 19,
+          "open_D4_min": 1,
+          "sealed_D4_min": 40,
+          "burst_mSv": 118,
+          "mission_mSv": 593.5612150701579,
+          "career_margin_mSv": 6.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            720
+          ]
+        }
+      ]
+    },
+    {
+      "case": "one trunk and one carrier lost",
+      "reseal_min": 23,
+      "crew": [
+        {
+          "crew_id": 1,
+          "prior_mSv": 0,
+          "outside_min": 10,
+          "open_D4_min": 13,
+          "sealed_D4_min": 37,
+          "burst_mSv": 103,
+          "mission_mSv": 578.5612150701579,
+          "career_margin_mSv": 21.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            75,
+            720
+          ]
+        },
+        {
+          "crew_id": 2,
+          "prior_mSv": 0,
+          "outside_min": 13,
+          "open_D4_min": 10,
+          "sealed_D4_min": 37,
+          "burst_mSv": 109,
+          "mission_mSv": 584.5612150701579,
+          "career_margin_mSv": 15.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            75,
+            720
+          ]
+        },
+        {
+          "crew_id": 3,
+          "prior_mSv": 0,
+          "outside_min": 19,
+          "open_D4_min": 4,
+          "sealed_D4_min": 37,
+          "burst_mSv": 121,
+          "mission_mSv": 596.5612150701579,
+          "career_margin_mSv": 3.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            720
+          ]
+        },
+        {
+          "crew_id": 4,
+          "prior_mSv": 0,
+          "outside_min": 22,
+          "open_D4_min": 1,
+          "sealed_D4_min": 37,
+          "burst_mSv": 127,
+          "mission_mSv": 602.5612150701579,
+          "career_margin_mSv": -2.561215070157914,
+          "enhanced_at_minutes_if_successful": [
+            720
+          ]
+        }
+      ]
+    },
+    {
+      "case": "closed plugs",
+      "reseal_min": null,
+      "crew": [
+        {
+          "crew_id": 1,
+          "prior_mSv": 0,
+          "outside_min": 60,
+          "open_D4_min": 0,
+          "sealed_D4_min": 0,
+          "burst_mSv": 240,
+          "mission_mSv": 715.5612150701579,
+          "career_margin_mSv": -115.56121507015791,
+          "enhanced_at_minutes_if_successful": []
+        },
+        {
+          "crew_id": 2,
+          "prior_mSv": 0,
+          "outside_min": 60,
+          "open_D4_min": 0,
+          "sealed_D4_min": 0,
+          "burst_mSv": 240,
+          "mission_mSv": 715.5612150701579,
+          "career_margin_mSv": -115.56121507015791,
+          "enhanced_at_minutes_if_successful": []
+        },
+        {
+          "crew_id": 3,
+          "prior_mSv": 0,
+          "outside_min": 60,
+          "open_D4_min": 0,
+          "sealed_D4_min": 0,
+          "burst_mSv": 240,
+          "mission_mSv": 715.5612150701579,
+          "career_margin_mSv": -115.56121507015791,
+          "enhanced_at_minutes_if_successful": []
+        },
+        {
+          "crew_id": 4,
+          "prior_mSv": 0,
+          "outside_min": 60,
+          "open_D4_min": 0,
+          "sealed_D4_min": 0,
+          "burst_mSv": 240,
+          "mission_mSv": 715.5612150701579,
+          "career_margin_mSv": -115.56121507015791,
+          "enhanced_at_minutes_if_successful": []
+        }
+      ]
+    },
+    {
+      "case": "last two kits",
+      "reseal_min": 20,
+      "crew": [
+        {
+          "crew_id": 1,
+          "prior_mSv": 0,
+          "outside_min": 10,
+          "open_D4_min": 10,
+          "sealed_D4_min": 40,
+          "burst_mSv": 100,
+          "mission_mSv": 575.5612150701579,
+          "career_margin_mSv": 24.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            75,
+            720
+          ]
+        },
+        {
+          "crew_id": 2,
+          "prior_mSv": 0,
+          "outside_min": 13,
+          "open_D4_min": 7,
+          "sealed_D4_min": 40,
+          "burst_mSv": 106,
+          "mission_mSv": 581.5612150701579,
+          "career_margin_mSv": 18.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            75,
+            720
+          ]
+        },
+        {
+          "crew_id": 3,
+          "prior_mSv": 0,
+          "outside_min": 16,
+          "open_D4_min": 4,
+          "sealed_D4_min": 40,
+          "burst_mSv": 112,
+          "mission_mSv": 587.5612150701579,
+          "career_margin_mSv": 12.438784929842086,
+          "enhanced_at_minutes_if_successful": []
+        },
+        {
+          "crew_id": 4,
+          "prior_mSv": 0,
+          "outside_min": 19,
+          "open_D4_min": 1,
+          "sealed_D4_min": 40,
+          "burst_mSv": 118,
+          "mission_mSv": 593.5612150701579,
+          "career_margin_mSv": 6.438784929842086,
+          "enhanced_at_minutes_if_successful": []
+        }
+      ]
+    },
+    {
+      "case": "repeat after 30 h",
+      "reseal_min": 20,
+      "crew": [
+        {
+          "crew_id": 1,
+          "prior_mSv": 0,
+          "outside_min": 10,
+          "open_D4_min": 10,
+          "sealed_D4_min": 40,
+          "burst_mSv": 100,
+          "mission_mSv": 575.5612150701579,
+          "career_margin_mSv": 24.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            3000
+          ]
+        },
+        {
+          "crew_id": 2,
+          "prior_mSv": 0,
+          "outside_min": 13,
+          "open_D4_min": 7,
+          "sealed_D4_min": 40,
+          "burst_mSv": 106,
+          "mission_mSv": 581.5612150701579,
+          "career_margin_mSv": 18.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            3000
+          ]
+        },
+        {
+          "crew_id": 3,
+          "prior_mSv": 0,
+          "outside_min": 16,
+          "open_D4_min": 4,
+          "sealed_D4_min": 40,
+          "burst_mSv": 112,
+          "mission_mSv": 587.5612150701579,
+          "career_margin_mSv": 12.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            3000
+          ]
+        },
+        {
+          "crew_id": 4,
+          "prior_mSv": 0,
+          "outside_min": 19,
+          "open_D4_min": 1,
+          "sealed_D4_min": 40,
+          "burst_mSv": 118,
+          "mission_mSv": 593.5612150701579,
+          "career_margin_mSv": 6.438784929842086,
+          "enhanced_at_minutes_if_successful": [
+            3000
+          ]
+        }
+      ]
+    }
+  ]
+}

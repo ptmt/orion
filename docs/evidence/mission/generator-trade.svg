@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000" font-family="Helvetica Neue,Arial,sans-serif"><title>The radiator sets the scale</title>
+<rect x="0" y="0" width="1440" height="1000" rx="0" fill="#0a1421"/>
+<text x="60" y="54" text-anchor="start" font-size="19" fill="#72e3c2" font-weight="600">ORION    /    THERMAL SYSTEMS     +     115 M</text>
+<text x="1380" y="54" text-anchor="end" font-size="19" fill="#abbfd2" font-weight="600">DESIGN STUDY     /     03</text>
+<text x="60" y="123" text-anchor="start" font-size="52" fill="#f3f6fa" font-weight="700">The radiator sets the scale</text>
+<text x="60" y="168" text-anchor="start" font-size="24" fill="#abbfd2" font-weight="450">100 kW delivered by either plant. Each drawing uses the same scale and shows all eight two-sided panels.</text>
+<path d="M60 198L1380 198" stroke="#30465b" stroke-width="2"/>
+<text x="60" y="252" text-anchor="start" font-size="30" fill="#72e3c2" font-weight="650">Fictional direct converter</text>
+<text x="60" y="292" text-anchor="start" font-size="22" fill="#f3f6fa" font-weight="450">166.7 kW input    /    66.7 kW waste heat</text>
+<rect x="196" y="328" width="67.2" height="32.0" rx="2" fill="#72e3c2"/>
+<rect x="196" y="364" width="67.2" height="32.0" rx="2" fill="#72e3c2"/>
+<rect x="196" y="400" width="67.2" height="32.0" rx="2" fill="#72e3c2"/>
+<rect x="196" y="436" width="67.2" height="32.0" rx="2" fill="#72e3c2"/>
+<rect x="196" y="472" width="67.2" height="32.0" rx="2" fill="#72e3c2"/>
+<rect x="196" y="508" width="67.2" height="32.0" rx="2" fill="#72e3c2"/>
+<rect x="196" y="544" width="67.2" height="32.0" rx="2" fill="#72e3c2"/>
+<rect x="196" y="580" width="67.2" height="32.0" rx="2" fill="#72e3c2"/>
+<text x="60" y="360" text-anchor="start" font-size="19" fill="#abbfd2" font-weight="450">Module</text>
+<rect x="60" y="380" width="48.0" height="32.0" rx="5" fill="#77c9fa"/>
+<text x="60" y="453" text-anchor="start" font-size="20" fill="#f3f6fa" font-weight="450">Ø2.0 m</text>
+<text x="60" y="482" text-anchor="start" font-size="20" fill="#f3f6fa" font-weight="450">× 3.0 m</text>
+<path d="M60 575L140 575" stroke="#abbfd2" stroke-width="2"/>
+<path d="M60 569L60 581" stroke="#abbfd2" stroke-width="2"/>
+<path d="M140 569L140 581" stroke="#abbfd2" stroke-width="2"/>
+<text x="60" y="610" text-anchor="start" font-size="18" fill="#abbfd2" font-weight="450">5 m</text>
+<text x="60" y="669" text-anchor="start" font-size="23" fill="#f3f6fa" font-weight="450">4.2 × 2.0 m each    /    134.4 m² both faces</text>
+<path d="M60 698L675 698" stroke="#30465b" stroke-width="2"/>
+<text x="60" y="751" text-anchor="start" font-size="30" fill="#f3f6fa" font-weight="650">3.36 t hardware subtotal</text>
+<rect x="60" y="781" width="195.932" height="28" rx="0" fill="#77c9fa"/>
+<rect x="255.932" y="781" width="49.056" height="28" rx="0" fill="#72e3c2"/>
+<text x="60" y="853" text-anchor="start" font-size="20" fill="#77c9fa" font-weight="450">2,684 kg plant and controls</text>
+<text x="378" y="853" text-anchor="start" font-size="20" fill="#72e3c2" font-weight="450">672 kg cooling loop</text>
+<text x="746" y="252" text-anchor="start" font-size="30" fill="#ffac63" font-weight="650">Fission with two Brayton units</text>
+<text x="746" y="292" text-anchor="start" font-size="22" fill="#f3f6fa" font-weight="450">554.0 kW input    /    454.0 kW waste heat</text>
+<rect x="882" y="328" width="480.0" height="32.0" rx="2" fill="#ffac63"/>
+<rect x="882" y="364" width="480.0" height="32.0" rx="2" fill="#ffac63"/>
+<rect x="882" y="400" width="480.0" height="32.0" rx="2" fill="#ffac63"/>
+<rect x="882" y="436" width="480.0" height="32.0" rx="2" fill="#ffac63"/>
+<rect x="882" y="472" width="480.0" height="32.0" rx="2" fill="#ffac63"/>
+<rect x="882" y="508" width="480.0" height="32.0" rx="2" fill="#ffac63"/>
+<rect x="882" y="544" width="480.0" height="32.0" rx="2" fill="#ffac63"/>
+<rect x="882" y="580" width="480.0" height="32.0" rx="2" fill="#ffac63"/>
+<text x="746" y="360" text-anchor="start" font-size="19" fill="#abbfd2" font-weight="450">Module</text>
+<rect x="746" y="380" width="96.0" height="38.4" rx="5" fill="#77c9fa"/>
+<text x="746" y="453" text-anchor="start" font-size="20" fill="#f3f6fa" font-weight="450">Ø2.4 m</text>
+<text x="746" y="482" text-anchor="start" font-size="20" fill="#f3f6fa" font-weight="450">× 6.0 m</text>
+<path d="M746 575L826 575" stroke="#abbfd2" stroke-width="2"/>
+<path d="M746 569L746 581" stroke="#abbfd2" stroke-width="2"/>
+<path d="M826 569L826 581" stroke="#abbfd2" stroke-width="2"/>
+<text x="746" y="610" text-anchor="start" font-size="18" fill="#abbfd2" font-weight="450">5 m</text>
+<text x="746" y="669" text-anchor="start" font-size="23" fill="#f3f6fa" font-weight="450">30.0 × 2.0 m each    /    960.0 m² both faces</text>
+<path d="M746 698L1361 698" stroke="#30465b" stroke-width="2"/>
+<text x="746" y="751" text-anchor="start" font-size="30" fill="#f3f6fa" font-weight="650">8.06 t hardware subtotal</text>
+<rect x="746" y="781" width="238.053" height="28" rx="0" fill="#77c9fa"/>
+<rect x="984.053" y="781" width="350.4" height="28" rx="0" fill="#ffac63"/>
+<text x="746" y="853" text-anchor="start" font-size="20" fill="#77c9fa" font-weight="450">3,261 kg plant and controls</text>
+<text x="1064" y="853" text-anchor="start" font-size="20" fill="#ffac63" font-weight="450">4,800 kg cooling loop</text>
+<path d="M60 923L1380 923" stroke="#30465b" stroke-width="2"/>
+<text x="60" y="965" text-anchor="start" font-size="19" fill="#abbfd2" font-weight="450">Trial envelopes and 400 K panels laid flat. Additional crew shielding, service clearance and independent backup remain open.</text>
+</svg>

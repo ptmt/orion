@@ -1,0 +1,83 @@
+# Orion's brake coolant loop and radiator glow
+
+**The modeled warm loop can carry the extra heat if both sets of lines are insulated.** At three-fin brake onset, 26.4 kW of propulsion heat reaches the habitat system in the trial. With bare 600 K feed surfaces it rises to 211.1 kW and overwhelms warm cooling. These estimates concern the shell, spine and warm panel. Predicting occupied-room temperatures still requires a wall and ventilation model.
+
+![Section through the proposed brake coolant circuit with insulation and heat loads](evidence/mission/thermal-route.svg)
+
+## A route with no external pipe across the crew decks
+
+Each forward housing gets a separate 1,500 K leg running aft and a 1,300 K return. The lines pass on opposite sides of the brake arms, enter the spine near x = 6.4 m, run straight to x = 103 m, then turn 30° in azimuth to clear the fin roots. The opposing pair at 30° and 210° connects to the header at 108.4 m. The spare pair connects at 109.3 m. Isolate a leaking circuit at both ends and transfer braking to the opposite pair. Switching and spare warm-up remain untested.
+
+The [Blender probe](../tools/probe_hot_return.py) found no unintended mesh intersections with 20 mm added to each 140 mm jacket radius. It includes the experimental windings and guarded plumes. The [eight routes](evidence/mission/hot-return-fit.json) total 904 m. The narrowest modeled spine section has a 740 mm internal radius and about 90 mm of radial space beyond the guard. This assumes a clear, sealed, unoccupied bore. The probe substitutes the structural tube dimensions for solid core and habitat reservation volumes. It checks straight segments and endpoint contact. No penetrations, pressure seals, bends, expansion loops, internal equipment or exchanger geometry have been qualified. In particular, header contact does not show that two 180 mm bores can fit inside a 204 mm double-pipe header. Use a separate manifold or exchanger at the interface and measure its pressure drop.
+
+## Insulation and heat accounting
+
+- Keep the existing source and working-fluid feeds inside their 100 mm radius envelopes. Test a low-emissivity jacket with effective infrared emissivity 0.05 facing the shell. Compare with 0.8 at the same 600 K surface temperature. This deliberately stresses the [earlier 400 K study](thermal-crosstalk.md). Route retained heat to the aft loop. A passive coating cannot enforce that temperature by itself.
+- On both new coolant legs, reserve a 180 mm bore, 2 mm wall and a 48 mm radial allowance out to a 280 mm diameter jacket. Trial 40 spaced refractory foil shields in vacuum, effective surface emissivity 0.05 on each side, and low-conductance supports. Use independently sealed sections, leak detection, thermal breaks at clamps and an exterior vent path away from the crew. Jacket wall, joints and spacers must share that allowance. The ideal calculation uses the full gap.
+- For each concentric gap of radii a and b, sum resistances proportional to `1/(εa) + (1/ε − 1)/b`. Divide `2πσ(T⁴ − 285⁴)` by that sum and add a support path of 0.01 W/(m K) per line. [NASA's multilayer insulation research](https://ntrs.nasa.gov/citations/20060019134) motivates treating conduction and radiation together. The assumed properties and service life need testing at temperature.
+- Two hot and two cooler lines lose 50.7 kW over the conservative 113.4 m run. Charge the habitat with all 10.1 kW lost along the 22.59 m crew section. Add 12.3 kW from the existing feeds and 4.0 kW from other modeled propulsion paths. Deduct full line losses from fin duty before reusing the previous radiation fractions. The local case assumes the rest leaves elsewhere. The stress case sends all 50.7 kW to the habitat. Both cases charge pump electricity to the warm loop. Neither credits an increase in sink temperature.
+
+| Three-fin brake onset | Heat to habitat, local case | Spare warm capacity | Spare if all line leakage reaches habitat |
+|---|---:|---:|---:|
+| 40 shields, clad feeds | 26.4 kW | +91.1 kW | +50.5 kW |
+| 10 shields, clad feeds | 51.2 kW | +66.3 kW | −74.0 kW |
+| 40 shields, foil emissivity 0.15 and triple support conduction | 48.1 kW | +69.4 kW | −58.3 kW |
+| 40 shields, bare feeds | 211.1 kW | −93.6 kW | −134.2 kW |
+
+The reference stress case still has about 43 kW left if every unfinished radiation path also lands on the habitat. These are endpoint sensitivities. The previous ray fractions omit the new exposed bends. Converter leakage, local hot spots, vacuum loss and pipe rupture are outside this steady calculation.
+
+## What limits the design
+
+The mission solver carries an extra **24.24 t** for the filled circuits, including backup. This covers 8.47 t of wall at 8,200 kg/m³, 10.35 t of liquid and 5.42 t for jackets and supports at 6 kg/m. The previous 2.8 t aft-loop allowance stays in place. New exchangers, pumps, expansion hardware and feed cladding still require weighing. The trial leaves 1,373 m³ of working-fluid margin. The selected ship and renders remain unchanged.
+
+At brake onset the converter deposits 38.55 MW. Size the two parallel circuits for that full duty using trial liquid properties of 450 kg/m³ and 4,200 J/(kg K). A 200 K drop requires 45.9 kg/s total at 2.0 m/s. A Darcy factor of 0.018 and fitting loss coefficient of 12 per round trip give 31.3 kPa line loss and **4.57 kW electric** at 70% pump efficiency. Equal-density static heads cancel over the closed circuit. Coolant phase, compatibility, density changes, magnetic drag, startup, freeze protection and exchanger losses are open.
+
+At the same duty a 160 mm bore requires 7.91 kW, exceeding the worn emergency bus margin under repair load. A 100 K drop with the larger pipe needs 36.5 kW. With windings installed, the 180 mm trial leaves just **0.62 kW** on emergency power, enough for only **4.1 kPa** more series loss. The winding exterior also intercepts about 0.48 kW before accounting for new bends. Its cold-stage load remains unknown.
+
+For the next test, run a jacketed section with a real bend, clamp, isolation valve and representative exchanger. Measure the heat leak and pressure drop together. Recheck emergency power with the measured losses and a reduced repair schedule before committing to the bore. The default flight simulation does not enable these trial circuits.
+
+## Radiator glow and the SpaceX comparison
+
+![Fin temperatures, visible glow and comparison with published SpaceX AI1 power](evidence/mission/thermal-glow.svg)
+
+Use the single-bank row for the proposed dedicated routing. The eight-fin braking row assumes an additional thermal connection between banks. At departure all fins work. In darkness expect red surfaces, fading almost completely on coast and returning brighter under single-bank braking. Losing one more fin makes the remaining three brighter still. The load bars include loop mass and trial incident heating before diverting small leaks. At damaged brake onset 43.65 MW becomes 43.55 MW at the fins after diversion.
+
+The model scales the existing 1,300–1,250 K profile by the fourth root of load over available capacity. Apparent peak temperature is an equivalent design estimate that includes the model's wear and bank derating. Peak luminance integrates Planck spectral radiance at 10 nm intervals with the [CIE photopic response](https://www.cie.co.at/datatable/cie-spectral-luminous-efficiency-photopic-vision) and assumed visible emissivity 0.9. The colors are illustrative. Coating spectra, sunlight, camera exposure and adaptation change what an observer sees.
+
+[SpaceX AI1](https://new.spacex.com/spacexai/starmind) lists 175 kW average and 250 kW peak compute power. [SpaceX's prospectus](https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf#page=84) describes orienting radiator panels toward deep space. The 306× comparison divides Orion's modeled departure heat by AI1 peak electrical payload. Neither source gives a comparable demonstrated radiator rating, panel temperature or specific mass. There is no basis to rank Orion as best in class. Its fins see open sky in about 45% of weighted directions. Proving heat transfer through the manifold, fin joints and coating is more useful than increasing the assumed maximum temperature.
+
+## Matched Blender views
+
+![Orion in the same three-quarter view with eight red fins, dark coasting fins and four brighter braking fins](evidence/current/Orion-phases.png)
+
+[Departure](evidence/current/Orion-departure.png) · [Coast](evidence/current/Orion-coast.png) · [Braking](evidence/current/Orion-braking.png) · [Blender model](../models/current/Orion.blend)
+
+Open the model in Rendered view or press F12. The timeline holds three separate steady states. Frame 1 is departure, frame 2 is coast and frame 3 is single-bank braking. These views use the visible experimental windings and brake loop mass, so the loads differ slightly from the unwrapped comparison above. The plumbing remains a mass and thermal assumption. The exterior geometry is unchanged.
+
+| Frame | Active fins | Peak to aft surface | Peak luminance |
+|---|---:|---:|---:|
+| 1 · Departure | 8 | 1,078–1,037 K | 13.41 cd/m² |
+| 2 · Coast | 8 | 548–527 K | <0.001 cd/m² |
+| 3 · Brake onset | 4 | 1,140–1,096 K | 43.82 cd/m² |
+
+The [shader builder](../tools/render_radiators.py) assigns the two broad faces of each fin to its alternating bank. Seven panels occupy 98.9% of each emitting face. The narrow edges and joints have no thermal emission. Cycles traces spill from the faces. Inactive blades still reflect their neighbors. Braking assumes bank A takes the full duty with bank B cold. The states omit warm-up, cooldown and any residual heat in the idle bank.
+
+The [color calculation](../tools/radiator_light.py) samples 17 axial positions and integrates visible Planck radiance with [CIE 1931 observer data](../tools/data/README.md). It maps out-of-gamut colors to nonnegative linear RGB while preserving photopic luminance. One neutral scene-linear unit represents 85 cd/m² before AgX tone mapping. This is a fixed viewing choice. All three shots use a 76 mm lens, the same exposure and the original studio lights at half power. The real coating spectrum, ambient starlight and camera response remain unknown.
+
+## Reproduce
+
+The [saved results](evidence/mission/hot-return.json) use the [thermal model](../tools/hot_return.py) and [graphic generator](../tools/thermal_graphics.py). The first command is optional with the saved fit.
+
+```sh
+blender -b --factory-startup --python-exit-code 1 -P tools/probe_hot_return.py
+python3 tools/hot_return.py
+python3 tools/thermal_graphics.py
+python3 -m unittest discover -s tools
+```
+
+To render the three stills from the saved model, run the following commands. The comparison sheet uses Playwright with Chrome or Chromium. Rebuild the scene with [render_current.py](../tools/render_current.py) if the thermal inputs change.
+
+```sh
+blender -b models/current/Orion.blend --python-exit-code 1 -P tools/render_radiators.py
+python3 tools/radiator_sheet.py
+```

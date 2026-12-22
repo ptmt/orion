@@ -1,0 +1,228 @@
+{
+  "feed_area_m2": 37.69911184307752,
+  "housing_area_m2": 2.875185596565379,
+  "active_pair": [
+    30,
+    210
+  ],
+  "three_fins_zero_based": [
+    4,
+    0,
+    2
+  ],
+  "max_bounces": 512,
+  "cases": {
+    "base_aft_local": {
+      "n": 2000000,
+      "first": {
+        "hot": 875158,
+        "sky": 900221,
+        "other": 183946,
+        "cell": 40674,
+        "shell": 1
+      },
+      "terminal": {
+        "hot": 1006317,
+        "sky": 993487,
+        "unresolved": 140,
+        "shell": 56
+      },
+      "via": {
+        "shell_other": 50,
+        "shell_cell": 5,
+        "shell_direct": 1
+      }
+    },
+    "base_aft_mixed": {
+      "n": 2000000,
+      "first": {
+        "hot": 875811,
+        "sky": 899832,
+        "cell": 40630,
+        "other": 183727
+      },
+      "terminal": {
+        "hot": 984773,
+        "sky": 1014835,
+        "unresolved": 150,
+        "shell": 235,
+        "panel": 7
+      },
+      "via": {
+        "shell_cell": 177,
+        "shell_other": 58,
+        "panel_cell": 7
+      }
+    },
+    "base_fore_local": {
+      "n": 400000,
+      "first": {
+        "other": 163993,
+        "sky": 232455,
+        "panel": 559,
+        "shell": 2849,
+        "cell": 143,
+        "hot": 1
+      },
+      "terminal": {
+        "sky": 310460,
+        "housing": 80303,
+        "panel": 873,
+        "unresolved": 1743,
+        "shell": 6620,
+        "hot": 1
+      },
+      "via": {
+        "panel_direct": 559,
+        "shell_direct": 2849,
+        "shell_other": 3756,
+        "panel_other": 313,
+        "shell_cell": 15,
+        "panel_cell": 1
+      }
+    },
+    "base_damaged_local": {
+      "n": 2000000,
+      "first": {
+        "other": 1057931,
+        "sky": 900670,
+        "cell": 40973,
+        "hot": 426
+      },
+      "terminal": {
+        "sky": 1445433,
+        "hot": 554268,
+        "shell": 72,
+        "unresolved": 227
+      },
+      "via": {
+        "shell_other": 69,
+        "shell_cell": 3
+      }
+    },
+    "base_damaged_mixed": {
+      "n": 2000000,
+      "first": {
+        "other": 1057881,
+        "sky": 900577,
+        "cell": 41171,
+        "hot": 370,
+        "shell": 1
+      },
+      "terminal": {
+        "hot": 530593,
+        "sky": 1468826,
+        "shell": 322,
+        "unresolved": 250,
+        "panel": 9
+      },
+      "via": {
+        "shell_other": 160,
+        "shell_cell": 161,
+        "panel_other": 2,
+        "panel_cell": 7,
+        "shell_direct": 1
+      }
+    },
+    "base_feed_local": {
+      "n": 400000,
+      "first": {
+        "panel": 217797,
+        "shell": 155914,
+        "sky": 9073,
+        "feed": 14781,
+        "cell": 763,
+        "other": 1672
+      },
+      "terminal": {
+        "panel": 217899,
+        "shell": 156714,
+        "sky": 10585,
+        "feed": 14802
+      },
+      "via": {
+        "panel_direct": 217797,
+        "shell_direct": 155914,
+        "shell_other": 644,
+        "shell_cell": 156,
+        "panel_other": 87,
+        "panel_cell": 15
+      }
+    },
+    "wrap_aft_local": {
+      "n": 2000000,
+      "first": {
+        "cell": 40133,
+        "sky": 901967,
+        "other": 183227,
+        "hot": 874672,
+        "shell": 1
+      },
+      "terminal": {
+        "sky": 994653,
+        "hot": 1005148,
+        "shell": 40,
+        "unresolved": 159
+      },
+      "via": {
+        "shell_other": 33,
+        "shell_cell": 6,
+        "shell_direct": 1
+      }
+    },
+    "wrap_fore_local": {
+      "n": 400000,
+      "first": {
+        "other": 163700,
+        "sky": 231675,
+        "panel": 477,
+        "winding": 1592,
+        "shell": 2409,
+        "cell": 147
+      },
+      "terminal": {
+        "housing": 80546,
+        "sky": 308421,
+        "shell": 5455,
+        "panel": 791,
+        "winding": 3148,
+        "unresolved": 1638,
+        "hot": 1
+      },
+      "via": {
+        "shell_other": 3036,
+        "panel_direct": 477,
+        "winding_direct": 1592,
+        "shell_direct": 2409,
+        "winding_other": 1555,
+        "panel_other": 312,
+        "shell_cell": 10,
+        "panel_cell": 2,
+        "winding_cell": 1
+      }
+    },
+    "wrap_damaged_local": {
+      "n": 2000000,
+      "first": {
+        "other": 1057803,
+        "sky": 900576,
+        "cell": 41215,
+        "hot": 405,
+        "shell": 1
+      },
+      "terminal": {
+        "sky": 1445917,
+        "hot": 553772,
+        "unresolved": 241,
+        "shell": 68,
+        "winding": 2
+      },
+      "via": {
+        "shell_other": 62,
+        "winding_other": 2,
+        "shell_direct": 1,
+        "shell_cell": 5
+      }
+    }
+  }
+}

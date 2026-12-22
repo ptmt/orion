@@ -30,6 +30,22 @@ python3 -m unittest discover -s tools
 
 [Solver and flight](../tools/mission.py) · [Blender geometry](../tools/probe_mission.py) · [Additional trials](../tools/mission_trials.py) · [Tests](../tools/test_mission.py)
 
+## Experimental render
+
+The [Blender scene](../models/current/Orion.blend) combines [36 magnetic loops](evidence/current/windings.png) with [82 service camera positions](evidence/current/service.png). Orange windings run along the habitat and cyan windings sit at either end. The spheres mark camera clearance volumes. Hide both Trial collections to see the [baseline profile](evidence/current/profile.png). See also the [exposed structure](evidence/current/structure.png) and [deck section](evidence/current/decks.png).
+
+The closest camera envelope clears a winding by 0.356 m. The windings block 8 of 32 previously clear habitat sightlines, leaving some targets with only one view on a branch. The [camera retrofit](#camera-and-rail-retrofit) requires two. The render keeps the studied positions so the conflict remains visible.
+
+The axial structure ends at 114.75 m on the nominal 115 m ship. Both D4 water plugs are closed. The drive, source bays and structural core show allocated volumes. Finishes and seams are illustrative. The forward deflector remains a mass allowance. The four science cameras, mounts, bypass rail, robots and optional water sleeve are omitted.
+
+Run from the repository root with Blender 5.2. The drawing script also requires ReportLab.
+
+```sh
+blender -b --python-exit-code 1 -P tools/render_current.py -- --hero-only
+blender -b --python-exit-code 1 -P tools/render_current.py  # All six views
+python3 tools/current_sheet.py                            # A2 drawing
+```
+
 ## Propulsion and isolation
 
 Hold four crew, 15 years of supplies, 4.37 ly, 0.50c, 0.10 g in both directions and the H1 envelope fixed. The 20° fore outlets have one full-rated opposing pair in reserve. This comparison uses constant deceleration from brake onset. The earlier [pickup trial](fore-pickups.md) starts at 0.05 g and omits many installation charges. Its margins do not carry over.
@@ -58,6 +74,18 @@ The [geometry file](evidence/mission/geometry.json) records contacts and direct-
 
 Changing diameter rebuilds the tank radius, axes, source volume, service endpoints and sky factors. The tests compare the rebuilt capacities to the independent split measurements and confirm the solver uses the new sky values. The six interior collections are imported from the existing 20 cm H2 scene. The workbench views show engineering envelopes. The optional Cycles plates reuse the film finish shaders and the project’s Pacific photograph (ISS036-E-036601) on those same meshes. Earlier flyby assets remain unchanged.
 
+## Flight plan
+
+[![Orion accelerates for 5.32 years, coasts at 0.50c for 2.38 years and brakes nose forward for 5.32 years. Proposed scouts assist near departure and arrival. Secondary radiation at the bow peaks at 34 kW. Crew dose is unknown.](evidence/mission/flight-plan.png)](evidence/mission/flight-plan.pdf)
+
+[Full-size image](evidence/mission/flight-plan.png) · [One-page PDF](evidence/mission/flight-plan.pdf) · [Drawing script](../tools/flight_plan.py)
+
+The horizontal axis follows the crew’s clock. The same trip takes 13.93 years in the frame where Earth and the destination are at rest. The [scout proposal](../README.md#optical-protection-and-autonomous-scout-drones) sets no deployment speeds, so the symbols mark events without specifying how long the drones fly.
+
+Coast takes 18% of the time aboard and accounts for 48% of the modeled secondary energy at the bow. The orange curve assumes 10% of incoming gas and dust energy goes into secondary particles. Integrating that power over ship time gives 5.34 TJ across the trip. The model leaves [crew dose](crew-radiation.md) unknown.
+
+Run `python3 tools/flight_plan.py` with Python Playwright and Chromium or Google Chrome to regenerate both formats. The drawing samples the nominal flight at 240 intervals per leg.
+
 ## Flight and failure results
 
 [184 samples of a slot failure](evidence/mission/slot-flight.json) · [99 phase and fault cases plus two pump ratings](evidence/mission/failures.json)
@@ -70,6 +98,8 @@ The fictional Ø19.5 case departs at 3,541.68 t and 3.473 MN. Ship time is 5.321
 - The model calculates radial imbalance from individual cells and estimates steering demand from the engine lever arm, capped at 25 mrad. It assumes no slosh. Temperature estimates use equilibrium fourth-power scaling. Cooling and power capacities decline by 0.5% of initial rating per year. These assumptions do not establish transient stability or equipment lifetime.
 
 ## Energy, cooling and frame
+
+The [brake coolant trial and infographics](hot-return.md) trace an insulated route through the spine, estimate radiator glow and compare the heat load with SpaceX AI1 payload power. The trial adds 24.24 t separately from the selected flight.
 
 The candidate JSON gives phase powers in `energy` and integrals in `integrated`. Both source inventories contribute their consumed rest energy. Subtract jet work and onboard deposition, assigning the remaining nonjet energy to escape by assumption. Residuals are zero under that partition. At coast and shutdown propulsion is off. A separate fictional plant supports 5 MW base heat and 60 kW continuous electrical capacity. Fifteen years at full rating require 2.395 PJ. The 6 t reserve allowance has no demonstrated generator or fuel technology.
 
