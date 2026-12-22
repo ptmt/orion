@@ -3,3 +3,8 @@ __pycache__/
 *.blend[0-9]*
 /renders/
 /field-probe.json
+/.env
+
+# Generated film scenes and previews
+/models/performance/*.blend
+/references/Orion-*.mp4
