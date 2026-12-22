@@ -147,3 +147,21 @@ sh film/encode.sh flyby2 review
 The silent H.264 preview lands at `renders/flyby2/Orion-Flyby.mp4`. The 240 PNG frames in `renders/flyby2/preview/` can be regenerated in ranges with `-s 31 -e 60 -a`. The review command exports the compact MP4 to `references/`. The packed scene, maps, PNGs and 1440 × 600 movie stay local.
 
 To regenerate the earlier cut, substitute `flyby` for `flyby2` and use frames `17 65 120`. Omit the review command for the first cut. Both versions share the cached Earth maps in `renders/flyby/`.
+
+# Restyling a clip
+
+[restyle.py](restyle.py) sends 5 or 10 seconds of a movie to a model on fal and saves the result in `renders/restyle/`. It needs FFmpeg, Python 3.11+ and a `FAL_KEY` in the environment or in the ignored `.env` file at the repository root.
+
+```sh
+python3 -m pip install fal-client python-dotenv
+python3 film/restyle.py references/Orion-ascent.mp4 --prompt "Photorealistic live-action film"
+```
+
+| `--model` | Endpoint |
+|---|---|
+| `luma` (default) | [Luma Ray 3.2](https://fal.ai/models/luma/agent/ray/v3.2/video-to-video) |
+| `h3` | [MiniMax H3 Max 3D to Video](https://fal.ai/models/minimax/h3-max/3d-to-video) |
+| `ltx` | [LTX 2.3 Render to Real](https://fal.ai/models/fal-ai/ltx-2.3-quality/render-to-real), 5 seconds only |
+| `refs` | [H3 Max Reference to Video](https://fal.ai/models/minimax/h3-max/reference-to-video). New shot from the prompt and up to four `--images`, no source video. `--start-image` and `--end-image` pin the first and last frames |
+
+The command prints the request and its price. Add `--submit` to upload the clip and start the paid job. If the wait is interrupted, pass the saved job record to `--resume` instead of submitting again.
