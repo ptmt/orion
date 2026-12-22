@@ -1,87 +1,193 @@
-# ORION / NOT OUR VOICE
+# ОРИОН · ДВА УДАРА
 
-Working title. First screenplay draft, approximately four minutes.
+Начало фильма · 2 мин 51 с · [аниматик](../references/Orion-opening.mp4)
 
-## 1. EXT. EARTH ORBIT / INT. ORION, FLIGHT DECK — DAY
+## 00:00 · За столом
 
-A bright blue edge fills the port window. Cloud tops pass below it. On the other side of the deck, the forward window frames the back of a shield. No stars there.
+Ложка в руке Ильи. На ручке зубцами вилки выцарапаны две короткие чёрточки. Рядом с тарелкой бирюзовая кружка.
 
-MARA sits with one hand around a silver sample pouch. It is empty. She clips its tether beside the forward window.
+**МАРА** *(за кадром)*
 
-At the next seat, ILYA plays the recording they have heard a thousand times. Two short tones. A pause. One more.
+Ещё?
 
-On a screen: a sky position. Below it, a column of dates. The last detection is older than the ship.
+Илья дважды стучит ложкой по подносу.
 
-**ILYA**  
-When we get there, what do you want it to be?
+По изображению бежит белая крупа. На долю секунды пропадает звук.
 
-Mara watches a shadow cross the clouds.
+Ложка ещё в воздухе, а Илья уже падает лицом на стол. С противоположного края в кадр сползает чужая рука.
 
-**MARA**  
-Not interference.
+Колёса на стыках пола. Мимо нас на низкой тележке проезжает женщина в оранжевой куртке. Поперёк груди ремень. Под носилками два зелёных глаза поворачиваются к двери. Следом едет Илья. Третий робот ждёт, пока освободится проход.
 
-She closes the port shutter halfway. The blue strip narrows but does not disappear.
+Четыре койки в два яруса. В нижней слева женщина в оранжевом. Над ней кто-то тихо храпит.
 
-## 2. INT. ORION, FLIGHT DECK — DEPARTURE AND CRUISE
+Один и тот же щелчок насоса. Каждый раз на табло другое число. Первые сутки. Четвёртые. Восьмые. Пятнадцатые.
 
-Same seat. The blue strip is gone. The pouch pulls gently **aft** as the ship begins to accelerate.
+Через три недели женщина открывает глаза. Слушает храп.
 
-The forward pane still holds the shield. Beside it a separate display shows the view from an exterior optical head. The camera stays fixed.
+**МАРА**
 
-A pair of stars edges into the frame. Cuts on the same view carry us across years. Both stars are now well inside the frame.
+Покажи.
 
-A low vibration stops. Mara nudges the pouch toward its clip. The tether slackens. The pouch drifts past her hand. The stars on the screen do not move.
+Запись потолочной камеры. Впервые видим весь стол. Их четверо. Мара тянется за тарелкой Ильи.
 
-## 3. INT. ORION, FLIGHT DECK — YEARS LATER, AT THE BRAKING POINT
+**МАРА** *(на записи)*
 
-The same pouch. A scuff in the metal where its clip has rubbed. Mara catches it without looking.
+Ещё?
 
-Three tracks on Ilya's screen: **EARTH ARCHIVE**, **SKY INPUT**, **INTERNAL REF**. On the first two, the same cadence: two short marks, a gap, then one. On the sky track there's a fainter feature beneath it.
+Два удара. Белая крупа. У всех четверых почти разом опускаются головы. Ещё секунду из крана за спиной Мары течёт вода.
 
-Ilya leaves **SKY INPUT** recording and briefly mutes **INTERNAL REF**. On the sky track the bright marks drop out. The faint trace keeps drawing. The archive doesn't change.
+В углу записи раскрывается журнал дозиметров. Сначала сработал наружный датчик. Следом все четыре под защитой.
 
-**ILYA**  
-This copy's ours.
+**БОРТ**
 
-He glances at the untouched archive.
+Гамма-вспышка. Все четыре дозиметра зашкалили.
 
-On the other display, the clock counts down to the braking point.
+Мара пытается дотянуться до Ильи через проход. Из живота доносится протяжное урчание.
 
-**ILYA**  
-One more pass. Fifteen minutes, just listening.
+## 00:29 · На одного
 
-Mara previews the delay. **SAME BURN · +1.0 AU.** A hollow stop marker slips past the solid one. They don't even fit in the same inset.
+**МАРА** *(тихо, Илье)*
 
-**MARA**  
-Not if we stop here.
+Я помню, куда ты их спрятал.
 
-She cancels the preview but leaves his recorder running. **BRAKE ARMED.**
+Двумя палубами ниже, в ремонтной, из-под верстака выезжает ящик. За свёртком запасных уплотнений шесть оранжевых пакетов. На одном фломастером написано «АБРИКОСЫ». Мара забирает его.
 
-## 4. INT. ORION, FLIGHT DECK — FIRST BRAKE
+У основания лестницы она зажимает пакет в левой руке, правой примеряется к поручню. Приседает. Толчок.
 
-The shield does not leave the window. Neither does the star in the middle of the forward feed. There is a faint shudder through Mara's seat.
+Четыре секунды без склейки. Сначала мимо ног быстро проходит беговая дорожка на пятой. Медотсек на четвёртой уже можно разглядеть. К третьей Мара подходит так медленно, что успевает выбрать перекладину. Ловит её двумя пальцами.
 
-The tether straightens. The silver pouch draws **forward**, toward the shield. Ilya braces a foot against the other side of the footwell. The ship is still pointed at the destination. For the first time, down is toward it.
+Тот же стол. На этот раз она сидит одна. Пакет застёгнут в подогревателе.
 
-On the receiver, the weak feature disappears under a new band of noise.
+**БОРТ**
 
-Mara glances at Ilya. He takes his hand off the gain control.
+На четверых?
 
-**ILYA**  
-Leave it running.
+Мара смотрит на место напротив.
 
-## 5. INT. ORION, FLIGHT DECK — ARRIVAL
+**МАРА**
 
-The same framing. A cut across years. The pouch floats loose again. The flight display settles at zero relative speed.
+На одного.
 
-Ilya switches to the internal reference. The familiar three tones. Then he points the receiver back at the sky and waits for them to pass.
+За спиной Мары на стене загорается длинная оранжевая полоса. Склейка по цвету.
 
-Something fainter comes through. He turns the receiver off target. It fades. Back on target. It returns.
+Раскалённая панель уходит за край кадра. Рядом вторая, третья. Камера отходит, и впервые виден «Орион» целиком. Впереди круглый щит, за ним маленький светлый цилиндр, в котором мы только что были. Радиаторы на корме ещё светятся. Разгон продолжается.
 
-He opens the mission log. The entry field reads: **SOURCE**.
+**МАРА**
 
-He types: **UNKNOWN**.
+Покажи с самого старта.
 
-Mara unclips the empty pouch. For a moment she holds it in her palm.
+Запись бортовой камеры. Три звезды под косой полосой Млечного Пути. На месте стоит только крошечный крест в центре. Счётчик пробегает пять лет. Треугольник из звёзд уходит к носу, полоса выгибается. На сегодняшней дате движение замирает. **0,490 c.**
 
-Cut to black.
+Из темноты слышен голос Ильи.
+
+**ИЛЬЯ** *(на старой записи)*
+
+Мар, подвинься. Я тебя на фоне щита сниму.
+
+## 01:01 · Земля
+
+Высоко над заводским полом. Мара в оранжевой спецовке машет нам обеими руками. Стоит подойти ближе, и круглый щит перестаёт помещаться в кадр.
+
+**МАРА** *(за кадром)*
+
+Пока мы строили один цех, ИИ успевал спроектировать ещё тысячу. Он добился, чтобы на такие стройки шла десятая часть мирового ВВП.
+
+Камера Ильи заглядывает в полую сердцевину ловушки. В соседнем пролёте уже ставят следующую.
+
+**МАРА**
+
+Мы научились хранить антиматерию годами. Обмотки оставались сверхпроводящими при комнатной температуре.
+
+На медном витке тонкая белая риска. Луч сканера доходит до неё и останавливается.
+
+**ИЛЬЯ** *(на записи)*
+
+Вот тут лопнет?
+
+**МАРА**
+
+Квантовый компьютер предсказал место трещины до миллиметра.
+
+На испытании виток расходится по риске. Илья присвистывает.
+
+Четыре столбца номеров. Первое случайно выпавшее имя — Мара. Второе — Илья. Он поворачивает камеру на себя. На секунду они вдвоём в кадре.
+
+**МАРА**
+
+Из миллионов добровольцев ИИ оставил самых упорных. Разделил по тому, как у нас устроен мозг. И по характеру. А потом вытянул по одному имени вслепую.
+
+Джо. Лев. Их просят встать поближе для общей фотографии.
+
+В медицинском лотке четыре картриджа с крышками тех же цветов, что и у кружек на столе. Щёлкает знакомый насос.
+
+**ВРАЧ**
+
+Клеточная терапия восстанавливает ткани после облучения.
+
+Илья пытается закрыть лоток. Врач придерживает крышку, выдаёт ему ещё один инъектор. На корпусе семь делений.
+
+**ВРАЧ**
+
+А это раз в неделю. Чтобы не терять мышцы и кости.
+
+Над океаном разворачивается ферма. В захваты один за другим входят жилой цилиндр, баки, двигатель, радиаторы. Последним встаёт щит. Теперь на нём почти не видно рисок, у которых фотографировалась Мара.
+
+**МАРА**
+
+Секции собрали на Земле. На орбите мы их состыковали.
+
+На борту под названием корабля две строки. ЗЕМЛЯ. АЛЬФА ЦЕНТАВРА A.
+
+**ИЛЬЯ** *(на записи)*
+
+Четыре с небольшим световых года. Тринадцать лет у нас.
+
+**МАРА**
+
+В один конец.
+
+## 01:56 · Провожающие
+
+Снова слышно, как кто-то храпит.
+
+Мара сидит на низкой табуретке у койки Ильи. Останавливает запись на его смеющемся лице. Выбирает следующий файл. Поворачивает экран к нему.
+
+**МАРА**
+
+Илья, помнишь, кто нас провожал?
+
+Включается двигатель. Корабль поначалу едва сдвигается относительно оставленной на орбите камеры. Уходит вперёд. Из-за щита показываются два маленьких аппарата.
+
+**МАРА**
+
+Два разведчика впереди. У каждого своя половина неба.
+
+Оба объектива поворачиваются в одну сторону.
+
+**ИЛЬЯ** *(голос из динамика)*
+
+Метеороид. Оба видят. Идёт наперерез.
+
+Две отметки на записи сводятся в одну. На неровном боку камня трижды вскипает одна и та же точка. Струя пара уходит вниз. Камень медленно выползает из коридора пролёта.
+
+**МАРА**
+
+Лазер испарил тонкий слой. Этого хватило, чтобы камень ушёл.
+
+В кормовой камере Земля съёживается до размера горошины. Изображение сменяется картой. Первые тридцать шесть суток полёта укладываются в несколько секунд. Золотая нить уходит под плоскость орбит.
+
+**МАРА**
+
+За Луной мы отпустили обоих. А ты ещё полчаса смотрел им вслед.
+
+Карта гаснет. Храп на верхней койке прерывается и снова начинается.
+
+**МАРА**
+
+Илья?
+
+Его рука у оранжевого поручня. Пауза.
+
+Указательный палец дважды стучит по металлу.
+
+Темнота.

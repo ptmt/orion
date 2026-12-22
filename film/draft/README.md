@@ -1,24 +1,25 @@
-# Grey draft
+# Orion opening · Two taps
 
-Twelve rough shots across six scenes, for judging story, camera and timing. Needs Blender 5.2, FFmpeg and Python 3 with Pillow.
+[Watch the cut](../../references/Orion-opening.mp4) · [Screenplay](../../plot/screenplay.md) · [Continuity](../../plot/README.md)
+
+22 shots, 2:51. Russian intertitles and dialogue subtitles, synthetic guide sound, no recorded voices. The four sequences are rescue and replay, the first meal, the Earth flashback and a departure recording played at the bedside.
+
+Run from the repository root with Blender 5.2, Python 3.11+, Pillow, FFmpeg and either the macOS system fonts or DejaVu Sans and DejaVu Sans Mono. Set `B` to the Blender executable if needed.
 
 ```sh
-python3 film/draft/make.py --stills     # Two frames per shot, for a quick look
-python3 film/draft/make.py              # Video. Unchanged shots are skipped
-python3 film/draft/make.py 2 5b         # Only scene 2 and shot 5B
-python3 film/draft/make.py --keep-ship  # Ignore newer changes to the ship
+sh film/get_maps.sh                     # Optional Earth textures for the reference look
+python3 film/draft/make.py --stills     # Two frames per shot
+python3 film/draft/make.py              # Render changed shots and assemble
+python3 film/draft/make.py 2 4d         # Just the meal sequence and the laser insert
+python3 film/draft/make.py --keep-ship  # Reuse an existing snapshot
 ```
 
-Results land in `renders/draft/`: `Orion-draft.mp4`, `sheet.png`, `stills.png` and an editable Blender file per shot in `scenes/`. Those files are overwritten on each rebuild. Lasting changes to cameras and timing belong in [scenes.py](scenes.py).
+Look in `renders/draft/` for `Orion-draft.mp4`, `sheet.png`, `stills.png`, `sound.wav` and the editable Blender files in `scenes/`. A partial render only assembles a movie once all shots are current at the same frame rate. The default 12 fps blocking is encoded at 24 fps. Copy a reviewed cut to `references/Orion-opening.mp4` to update the linked preview.
 
-## When the ship changes
+- [cut.py](cut.py) sets shot order, target and story dates. It reads flight inputs from [ship_model.json](../../ship_model.json).
+- [interior.py](interior.py) stages the shared breakfast and its ceiling-camera reverse angle, recovery, meal and jump. The interiors are blocking sets with local +Z toward the bow. Their layouts simplify the [deck study](../../docs/deck-briefs.md).
+- [scenes.py](scenes.py) handles the rest of the cameras and action. The side view uses a fixed synthetic sky, with ten intervals in rapidity. It omits spectral and brightness effects.
+- [finish.py](finish.py) adds displays, subtitles and sound at assembly time. Run the normal build again after changing it. The two metal taps recur in 1A, 1E and 4G.
+- [ship.py](ship.py) reduces a snapshot of [Orion.blend](../../models/current/Orion.blend) to nine parts. Update `PARTS` if collections change. The 115 m framing omits experimental windings, camera heads and internal decks. Radiator colour, plumes, laser pulses, scales in the intercept insert and planet alignment are illustrative. The escape shot includes Earth gravity alone.
 
-Save the ship to `models/current/Orion.blend` and run the command again. The script copies that file, reduces it to nine grey parts, measures them and rerenders the shots that show the ship. Shield size, length and brake outlet positions follow the model. Mission acceleration, cruise speed and distance come from `ship_model.json`.
-
-- Renamed or reorganised collections stop the build and name the missing part. Update `PARTS` in [ship.py](ship.py).
-- Cameras are placed for a ship about 115 m long. A large change in length needs new framing.
-- Experimental windings, camera heads and crew decks are left out.
-
-## Placeholders
-
-The plumes mark thrust and do not predict what the exhaust looks like. The flight deck is a simple set, separate from the D1 model. Planet positions in scene 3 are illustrative. The heading assumes Alpha Centauri, based on the 4.37 light-year distance. The escape path in 2B includes Earth's gravity only.
+The reference uses the Earth day map from [Solar System Scope](https://www.solarsystemscope.com/textures/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), lit and projected on a sphere. Without the map the script uses a blue sphere.

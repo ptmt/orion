@@ -1,25 +1,17 @@
-"""Shared grey-draft kit. Metres unless a shot says otherwise. Ship nose points to -X."""
+"""Shared animatic kit. Metres unless a shot says otherwise. Ship nose points to -X."""
 
 import json
 import random
 import sys
-from math import asin, atanh, cos, pi, sin, sqrt, tau
+from math import cos, pi, sin, sqrt, tau
 from pathlib import Path
 import bpy
 from mathutils import Vector
+from cut import ACCEL
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "renders/draft"
 EARTH_MAP = ROOT / "renders/flyby/8k_earth_daymap.jpg"
-C, G, YEAR = 299_792_458, 9.80665, 365.25 * 86400
-MISSION = json.loads((ROOT / "ship_model.json").read_text())["mission"]
-ACCEL = MISSION["acceleration_g"] * G
-BETA = MISSION["cruise_c"]
-BURN_YEARS = C / ACCEL * atanh(BETA) / YEAR
-BURN_LY = C / ACCEL * (1 / sqrt(1 - BETA**2) - 1) / YEAR
-COAST_YEARS = (MISSION["distance_ly"] - 2 * BURN_LY) / BETA * sqrt(1 - BETA**2)
-
-
 STILLS = "--stills" in sys.argv
 
 
@@ -69,17 +61,16 @@ class Shot:
 
     def look(self, eye, target, up="Y"):
         self.cam.location = eye
-        self.cam.rotation_euler = (
-            (Vector(target) - Vector(eye)).to_track_quat("-Z", up).to_euler()
-        )
+        self.cam.rotation_euler = (Vector(target) - Vector(eye)).to_track_quat("-Z", up).to_euler()
 
     def mat(self, grey, glow=0, alpha=1):
-        m = bpy.data.materials.new("Grey")
+        rgb = (grey,) * 3 if isinstance(grey, (float, int)) else grey
+        m = bpy.data.materials.new("Finish")
         m.use_nodes = True
         p = m.node_tree.nodes["Principled BSDF"]
-        p.inputs["Base Color"].default_value = (grey,) * 3 + (1,)
+        p.inputs["Base Color"].default_value = (*rgb, 1)
         p.inputs["Roughness"].default_value = 0.7
-        p.inputs["Emission Color"].default_value = (1, 1, 1, 1)
+        p.inputs["Emission Color"].default_value = (*rgb, 1) if any(rgb) else (1, 1, 1, 1)
         p.inputs["Emission Strength"].default_value = glow
         p.inputs["Alpha"].default_value = alpha
         if alpha < 1:
@@ -99,9 +90,7 @@ class Shot:
         return ob
 
     def ball(self, m, loc, r, segments=48):
-        bpy.ops.mesh.primitive_uv_sphere_add(
-            radius=r, segments=segments, ring_count=segments // 2
-        )
+        bpy.ops.mesh.primitive_uv_sphere_add(radius=r, segments=segments, ring_count=segments // 2)
         ob = self._last(m, loc)
         ob.data.polygons.foreach_set("use_smooth", [True] * len(ob.data.polygons))
         return ob
@@ -109,7 +98,10 @@ class Shot:
     def cone(self, m, base, tip, r1, r2):
         base, tip = Vector(base), Vector(tip)
         bpy.ops.mesh.primitive_cone_add(
-            radius1=r1, radius2=r2, depth=(tip - base).length, vertices=32,
+            radius1=r1,
+            radius2=r2,
+            depth=(tip - base).length,
+            vertices=32,
             end_fill_type="NOTHING" if r2 else "TRIFAN",
         )
         ob = self._last(m, (base + tip) / 2)
@@ -169,13 +161,11 @@ class Shot:
         lit.inputs["To Max"].default_value = 1.2
         t.links.new(day.outputs["Value"], lit.inputs["Value"])
         t.links.new(lit.outputs[0], shader.inputs["Emission Strength"])
-        shader.inputs["Emission Color"].default_value = (0.3, 0.3, 0.3, 1)
+        shader.inputs["Emission Color"].default_value = (0.06, 0.22, 0.5, 1)
         if EARTH_MAP.exists():
             tex = t.nodes.new("ShaderNodeTexImage")
             tex.image = bpy.data.images.load(str(EARTH_MAP))
-            bw = t.nodes.new("ShaderNodeRGBToBW")
-            t.links.new(tex.outputs[0], bw.inputs[0])
-            t.links.new(bw.outputs[0], shader.inputs["Emission Color"])
+            t.links.new(tex.outputs[0], shader.inputs["Emission Color"])
         ob = self.ball(m, (0, 0, 0), 6371e3 * scale, 256)
         ob.name = "Earth"
         ob.visible_shadow = False
@@ -237,6 +227,7 @@ class Shot:
         frames = round(seconds * fps)
         s = self.s
         s.render.fps, s.frame_start, s.frame_end = fps, 1, frames
+        s.render.resolution_x, s.render.resolution_y = 960, 400
         notes = []
         for f in range(1, frames + 1):
             s.frame_set(f)
@@ -249,9 +240,7 @@ class Shot:
             tags = []
             for label, ob in self.labels.items():
                 x, y, z = world_to_camera_view(s, self.cam, ob.matrix_world.translation)
-                crowded = any(
-                    abs(x - a) < 0.08 and abs(1 - y - b) < 0.05 for _, a, b in tags
-                )
+                crowded = any(abs(x - a) < 0.08 and abs(1 - y - b) < 0.05 for _, a, b in tags)
                 if z > 0 and 0 < x < 1 and 0 < y < 1 and not crowded:
                     tags.append([label, round(x, 4), round(1 - y, 4)])
             fade = min(1, (seconds - t) / fade_out) if fade_out else 1
@@ -269,11 +258,12 @@ class Shot:
         r = s.render
         r.engine = "BLENDER_EEVEE"
         s.eevee.taa_render_samples = 8
-        r.resolution_x, r.resolution_y, r.resolution_percentage = 960, 400, 100
+        r.resolution_percentage = 100
         r.image_settings.file_format = "PNG"
         r.image_settings.color_mode = "RGB"
         r.image_settings.compression = 15
         s.view_settings.view_transform = "AgX"
+        s.view_settings.look = "AgX - Medium High Contrast"
         if STILLS:
             for f in review_frames(frames):
                 s.frame_set(f)
@@ -282,9 +272,7 @@ class Shot:
             return
         r.filepath = str(folder) + "/"
         (OUT / "scenes").mkdir(exist_ok=True)
-        bpy.ops.wm.save_as_mainfile(
-            filepath=str(OUT / "scenes" / (name + ".blend")), compress=True
-        )
+        bpy.ops.wm.save_as_mainfile(filepath=str(OUT / "scenes" / (name + ".blend")), compress=True)
         bpy.ops.render.render(animation=True)
 
 

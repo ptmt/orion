@@ -1,3 +1,15 @@
+# Mara aboard Orion
+
+[Watch the 15 s interior cut](../references/Orion-interior.mp4) · [Continuous jump](../references/Orion-ascent.mp4) · [Editable scenes and render instructions](performance/README.md)
+
+Mara jumps from D6 to D3 and sits down at a table set for four. This character study revisits shots 2B and 2C inside the detailed deck model. The two versions of the jump use the same poses and different cameras.
+
+# Two taps · opening animatic
+
+[Watch the opening](../references/Orion-opening.mp4) · [Screenplay](../plot/screenplay.md) · [Rebuild the cut](draft/README.md)
+
+The first 2:51 follow Mara from an interrupted breakfast to the first response from a second crew member. The assembly and departure scenes are memories of the flight to Alpha Centauri A. The cut uses the current 115 m ship and separate blocking sets for the crew.
+
 # Habitat ascent
 
 [Watch the continuous tour](../references/Orion-Habitat-Tour.mp4) · [Animated Blender scene](../models/habitat-tour/Orion-Ascent.blend) · [Camera checks](../models/habitat-tour/timeline.json)

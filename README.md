@@ -9,7 +9,7 @@ Orion is a spacecraft design study and a short film concept. The 115 m ship carr
 The [experimental windings](docs/mission-study.md#experimental-render) block 8 of 32 habitat camera sightlines. Crew radiation protection remains unverified.
 
 - **Engineering** — [Flight plan](docs/evidence/mission/flight-plan.png) · [Mission study](docs/mission-study.md) · [Roadmap](docs/roadmap.md) · [All studies](docs/)
-- **Film** — [Screenplay](plot/README.md) · [Flybys and production notes](film/README.md)
+- **Film** — [Watch the opening](references/Orion-opening.mp4) · [Mara aboard Orion](film/performance/README.md) · [Screenplay](plot/screenplay.md) · [Story and route](plot/README.md) · [Flybys and production notes](film/README.md)
 
 Run `python3 tools/mission.py` from the repository root to reproduce the selected mission.
 

@@ -1,28 +1,36 @@
-# Orion short film
+# Орион · Два удара
 
-- [Read the screenplay draft](screenplay.md)
-- [Flyby 02: current exterior plate and frame references](../film/README.md#flyby-02)
-- [Flyby 03: 115 m tracking candidate](../film/README.md#flyby-03) · [Flyby 04: 115 m locked-camera candidate](../film/README.md#flyby-04)
-- [Engineering baseline and open propulsion questions](../docs/r5-design-gates.md)
+[Сценарий](screenplay.md) · [Смотреть аниматик](../references/Orion-opening.mp4) · [Сборка в Blender](../film/draft/README.md)
 
-The film starts in Earth orbit, not with a surface launch. The fixed port frame establishes Earth; the forward window shows the back of the shield. A distinct external optical feed supplies the clear view ahead. Use one fixed lens for stellar aberration: no zoom, warp streaks or sudden star movement at thrust cutoff. Keep shipboard hum separate from the receiver sound.
+Отдельно сняли [прыжок и завтрак Мары](../references/Orion-interior.mp4) в модели жилого отсека. В [дубле без склеек](../references/Orion-ascent.mp4) камера движется рядом с Марой от шестой палубы до третьей. [Сцены Blender и исходники](../film/performance/README.md) доступны для правок.
 
-The opening and nose-forward braking beat come from the earlier scene discussion. **Not Our Voice** is a working story choice, drawn from one of the proposed premises, not a settled title or proof of extraterrestrial life. It fits the later story constraint: Orion is the first arrival and cannot depend on a station, relay or brake beam at the far end. The reason for going is to get close enough, and stop long enough, to distinguish a real source from our own noise. Earth is not in peril; a return leg is not promised.
+Это первые три минуты фильма. У зрителя есть одна подсказка, которую он получает раньше Мары. Мы слышали, как Илья отвечает за завтраком. Теперь вместе с ней ждём, ответит ли он ещё раз.
 
-Mara and Ilya are working names. The receiver interference, the final feature and their choices are fiction. An off-target check is an observation to log, not proof of origin. The nose-forward shot is a dramatic branch, not an engineering decision. If the eventual layout flips to brake, keep the same tether and rebuild the framing around the turn rather than pretending the gravity cue works the same way. Keep the energy source off-screen for this draft. Sealed storage is a stated fictional premise; neither thrust conversion nor heat and radiation are solved by it.
+| Время | Что становится понятно |
+|---|---|
+| 00:00 | За завтраком что-то случилось. Причину и число пострадавших выдаст запись на 00:21. |
+| 00:29 | Даже когда все спали, корабль продолжал разгон. Сначала это видно по прыжку, потом по радиаторам и звёздам. |
+| 01:01 | Голос Ильи уводит нас на Землю. Из миллионов добровольцев вполне могли выбрать четверых других. |
+| 01:56 | Мара показывает Илье архив отлёта. В последнем плане важна пауза между её вопросом и движением пальца. |
 
-In the receiver insert, match cadence on separately labeled tracks, not uncorrected pitch at 0.50c. For the close-up, leave the live recording active while Ilya mutes a noncritical onboard reference. Drop just the bright cadence on the live track, not the weak trace or the Earth archive. The mute tests one component of the new observation; it does not identify the weak feature or explain the prelaunch archive. The labeled scope can be a separate graphics/audio insert, independent of the exterior and braking attitude. The delay preview compares two trajectories using the same burn; it is not an abort limit. Fifteen onboard minutes at 0.50c moves that model's stop by about one AU in the departure frame. The actual brake starts roughly 1.50 light-years out and spans years aboard, so preserve the time cut before arrival. The extra fifteen minutes are passive listening, not time for a fresh ping and reply. In the ideal route model, even an instantaneous target reflection seen at brake onset would have to be from an earlier transmission, about 2.85 years after departure on Orion’s clock. No such origin is established in the scene.
+## Полёт
 
-## Orbit exterior to first cabin shot
+Цель этой версии — **Альфа Центавра A**. В [модели](../ship_model.json) оставляем расстояние 4,37 светового года и симметричный профиль. При 0,10 g на разгон уходит 5,32 бортового года, на движение по инерции при 0,50 c ещё 2,38, на торможение 5,32. Всего около 13 лет на борту и 14 лет в системе отсчёта Земли. [Расчёт и аберрация](../docs/cruise-and-aberration.md).
 
-Use [Flyby 02, frame 232](../references/Flyby2-232.jpg) and the quiet tail as the current exterior reference for the **70.3 m film silhouette, Ø16 m shield**. It is not the 115 m engineering model. Try Ilya's first two archive tones over the tail, then the third on the inside cut if it makes the playback source clear. This is a sound bridge, not sound heard outside the ship. Keep the existing Earth texture credit with any separate edit.
+Вспышка приходится на 1878-е бортовые сутки. [Три робота](../docs/medical-support.md) по очереди проводят носилки через один проход. Первый возвращается за четвёртым человеком. Двадцать минут до герметизации D4 и три недели до пробуждения Мары — разные интервалы. Длительность восстановления здесь сценарная. На 1899-е сутки скорость 0,4905 c. За время лечения никто не выключал тягу.
 
-To compare the 115 m locked-camera candidate without rendering the full clip, look at [Flyby 04](../film/README.md#flyby-04) frames 700 and 768 against 02 frame 232. Check the stern and Earth in both rendered frames before moving the cut or archive tones. The Earth angles below apply to Flyby 02 only.
+[Шаг палуб](../docs/deck-briefs.md) — 3 м. Из D4 Мара спускается за припрятанной едой на D6. Оттуда до D3 вверх 9 м. При 0,10 g для такого прыжка нужна начальная скорость около 4,2 м/с. До верхней точки 4,28 с. Внутренние ограждения по пути открыты. Способность Мары сразу после лечения так оттолкнуться входит в допущения фильма.
 
-Before promising the Earth strip in Mara's viewport, choose the actual port side and test the aperture against the same Earth placement. In this asset the solid Earth limb is **35.8° off a −Y broadside ray** and **4.7° off +Y** (about 36.0° and 4.8° respectively if steering only in YZ toward −Z). The earlier cabin animatic does not assign physical port to a sign. These are angular checks from the ship origin, excluding hull occlusion and atmospheric glow. Reproduce using center direction `normalize(0.12, 0.28, −1)` and angular radius `asin(6371/6791)`; a candidate view ray intersects the ground sphere if it lies within that cone. Verify from the actual eye point through the shutter and shell before matching the shot. Under parking conditions Earthward is not deck-down: use [the transverse H1 orientation](../docs/habitat-h1-basis.md) as the fixture datum and allow the limb to be sloped in frame.
+Внешняя камера закреплена поперёк курса. Архив сжимает пять лет разгона в пять секунд. Аберрация меняет видимые направления на звёзды. Движение заканчивается, когда запись догоняет настоящее. Светящиеся радиаторы остаются в кадре при работающем двигателе.
 
-## Locked-camera pouch insert
+## Договорённости о мире
 
-Use the same side-on framing, clip, camera roll and asymmetric nose/stern landmark for all three takes. Under departure thrust, the pouch pulls aft (+X). At cutoff, Mara's nudge toward the clip gives it slack; let it drift rather than hang. For the screenplay's nose-forward brake, it pulls toward the nose (−X) without rolling the room. One timing reference: 0.30 m of free axial travel from rest at an ideal step to 0.10 g takes about 0.78 s, or 19 frames at 24 fps. This is not a tether simulation or a measured thrust ramp.
+ИИ ускорял собственную разработку и производство. Когда он добился выделения 10% мирового ВВП на целую программу таких строек, «Орион» стал одним из её кораблей. Из добровольцев ИИ отобрал тех, кто после неудачи возвращался к задаче. Затем провёл раздельную жеребьёвку в группах с разными особенностями мышления и характера.
 
-If the flight layout eventually flips for a straight brake, keep the pouch pulling aft under both burns; show the turn separately. The nose-forward branch keeps apparent down noseward for 5.321 years aboard in the route reference. A strapped crew shot does not establish that the reversed habitat is usable. Treat this as a flight-deck insert, not [the H1 galley](../docs/habitat-h1-basis.md), and don't use it to pick an exterior or make the film design a flight design.
+Долгое хранение антиматерии, магниты со сверхпроводящими при комнатной температуре обмотками, точность квантовых симуляций, восстановление тканей после облучения и препараты для сохранения мышц и костей — вымышленные возможности этой эпохи. Причина общего обморока и успех лечения тоже заданы сценарием. Источник гамма-вспышки пока открыт.
+
+[Разведчики](../README.md#optical-protection-and-autonomous-scout-drones) помогают в начале пути. Два ракурса дают траекторию. Лазер корабля испаряет вещество с поверхности метеороида, отдача меняет его курс. Дальше аппараты отстают. На околосветовой скорости корабль летит без сопровождения. Карта заканчивается на 36-х сутках за радиусом орбиты Нептуна, до выхода из гелиосферы.
+
+## Дальше
+
+У предыдущего черновика остаётся вопрос для второй части. У цели Илья сможет отключить внутренний опорный сигнал и проверить, что останется в записи неба. Два удара по поручню уже получили человеческое объяснение. Слабый след у Альфы Центавра A пока своего объяснения не имеет.
