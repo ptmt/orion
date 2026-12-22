@@ -1,0 +1,554 @@
+{
+  "blender": "5.2.2 LTS",
+  "source": "models/current/Orion.blend",
+  "obstacles": 695,
+  "guard_m": 0.05,
+  "panel_radius_m": 9.12,
+  "panel_center_x_m": 10.65,
+  "module_center_x_m": 10,
+  "module_radius_station_m": 5.25,
+  "bank_azimuth_deg": {
+    "A": 75,
+    "B": 255
+  },
+  "module_separation_m": 10.5,
+  "shadow_margin_m": 0.08893826032160526,
+  "clashes": {},
+  "interfaces": {
+    "foot_contacts": [
+      "A foot 0",
+      "A foot 1",
+      "B foot 0",
+      "B foot 1"
+    ],
+    "parts_connected": 118
+  },
+  "service": {
+    "route_margin_m": 1.092071465759211,
+    "recorded_rays": 184,
+    "blocked_by_new": 0
+  },
+  "alternatives": [
+    {
+      "x_m": 10,
+      "az_deg": 75,
+      "contacts": [],
+      "side_hot_fraction": 0.0
+    },
+    {
+      "x_m": 10,
+      "az_deg": 255,
+      "contacts": [],
+      "side_hot_fraction": 0.0
+    },
+    {
+      "x_m": 91,
+      "az_deg": 12.5,
+      "contacts": [],
+      "side_hot_fraction": 0.86279296875
+    },
+    {
+      "x_m": 102,
+      "az_deg": 192.5,
+      "contacts": [],
+      "side_hot_fraction": 0.8544921875
+    },
+    {
+      "x_m": 61,
+      "az_deg": 75,
+      "contacts": [
+        "Working fluid 03A",
+        "Working fluid 03B",
+        "Cartridges",
+        "Port 2",
+        "Bypass 2",
+        "Working fluid 03A",
+        "Working fluid 03B"
+      ]
+    }
+  ],
+  "warm_view": [
+    0.9103153935185185,
+    0.9094184027777777
+  ],
+  "hot": [
+    {
+      "sky": [
+        0.45112053672481983,
+        0.45184720303853043,
+        0.4515543841292634,
+        0.4508678079464525,
+        0.4502497386816307,
+        0.45280613501664013,
+        0.452301062140934,
+        0.45081367702531533
+      ],
+      "all_mw": 166.24901335276311,
+      "bank_mw": 78.94403037781107,
+      "damaged_bank_mw": 59.1645267064326
+    },
+    {
+      "sky": [
+        0.45112053672481983,
+        0.45184720303853043,
+        0.4515543841292634,
+        0.4508678079464525,
+        0.4502497386816307,
+        0.45280613501664013,
+        0.452301062140934,
+        0.45081367702531533
+      ],
+      "all_mw": 166.24901335276311,
+      "bank_mw": 78.94403037781107,
+      "damaged_bank_mw": 59.1645267064326
+    }
+  ],
+  "original": {
+    "length_m": 4.2,
+    "rays_per_face": 4096,
+    "banks": {
+      "A": {
+        "six_out_kW": 52.527924346492725,
+        "six_both_kW": 66.97128663221142,
+        "one_trim_kW": 5.247002264490984
+      },
+      "B": {
+        "six_out_kW": 52.53006188715955,
+        "six_both_kW": 67.06320088088478,
+        "one_trim_kW": 5.247002264490984
+      }
+    },
+    "panels": [
+      {
+        "name": "A panel 01",
+        "azimuth_deg": 29,
+        "length_m": 4.2,
+        "out": 0.999755859375,
+        "back": 0.304931640625,
+        "hot": 0.0,
+        "outward_kW": 8.753229030637572,
+        "both_kW": 11.423017323498701
+      },
+      {
+        "name": "A panel 02",
+        "azimuth_deg": 45,
+        "length_m": 4.2,
+        "out": 1.0,
+        "back": 0.271240234375,
+        "hot": 0.0,
+        "outward_kW": 8.755366571304394,
+        "both_kW": 11.13017425214404
+      },
+      {
+        "name": "A panel 03",
+        "azimuth_deg": 61,
+        "length_m": 4.2,
+        "out": 1.0,
+        "back": 0.271484375,
+        "hot": 0.0,
+        "outward_kW": 8.755366571304394,
+        "both_kW": 11.13231179281086
+      },
+      {
+        "name": "A panel 04",
+        "azimuth_deg": 77,
+        "length_m": 4.2,
+        "out": 1.0,
+        "back": 0.2880859375,
+        "hot": 0.0,
+        "outward_kW": 8.755366571304394,
+        "both_kW": 11.27766455815478
+      },
+      {
+        "name": "A panel 05",
+        "azimuth_deg": 93,
+        "length_m": 4.2,
+        "out": 0.999755859375,
+        "back": 0.266357421875,
+        "hot": 0.0,
+        "outward_kW": 8.753229030637572,
+        "both_kW": 11.08528589814077
+      },
+      {
+        "name": "A panel 06",
+        "azimuth_deg": 109,
+        "length_m": 4.2,
+        "out": 1.0,
+        "back": 0.266357421875,
+        "hot": 0.0,
+        "outward_kW": 8.755366571304394,
+        "both_kW": 11.08742343880759
+      },
+      {
+        "name": "A panel 07",
+        "azimuth_deg": 125,
+        "length_m": 4.2,
+        "out": 1.0,
+        "back": 0.285888671875,
+        "hot": 0.0,
+        "outward_kW": 8.755366571304394,
+        "both_kW": 11.25842669215338
+      },
+      {
+        "name": "A panel 08",
+        "azimuth_deg": 141,
+        "length_m": 4.2,
+        "out": 1.0,
+        "back": 0.30908203125,
+        "hot": 0.0,
+        "outward_kW": 8.755366571304394,
+        "both_kW": 11.461493055501505
+      },
+      {
+        "name": "A trim 09",
+        "azimuth_deg": 13,
+        "length_m": 6.8,
+        "out": 0.999755859375,
+        "back": 0.310791015625,
+        "hot": 0.0,
+        "outward_kW": 5.247002264490984,
+        "both_kW": 6.878121649764982
+      },
+      {
+        "name": "A trim 10",
+        "azimuth_deg": 157,
+        "length_m": 6.8,
+        "out": 1.0,
+        "back": 0.330810546875,
+        "hot": 0.0,
+        "outward_kW": 5.248283583725292,
+        "both_kW": 6.984471146212541
+      },
+      {
+        "name": "B panel 01",
+        "azimuth_deg": 209,
+        "length_m": 4.2,
+        "out": 1.0,
+        "back": 0.3076171875,
+        "hot": 0.0,
+        "outward_kW": 8.755366571304394,
+        "both_kW": 11.44866781150057
+      },
+      {
+        "name": "B panel 02",
+        "azimuth_deg": 225,
+        "length_m": 4.2,
+        "out": 1.0,
+        "back": 0.26904296875,
+        "hot": 0.0,
+        "outward_kW": 8.755366571304394,
+        "both_kW": 11.110936386142637
+      },
+      {
+        "name": "B panel 03",
+        "azimuth_deg": 241,
+        "length_m": 4.2,
+        "out": 1.0,
+        "back": 0.26806640625,
+        "hot": 0.0,
+        "outward_kW": 8.755366571304394,
+        "both_kW": 11.102386223475348
+      },
+      {
+        "name": "B panel 04",
+        "azimuth_deg": 257,
+        "length_m": 4.2,
+        "out": 1.0,
+        "back": 0.2822265625,
+        "hot": 0.0,
+        "outward_kW": 8.755366571304394,
+        "both_kW": 11.226363582151045
+      },
+      {
+        "name": "B panel 05",
+        "azimuth_deg": 273,
+        "length_m": 4.2,
+        "out": 1.0,
+        "back": 0.265625,
+        "hot": 0.0,
+        "outward_kW": 8.755366571304394,
+        "both_kW": 11.081010816807124
+      },
+      {
+        "name": "B panel 06",
+        "azimuth_deg": 289,
+        "length_m": 4.2,
+        "out": 1.0,
+        "back": 0.2783203125,
+        "hot": 0.0,
+        "outward_kW": 8.755366571304394,
+        "both_kW": 11.192162931481887
+      },
+      {
+        "name": "B panel 07",
+        "azimuth_deg": 305,
+        "length_m": 4.2,
+        "out": 0.999755859375,
+        "back": 0.29736328125,
+        "hot": 0.0,
+        "outward_kW": 8.753229030637572,
+        "both_kW": 11.356753562827208
+      },
+      {
+        "name": "B panel 08",
+        "azimuth_deg": 321,
+        "length_m": 4.2,
+        "out": 1.0,
+        "back": 0.29638671875,
+        "hot": 0.0,
+        "outward_kW": 8.755366571304394,
+        "both_kW": 11.350340940826742
+      },
+      {
+        "name": "B trim 09",
+        "azimuth_deg": 193,
+        "length_m": 6.8,
+        "out": 0.999755859375,
+        "back": 0.322509765625,
+        "hot": 0.0,
+        "outward_kW": 5.247002264490984,
+        "both_kW": 6.939624973011763
+      },
+      {
+        "name": "B trim 10",
+        "azimuth_deg": 337,
+        "length_m": 6.8,
+        "out": 0.999755859375,
+        "back": 0.312744140625,
+        "hot": 0.0,
+        "outward_kW": 5.247002264490984,
+        "both_kW": 6.888372203639445
+      }
+    ]
+  },
+  "selected": {
+    "length_m": 5.6,
+    "rays_per_face": 8192,
+    "banks": {
+      "A": {
+        "six_out_kW": 70.02298219087814,
+        "six_both_kW": 88.25192899753924,
+        "one_trim_kW": 5.247642924108138
+      },
+      "B": {
+        "six_out_kW": 70.03153235354543,
+        "six_both_kW": 88.3331555428785,
+        "one_trim_kW": 5.247002264490984
+      }
+    },
+    "panels": [
+      {
+        "name": "A panel 01",
+        "azimuth_deg": 29,
+        "length_m": 5.6,
+        "out": 0.9996337890625,
+        "back": 0.283935546875,
+        "hot": 0.0,
+        "outward_kW": 11.66954701373888,
+        "both_kW": 14.984160074424757
+      },
+      {
+        "name": "A panel 02",
+        "azimuth_deg": 45,
+        "length_m": 5.6,
+        "out": 0.999755859375,
+        "back": 0.2510986328125,
+        "hot": 0.0,
+        "outward_kW": 11.670972040850096,
+        "both_kW": 14.602252808619161
+      },
+      {
+        "name": "A panel 03",
+        "azimuth_deg": 61,
+        "length_m": 5.6,
+        "out": 0.9996337890625,
+        "back": 0.257568359375,
+        "hot": 0.0,
+        "outward_kW": 11.66954701373888,
+        "both_kW": 14.676354218402336
+      },
+      {
+        "name": "A panel 04",
+        "azimuth_deg": 77,
+        "length_m": 5.6,
+        "out": 0.9998779296875,
+        "back": 0.272216796875,
+        "hot": 0.0,
+        "outward_kW": 11.67239706796131,
+        "both_kW": 14.850207525970555
+      },
+      {
+        "name": "A panel 05",
+        "azimuth_deg": 93,
+        "length_m": 5.6,
+        "out": 0.999755859375,
+        "back": 0.2496337890625,
+        "hot": 0.0,
+        "outward_kW": 11.670972040850096,
+        "both_kW": 14.585152483284583
+      },
+      {
+        "name": "A panel 06",
+        "azimuth_deg": 109,
+        "length_m": 5.6,
+        "out": 0.999755859375,
+        "back": 0.2572021484375,
+        "hot": 0.0,
+        "outward_kW": 11.670972040850096,
+        "both_kW": 14.673504164179906
+      },
+      {
+        "name": "A panel 07",
+        "azimuth_deg": 125,
+        "length_m": 5.6,
+        "out": 0.999755859375,
+        "back": 0.2735595703125,
+        "hot": 0.0,
+        "outward_kW": 11.670972040850096,
+        "both_kW": 14.864457797082704
+      },
+      {
+        "name": "A panel 08",
+        "azimuth_deg": 141,
+        "length_m": 5.6,
+        "out": 0.9998779296875,
+        "back": 0.2840576171875,
+        "hot": 0.0,
+        "outward_kW": 11.67239706796131,
+        "both_kW": 14.9884351557584
+      },
+      {
+        "name": "A trim 09",
+        "azimuth_deg": 13,
+        "length_m": 6.8,
+        "out": 0.9998779296875,
+        "back": 0.287353515625,
+        "hot": 0.0,
+        "outward_kW": 5.247642924108138,
+        "both_kW": 6.755755662888575
+      },
+      {
+        "name": "A trim 10",
+        "azimuth_deg": 157,
+        "length_m": 6.8,
+        "out": 1.0,
+        "back": 0.2930908203125,
+        "hot": 0.0,
+        "outward_kW": 5.248283583725292,
+        "both_kW": 6.786507324511965
+      },
+      {
+        "name": "B panel 01",
+        "azimuth_deg": 209,
+        "length_m": 5.6,
+        "out": 0.999755859375,
+        "back": 0.2796630859375,
+        "hot": 0.0,
+        "outward_kW": 11.670972040850096,
+        "both_kW": 14.93570915264345
+      },
+      {
+        "name": "B panel 02",
+        "azimuth_deg": 225,
+        "length_m": 5.6,
+        "out": 1.0,
+        "back": 0.2535400390625,
+        "hot": 0.0,
+        "outward_kW": 11.673822095072525,
+        "both_kW": 14.63360340506589
+      },
+      {
+        "name": "B panel 03",
+        "azimuth_deg": 241,
+        "length_m": 5.6,
+        "out": 0.9998779296875,
+        "back": 0.255126953125,
+        "hot": 0.0,
+        "outward_kW": 11.67239706796131,
+        "both_kW": 14.650703730400467
+      },
+      {
+        "name": "B panel 04",
+        "azimuth_deg": 257,
+        "length_m": 5.6,
+        "out": 0.9998779296875,
+        "back": 0.2813720703125,
+        "hot": 0.0,
+        "outward_kW": 11.67239706796131,
+        "both_kW": 14.957084559311673
+      },
+      {
+        "name": "B panel 05",
+        "azimuth_deg": 273,
+        "length_m": 5.6,
+        "out": 0.9998779296875,
+        "back": 0.24951171875,
+        "hot": 0.0,
+        "outward_kW": 11.67239706796131,
+        "both_kW": 14.585152483284583
+      },
+      {
+        "name": "B panel 06",
+        "azimuth_deg": 289,
+        "length_m": 5.6,
+        "out": 0.9998779296875,
+        "back": 0.255859375,
+        "hot": 0.0,
+        "outward_kW": 11.67239706796131,
+        "both_kW": 14.659253893067758
+      },
+      {
+        "name": "B panel 07",
+        "azimuth_deg": 305,
+        "length_m": 5.6,
+        "out": 0.999755859375,
+        "back": 0.27392578125,
+        "hot": 0.0,
+        "outward_kW": 11.670972040850096,
+        "both_kW": 14.868732878416349
+      },
+      {
+        "name": "B panel 08",
+        "azimuth_deg": 321,
+        "length_m": 5.6,
+        "out": 0.9998779296875,
+        "back": 0.2879638671875,
+        "hot": 0.0,
+        "outward_kW": 11.67239706796131,
+        "both_kW": 15.034036023317277
+      },
+      {
+        "name": "B trim 09",
+        "azimuth_deg": 193,
+        "length_m": 6.8,
+        "out": 0.999755859375,
+        "back": 0.295166015625,
+        "hot": 0.0,
+        "outward_kW": 5.247002264490984,
+        "both_kW": 6.796117218769274
+      },
+      {
+        "name": "B trim 10",
+        "azimuth_deg": 337,
+        "length_m": 6.8,
+        "out": 0.999755859375,
+        "back": 0.294921875,
+        "hot": 0.0,
+        "outward_kW": 5.247002264490984,
+        "both_kW": 6.7948358995349665
+      }
+    ]
+  },
+  "coarse": {
+    "A": {
+      "six_out_kW": 70.04293257043516,
+      "six_both_kW": 88.27757948554111,
+      "one_trim_kW": 5.248283583725292
+    },
+    "B": {
+      "six_out_kW": 70.04293257043516,
+      "six_both_kW": 88.31748024465513,
+      "one_trim_kW": 5.248283583725292
+    }
+  }
+}

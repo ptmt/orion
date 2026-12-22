@@ -99,6 +99,8 @@ The fictional Ø19.5 case departs at 3,541.68 t and 3.473 MN. Ship time is 5.321
 
 ## Energy, cooling and frame
 
+The [twin generator layout](generator-fit.md) reserves two independent 100 kW antimatter plants behind the bow shield. Its geometry and cooling estimates are separate from the 60/55 kW flight control case below.
+
 The [brake coolant trial and infographics](hot-return.md) trace an insulated route through the spine, estimate radiator glow and compare the heat load with SpaceX AI1 payload power. The trial adds 24.24 t separately from the selected flight.
 
 The candidate JSON gives phase powers in `energy` and integrals in `integrated`. Both source inventories contribute their consumed rest energy. Subtract jet work and onboard deposition, assigning the remaining nonjet energy to escape by assumption. Residuals are zero under that partition. At coast and shutdown propulsion is off. A separate fictional plant supports 5 MW base heat and 60 kW continuous electrical capacity. Fifteen years at full rating require 2.395 PJ. The 6 t reserve allowance has no demonstrated generator or fuel technology.

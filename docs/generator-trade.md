@@ -1,5 +1,7 @@
 # Orion primary generator comparison
 
+The [Blender fit study](generator-fit.md) takes two independent 100 kW antimatter plants forward. It revises the panel lengths and moves both units to opposing forward bays. The comparison below sizes one plant.
+
 **Carry the dedicated antimatter converter into the next layout study.** If Orion can convert 60% of annihilation energy into electricity, its generator sheds about one seventh as much heat as the dual Brayton fission concept. Most of the modeled mass difference comes from the radiators. The electrical conversion process and the miniature hardware are fictional. Keep fission as the engineering reference until the converter's emissions, shielding and heat path have been specified.
 
 ![Common-scale comparison of two proposed generator modules and their eight radiator strips](evidence/mission/generator-trade.svg)
