@@ -32,9 +32,28 @@ The mission solver carries an extra **24.24 t** for the filled circuits, includi
 
 At brake onset the converter deposits 38.55 MW. Size the two parallel circuits for that full duty using trial liquid properties of 450 kg/m³ and 4,200 J/(kg K). A 200 K drop requires 45.9 kg/s total at 2.0 m/s. A Darcy factor of 0.018 and fitting loss coefficient of 12 per round trip give 31.3 kPa line loss and **4.57 kW electric** at 70% pump efficiency. Equal-density static heads cancel over the closed circuit. Coolant phase, compatibility, density changes, magnetic drag, startup, freeze protection and exchanger losses are open.
 
-At the same duty a 160 mm bore requires 7.91 kW, exceeding the worn emergency bus margin under repair load. A 100 K drop with the larger pipe needs 36.5 kW. With windings installed, the 180 mm trial leaves just **0.62 kW** on emergency power, enough for only **4.1 kPa** more series loss. The winding exterior also intercepts about 0.48 kW before accounting for new bends. Its cold-stage load remains unknown.
+At the same duty a 160 mm bore requires 7.91 kW, exceeding the worn emergency bus margin under repair load. A 100 K drop with the larger pipe needs 36.5 kW. The older 180 mm winding fixture allowed **4.1 kPa** of additional series loss under its emergency-repair assumptions. Do not use that allowance with the later [electrical inventory](electrical.md): the comparison below supersedes it for current braking cases. The winding exterior also intercepts about 0.48 kW before accounting for new bends. Its cold-stage load remains unknown.
 
 For the next test, run a jacketed section with a real bend, clamp, isolation valve and representative exchanger. Measure the heat leak and pressure drop together. Recheck emergency power with the measured losses and a reduced repair schedule before committing to the bore. The default flight simulation does not enable these trial circuits.
+
+## Pump headroom with the electrical inventory
+
+Use the [electrical inventory rows](evidence/mission/electrical.csv) for the Ø19.5 m braking case, with windings, the medical payload and the 86-camera electrical overlay. The forward pumps already draw **5.036 kW at the equipment**; only charge the additional work of the manifold, valves, root and exchanger here. At the same trial flow (about 47.42 kg/s total), density (450 kg/m³), pump efficiency (70%) and electrical delivery (95%), each additional kPa of equal series loss in both active paths costs **0.1585 kW at the generator**:
+
+`ΔP_source[kW] = (47.42 / 450) × Δp[kPa] / (0.70 × 0.95)`
+
+For unequal path losses, the calculation instead sums the product of each branch flow and its pressure drop at that branch's operating point. The equal-drop screen does not establish flow sharing or a pump curve.
+
+| Operating case at brake onset | Normal margin (kW) | Emergency margin (kW) | Extra head on emergency (kPa) | Emergency margin with +5 kPa (kW) |
+| --- | ---: | ---: | ---: | ---: |
+| Braking | +4.833 | +0.026 | 0.16 | −0.766 |
+| Repair and charging | +0.623 | −4.185 | none | −4.977 |
+| Repairs + peak medical | −8.859 | −13.667 | none | −14.459 |
+| Load-shed rescue | +7.863 | +3.055 | 19.28 | +2.263 |
+
+**Do not use the normal repair margin as emergency headroom.** Even on normal power, repair allows only 3.93 kPa extra at this flow. In the trial with virtual-window demand reduced to 200 W/m², routine emergency braking would have 2.121 kW spare (13.39 kPa), but emergency repair would still be short by 2.089 kW before new loss. With 5 kPa extra, full nominal emergency repair would need about 4.98 kW of source-side shedding or additional generation. Treat external repair/charging and combined peak work as unavailable on emergency power unless a revised inventory closes them; do not borrow the already load-shed rescue row for routine work.
+
+First price the combined pressure drop at the 180 mm line-to-header transition and fin root with a representative valve and exchanger. Compare single-path startup, switching, and steady-state cases separately; demonstrate safe reduced loads before changing the fin area. These are fixed-flow planning bounds, not a closed hydraulic or heat-transfer design. Added electrical demand also needs a heat destination, and the optional lock/scout loads remain outside the inventory. No pump, valve, fluid, pipe fit, or radiator size has been selected by this comparison.
 
 ## Radiator glow and the SpaceX comparison
 
