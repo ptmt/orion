@@ -34,3 +34,9 @@ For a new take in the original repository, [take.py](take.py) uses [restyle.py](
 [kling.py](kling.py) uses the same `03/start.png` and [motion prompt](prompts/03/take2.txt) as MiniMax take 2, with a short introduction describing the role of `@Image1`. Kling uses a reference image while MiniMax starts from the supplied frame. This separate five-second test at 1080p and 21:9 adds an estimated $1.23 at the [published rate](https://fal.ai/models/kling/v4.5-preview/reference-to-video).
 
 Run `python3 film/berth/kling.py` to preview the request. Only `--submit` sends a paid job. With both clips available locally, `python3 film/cinema/rigger/compare.py --berth` stacks the first five seconds. Run `python3 film/berth/cut.py --kling` for the alternate edit with the same timing and soundtrack.
+
+## Automatic assembly
+
+[Watch the 24 s alternative](../../renders/berth/Orion-berth-automatic.mp4) · [Edit and grade](automatic.py)
+
+Run `python3 film/berth/automatic.py` from the project root. This version omits the signal, crops shot 04 to the tug and its cradle, and removes the helmet sound. The new grade reduces the blue fill on the pin and the flare on the bow truss. The ocean reflection and direct light on the hull are still baked into the generated footage. A physically consistent final shot needs a shared Sun direction for the spacecraft and Earth.
