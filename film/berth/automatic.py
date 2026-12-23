@@ -1,4 +1,6 @@
 """24-second machinery-only cut of berth 06B. Use the existing local takes and sound stems."""
+import argparse
+
 from cut import MEDIA, FPS, ffmpeg
 
 # Shot, take, first frame, exclusive last frame. Only the right side of 04 is used.
@@ -39,11 +41,23 @@ def bow_glint():
             "[tamed];[ship][tamed]overlay=x=320:y=180,")
 
 
-def assemble():
+def assemble(sun=None):
     assert sum(b - a for _, _, a, b in SHOTS) == 24 * FPS
     mix()
+    movie = MOVIE
     inputs, filters = [], []
     for i, (shot, take, start, end) in enumerate(SHOTS):
+        if shot == 6 and sun:
+            folder = MEDIA.parent / "sun"
+            source = "Orion-sun.mp4" if sun == "cycles" else "Orion-sun-h3.mp4"
+            movie = folder / f"Orion-assembly-{sun}.mp4"
+            inputs.extend(["-i", folder / source])
+            # Use the same time range for both renders. The previous flare correction
+            # and colour curve only apply to the original closing shot.
+            filters.append(f"[{i}:v]trim=start_frame={start}:end_frame={end},setpts=PTS-STARTPTS,"
+                           f"scale=1920:800:force_original_aspect_ratio=increase:flags=lanczos:out_color_matrix=bt709,"
+                           f"crop=1920:800,setsar=1,format=yuv420p[v{i}]")
+            continue
         inputs.extend(["-i", MEDIA / f"{shot:02}/take{take}.mp4"])
         prep = {4: "crop=1440:600:790:274,", 6: bow_glint()}.get(shot, "")
         if shot == 5:
@@ -64,8 +78,10 @@ def assemble():
            "-map", "[v]", "-map", f"{len(SHOTS)}:a", "-c:v", "libx264", "-crf", "16",
            "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709",
            "-color_trc", "bt709", "-r", str(FPS), "-c:a", "aac", "-b:a", "256k",
-           "-movflags", "+faststart", "-metadata", "title=Орион · Автоматическая сборка", MOVIE)
+           "-movflags", "+faststart", "-metadata", "title=Орион · Автоматическая сборка", movie)
 
 
 if __name__ == "__main__":
-    assemble()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--sun", choices=("cycles", "h3"), help="alternate ending with the single Sun setup")
+    assemble(parser.parse_args().sun)

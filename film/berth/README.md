@@ -40,3 +40,30 @@ Run `python3 film/berth/kling.py` to preview the request. Only `--submit` sends 
 [Watch the 24 s alternative](../../renders/berth/Orion-berth-automatic.mp4) · [Edit and grade](automatic.py)
 
 Run `python3 film/berth/automatic.py` from the project root. This version omits the signal, crops shot 04 to the tug and its cradle, and removes the helmet sound. The new grade reduces the blue fill on the pin and the flare on the bow truss. The ocean reflection and direct light on the hull are still baked into the generated footage. A physically consistent final shot needs a shared Sun direction for the spacecraft and Earth.
+
+## Shot 06 · one Sun
+
+[Cycles](../../renders/sun/Orion-sun.mp4) · [MiniMax](../../renders/sun/Orion-sun-h3.mp4) · [Comparison](../../renders/sun/Orion-sun-compare.mp4) · [Packed scene](../../renders/sun/Orion-sun.blend)
+
+The camera retreats from 149 to 214 m from its target, arcing 20 degrees toward the bow over six seconds. The 42 mm lens and exposure stay fixed. The cold ship and Earth share one Sun 31 degrees above the local horizontal, with a 0.533 degree disc and a constant world direction. Light intensity is normalized for the exposure. Space is black and the ship materials have no emission. Earth and hull reflections come from Cycles paths.
+
+The spherical Earth is 6,371 km in radius, with the ship 420 km up. The clouds at 7 km and the thin scattering layer at 24 km approximate the atmosphere. The ocean shader estimates roughness from the day map. The two 8K maps are by [Solar System Scope](https://www.solarsystemscope.com/textures/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The shader adjusts colour and cloud density. This is a cinematic lighting study with a simplified ground track and atmosphere.
+
+[check_sun.py](check_sun.py) checks for one light and packed maps, projects the smooth ocean's specular point into the camera on frames 1, 72 and 144, then renders a reduced frame 72 with the Sun disabled in memory. In the saved scene the specular point projects to 2.88, 2.14 and 1.77 frame widths from the left, beyond the right edge at 1. The dark frame must be zero in linear RGB.
+
+### Rebuild
+
+Run from the root with Blender 5.2, FFmpeg and the dependencies of [restyle.py](../restyle.py). The comparison also uses Pillow and the macOS Arial font. Omit `--metal` for CPU rendering. The full render resumes missing frames under `renders/sun/frames`. Move the folder aside before changing the scene. Add `--frames 1 72 144` to preview in a separate folder.
+
+```sh
+sh film/get_maps.sh
+B=/Applications/Blender.app/Contents/MacOS/Blender
+"$B" -b --factory-startup --python-exit-code 1 -P film/berth/sun.py -- --metal --width 1296 --samples 12 --save
+"$B" -b renders/sun/Orion-sun.blend --python-exit-code 1 -P film/berth/check_sun.py
+python3 film/berth/sun_finish.py
+python3 film/berth/automatic.py --sun cycles
+```
+
+Only `python3 film/berth/sun_finish.py --submit` uploads the encoded six-second clip and its first frame and starts a paid H3 Max 3D to Video job with the [motion prompt](sun-motion.txt). Fetch an existing job with `python3 film/restyle.py --resume renders/sun/Orion-sun-h3.json`. The MiniMax output is a generative interpretation with no lighting guarantees.
+
+With the downloaded take, run `python3 film/berth/sun_finish.py --compare` and `python3 film/berth/automatic.py --sun h3`. Both versions of the assembly edit keep the first four shots and the soundtrack. They use 128 frames of the new ending and skip the original truss flare correction.
