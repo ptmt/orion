@@ -55,6 +55,21 @@ For unequal path losses, the calculation instead sums the product of each branch
 
 First price the combined pressure drop at the 180 mm line-to-header transition and fin root with a representative valve and exchanger. Compare single-path startup, switching, and steady-state cases separately; demonstrate safe reduced loads before changing the fin area. These are fixed-flow planning bounds, not a closed hydraulic or heat-transfer design. Added electrical demand also needs a heat destination, and the optional lock/scout loads remain outside the inventory. No pump, valve, fluid, pipe fit, or radiator size has been selected by this comparison.
 
+### One path during a brake-loop handover
+
+A cold spare pair is not an instantaneous full-duty replacement. Screen the interval with only one equivalent housing path available, **before** crediting any cross-feed or thermal storage. Hold the trial 200 K temperature drop, fluid properties and efficiencies fixed. At the two-path operating point, each path carries 23.71 kg/s. The two paths together carry **39.83 MW** of converter-loop heat in this electrical-inventory case; this is not the total heat at the fins.
+
+Use 5 kPa of unmeasured interface loss per path at 23.71 kg/s. Let all path losses vary as flow squared and take the pair's existing generator demand as `5.036 / 0.95 = 5.301 kW`. At a flow ratio `r` relative to one nominal path, the single path draws `[(5.301 + 0.792) / 2] × r³ kW` from the generator. Carrying the whole duty in one path would need `r = 2` and **24.37 kW** for that pump path alone. This is a fixed-efficiency screen, not proof that the pump or the piping can run at either flow.
+
+| Emergency operating case | Generator power available to the path after other loads | Heat carried by one path | Heat not carried at full duty |
+| --- | ---: | ---: | ---: |
+| Routine braking | 5.33 kW | 23.99 MW (60%) | 15.84 MW |
+| Load-shed rescue | 8.36 kW | 27.88 MW (70%) | 11.95 MW |
+
+Even with **zero** added series loss the single-path screen carries only about 63% in routine emergency braking and 73% in rescue. Ten seconds at full duty with one path available and the 5 kPa trial would leave **158 MJ** to account for in routine braking. That assumes a steady residual during the interval and does not say where the heat is deposited, or that any component can absorb it without damage.
+
+Do not credit an uninterrupted full-duty transfer after isolation. Compare a verified overlapping transfer for planned switching, and a separate fault case with a measured interruption, a justified heat destination or an immediate reduction in converter heat. The last option requires a new trajectory and braking-reserve check; thermal duty fraction is not assumed to be thrust fraction. If isolation is required before the spare can open, the planned overlap does not cover that fault. The check is against the existing 55 kW emergency basis, not the unverified twin-generator fit. No change to fins, pipe geometry or the reference mission is made here.
+
 ## Radiator glow and the SpaceX comparison
 
 ![Fin temperatures, visible glow and comparison with published SpaceX AI1 power](evidence/mission/thermal-glow.svg)
