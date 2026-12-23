@@ -472,6 +472,19 @@ class Yard(Shot):
         root = self.group("Tug", moving=True)
         root.rotation_euler.x = bearing(n)
         g = self.group("Tug body", (x, TANK + 1.5, 0), root)
+        self.tug_body(g)
+        # Braking jets fire toward the ship, clear of the tank.
+        jets = []
+        for sz in (-1, 1):
+            jet = self.plume((0, 0.1, 0.9 * sz), (0, -0.55, sz), 1.3, 0.16, g)
+            for node in jet.data.materials[0].node_tree.nodes:
+                if node.type == "MAP_RANGE":
+                    node.inputs["To Min"].default_value = 0.05
+            self.moving.add(jet)
+            jets.append(jet)
+        return root, jets
+
+    def tug_body(self, g):
         self.block(self.white, (0, 0.1, 0), (2.0, 0.95, 1.35), g, 0.12)
         self.block(self.dark, (0, 0.62, 0), (1.3, 0.16, 0.9), g)
         self.block(self.orange, (0, -0.05, 0), (2.06, 0.2, 1.41), g, 0.06)
@@ -500,16 +513,6 @@ class Yard(Shot):
         ], self.steel, g, 10)
         self.bars("Bottles", [((sx * 0.35 - 0.28, 0.35, 0.75), (sx * 0.35 + 0.28, 0.35, 0.75), 0.13) for sx in (-1, 1)], self.steel, g, 20)
         self.block(self.dark, (0.55, 1.15, 0.6), (0.22, 0.14, 0.16), g, 0.03)
-        # Braking jets fire toward the ship, clear of the tank.
-        jets = []
-        for sz in (-1, 1):
-            jet = self.plume((0, 0.1, 0.9 * sz), (0, -0.55, sz), 1.3, 0.16, g)
-            for node in jet.data.materials[0].node_tree.nodes:
-                if node.type == "MAP_RANGE":
-                    node.inputs["To Min"].default_value = 0.05
-            self.moving.add(jet)
-            jets.append(jet)
-        return root, jets
 
     def scout(self):
         """Small free-flying inspection drone."""

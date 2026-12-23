@@ -195,8 +195,8 @@ def equipment(k):
     bpy.context.view_layer.update()
     deps = bpy.context.evaluated_depsgraph_get()
     verts, faces, pipes = [], [], []
-    for _ in range(1500):
-        x, a = rng.uniform(58, 110), rng.uniform(0.55 * pi, 1.45 * pi)
+    for _ in range(690):
+        x, a = rng.uniform(58, 82), rng.uniform(0.55 * pi, 1.45 * pi)
         away = Vector((0, cos(a), sin(a)))
         ok, hit, normal, *_ = k.s.ray_cast(deps, Vector((x, 0, 0)) + away * 4.75, -away)
         if not ok or normal.dot(away) < 0.5 or (hit - Vector((x, 0, 0))).length < 1:
@@ -230,8 +230,6 @@ def weather(k):
             blanket(m)
         elif m != k.dark:
             hull(m)
-    for m in (k.white, k.orange):
-        hull(m)
     # Smaller, thinner marking than the wide shots need.
     for o in bpy.data.objects:
         if o.name.startswith("Stencil"):

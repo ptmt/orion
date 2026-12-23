@@ -12,6 +12,7 @@ import bpy
 from mathutils import Vector
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from closeup import boom, crawler, handler, label  # noqa: E402
 from detail import weather  # noqa: E402
 from yard import ROOT, SADDLES, TANK, Yard, bearing, ease, seat  # noqa: E402
 
@@ -52,19 +53,18 @@ def deliver(k, n, arrive, brake=1.5):
 
 
 def tanks(k):
-    """Tank 6 drops into its cradle while tank 7 waits its turn and 5 is welded."""
+    """Two tugs ease tank 6 through the last metre while the strap on 5 is welded."""
     k.dock()
     k.neighbours()
-    k.cradles({1, 2, 3, 4, 5, 8, 9, 10, 11, 12})
+    k.cradles({1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12})
     k.parts["06"].hide_render = k.parts["06"].hide_viewport = True
-    first, second = deliver(k, 6, 2.1), deliver(k, 7, 5.9)
+    first = deliver(k, 6, 4.8, 0.09)
     spark = k.arc(3.2, 900, 4, 45)
     scouts = [k.scout() for _ in range(3)]
     k.lens(30)
 
     def update(t, f):
         first(t)
-        second(t)
         a = bearing(5) - 0.5 + 0.09 * t
         n = Vector((0, cos(a), sin(a)))
         spark(t, f, seat(5) + n * (TANK + 0.12) + Vector((SADDLES[0] + 0.45, 0, 0)), n, t % 1.9 < 1.5)
@@ -78,19 +78,23 @@ def tanks(k):
 
 
 def seat_shot(k):
-    """Hull-mounted view of tank 6 closing the last metres. Side light, long lens."""
+    """Hull-mounted view of tank 6 creeping through the last 0.6 m. The tugs never let go."""
+    k.tug_body = lambda g: handler(k, g)
     k.dock()
     k.neighbours()
-    k.cradles({1, 2, 3, 4, 5, 8, 9, 10, 11, 12})
+    k.cradles({1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12})
     k.parts["06"].hide_render = k.parts["06"].hide_viewport = True
-    bring = deliver(k, 6, 2.8, 0.95)
+    bring = deliver(k, 6, 4.8, 0.052)  # Last 0.6 m, first contact just before the cut
     bot, tip = k.welder(SADDLES[0], 5)
-    a5 = bearing(5) + radians(38)
+    a5 = bearing(5) + radians(41)
     bot.rotation_euler.x = a5
     n5 = Vector((0, cos(a5), sin(a5)))
     spark = k.arc(1.5, 260, 4, 60)
-    scout = k.scout()
     weather(k)
+    boom(k)
+    crawler(k)
+    label(k, 6, "B", 67.2, 0.14, 0.42)
+    label(k, 5, "B", 69.2, 0.68, 0.5)
     for ob in bpy.data.objects:
         if ob.type == "MESH" and ob.parent and ob.parent.name.startswith("Tug body") and ob in k.moving:
             ob.hide_render = True  # Gas is invisible in vacuum and reads as a solid sheet up close.
@@ -102,9 +106,8 @@ def seat_shot(k):
     def update(t, f):
         bring(t)
         spark(t, f, seat(5) + Vector((SADDLES[0] + tip.x, 0, 0)) + n5 * (TANK + 0.035), n5 - Vector((0.5, 0, 0)))
-        scout.location = (79 + 0.5 * t, -13.2, 5.6 - 0.2 * t)
         u = t / SECONDS
-        k.look(Vector((54.6, -16.6, 5.6)).lerp((56.2, -16.2, 5.2), u), Vector((70, -7.9, 0.9)))
+        k.look(Vector((54.2, -16.7, 5.6)).lerp((54.7, -16.6, 5.5), u), Vector((70, -7.9, 1.4)))
 
     return update
 
@@ -188,6 +191,7 @@ p = argparse.ArgumentParser()
 p.add_argument("shot", choices=SHOTS)
 p.add_argument("--frames", type=int, nargs="*")
 p.add_argument("--range", type=int, nargs=2, help="render part of the shot")
+p.add_argument("--resume", action="store_true", help="keep frames that are already rendered")
 p.add_argument("--save", action="store_true")
 p.add_argument("--width", type=int, default=1280)
 p.add_argument("--samples", type=int, default=24)
@@ -204,6 +208,7 @@ if a.traced:
     devices.get_devices()
     s.cycles.device = "GPU" if sys.platform == "darwin" else "CPU"
     s.cycles.samples, s.cycles.use_denoising = a.samples, True
+    r.use_persistent_data = True
     s.cycles.max_bounces, s.cycles.transparent_max_bounces = 5, 24
 else:
     r.engine = "BLENDER_EEVEE"
@@ -227,6 +232,9 @@ if a.frames:
 else:
     first, last = a.range or (1, s.frame_end)
     for f in range(first, last + 1):
+        path = folder / "frames" / f"{f:04d}.png"
+        if a.resume and path.exists():
+            continue
         s.frame_set(f)
-        r.filepath = str(folder / "frames" / f"{f:04d}.png")
+        r.filepath = str(path)
         bpy.ops.render.render(write_still=True)

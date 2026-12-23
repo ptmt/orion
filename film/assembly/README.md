@@ -7,8 +7,8 @@ Three five-second shots at 24 fps for the assembly beat of the [screenplay](../.
 | Shot | Action |
 |---|---|
 | `yard` | Row of docks with ships at different stages. Tanks queue on the near side. |
-| `tanks` | Two tugs seat tank 6 in its saddles and back away. Tank 7 follows. |
-| `seat` | Close, side-lit version of the same action with [weathering and plumbing](detail.py), graded by [grade.py](grade.py). Used for first and last frames. |
+| `tanks` | Two tugs ease tank 6 through the last metre into its saddles. |
+| `seat` | Close, side-lit version of the same action with [weathering and plumbing](detail.py) and its own [robots, boom skin and tank numbers](closeup.py), graded by [grade.py](grade.py). Used for first and last frames. |
 | `weld` | A crawler welds the outer strap. The bead cools behind the torch. |
 
 Run from the repository root with Blender 5.2 and FFmpeg. Output goes to `renders/assembly/`.
@@ -22,4 +22,4 @@ for shot in yard tanks weld; do
 done
 ```
 
-Add `--frames 40 110` for stills and `--traced --samples 128 --width 1920` to render them in Cycles. The ship comes from [Orion.blend](../../models/current/Orion.blend). The scaffold, saddles, straps and robots are film dressing and are not in the engineering model or its mass budget. Tugs brake the tanks at a constant 1.5 m/s², which is quick for a load this size.
+Add `--frames 40 110` for stills and `--traced --samples 128 --width 1920` to render them in Cycles. The ship comes from [Orion.blend](../../models/current/Orion.blend). The scaffold, saddles, straps and robots are film dressing and are not in the engineering model or its mass budget. The [current cut](../../references/Orion-assembly.mp4) predates the slower docking and new finishes. In `yard` a distant tank still brakes at 1.5 m/s², which is quick for a load this size.
