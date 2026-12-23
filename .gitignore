@@ -8,3 +8,5 @@ __pycache__/
 # Generated film scenes and previews
 /models/performance/*.blend
 /references/Orion-*.mp4
+/references/Orion-rigger.png
+/references/Orion-rigger-photo.png

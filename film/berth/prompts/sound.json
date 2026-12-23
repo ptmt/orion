@@ -1,0 +1,73 @@
+{
+  "score": {
+    "seconds": 30,
+    "caption": {
+      "description": "Original instrumental score for a cinematic hard science fiction short. The terrifying size and delicate precision of an orbital shipyard. Intimate, restrained, slow and expansive. Sparse felt piano with a two-note motif over a glowing deep analog synth and slowly swelling bowed cellos and violas, high glass harmonics. Pristine wide stereo studio recording, real orchestral dynamics, silence between attacks. No dialogue, no vocals, no percussion or sound effects.",
+      "genres": [
+        "film score",
+        "ambient"
+      ],
+      "instruments": [
+        "felt piano",
+        "strings",
+        "analog synthesizer"
+      ]
+    },
+    "sections": [
+      {
+        "start": 0,
+        "end": 9.6,
+        "description": "Begin softly from silence with the low resonant strings and a very distant pair of ringing piano notes. A sense of vast scale."
+      },
+      {
+        "start": 9.6,
+        "end": 15,
+        "description": "Thin out to a held breath, nearby quiet piano plays the two-note motif."
+      },
+      {
+        "start": 15,
+        "end": 22,
+        "description": "Luminous orchestral crescendo, gradually raising the tension as the tank approaches the berth."
+      },
+      {
+        "start": 22,
+        "end": 24.7,
+        "description": "Sudden near silence, leaving space for the mechanical lock."
+      },
+      {
+        "start": 24.7,
+        "end": 30,
+        "description": "Resolve in one warm and hopeful open chord with strings and the two piano notes. Let the sound decay to silence by the end."
+      }
+    ]
+  },
+  "helmet": {
+    "seconds": 14,
+    "caption": {
+      "description": "Isolated film foley from the perspective of a microphone inside a sealed EVA spacesuit helmet. Two slow, distinct, measured cycles of quiet human inhalation and exhalation, soft oxygen valve hiss, steady muted life support fan and slight fabric creak, very close and dry, intimate and calm. Starts and ends with just steady fan room tone. No words, no music, no beeps, no external sounds."
+    }
+  },
+  "lock": {
+    "seconds": 5,
+    "caption": {
+      "description": "Isolated cinematic mechanical sound effect as heard via a contact microphone on a large spacecraft's steel frame. Two precise, resonant, low metallic clunks as a heavy industrial docking clamp seats and locks. Very tactile, bassy, detailed, realistic. No other ambience, music, speech or wind."
+    },
+    "sections": [
+      {
+        "start": 0,
+        "end": 1.75,
+        "description": "Soft rising actuator hum and strain of a geared servo under load."
+      },
+      {
+        "start": 1.75,
+        "end": 2.55,
+        "description": "A big dull bass-rich metal impact, then a smaller clear clack of the retaining bolt snapping shut."
+      },
+      {
+        "start": 2.55,
+        "end": 5,
+        "description": "The brief resonant creak of metal under tension dies away into silence."
+      }
+    ]
+  }
+}

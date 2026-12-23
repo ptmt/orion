@@ -1,3 +1,9 @@
+# Tank 06B · orbital assembly
+
+[Watch the 30 s scene](../references/Orion-berth.mp4) · [Six frames](../renders/berth/Orion-berth.jpg) · [Edit, sound and takes](berth/README.md)
+
+The yard, the rigger's signal and the docking of tank 06B, followed by a view of the completed ship above Earth. This is a separate study of beat 3E.
+
 # Mara aboard Orion
 
 [Watch the 15 s interior cut](../references/Orion-interior.mp4) · [Continuous jump](../references/Orion-ascent.mp4) · [Editable scenes and render instructions](performance/README.md)
