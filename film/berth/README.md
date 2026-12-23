@@ -26,3 +26,11 @@ Each numbered folder under [prompts](prompts) holds the ImageGen and MiniMax H3 
 Nine requests totalled 55 requested seconds in the 1080P mode of [H3 Max image to video](https://fal.ai/models/minimax/h3-max/image-to-video). At $0.16 per requested second the estimate is $8.80 for video alone. Actual billing was not checked. This excludes earlier tests and other production costs.
 
 For a new take in the original repository, [take.py](take.py) uses [restyle.py](../restyle.py) and its Python dependencies. For example, `python3 film/berth/take.py 3 3` previews the inputs. For this example, `film/berth/prompts/03/take3.txt` overrides `prompt.txt` and `renders/berth/03/take3.png` overrides `start.png`. Adding `--submit` uploads the frame and starts a paid job. Resume a recorded request with `python3 film/restyle.py --resume renders/berth/03/take3.json`.
+
+## Kling 4.5 Preview comparison
+
+[Kling take with original audio](../../renders/berth/03/kling45.mp4) · [Silent comparison](../../renders/berth/03/Orion-kling45-vs-minimax.mp4) · [Alternate cut](../../renders/berth/Orion-berth-kling45.mp4)
+
+[kling.py](kling.py) uses the same `03/start.png` and [motion prompt](prompts/03/take2.txt) as MiniMax take 2, with a short introduction describing the role of `@Image1`. Kling uses a reference image while MiniMax starts from the supplied frame. This separate five-second test at 1080p and 21:9 adds an estimated $1.23 at the [published rate](https://fal.ai/models/kling/v4.5-preview/reference-to-video).
+
+Run `python3 film/berth/kling.py` to preview the request. Only `--submit` sends a paid job. With both clips available locally, `python3 film/cinema/rigger/compare.py --berth` stacks the first five seconds. Run `python3 film/berth/cut.py --kling` for the alternate edit with the same timing and soundtrack.

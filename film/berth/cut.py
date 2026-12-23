@@ -1,4 +1,5 @@
 """Rebuild the 30 second orbital assembly edit from local takes. No network access."""
+import argparse
 import json
 from pathlib import Path
 import subprocess
@@ -47,13 +48,16 @@ def mix():
            "-filter_complex", ";".join(graph), "-map", "[out]", "-c:a", "pcm_s24le", MEDIA / "mix.wav")
 
 
-def assemble():
-    MOVIE.parent.mkdir(parents=True, exist_ok=True)
+def assemble(kling=False):
+    movie = MEDIA / "Orion-berth-kling45.mp4" if kling else MOVIE
+    movie.parent.mkdir(parents=True, exist_ok=True)
     mix()
     inputs, filters = [], []
     start = 0
     for i, (take, first, end, lift, saturation) in enumerate(EDIT):
         clip = MEDIA / f"{i+1:02}/take{take}.mp4"
+        if kling and i == 2:
+            clip = MEDIA / "03/kling45.mp4"
         stream = json.loads(subprocess.check_output([
             "ffprobe", "-v", "error", "-select_streams", "v:0", "-show_streams", "-of", "json", clip,
         ]))["streams"][0]
@@ -75,8 +79,10 @@ def assemble():
            "-map", "[v]", "-map", f"{len(EDIT)}:a", "-c:v", "libx264", "-crf", "15",
            "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709",
            "-color_trc", "bt709", "-r", str(FPS), "-c:a", "aac", "-b:a", "256k",
-           "-movflags", "+faststart", "-metadata", "title=Орион · Бак 06B", MOVIE)
+           "-movflags", "+faststart", "-metadata", "title=Орион · Бак 06B", movie)
 
 
 if __name__ == "__main__":
-    assemble()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--kling", action="store_true", help="use Kling 4.5 for shot 03 in a separate cut")
+    assemble(kling=parser.parse_args().kling)

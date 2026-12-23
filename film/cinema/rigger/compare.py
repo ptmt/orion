@@ -7,10 +7,19 @@ import argparse
 import os
 
 parser = argparse.ArgumentParser(description=__doc__)
-parser.add_argument("--photo", action="store_true", help="compare H3 Max before and after img2img")
-photo = parser.parse_args().photo
-os.chdir(Path(__file__).resolve().parents[3] / "renders/restyle/rigger")
-if photo:
+mode = parser.add_mutually_exclusive_group()
+mode.add_argument("--photo", action="store_true", help="compare H3 Max before and after img2img")
+mode.add_argument("--berth", action="store_true", help="compare Kling 4.5 and H3 Max on shot 03")
+args = parser.parse_args()
+renders = Path(__file__).resolve().parents[3] / "renders"
+os.chdir(renders / ("berth/03" if args.berth else "restyle/rigger"))
+if args.berth:
+    clips = (
+        ("kling45", "Kling 4.5 Preview    /    Reference to Video"),
+        ("take2", "MiniMax H3 Max    /    Image to Video"),
+    )
+    target = "Orion-kling45-vs-minimax.mp4"
+elif args.photo:
     clips = (
         ("minimax", "Blender  →  MiniMax H3 Max"),
         ("minimax-photo", "Blender  →  img2img  →  MiniMax H3 Max"),
@@ -56,7 +65,7 @@ for i, (clip, name) in enumerate(clips):
         font=font("Arial", 21),
         anchor="rm",
     )
-    title = clip + ("-ab-title.png" if photo else "-title.png")
+    title = clip + ("-ab-title.png" if args.photo else "-title.png")
     heading.save(title)
     inputs.extend(["-i", file, "-loop", "1", "-framerate", "24", "-i", title])
     filters.append(
