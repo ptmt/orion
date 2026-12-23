@@ -67,3 +67,13 @@ python3 film/berth/automatic.py --sun cycles
 Only `python3 film/berth/sun_finish.py --submit` uploads the encoded six-second clip and its first frame and starts a paid H3 Max 3D to Video job with the [motion prompt](sun-motion.txt). Fetch an existing job with `python3 film/restyle.py --resume renders/sun/Orion-sun-h3.json`. The MiniMax output is a generative interpretation with no lighting guarantees.
 
 With the downloaded take, run `python3 film/berth/sun_finish.py --compare` and `python3 film/berth/automatic.py --sun h3`. Both versions of the assembly edit keep the first four shots and the soundtrack. They use 128 frames of the new ending and skip the original truss flare correction.
+
+### ImageGen and Kling 4.5 Preview
+
+[Enhanced starting frame](../../renders/sun/Orion-sun-photo.png) · [Kling shot](../../renders/sun/Orion-sun-kling45.mp4) · [Three takes](../../renders/sun/Orion-sun-compare-kling45.mp4) · [Assembly cut](../../renders/sun/Orion-assembly-kling45.mp4)
+
+The [ImageGen edit](sun-img2img.txt) uses only `renders/sun/frames/0001.png`. Save the result as `renders/sun/Orion-sun-photo.png`. Check the shadowed bow, lit blanket panels and ocean before animation. ImageGen can change the brightness even when the light direction is preserved.
+
+Run `python3 film/berth/kling.py --sun` to preview the [motion prompt](sun-kling.txt) and input hash. Adding `--submit` sends the edited still as the start frame to [Kling 4.5 Preview Image to Video](https://fal.ai/models/kling/v4.5-preview/image-to-video/api) for one paid six-second take at 1080p. The camera arc and lighting are described in words. The model receives no camera matrices or intermediate Blender frames. Resume an existing request with `python3 film/restyle.py --resume renders/sun/Orion-sun-kling45.json`.
+
+Run `python3 film/berth/sun_finish.py --compare-kling` to stack the full frames of Cycles, H3 and Kling at 24 fps. Run `python3 film/berth/automatic.py --sun kling45` for the separate 24-second cut with the same soundtrack as the earlier assembly versions.

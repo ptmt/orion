@@ -49,10 +49,10 @@ def assemble(sun=None):
     for i, (shot, take, start, end) in enumerate(SHOTS):
         if shot == 6 and sun:
             folder = MEDIA.parent / "sun"
-            source = "Orion-sun.mp4" if sun == "cycles" else "Orion-sun-h3.mp4"
+            source = "Orion-sun.mp4" if sun == "cycles" else f"Orion-sun-{sun}.mp4"
             movie = folder / f"Orion-assembly-{sun}.mp4"
             inputs.extend(["-i", folder / source])
-            # Use the same time range for both renders. The previous flare correction
+            # Use the same time range for all renders. The previous flare correction
             # and colour curve only apply to the original closing shot.
             filters.append(f"[{i}:v]trim=start_frame={start}:end_frame={end},setpts=PTS-STARTPTS,"
                            f"scale=1920:800:force_original_aspect_ratio=increase:flags=lanczos:out_color_matrix=bt709,"
@@ -83,5 +83,5 @@ def assemble(sun=None):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--sun", choices=("cycles", "h3"), help="alternate ending with the single Sun setup")
+    parser.add_argument("--sun", choices=("cycles", "h3", "kling45"), help="alternate ending with the single Sun setup")
     assemble(parser.parse_args().sun)

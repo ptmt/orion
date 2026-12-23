@@ -96,13 +96,16 @@ def submit():
         restyle.collect(http, RECORD)
 
 
-def compare():
+def compare(include_kling=False):
     from PIL import Image, ImageDraw, ImageFont
 
     filters, inputs = [], []
-    for i, (src, title) in enumerate(
-        ((CLIP, "Blender   /   Cycles"), (RECORD.with_suffix(".mp4"), "MiniMax H3 Max   /   3D to Video"))
-    ):
+    clips = [(CLIP, "Blender   /   Cycles"), (RECORD.with_suffix(".mp4"), "MiniMax H3 Max   /   3D to Video")]
+    target = OUT / "Orion-sun-compare.mp4"
+    if include_kling:
+        clips.append((OUT / "Orion-sun-kling45.mp4", "ImageGen   /   Kling 4.5 Preview   /   Image to Video"))
+        target = OUT / "Orion-sun-compare-kling45.mp4"
+    for i, (src, title) in enumerate(clips):
         check(src)
         label = OUT / f"title-{i}.png"
         font = ImageFont.truetype("/System/Library/Fonts/Supplemental/Arial Bold.ttf", 24)
@@ -117,7 +120,8 @@ def compare():
             f"pad=1296:540:(ow-iw)/2:(oh-ih)/2,setsar=1,format=yuv420p[v{i}]",
             f"[{2*i+1}:v]setsar=1,format=yuv420p[h{i}]",
         ]
-    filters.append("[h0][v0][h1][v1]vstack=inputs=4:shortest=1[out]")
+    stack = "".join(f"[h{i}][v{i}]" for i in range(len(clips)))
+    filters.append(f"{stack}vstack=inputs={len(clips)*2}:shortest=1[out]")
     ffmpeg(
         *inputs,
         "-filter_complex",
@@ -134,7 +138,7 @@ def compare():
         "bt709",
         "-movflags",
         "+faststart",
-        OUT / "Orion-sun-compare.mp4",
+        target,
     )
 
 
@@ -145,10 +149,11 @@ if __name__ == "__main__":
         "--submit", action="store_true", help="upload the Blender video and still for one paid request"
     )
     action.add_argument("--compare", action="store_true", help="stack the two local clips")
+    action.add_argument("--compare-kling", action="store_true", help="stack Cycles, MiniMax and Kling 4.5")
     args = parser.parse_args()
     if args.submit:
         submit()
-    elif args.compare:
-        compare()
+    elif args.compare or args.compare_kling:
+        compare(include_kling=args.compare_kling)
     else:
         encode()
