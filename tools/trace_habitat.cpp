@@ -49,9 +49,11 @@ Vec field(Vec p, const std::vector<Wire> &wires, double &gap) {
 }
 
 char trace(Vec p, Vec u, double k, double step,
-           const std::vector<Wire> &wires) {
+           const std::vector<Wire> &wires, bool paths) {
   const Vec center{29.5, 0, 0};
   for (double path = 0; path < 120;) {
+    if (paths)
+      std::cout << path << " " << p.x << " " << p.y << " " << p.z << "\n";
     if (p.x >= 18.21 && p.x <= 40.79 && p.y * p.y + p.z * p.z <= 6.185 * 6.185)
       return 'H';
     Vec rel = p - center;
@@ -103,6 +105,13 @@ int main(int argc, char **argv) {
   }
   Vec p, u;
   double k;
-  while (std::cin >> p >> u >> k)
-    std::cout << trace(p, u, k, step, wires);
+  // Optional per-ray arc length and position samples, followed by the exit code.
+  bool paths = argc == 2 && std::string(argv[1]) == "--paths";
+  if (paths)
+    std::cout.precision(10);
+  while (std::cin >> p >> u >> k) {
+    std::cout << trace(p, u, k, step, wires, paths);
+    if (paths)
+      std::cout << "\n";
+  }
 }
