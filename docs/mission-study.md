@@ -46,6 +46,29 @@ blender -b --python-exit-code 1 -P tools/render_current.py  # All six views
 python3 tools/current_sheet.py                            # A2 drawing
 ```
 
+## Inside the tank bay
+
+[![Longitudinal section through tanks 03 and 09 with the habitat on the left and radiator roots on the right](evidence/current/tank-section.png)](evidence/current/tank-section.png)
+
+[Editable section](../models/current/Orion-section.blend) · [Whole ship concept art](../references/Orion-tank-cutaway.png) · [Section script](../tools/tank_section.py)
+
+The outer layer holds **24 tanks of liquid working fluid**. The drive accelerates this mass to produce thrust. The [departure manifest](evidence/mission/candidate.json) carries 1,587 t. The model assumes a density of 1 t/m³ and leaves the [composition open](habitat-h2.md). Cyan marks the entire tank envelope, regardless of fill level.
+
+| Layer | Distance from bow | Contents |
+|---|---|---|
+| Outer, cyan | 41.1–60.9 m and 61.3–81.1 m | Two banks of 12 tanks, each 19.8 m long and 3.172 m across |
+| Inner, gold | 45.2–62.7 m | Space for fictional sealed antimatter cartridges |
+| Inner, violet | 63.1–80.6 m | Ordinary matter for annihilation with the antimatter |
+| Centre, graphite | Throughout the tank bay | Structural spine, 3.84 m across |
+
+Each inner bay wraps around the spine, so its upper and lower strips belong to **one annulus**. The 0.18 m radial gap between the spine and the bays carries service lines. The six crew decks are forward of the tanks. The [source bays](drive-fit.md) are space reservations. The cassette details in the ImageGen concept art are illustrative.
+
+The section hides ten near-side tanks and their fittings, cuts four tanks and both source bays, and leaves the spine intact. Rebuild from the repository root with Blender 5.2. Add `--draft` to preview in `/tmp` and omit `--save` to keep the existing scene.
+
+```sh
+blender -b models/current/Orion.blend --python-exit-code 1 -P tools/tank_section.py -- --save
+```
+
 ## Propulsion and isolation
 
 Hold four crew, 15 years of supplies, 4.37 ly, 0.50c, 0.10 g in both directions and the H1 envelope fixed. The 20° fore outlets have one full-rated opposing pair in reserve. This comparison uses constant deceleration from brake onset. The earlier [pickup trial](fore-pickups.md) starts at 0.05 g and omits many installation charges. Its margins do not carry over.
