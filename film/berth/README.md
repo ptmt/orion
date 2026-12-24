@@ -77,3 +77,29 @@ The [ImageGen edit](sun-img2img.txt) uses only `renders/sun/frames/0001.png`. Sa
 Run `python3 film/berth/kling.py --sun` to preview the [motion prompt](sun-kling.txt) and input hash. Adding `--submit` sends the edited still as the start frame to [Kling 4.5 Preview Image to Video](https://fal.ai/models/kling/v4.5-preview/image-to-video/api) for one paid six-second take at 1080p. The camera arc and lighting are described in words. The model receives no camera matrices or intermediate Blender frames. Resume an existing request with `python3 film/restyle.py --resume renders/sun/Orion-sun-kling45.json`.
 
 Run `python3 film/berth/sun_finish.py --compare-kling` to stack the full frames of Cycles, H3 and Kling at 24 fps. Run `python3 film/berth/automatic.py --sun kling45` for the separate 24-second cut with the same soundtrack as the earlier assembly versions.
+
+### Shot 06 with both endpoints
+
+[Silent take](../../renders/sun/Orion-sun-pair.mp4) · [Cycles and both Kling takes](../../renders/sun/Orion-sun-compare-pair.mp4) · [Midpoint and end](../../renders/sun/comparison-pair.jpg) · [Assembly cut](../../renders/sun/Orion-assembly-kling45-pair.mp4)
+
+The [second ImageGen edit](sun-img2img-end.txt) takes [Cycles frame 144](../../renders/sun/frames/0144.png) as the target and the enhanced first frame as a material and exposure reference. Save the [edited last frame](../../renders/sun/Orion-sun-photo-end.png) alongside the first. Both are 1942 × 809. The Kling request adds `end_image_url` and keeps the original first image, motion prompt, six-second duration and 1080p mode. A single additional take costs approximately $1.48 at the [listed rate](https://fal.ai/models/kling/v4.5-preview/image-to-video/api).
+
+Run `python3 film/berth/kling.py --sun-pair` to preview. Only `--submit` sends a paid request. Retrieve an existing job with `python3 film/restyle.py --resume renders/sun/Orion-sun-kling45-pair.json`. To rebuild locally with the existing audio mix and Blender's Python for NumPy, run from the project root.
+
+```sh
+ffmpeg -v error -y -i renders/sun/Orion-sun-kling45-pair.mp4 -map 0:v:0 -an -c:v copy -movflags +faststart renders/sun/Orion-sun-pair.mp4
+python3 film/berth/sun_finish.py --compare-pair
+ffmpeg -v error -y -i renders/sun/Orion-sun-compare-pair.mp4 -vf "select='eq(n,72)+eq(n,144)',scale=720:-1,tile=2x1" -frames:v 1 -q:v 2 renders/sun/comparison-pair.jpg
+python3 film/berth/automatic.py --sun kling45-pair --reuse-audio
+/Applications/Blender.app/Contents/Resources/5.2/python/bin/python3.13 film/berth/check_pair.py
+```
+
+[Screen measurements](check_pair.py) use 144 matching samples at 24 fps, scaled to 1296 × 540. The comparison holds the final Cycles frame for the extra Kling sample at 6 s. Each horizon measurement uses the median of 20 columns near 5% or 95% of the width. The stern measurement tracks the rightmost lit edge above mid-frame.
+
+| Mean absolute difference from Cycles in pixels | First frame | Both frames |
+|---|---:|---:|
+| Left horizon height | 22.52 | 2.55 |
+| Right horizon height | 47.57 | 2.30 |
+| Horizontal stern position | 3.61 | 10.40 |
+
+In this pair of takes the second frame keeps Earth much closer to the Cycles composition. The stern moves left more slowly through the middle of the new take. Screen positions capture both framing and changes to the ship during generation, so they cannot establish the exact 3D camera path.

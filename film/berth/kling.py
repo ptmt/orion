@@ -15,11 +15,17 @@ MEDIA = restyle.ROOT / "renders"
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--submit", action="store_true")
-    parser.add_argument("--sun", action="store_true", help="animate the enhanced Cycles frame for shot 06")
+    shot = parser.add_mutually_exclusive_group()
+    shot.add_argument("--sun", action="store_true", help="animate the enhanced Cycles frame for shot 06")
+    shot.add_argument("--sun-pair", action="store_true", help="supply both enhanced endpoints of shot 06")
     args = parser.parse_args()
-    if args.sun:
+    end = None
+    if args.sun or args.sun_pair:
         source = MEDIA / "sun/Orion-sun-photo.png"
-        record = MEDIA / "sun/Orion-sun-kling45.json"
+        record = source.parent / "Orion-sun-kling45.json"
+        if args.sun_pair:
+            end = source.parent / "Orion-sun-photo-end.png"
+            record = source.parent / "Orion-sun-kling45-pair.json"
         model = "kling/v4.5-preview/image-to-video"
         body = {"prompt": (HERE / "sun-kling.txt").read_text().strip(), "duration": 6, "resolution": "1080p"}
     else:
@@ -35,6 +41,8 @@ def main():
             "aspect_ratio": "21:9",
         }
     digest = hashlib.sha256(source.read_bytes()).hexdigest()
+    if end:
+        digest = {source.name: digest, end.name: hashlib.sha256(end.read_bytes()).hexdigest()}
     print(model, source, digest, body, sep="\n", flush=True)
     if not args.submit:
         return
@@ -42,14 +50,17 @@ def main():
     if marker.exists() or record.exists() or record.with_suffix(".mp4").exists():
         sys.exit("Already attempted. Resume a recorded job using film/restyle.py --resume.")
     secret = restyle.key()
-    url = restyle.fal_client.SyncClient(key=secret).upload_file(source)
-    if args.sun:
+    client = restyle.fal_client.SyncClient(key=secret)
+    url = client.upload_file(source)
+    if args.sun or args.sun_pair:
         body["start_image_url"] = url
+        if end:
+            body["end_image_url"] = client.upload_file(end)
     else:
         body["image_urls"] = [url]
     with restyle.session(secret) as http:
         with marker.open("x") as lock:
-            lock.write(digest)
+            lock.write(json.dumps(digest) if end else digest)
         job = restyle.submit(http, model, body)
         record.write_text(json.dumps({**job, "model": model, "input": body, "sha256": digest}, indent=2))
         print("Saved", record, flush=True)

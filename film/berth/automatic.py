@@ -41,9 +41,10 @@ def bow_glint():
             "[tamed];[ship][tamed]overlay=x=320:y=180,")
 
 
-def assemble(sun=None):
+def assemble(sun=None, reuse_audio=False):
     assert sum(b - a for _, _, a, b in SHOTS) == 24 * FPS
-    mix()
+    if not reuse_audio:
+        mix()
     movie = MOVIE
     inputs, filters = [], []
     for i, (shot, take, start, end) in enumerate(SHOTS):
@@ -83,5 +84,8 @@ def assemble(sun=None):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--sun", choices=("cycles", "h3", "kling45"), help="alternate ending with the single Sun setup")
-    assemble(parser.parse_args().sun)
+    parser.add_argument("--sun", choices=("cycles", "h3", "kling45", "kling45-pair"),
+                        help="alternate ending with the single Sun setup")
+    parser.add_argument("--reuse-audio", action="store_true", help="use the existing automatic.wav mix")
+    args = parser.parse_args()
+    assemble(args.sun, args.reuse_audio)

@@ -38,6 +38,7 @@ def check(path):
     print(path.name, stream["width"], stream["height"], stream["nb_frames"], stream["r_frame_rate"])
     if stream["r_frame_rate"] != "24/1" or int(stream["nb_frames"]) < 144:
         raise ValueError(f"{path} requires at least 144 frames at 24 fps")
+    return int(stream["nb_frames"])
 
 
 def encode():
@@ -96,18 +97,26 @@ def submit():
         restyle.collect(http, RECORD)
 
 
-def compare(include_kling=False):
+def compare(include_kling=False, pair=False):
     from PIL import Image, ImageDraw, ImageFont
 
     filters, inputs = [], []
     clips = [(CLIP, "Blender   /   Cycles"), (RECORD.with_suffix(".mp4"), "MiniMax H3 Max   /   3D to Video")]
     target = OUT / "Orion-sun-compare.mp4"
-    if include_kling:
+    if pair:
+        clips[1:] = [
+            (OUT / "Orion-sun-kling45.mp4", "Kling 4.5   /   First frame"),
+            (OUT / "Orion-sun-kling45-pair.mp4", "Kling 4.5   /   First and last frames"),
+        ]
+        target = OUT / "Orion-sun-compare-pair.mp4"
+    elif include_kling:
         clips.append((OUT / "Orion-sun-kling45.mp4", "ImageGen   /   Kling 4.5 Preview   /   Image to Video"))
         target = OUT / "Orion-sun-compare-kling45.mp4"
+    # Some Kling takes include a sample at exactly 6 s. Hold the shorter clips for that frame.
+    counts = [check(src) for src, _ in clips]
+    frames = min(145, max(counts)) if pair else 144
     for i, (src, title) in enumerate(clips):
-        check(src)
-        label = OUT / f"title-{i}.png"
+        label = OUT / f"{target.stem}-title-{i}.png"
         font = ImageFont.truetype("/System/Library/Fonts/Supplemental/Arial Bold.ttf", 24)
         bar = Image.new("RGB", (1296, 48), "#12171d")
         draw = ImageDraw.Draw(bar)
@@ -117,7 +126,8 @@ def compare(include_kling=False):
         inputs += ["-i", src, "-loop", "1", "-framerate", "24", "-i", label]
         filters += [
             f"[{2*i}:v]scale=1296:540:force_original_aspect_ratio=decrease:force_divisible_by=2:out_color_matrix=bt709,"
-            f"pad=1296:540:(ow-iw)/2:(oh-ih)/2,setsar=1,format=yuv420p[v{i}]",
+            f"pad=1296:540:(ow-iw)/2:(oh-ih)/2,setsar=1,format=yuv420p,"
+            f"tpad=stop_mode=clone:stop={max(0, frames - counts[i])}[v{i}]",
             f"[{2*i+1}:v]setsar=1,format=yuv420p[h{i}]",
         ]
     stack = "".join(f"[h{i}][v{i}]" for i in range(len(clips)))
@@ -129,7 +139,7 @@ def compare(include_kling=False):
         "-map",
         "[out]",
         "-frames:v",
-        "144",
+        str(frames),
         "-c:v",
         "libx264",
         "-crf",
@@ -150,10 +160,11 @@ if __name__ == "__main__":
     )
     action.add_argument("--compare", action="store_true", help="stack the two local clips")
     action.add_argument("--compare-kling", action="store_true", help="stack Cycles, MiniMax and Kling 4.5")
+    action.add_argument("--compare-pair", action="store_true", help="stack Cycles and both Kling 4.5 takes")
     args = parser.parse_args()
     if args.submit:
         submit()
-    elif args.compare or args.compare_kling:
-        compare(include_kling=args.compare_kling)
+    elif args.compare or args.compare_kling or args.compare_pair:
+        compare(include_kling=args.compare_kling, pair=args.compare_pair)
     else:
         encode()
