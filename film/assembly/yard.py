@@ -2,7 +2,7 @@
 
 import random
 import sys
-from math import atan2, cos, pi, radians, sin, tau
+from math import cos, pi, radians, sin, tau
 from pathlib import Path
 
 import bpy
@@ -12,7 +12,8 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "film/draft"))
 from common import Shot, ease  # noqa: E402
 
-SHIP = ROOT / "models/current/Orion.blend"
+sys.path.insert(0, str(ROOT / "film"))
+from ship_library import COILS, link_ship
 CLOUDS = ROOT / "renders/flyby/8k_earth_clouds.jpg"
 RING, TANK = 6.57, 1.57  # Tank centre from the ship axis, tank radius
 SADDLES = (64.6, 77.8)  # Cradle stations along the aft tank row
@@ -25,6 +26,26 @@ def bearing(n):
 def seat(n):
     a = bearing(n)
     return Vector((0, RING * cos(a), RING * sin(a)))
+
+
+def quilt_coordinates(tree, math):
+    """Unwrap in the shader. Generated coordinates follow the linked tank bounds."""
+    xyz = tree.nodes.new("ShaderNodeSeparateXYZ")
+    tree.links.new(tree.nodes.new("ShaderNodeTexCoord").outputs["Generated"], xyz.inputs[0])
+    x, y, z = xyz.outputs
+    angle = math("ARCTAN2", math("SUBTRACT", z, 0.5), math("SUBTRACT", y, 0.5))
+    return math("MULTIPLY", x, 19.8), math("MULTIPLY", angle, TANK)
+
+
+def kit_object(source, name):
+    """Reuse the linked mesh and shot finishes without copying an override hierarchy."""
+    obj = bpy.data.objects.new(name, source.data)
+    obj.matrix_world = source.matrix_world
+    for a, b in zip(source.material_slots, obj.material_slots):
+        if a.link == "OBJECT":
+            b.link = "OBJECT"
+            b.material = a.material
+    return obj
 
 
 class Yard(Shot):
@@ -219,21 +240,16 @@ class Yard(Shot):
     # Ships
 
     def load(self):
-        with bpy.data.libraries.load(str(SHIP)) as (src, dst):
-            dst.collections = [c for c in src.collections if c[:2] in {f"0{i}" for i in range(1, 8)}]
-        self.parts = {c.name[:2]: c for c in dst.collections}
-        for c in self.parts.values():
-            self.s.collection.children.link(c)
-        bpy.context.view_layer.update()
+        self.parts = link_ship(self.s, finishes=True)
         self.finish_tanks()
         # Radiators are cold until the drive runs.
         for m in bpy.data.materials:
-            if m.name.startswith(("Thermal faces", "Heat rejection")) and m.use_nodes:
+            if not m.library and m.name.startswith(("Thermal faces", "Heat rejection")) and m.use_nodes:
                 p = m.node_tree.nodes.get("Principled BSDF")
                 for link in list(p.inputs["Emission Strength"].links):
                     m.node_tree.links.remove(link)
                 p.inputs["Emission Strength"].default_value = 0
-        self.kits = {k: self.kit(k, c.objects) for k, c in self.parts.items() if k not in ("01", "04")}
+        self.kits = {k: c for k, c in self.parts.items() if k not in ("01", "04")}
         frame = self.parts["01"].objects
         self.kits["frame"] = self.kit("frame", [o for o in frame if not o.name.startswith("Forward geom")])
         self.kits["screen"] = self.kit("screen", [o for o in frame if o.name.startswith("Forward geom")])
@@ -249,15 +265,6 @@ class Yard(Shot):
             n = int(o.name[-3:-1])
             c, me = seat(n), o.data
             x0 = min(v.co.x for v in me.vertices)
-            uv = me.uv_layers.new(name="Quilt").data
-            for f in me.polygons:
-                ref = None
-                for i in f.loop_indices:
-                    v = me.vertices[me.loops[i].vertex_index].co
-                    a = atan2(v.z - c.z, v.y - c.y)
-                    ref = a if ref is None else ref
-                    a += tau * round((ref - a) / tau)
-                    uv[i].uv = (v.x - x0, a * TANK)
             for x, side in ((x0 + 5.3, 1), (x0 + 13.4, 1)):
                 self.stencil(o, o.name[-3:], x, c, bearing(n) + 0.42 * (1 if cos(bearing(n)) < 0 else -1) * side)
         for name, tone in (("Cell A", (0.60, 0.59, 0.555)), ("Cell B", (0.64, 0.63, 0.60))):
@@ -283,11 +290,7 @@ class Yard(Shot):
                     t.links.new(v, n.inputs[i])
             return n.outputs[0]
 
-        uv = t.nodes.new("ShaderNodeUVMap")
-        uv.uv_map = "Quilt"
-        xy = t.nodes.new("ShaderNodeSeparateXYZ")
-        t.links.new(uv.outputs[0], xy.inputs[0])
-        u, v = xy.outputs[0], xy.outputs[1]
+        u, v = quilt_coordinates(t, math)
         pos = t.nodes.new("ShaderNodeNewGeometry").outputs["Position"]
 
         def noise(scale, detail):
@@ -354,7 +357,7 @@ class Yard(Shot):
         me.materials.append(self.dark)
         ob = bpy.data.objects.new("Stencil " + text, me)
         ob.parent = tank
-        self.parts["04"].objects.link(ob)
+        self.add(ob)
 
     def kit(self, name, objects):
         """Linked copies, so moving the hero ship's tanks leaves its neighbours alone."""
@@ -362,13 +365,14 @@ class Yard(Shot):
         for o in objects:
             if o.type != "MESH":
                 continue
-            copy = bpy.data.objects.new("Kit " + o.name, o.data)
-            copy.matrix_world = o.matrix_world
+            copy = kit_object(o, "Kit " + o.name)
             c.objects.link(copy)
         return c
 
     def neighbour(self, loc, kits):
         root = self.group("Neighbour", loc)
+        if "03" in kits:
+            kits = (*kits, COILS)
         for k in kits:
             ob = self.group("Kit " + k, parent=root)
             ob.instance_type, ob.instance_collection = "COLLECTION", self.kits[k]

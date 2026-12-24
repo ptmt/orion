@@ -14,8 +14,7 @@ FPS = 12
 
 def s2d():
     k = Shot(ambient=0.024)
-    root, parts, info = k.ship()
-    parts["radiators"].data.materials[0] = k.mat((1, 0.079, 0.009), glow=1.18)
+    root, parts, info = k.ship(hot=True)
     k.sun((-0.1, -0.5, 0.9), 1.65, 0.2).data.color = (0.46, 0.67, 1)
     k.stars(beta=WAKE_SPEED, count=9500)
     mid = info["length_m"] * 0.5
@@ -80,11 +79,11 @@ def s2e():
 
 def s3a():
     k = Shot(ambient=0.095)
-    root, parts, info = k.ship()
-    for name, ob in parts.items():
-        ob.hide_render = ob.hide_viewport = name != "shield"
-    root.rotation_euler.y = pi / 2  # Flight face up
-    r = info["shield_diameter_m"] / 2
+    from ship_library import link_shield
+
+    root = link_shield(k.s)
+    r = root.dimensions.y / 2
+    root.rotation_euler.y = pi / 2
     root.location.z = 1.5
     floor, steel, dark = k.mat((0.08, 0.13, 0.19)), k.mat(0.4), k.mat((1, 0.26, 0.03))
     k.box(floor, (0, 20, -0.05), (240, 100, 0.1))
@@ -305,7 +304,7 @@ def s4b():
     earth.location = Vector((0.25, 0.55, -0.8)).normalized() * 6791
     earth.rotation_euler = (radians(70), 0, radians(-100))
     k.sun((-0.55, -0.6, 0.55))
-    aft = info["parts"]["drive"]["max"][0]
+    aft = info["aft"]
     plume = k.plume((aft, 0, 0), (1, 0, 0), 60, 0.12, root)
     k.moving = {root, plume}
     k.lens(28)
@@ -416,7 +415,7 @@ def s4e():
     earth.rotation_euler = (radians(70), 0, radians(-100))
     k.stars()
     k.sun((-0.3, -0.8, 0.5))
-    aft = info["parts"]["drive"]["max"][0]
+    aft = info["aft"]
     k.plume((aft, 0, 0), (1, 0, 0), 60, 0.12, root)
     path = escape()
     moon = next(row for row in path if row[1] >= 384_400)
@@ -552,7 +551,7 @@ def play(shot):
 
 
 if __name__ == "__main__":
-    fps, *names = [a for a in sys.argv[sys.argv.index("--") + 1 :] if a != "--stills"]
+    fps, *names = [a for a in sys.argv[sys.argv.index("--") + 1 :] if a not in ("--stills", "--save-only")]
     FPS = int(fps)
     for shot in names:
         play(shot)

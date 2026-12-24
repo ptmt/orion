@@ -10,6 +10,7 @@ from mathutils import Vector
 from cut import ACCEL
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "film"))
 OUT = ROOT / "renders/draft"
 EARTH_MAP = ROOT / "renders/flyby/8k_earth_daymap.jpg"
 STILLS = "--stills" in sys.argv
@@ -132,16 +133,10 @@ class Shot:
         ob.rotation_euler = Vector(toward).to_track_quat("Z", "Y").to_euler()
         return ob
 
-    def ship(self):
-        """Current stand-in. Returns its parent empty, parts and measurements."""
-        with bpy.data.libraries.load(str(OUT / "ship.blend")) as (src, dst):
-            dst.objects = list(src.objects)
-        root = self.add(bpy.data.objects.new("Ship", None))
-        parts = {}
-        for ob in dst.objects:
-            self.add(ob).parent = root
-            parts[ob.name.removeprefix("ship_")] = ob
-        return root, parts, json.loads((OUT / "ship.json").read_text())
+    def ship(self, hot=False):
+        from ship import stage
+
+        return stage(self, hot)
 
     def earth(self, sun, scale=1e-3):
         """Earth at one unit per km, so 420 km sits 420 units away.
@@ -245,6 +240,15 @@ class Shot:
                     tags.append([label, round(x, 4), round(1 - y, 4)])
             fade = min(1, (seconds - t) / fade_out) if fade_out else 1
             notes.append({"text": text, "labels": tags, "fade": round(fade, 3)})
+        if "--save-only" in sys.argv:
+            s.frame_set(1)
+            s.render.engine = "BLENDER_EEVEE"
+            s.eevee.taa_render_samples = 8
+            s.render.filepath = str(OUT / "frames" / name) + "/"
+            s.view_settings.look = "AgX - Medium High Contrast"
+            (OUT / "scenes").mkdir(parents=True, exist_ok=True)
+            bpy.ops.wm.save_as_mainfile(filepath=str(OUT / "scenes" / (name + ".blend")), compress=True)
+            return
         folder = OUT / "frames" / name
         folder.mkdir(parents=True, exist_ok=True)
         if STILLS:

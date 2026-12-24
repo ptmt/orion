@@ -14,7 +14,7 @@ from mathutils import Vector
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from closeup import boom, crawler, handler, label  # noqa: E402
 from detail import weather  # noqa: E402
-from yard import ROOT, SADDLES, TANK, Yard, bearing, ease, seat  # noqa: E402
+from yard import kit_object, ROOT, SADDLES, TANK, Yard, bearing, ease, seat  # noqa: E402
 
 FPS, SECONDS = 24, 5
 
@@ -157,8 +157,7 @@ def yard(k):
     queue = []
     for i in range(3):
         g = k.group("Waiting tank", moving=True)
-        ob = k.add(bpy.data.objects.new("Waiting tank", k.tanks[6].data))
-        ob.matrix_world = k.tanks[6].matrix_world
+        ob = k.add(kit_object(k.tanks[6], "Waiting tank"))
         ob.parent = g
         tug = k.tug(71.2, 6)[0]
         k.moving.discard(tug)

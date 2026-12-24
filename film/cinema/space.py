@@ -234,7 +234,7 @@ def burn():
     """2D. From the glowing radiators along the tanks to the whole ship."""
     k = Deep()
     weather(k)
-    faces = {m for o in k.parts["06"].objects if o.type == "MESH" for m in o.data.materials if m}
+    faces = {m for o in k.parts["06"].objects if o.type == "MESH" for slot in o.material_slots if (m := slot.material)}
     for m in (m for m in faces if m.name.startswith(("Thermal faces", "Heat rejection"))):
         ember(m)
     sky(k)

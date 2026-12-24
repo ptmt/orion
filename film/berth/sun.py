@@ -129,7 +129,7 @@ def setup():
     s = k.s
     s.world.node_tree.nodes["Background"].inputs["Color"].default_value = (0, 0, 0, 1)
     for m in bpy.data.materials:
-        if not m.node_tree:
+        if m.library or not m.node_tree:
             continue
         for p in m.node_tree.nodes:
             if p.type == "BSDF_PRINCIPLED":

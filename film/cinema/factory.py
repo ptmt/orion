@@ -14,6 +14,7 @@ from common import Shot, ease
 from detail import graph
 from people import Person, Worker
 from yard import Yard
+from ship_library import link_shield
 
 RADIUS = 9.75
 CENTRE = 11.35  # Shield axis above the floor
@@ -188,9 +189,10 @@ class Hall(Shot):
                 for k in range(n):
                     faces.append((top + k, top + k + 1, top + m - 2 - k, top + m - 1 - k))
         root = self.group("Shield", (FACE, 0, CENTRE))
+        shield = link_shield(self.s)
+        shield.parent = root
         self.mesh("Shield sectors", verts, faces, tile, root)
         carrier, bolts, clamp = Build(), Build(), Build()
-        carrier.lathe((0.0, 0, 0), (0.26, 0, 0), ((0, RADIUS - 0.12), (0, RADIUS), (1, RADIUS), (1, RADIUS - 0.5)), 128)
         carrier.lathe((-0.16, 0, 0), (0.1, 0, 0), ((0, 0.62), (0.2, 0.74), (0.45, 0.8), (1, 0.84)), 64)
         for i, (r0, r1) in enumerate(zip(edges, edges[1:])):
             count = (8, 16, 24, 32)[i]

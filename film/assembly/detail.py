@@ -6,7 +6,7 @@ from math import cos, pi, sin, tau
 import bpy
 from mathutils import Matrix, Vector
 
-from yard import TANK, bearing, seat
+from yard import TANK, bearing, seat, quilt_coordinates
 
 
 def graph(m):
@@ -86,11 +86,7 @@ def blanket(m):
     """Taut, creased insulation. The stitching is relief only, with no drawn lines."""
     t, math, noise = graph(m)
     p = t.nodes["Principled BSDF"]
-    uv = t.nodes.new("ShaderNodeUVMap")
-    uv.uv_map = "Quilt"
-    xy = t.nodes.new("ShaderNodeSeparateXYZ")
-    t.links.new(uv.outputs[0], xy.inputs[0])
-    u, v = xy.outputs[0], xy.outputs[1]
+    u, v = quilt_coordinates(t, math)
     # Rectangular blankets about 1.1 by 0.8 m, laced along their edges.
     row = math("PINGPONG", math("ADD", v, 20 * TANK), pi * TANK / 12)
     col = math("PINGPONG", math("ADD", u, 0.08), 0.555)
@@ -224,7 +220,7 @@ def weather(k):
     seen = set()
     for c in k.parts.values():
         for o in c.objects:
-            seen |= {m for m in o.data.materials if m} if o.type == "MESH" else set()
+            seen.update(slot.material for slot in o.material_slots if slot.material and not slot.material.library)
     for m in seen:
         if m.name.startswith("Cell "):
             blanket(m)

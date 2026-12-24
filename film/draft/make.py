@@ -3,7 +3,6 @@
 python3 film/draft/make.py              # Everything that changed
 python3 film/draft/make.py --stills     # Two frames per shot, for a quick look
 python3 film/draft/make.py 2 4b         # Scene 2 and shot 4B, reusing the rest
-python3 film/draft/make.py --keep-ship  # Ignore newer changes to the ship
 """
 
 import argparse
@@ -25,7 +24,8 @@ from finish import caption, sound
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
 OUT = ROOT / "renders/draft"
-SHIP = ROOT / "models/current/Orion.blend"
+sys.path.insert(0, str(ROOT / "film"))
+from ship_library import SHIP
 MAC = "/Applications/Blender.app/Contents/MacOS/Blender"
 BLENDER = os.environ.get("B") or shutil.which("blender") or MAC
 
@@ -36,43 +36,6 @@ def blender(log, *args):
     if run.returncode:
         tail = "\n".join((run.stdout + run.stderr).strip().splitlines()[-12:])
         sys.exit(f"Blender failed, full log in {OUT / log}\n{tail}")
-
-
-def update_ship():
-    """Snapshot the ship first, so another session can keep saving the original."""
-    snapshot = OUT / "snapshot.blend"
-    shutil.copy2(SHIP, snapshot)
-    digest = hashlib.sha256(snapshot.read_bytes() + (HERE / "ship.py").read_bytes()).hexdigest()
-    stamp, data = OUT / "ship.sha256", OUT / "ship.json"
-    if (
-        stamp.exists()
-        and stamp.read_text() == digest
-        and data.exists()
-        and (OUT / "ship.blend").exists()
-    ):
-        print("Ship unchanged since the last draft")
-        return
-    old = json.loads(data.read_text()) if data.exists() else None
-    new_blend, new_json = OUT / "ship.new.blend", OUT / "ship.new.json"
-    blender(
-        "ship.log",
-        snapshot,
-        "--python-exit-code",
-        1,
-        "-P",
-        HERE / "ship.py",
-        "--",
-        new_blend,
-        new_json,
-    )
-    new_blend.replace(OUT / "ship.blend")
-    new_json.replace(data)
-    stamp.write_text(digest)
-    new = json.loads(data.read_text())
-    print(f"Ship: {new['length_m']} m long, shield Ø{new['shield_diameter_m']} m")
-    if old:
-        changed = [p for p in new["parts"] if new["parts"][p] != old["parts"].get(p)]
-        print("Changed parts:", ", ".join(changed) or "none measurable")
 
 
 def digest(shot, fps):
@@ -90,7 +53,7 @@ def digest(shot, fps):
         body.append(source)
         uses_set |= name == own and "from interior" in source
         uses_earth |= name == own and "k.earth(" in source
-        uses_ship |= name == own and "k.ship()" in source
+        uses_ship |= name == own and ("k.ship(" in source or "link_shield(" in source)
     body += [(HERE / "common.py").read_text(), (ROOT / "ship_model.json").read_text()]
     body.append((HERE / "cut.py").read_text())
     if uses_set or not any(getattr(n, "name", "") == own for n in nodes):
@@ -99,7 +62,8 @@ def digest(shot, fps):
         daymap = ROOT / "renders/flyby/8k_earth_daymap.jpg"
         body.append(hashlib.sha256(daymap.read_bytes()).hexdigest() if daymap.exists() else None)
     if uses_ship:
-        body.append((OUT / "ship.sha256").read_text())
+        body.extend([hashlib.sha256(SHIP.read_bytes()).hexdigest(),
+                     (HERE / "ship.py").read_text(), (HERE.parent / "ship_library.py").read_text()])
     return hashlib.sha256(f"{fps}{body}".encode()).hexdigest()
 
 
@@ -238,7 +202,6 @@ def render(shot):
 parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
 parser.add_argument("only", nargs="*", help="scene number (2) or shot (4b)")
 parser.add_argument("--stills", action="store_true", help="two frames per shot, no video")
-parser.add_argument("--keep-ship", action="store_true", help="ignore newer ship changes")
 parser.add_argument("--fps", type=int, default=12)
 args = parser.parse_args()
 if args.fps < 1:
@@ -249,10 +212,6 @@ for o in args.only:
 wanted = [s for s in SHOTS if not args.only or any(s.startswith(o.lower()) for o in args.only)]
 OUT.mkdir(parents=True, exist_ok=True)
 started = time.time()
-if not args.keep_ship:
-    update_ship()
-elif not (OUT / "ship.blend").exists():
-    parser.error("no saved ship yet, run once without --keep-ship")
 todo = wanted if args.stills else [s for s in wanted if not current(s, args.fps)]
 if len(todo) < len(wanted):
     print("Unchanged:", " ".join(s for s in wanted if s not in todo))
