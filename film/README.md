@@ -1,3 +1,25 @@
+# Shared ship model
+
+Edit [models/current/Orion.blend](../models/current/Orion.blend) and save it. Blender reads the changes when you open a film scene or start a fresh background render. Keep the relative paths between the scene and the master intact.
+
+The [loader](ship_library.py) links the seven hull collections and always includes `Trial   Habitat windings` with the habitat. The yard, flight shots, animatic and live console plan share the same mesh data. A shield on a factory jig uses only its own section. The cameras, animation controls, local finish materials and set dressing belong to the shots. Keep collection names and object identities stable. If you reorganise the hierarchy, rebuild the affected shots to assign their controls and finishes to new parts.
+
+For two open Blender windows, start the **shot** with the [live reload script](watch_ship.py). It watches the master for this session and waits for Object Mode and an idle renderer. The master window needs no script.
+
+```sh
+B=/Applications/Blender.app/Contents/MacOS/Blender
+"$B" renders/stern/long/Orion-console.blend -P film/watch_ship.py
+```
+
+The [link test](check_ship_links.py) edits a temporary copy of every source mesh and checks both live reload and reopening. Supply one or more local film scenes from this checkout.
+
+```sh
+"$B" -b --factory-startup --python-exit-code 1 -P film/check_ship_links.py -- \
+  renders/stern/long/Orion-stern.blend renders/stern/long/Orion-console.blend
+```
+
+After a model edit, regenerate any exported geometry, render passes, display movies and final cuts you want to update. Start a fresh render instead of resuming frames from the older model.
+
 # Orion at 0.50c · stern
 
 [Watch the 20 s cut](../references/Orion-cutoff.mp4) · [Exterior · 4K](../references/Orion-stern-4K.mp4) · [Bridge insert](../references/Orion-console.mp4) · [Flight display](../references/Orion-flight-display.mp4) · [Physics and render instructions](stern/README.md)

@@ -10,6 +10,7 @@ import bpy
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from ship_library import SHIP, COILS, HULL
+from watch_ship import watcher
 
 ROOT = HERE.parent
 
@@ -35,33 +36,44 @@ def check(paths):
                 original[obj.name] = obj.data.vertices[0].co.x
             probes[key] = original
         assert set(probes) == {*HULL, COILS}
-        bpy.ops.wm.save_as_mainfile(filepath=str(master), compress=True)
+        edited = root / "changed.blend"
+        bpy.ops.wm.save_as_mainfile(filepath=str(edited), compress=True)
 
         for path in paths:
             copy = root / path.resolve().relative_to(ROOT)
             copy.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(path, copy)
             bpy.ops.wm.open_mainfile(filepath=str(copy), load_ui=False)
-            scene = bpy.context.scene
-            keys = set()
-            count = 0
-            for collection in scene.collection.children:
-                key = (
-                    collection.name if collection.name == COILS else collection.name[:2]
-                )
-                if key not in probes:
-                    continue
-                keys.add(key)
-                for name, x in probes[key].items():
-                    obj = collection.objects[name]
-                    assert obj.data.library and not obj.data.is_missing, (path, name)
-                    assert Path(bpy.path.abspath(obj.data.library.filepath)).samefile(
-                        master
-                    )
-                    assert obj.data.vertices[0].co.x == x, (path, name)
-                    count += 1
-            assert keys in (set(probes), {"01"}, {"03", COILS}), (path, keys)
+            # Exercise live reload and the normal file-open path on each copy.
+            poll = watcher(master)
+            shutil.copyfile(edited, master)
+            poll()
+            poll()
+            bpy.context.view_layer.update()
+            verify(path, master, probes)
+            bpy.ops.wm.open_mainfile(filepath=str(copy), load_ui=False)
+            count = verify(path, master, probes)
             print(f"PASS {path}  {count} meshes updated", flush=True)
+            shutil.copyfile(SHIP, master)
+
+
+def verify(path, master, probes):
+    scene = bpy.context.scene
+    keys = set()
+    count = 0
+    for collection in scene.collection.children:
+        key = collection.name if collection.name == COILS else collection.name[:2]
+        if key not in probes:
+            continue
+        keys.add(key)
+        for name, x in probes[key].items():
+            obj = collection.objects[name]
+            assert obj.data.library and not obj.data.is_missing, (path, name)
+            assert Path(bpy.path.abspath(obj.data.library.filepath)).samefile(master)
+            assert obj.data.vertices[0].co.x == x, (path, name)
+            count += 1
+    assert keys in (set(probes), {"01"}, {"03", COILS}), (path, keys)
+    return count
 
 
 if __name__ == "__main__":
