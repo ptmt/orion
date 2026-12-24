@@ -1,8 +1,8 @@
-# Orion interior · a cabin, a shared meal and a medical watch
+# Orion interior · workstations, a cabin, a shared meal and a medical watch
 
 **Detailed interior design follows the [reversible interior requirements](mission-habitat-basis.md#reversible-interiors).** Show both walking surfaces and the changeover during coast. Keep essential services available throughout.
 
-These three rooms sit one above another during departure. Start in a private cabin on D2. Go one level aft for dinner and one more for the shelter. Going to medical should be possible without crossing a dining table, clearing a workstation or asking someone to move their personal belongings.
+These four rooms sit one above another during departure. From the workstations on D1, go one level aft to the private cabins on D2, another for dinner and one more for the shelter. Going to medical should be possible without crossing a dining table, clearing a workstation or asking someone to move their personal belongings.
 
 [Jump to the five rendered views](#blender-review) · [Six-deck plan](evidence/habitat-h2/plans.png) · [H2 dimensions, access and radiation calculations](habitat-h2.md)
 
@@ -11,6 +11,18 @@ These three rooms sit one above another during departure. Start in a private cab
 Keep the 3 m pitch, 2.80 m clear height before fittings, central spine and two ladder trunks. The small orange rail on each side of the spine is the cue for a route through the ship. Keep orange on things a hand operates. Use graphite for the recess behind a removable panel, and pale warm surfaces where a loose part should stand out. A panel gets a seam where it can actually come off. Personal possessions and work in progress should distinguish the rooms even if the labels disappear.
 
 The first views show departure with feet toward the stern. Preserve both overhead and floor attachment tracks. Soft articles need a home in coast. Aft becomes up under nose-forward braking, so distinguish fittings that can stay on a side wall from items that require remounting. Leave reversal and latch loads on the test list.
+
+## D1 · A ladder for both directions of thrust
+
+**Keep the ladder in the frame above the actor.** On D1 the two rectangular trunks flank the central spine. Each 1.24 × 1.50 m opening connects to D2. The opposite, nose-side slab is solid. Follow the [H2 geometry](../tools/render_habitat_h2.py) in close-ups as well as wide shots. Each trunk has four full-height posts. The two orange ladder rails span the entire 2.80 m room, with ten rungs at 280 mm pitch and the end rungs 140 mm from each face. Side handholds at 0.24, 1.00, 1.80 and 2.56 m form matched pairs. A waist-high rail alone would leave the crew without a ladder after braking starts.
+
+| View from D1 | Opening to D2 | Action |
+|---|---|---|
+| Acceleration | Underfoot, in the aft slab at x = 23.30 m | Climb out beside the spine, keep a hand on the upright and step sideways into the aisle. |
+| Coast | In the same aft slab | Keep the route clear while moving the [three workstations](cameras.md) one at a time to the opposite mounts. |
+| Braking | Overhead, in the same aft slab | Stand on the solid nose-side surface at x = 20.50 m and climb the fixed ladder up to D2. |
+
+**Set continuity.** Keep the same worn grip and the same panel seam at the D2 end in both orientations. Recess fittings in both walking surfaces. Turn the landscape on the virtual window upright for the crew. Show the gate open during passage. A reversible guard and a clear rescue path still need testing on both sides of the slab. The H2 gate bars are placeholders.
 
 ## D2 · A room to come back to
 

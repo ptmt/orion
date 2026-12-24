@@ -1,0 +1,21 @@
+format: 1
+id: orion-pipeline
+name: Orion Pipeline
+description: Граф планов Orion, просмотр кадров через FFmpeg и локальный 3D-плеер Blender.
+server:
+  command: node
+  args: [.air/apps/orion-pipeline/server.mjs]
+covers:
+  - .air/apps/orion-pipeline/page.html
+  - .air/apps/orion-pipeline/player.js
+  - .air/apps/orion-pipeline/vendor/three.min.js
+  - .air/apps/orion-pipeline/export_scene.py
+views:
+  main:
+    resource: ui://orion-pipeline/main
+    place: toolWindow
+    toolWindow:
+      anchor: bottom
+      title: Orion Pipeline
+agent:
+  tools: model

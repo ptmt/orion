@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="ru" data-app="orion-pipeline">
+  <head>
+    <meta charset="utf-8" />
+    <title>Orion Pipeline</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      :root {
+        --line: var(--color-border-primary);
+        --muted: var(--color-text-secondary);
+        --accent: var(--air-color-accent);
+        --ok: var(--color-text-success);
+        --wait: var(--color-text-warning);
+      }
+      body {
+        margin: 0;
+        padding: 10px 14px;
+        visibility: hidden;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      header,
+      .bar,
+      .transport,
+      .legend {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+      header {
+        justify-content: space-between;
+        margin-bottom: 8px;
+      }
+      strong,
+      h2 {
+        font-weight: 600;
+      }
+      h2 {
+        font-size: 1.04em;
+        margin: 0 0 6px;
+      }
+      small,
+      .muted,
+      .legend,
+      #path {
+        font-size: 0.92em;
+        color: var(--muted);
+      }
+      main {
+        display: grid;
+        grid-template-columns: minmax(0, 1.3fr) minmax(295px, 1fr);
+        gap: 18px;
+        margin-top: 12px;
+      }
+      section,
+      aside {
+        min-width: 0;
+      }
+      .bar {
+        margin-bottom: 8px;
+      }
+      #search {
+        width: 144px;
+        max-width: 100%;
+      }
+      .row {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) repeat(3, minmax(56px, 17%));
+        align-items: center;
+      }
+      .head {
+        font-size: 0.87em;
+        color: var(--muted);
+        padding: 4px 0;
+      }
+      .head span:not(:first-child) {
+        text-align: center;
+      }
+      .line {
+        width: 100%;
+        border: 0;
+        background: none;
+        color: inherit;
+        text-align: left;
+        padding: 7px 0;
+        cursor: pointer;
+        border-radius: 4px;
+        height: auto;
+        white-space: normal;
+        font: inherit;
+      }
+      .line:hover {
+        background: var(--color-background-secondary);
+      }
+      .line[aria-current="true"],
+      .asset[aria-current="true"] {
+        background: color-mix(in srgb, var(--accent) 14%, transparent);
+      }
+      .name {
+        display: flex;
+        gap: 7px;
+        padding-left: 6px;
+        min-width: 0;
+        align-items: center;
+      }
+      .name b {
+        font-weight: 600;
+      }
+      .name span {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .track {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        min-height: 18px;
+      }
+      .track:before,
+      .track:after {
+        content: "";
+        flex: 1;
+        border-top: 1px solid var(--line);
+      }
+      .track:first-of-type:before,
+      .track:last-child:after {
+        border-color: transparent;
+      }
+      .track {
+        padding: 0 !important;
+      }
+      .track .dot {
+        margin: 0 2px;
+      }
+      .dot {
+        width: 11px;
+        height: 11px;
+        border-radius: 50%;
+        border: 1px solid var(--line);
+        display: inline-block;
+      }
+      .file {
+        background: var(--air-chart-1);
+        border-color: var(--air-chart-1);
+      }
+      .got {
+        background: var(--ok);
+        border-color: var(--ok);
+      }
+      .sent {
+        background: var(--wait);
+        border-color: var(--wait);
+      }
+      .legend {
+        margin-top: 8px;
+        gap: 5px 10px;
+      }
+      .legend span {
+        display: inline-flex;
+        gap: 4px;
+        align-items: center;
+      }
+      #list {
+        max-height: 390px;
+        overflow: auto;
+        padding-right: 4px;
+      }
+      #player {
+        margin: 7px 0;
+      }
+      #screen {
+        touch-action: none;
+        background: var(--color-background-secondary);
+      }
+      main.expanded {
+        display: block;
+      }
+      main.expanded section {
+        display: none;
+      }
+      main.expanded canvas {
+        max-width: 1260px;
+      }
+      canvas {
+        display: block;
+        width: 100%;
+        max-width: 580px;
+        border-radius: 4px;
+        margin: auto;
+      }
+      .transport {
+        margin-top: 7px;
+        flex-wrap: nowrap;
+      }
+      .transport input {
+        min-width: 28px;
+        flex: 1;
+        background: var(--line);
+        height: 4px;
+      }
+      #path {
+        overflow-wrap: anywhere;
+        margin: 7px 0;
+      }
+      .asset {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        width: 100%;
+        color: inherit;
+        text-align: left;
+        justify-content: flex-start;
+        padding: 6px;
+        height: auto;
+      }
+      .asset span {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      .asset small {
+        margin-left: auto;
+      }
+      #error {
+        color: var(--color-text-danger);
+      }
+      #warning {
+        color: var(--wait);
+        overflow-wrap: anywhere;
+      }
+      #assets {
+        margin-top: 9px;
+      }
+      #pager {
+        justify-content: space-between;
+        margin-top: 6px;
+      }
+      @media (max-width: 740px) {
+        main {
+          grid-template-columns: minmax(0, 1fr);
+          gap: 12px;
+        }
+        aside {
+          grid-row: 1;
+        }
+        #assets {
+          display: flex;
+          flex-wrap: wrap;
+        }
+        .asset {
+          width: auto;
+          max-width: 100%;
+        }
+        .asset small {
+          display: none;
+        }
+        #screen {
+          touch-action: none;
+          background: var(--color-background-secondary);
+        }
+        main.expanded {
+          display: block;
+        }
+        main.expanded section {
+          display: none;
+        }
+        main.expanded canvas {
+          max-width: 1260px;
+        }
+        canvas {
+          max-width: 420px;
+        }
+        #list {
+          max-height: none;
+        }
+      }
+      @media (max-width: 430px) {
+        body {
+          padding: 8px;
+        }
+        .head {
+          font-size: 0.8em;
+        }
+        .name {
+          gap: 4px;
+        }
+        .row {
+          grid-template-columns: minmax(0, 1fr) repeat(3, 56px);
+        }
+      }
+      .player-control {
+        display: none;
+      }
+      [data-app="orion-player"] .player-control {
+        display: inline-flex;
+      }
+      [data-app="orion-player"] .graph-control,
+      [data-app="orion-player"] .head,
+      [data-app="orion-player"] .legend,
+      [data-app="orion-player"] #pager {
+        display: none;
+      }
+      [data-app="orion-player"] main:not(.expanded) {
+        grid-template-columns: minmax(205px, 23%) minmax(0, 1fr);
+      }
+      [data-app="orion-player"] #list {
+        max-height: 480px;
+      }
+      [data-app="orion-player"] #search {
+        width: 100%;
+      }
+      [data-app="orion-player"] .line {
+        display: flex;
+        justify-content: space-between;
+        padding-right: 6px;
+        gap: 6px;
+      }
+      [data-app="orion-player"] .line small {
+        flex-shrink: 0;
+      }
+      [data-app="orion-player"] canvas {
+        max-width: 1440px;
+      }
+      [data-app="orion-player"] #assets {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+      }
+      [data-app="orion-player"] .asset {
+        width: auto;
+        max-width: 100%;
+      }
+      [data-app="orion-player"] .asset small {
+        display: none;
+      }
+      [data-app="orion-player"] #player .bar {
+        gap: 6px;
+      }
+      [data-app="orion-player"] #expand {
+        margin-left: auto;
+      }
+      @media (max-width: 740px) {
+        [data-app="orion-player"] main:not(.expanded) {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        [data-app="orion-player"] #list {
+          max-height: 260px;
+        }
+      }
+    </style>
+  </head>
+  <body class="tabular-nums">
+    <header><strong id="summary"></strong><button id="refresh" hidden>Обновить</button></header>
+    <div id="error" role="alert"></div>
+    <div id="warning"></div>
+    <div class="bar" id="groups"></div>
+    <main>
+      <section>
+        <div class="bar">
+          <input id="search" type="search" aria-label="Поиск плана" placeholder="Поиск" /><label
+            class="graph-control"
+            ><input id="jobs" type="checkbox" /> Отправлены</label
+          ><label class="graph-control"><input id="missing" type="checkbox" /> Без результата</label>
+        </div>
+        <div class="row head">
+          <span>План</span><span>Черновик</span><span title="Детализация">Детали</span><span>Анимация</span>
+        </div>
+        <div id="list"></div>
+        <div class="bar" id="pager">
+          <button id="prev">Назад</button><small id="range"></small><button id="next">Дальше</button>
+        </div>
+        <div class="legend">
+          <span><i class="dot file"></i>Локально</span><span><i class="dot sent"></i>Отправлено без файла</span
+          ><span><i class="dot got"></i>Получен файл</span><span><i class="dot"></i>Нет данных</span>
+        </div>
+      </section>
+      <aside>
+        <h2 id="title"></h2>
+        <div id="player" hidden>
+          <div class="bar">
+            <button id="camera" hidden>Свободная камера</button>
+            <button
+              id="stepBack"
+              class="player-control"
+              aria-label="На кадр назад"
+              data-tooltip="Назад на кадр (←)"
+            >
+              −1
+            </button>
+            <button
+              id="stepAhead"
+              class="player-control"
+              aria-label="На кадр вперёд"
+              data-tooltip="Вперёд на кадр (→)"
+            >
+              +1
+            </button>
+            <button
+              id="speed"
+              class="player-control"
+              aria-label="Скорость воспроизведения"
+              data-tooltip="Скорость воспроизведения"
+            >
+              1×
+            </button>
+            <button id="expand">Развернуть</button>
+          </div>
+          <canvas id="screen" aria-label="Кадр из рендера"></canvas>
+          <div class="transport">
+            <button id="play" class="btn-primary">Пуск</button
+            ><input id="scrub" type="range" min="0" value="0" aria-label="Кадр" /><small id="frame"></small>
+          </div>
+        </div>
+        <div id="info" class="muted"></div>
+        <div id="path"></div>
+        <div id="assets"></div>
+      </aside>
+    </main>
+    <script type="module">
+      /* VIEWPORT */
+      const $ = (id) => document.getElementById(id);
+      const appId = document.documentElement.dataset.app;
+      const playerOnly = appId === "orion-player";
+
+      let data,
+        group,
+        selected,
+        active,
+        offset = 0;
+      const stages = ["draft", "detail", "animation"];
+      const names = { draft: "Черновик", detail: "Детализация", animation: "Анимация", edit: "Вариант монтажа" };
+      const size = 8;
+      function el(tag, txt, cls = "") {
+        const x = document.createElement(tag);
+        x.textContent = txt;
+        x.className = cls;
+        return x;
+      }
+      function status(nodes) {
+        if (nodes.some((n) => n.record && !n.path)) return "sent";
+        if (nodes.some((n) => n.record && n.path)) return "got";
+        return nodes.length ? "file" : "";
+      }
+      function render(value) {
+        data = value;
+        const jobs = data.shots.flatMap((s) => s.nodes).filter((n) => n.record);
+        $("summary").textContent = playerOnly
+          ? "Orion Player · Планов " +
+            data.shots.length +
+            " · В 3D " +
+            data.shots.filter((s) => s.nodes.some(is3D)).length
+          : "Заданий отправлено " + jobs.length + " · С файлом результата " + jobs.filter((n) => n.path).length;
+        $("warning").textContent = data.warnings.length ? "Проверьте материалы · " + data.warnings.join(", ") : "";
+        const groups = [...new Set(data.shots.map((s) => s.group))];
+        if (!groups.includes(group)) group = data.shots.find((s) => s.id === "1B")?.group ?? groups[0];
+        $("groups").replaceChildren();
+        for (const name of groups) {
+          const b = el("button", name + " " + data.shots.filter((s) => s.group === name).length, "ide-filter");
+          b.setAttribute("aria-pressed", name === group);
+          b.onclick = () => {
+            group = name;
+            offset = 0;
+            selected = null;
+            $("search").value = "";
+            render(data);
+          };
+          $("groups").append(b);
+        }
+        selected = data.shots.find((s) => s.id === selected?.id) ?? data.shots.find((s) => s.id === "1B");
+        list();
+      }
+      function list() {
+        if (!data) return;
+        const query = $("search").value.toLowerCase();
+        const matches = data.shots.filter(
+          (s) =>
+            s.group === group &&
+            (s.id + " " + s.title).toLowerCase().includes(query) &&
+            (!$("jobs").checked || s.nodes.some((n) => n.record)) &&
+            (!$("missing").checked || s.nodes.some((n) => n.record && !n.path)),
+        );
+        if (offset >= matches.length) offset = 0;
+        const rows = playerOnly ? matches : matches.slice(offset, offset + size);
+        $("list").replaceChildren();
+        $("range").textContent = offset + 1 + "–" + (offset + rows.length) + " / " + matches.length;
+        $("pager").hidden = matches.length <= size;
+        $("prev").disabled = !offset;
+        $("next").disabled = offset + size >= matches.length;
+        $("prev").onclick = () => {
+          offset -= size;
+          list();
+        };
+        $("next").onclick = () => {
+          offset += size;
+          list();
+        };
+        if (!rows.length)
+          $("list").textContent = data.shots.length ? "Нет планов по этим условиям" : "Не найдены планы Orion";
+        for (const s of rows) {
+          const row = el("button", "", "row line");
+          row.dataset.id = s.id;
+          row.title = s.title;
+          const label = el("span", "", "name");
+          label.append(el("b", s.id), el("span", s.title));
+          row.append(label);
+          if (playerOnly) {
+            const types = [];
+            if (s.nodes.some(is3D)) types.push("3D");
+            if (s.nodes.some((n) => n.frames || n.path.endsWith(".mp4"))) types.push("Видео");
+            row.append(el("small", types.join(" · ") || "Кадр"));
+          } else
+            for (const stage of stages) {
+              const nodes = s.nodes.filter((n) => n.stage === stage);
+              const track = el("div", "", "track");
+              const state = status(nodes);
+              track.title =
+                names[stage] +
+                " · " +
+                (nodes.map((n) => n.label + (n.record && !n.path ? " (отправлено)" : "")).join(", ") ||
+                  "нет данных");
+              track.setAttribute("aria-label", track.title);
+              track.append(el("i", "", "dot " + state));
+              row.append(track);
+            }
+          row.onclick = () => choose(s);
+          $("list").append(row);
+        }
+        if (playerOnly && query) {
+          for (const row of $("list").children) row.setAttribute("aria-current", row.dataset.id === selected?.id);
+          return;
+        }
+        choose(
+          rows.includes(selected) ? selected : (rows.find((s) => s.nodes.some((n) => available(n))) ?? rows[0]),
+        );
+        if (playerOnly) {
+          const list = $("list"),
+            row = list.querySelector('[aria-current="true"]');
+          if (row)
+            list.scrollTop +=
+              row.getBoundingClientRect().top - list.getBoundingClientRect().top - list.clientHeight / 2;
+        }
+      }
+      function is3D(n) {
+        return n.bundled || n.path?.endsWith(".blend");
+      }
+      function available(n) {
+        return n.frames || /\.(png|mp4)$/.test(n.path);
+      }
+      function choose(s) {
+        selected = s;
+        for (const b of $("list").children) b.setAttribute("aria-current", s?.id === b.dataset.id);
+        $("title").textContent = s ? s.id + " · " + s.title : "";
+        $("assets").replaceChildren();
+        for (const n of s?.nodes ?? []) {
+          const b = el("button", "", "btn-ghost asset");
+          b.append(el("i", "", "dot " + status([n])), el("span", n.label), el("small", names[n.stage]));
+          b.title = n.path ?? n.record;
+          if (available(n)) b.prepend(el("span", "▷"));
+          if (is3D(n)) b.prepend(el("span", "▷ 3D"));
+          b.onclick = () => inspect(n, true);
+          $("assets").append(b);
+        }
+        const same = s?.nodes.find(
+          (n) => active && (n.record ?? n.path) === (active.record ?? active.path) && n.label === active.label,
+        );
+        if (same && (viewport || loading3D)) {
+          active = same;
+          $("assets").children[s.nodes.indexOf(same)].setAttribute("aria-current", "true");
+          return;
+        }
+        inspect(same ?? s?.nodes.find((n) => n.bundled) ?? s?.nodes.find(available) ?? s?.nodes[0]);
+      }
+      let cache,
+        position = 0,
+        total = 0,
+        fps = 0,
+        timer,
+        epoch = 0;
+      function pause() {
+        clearInterval(timer);
+        timer = null;
+        $("play").textContent = "Пуск";
+      }
+      function expand(on) {
+        document.querySelector("main").classList.toggle("expanded", on);
+        $("expand").textContent = on ? (playerOnly ? "К планам" : "К графу") : "Развернуть";
+      }
+      $("expand").onclick = () => expand(!document.querySelector("main").classList.contains("expanded"));
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") expand(false);
+        if (
+          !playerOnly ||
+          $("player").hidden ||
+          event.ctrlKey ||
+          event.altKey ||
+          event.metaKey ||
+          event.target.closest("input,textarea,[contenteditable]") ||
+          (event.code === "Space" && event.target.closest("button"))
+        )
+          return;
+        if (event.code === "Space") $("play").click();
+        else if (event.key === "ArrowLeft") step(-1);
+        else if (event.key === "ArrowRight") step(1);
+        else return;
+        event.preventDefault();
+      });
+      function inspect(n, explicit = false) {
+        expand(false);
+        viewport?.dispose();
+        viewport = null;
+        loading3D = false;
+        $("camera").hidden = true;
+        $("camera").onclick = null;
+        pause();
+        epoch++;
+        cache = new Map();
+        position = 0;
+        active = n;
+        $("player").hidden = true;
+        $("path").textContent = n?.bundled ? "1B · Встроенная копия сцены" : (n?.path ?? n?.record ?? "");
+        $("info").textContent = n
+          ? [
+              names[n.stage],
+              n.model,
+              n.record ? (n.path ? "Отправлено · есть файл" : "Отправлено · результат не найден") : "",
+              n.path?.endsWith(".html") ? "Orion Gamma · кадры " + n.start + "–" + (n.start + n.length - 1) : "",
+            ]
+              .filter(Boolean)
+              .join(" · ")
+          : selected
+            ? "Нет локальных материалов"
+            : "";
+        [...$("assets").children].forEach((b, i) => b.setAttribute("aria-current", selected.nodes[i] === n));
+        if (n?.partial) $("info").textContent += " · неполная последовательность";
+        if (n && available(n)) draw(0);
+        else if (n && is3D(n)) {
+          if (explicit || n.bundled) load3D(n.path, epoch);
+          else $("info").textContent = "Нажмите 3D для просмотра сцены Blender";
+        }
+      }
+      let viewport,
+        loading3D = false;
+      async function load3D(path, token) {
+        $("info").textContent = active.bundled ? "Открываю 3D-сцену…" : "Blender · готовлю 3D-превью…";
+        loading3D = true;
+        const chunks = [];
+        try {
+          while (token === epoch) {
+            const result = await call("scene", { path, index: chunks.length });
+            if (token !== epoch) return;
+            if (result.loading) {
+              await new Promise((resolve) => setTimeout(resolve, 500));
+              continue;
+            }
+            chunks.push(Uint8Array.from(atob(result.chunk), (c) => c.charCodeAt(0)));
+            $("info").textContent = "Загружаю 3D · " + Math.round((chunks.length * 100) / result.count) + "%";
+            if (chunks.length === result.count) break;
+          }
+          if (token !== epoch) return;
+          const bytes = await unpackScene(new Blob(chunks));
+          const size = new DataView(bytes).getUint32(0, true);
+          const meta = JSON.parse(new TextDecoder().decode(new Uint8Array(bytes, 4, size)));
+          if (token !== epoch) return;
+          const canvas = document.createElement("canvas");
+          canvas.id = "screen";
+          canvas.setAttribute("aria-label", "Трёхмерная сцена Blender");
+          const next = await openViewport(canvas, bytes.slice(4 + size), meta);
+          if (token !== epoch) {
+            next.dispose();
+            return;
+          }
+          $("screen").replaceWith(canvas);
+          viewport = next;
+          fps = meta.fps;
+          total = meta.frames;
+          $("camera").hidden = !meta.cameras[0];
+          let free = !meta.cameras[0];
+          function describe() {
+            $("camera").textContent = free ? "Камера Blender" : "Свободная камера";
+            $("info").textContent = free
+              ? "3D · тяните для вращения, колесо для приближения"
+              : "3D · камера Blender";
+          }
+          $("camera").onclick = () => {
+            free = !free;
+            viewport.mode(free);
+            describe();
+          };
+          describe();
+          transport(0);
+        } catch (e) {
+          if (token === epoch) $("info").textContent = "3D недоступно · " + e.message;
+        } finally {
+          if (token === epoch) loading3D = false;
+        }
+      }
+      function transport(index) {
+        $("player").hidden = false;
+        $("scrub").max = total - 1;
+        $("scrub").value = index;
+        $("play").disabled = total === 1;
+        $("stepBack").disabled = index === 0;
+        $("stepAhead").disabled = index === total - 1;
+        $("speed").disabled = total === 1;
+        $("frame").textContent = index + 1 + " / " + total + " · " + Number(fps.toFixed(2)) + " fps";
+      }
+      function chunk(start) {
+        if (!cache.has(start)) {
+          if (cache.size >= 8) cache.delete(cache.keys().next().value);
+          const path = active.path;
+          const source = call("preview", { path, start });
+          cache.set(
+            start,
+            source.then(async (part) => {
+              const img = new Image();
+              img.src = "data:image/jpeg;base64," + part.jpeg;
+              await img.decode();
+              return { ...part, img };
+            }),
+          );
+        }
+        return cache.get(start);
+      }
+      async function draw(index) {
+        const token = epoch;
+        position = index;
+        try {
+          if (viewport) {
+            viewport.draw(index);
+            transport(index);
+            return;
+          }
+          const part = await chunk(index - (index % 6));
+          if (token !== epoch || index !== position) return;
+          const c = $("screen"),
+            w = part.img.width / part.count;
+          c.width = w;
+          c.height = part.img.height;
+          c.getContext("2d").drawImage(part.img, (index % 6) * w, 0, w, c.height, 0, 0, w, c.height);
+          total = part.frames;
+          fps = part.fps;
+          transport(index);
+          const next = part.start + 6;
+          if (next < total && timer) chunk(next).catch(() => {});
+        } catch (e) {
+          if (token === epoch && position === index) {
+            pause();
+            $("info").textContent = "Превью недоступно · " + e.message;
+          }
+        }
+      }
+      function step(delta) {
+        pause();
+        draw(Math.max(0, Math.min(total - 1, position + delta)));
+      }
+      $("stepBack").onclick = () => step(-1);
+      $("stepAhead").onclick = () => step(1);
+      let speed = 1;
+      $("speed").onclick = () => {
+        speed = speed === 1 ? 0.5 : speed === 0.5 ? 0.25 : 1;
+        $("speed").textContent = speed.toLocaleString("ru") + "×";
+        if (timer) {
+          pause();
+          $("play").click();
+        }
+      };
+      $("play").onclick = () => {
+        if (timer) return pause();
+        $("play").textContent = "Пауза";
+        let busy = false;
+        timer = setInterval(
+          async () => {
+            if (busy) return;
+            busy = true;
+            await draw((position + 1) % total);
+            busy = false;
+          },
+          1000 / (fps * speed),
+        );
+      };
+      $("scrub").oninput = () => {
+        pause();
+        draw(Number($("scrub").value));
+      };
+      for (const id of ["search", "jobs", "missing"])
+        $(id).oninput = () => {
+          offset = 0;
+          list();
+        };
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden) pause();
+      });
+      let serial = 0,
+        refreshTimer;
+      const pending = new Map();
+      const post = (msg) => parent.postMessage({ jsonrpc: "2.0", ...msg }, "*");
+      function request(method, params) {
+        return new Promise((resolve, reject) => {
+          const id = ++serial;
+          const timeout = setTimeout(() => {
+            pending.delete(id);
+            reject(Error("Нет ответа Air"));
+          }, 20000);
+          pending.set(id, { resolve, reject, timeout });
+          post({ method, params, id });
+        });
+      }
+      async function call(name, args = {}) {
+        const result = await request("tools/call", { name, arguments: args });
+        if (result.isError) throw Error(result.content[0].text);
+        return result.structuredContent ?? JSON.parse(result.content[0].text);
+      }
+      function apply(context) {
+        for (const vars of [context?.styles?.variables, context?.["com.jetbrains.air/variables"]]) {
+          for (const [key, val] of Object.entries(vars ?? {}))
+            document.documentElement.style.setProperty(key, val);
+        }
+        if (context?.theme) {
+          document.documentElement.dataset.airTheme = context.theme;
+          for (const style of document.querySelectorAll("style[data-air-kit]")) {
+            style.media = style.dataset.airKit === context.theme ? "all" : "not all";
+          }
+        }
+      }
+      async function update() {
+        $("refresh").disabled = true;
+        try {
+          const next = await call("facts");
+          if (JSON.stringify(next) !== JSON.stringify(data)) render(next);
+          $("error").textContent = "";
+        } catch (e) {
+          $("error").textContent = e.message;
+        } finally {
+          $("refresh").disabled = false;
+        }
+      }
+
+      window.addEventListener("message", (e) => {
+        const m = e.data;
+        if (e.source !== parent || m?.jsonrpc !== "2.0") return;
+        if (!m.method) {
+          const p = pending.get(m.id);
+          if (!p) return;
+          clearTimeout(p.timeout);
+          pending.delete(m.id);
+          if (m.error) p.reject(Error(m.error.message));
+          else p.resolve(m.result);
+        } else if (m.method === "ui/notifications/host-context-changed") apply(m.params);
+        else if (m.method === "ui/notifications/tool-result" && m.params?.structuredContent?.shots)
+          render(m.params.structuredContent);
+        else if (m.method === "ping" || m.method === "ui/resource-teardown") {
+          if (m.method === "ui/resource-teardown") {
+            pause();
+            clearInterval(refreshTimer);
+            epoch++;
+            viewport?.dispose();
+          }
+          post({ id: m.id, result: {} });
+        } else if (m.id !== undefined) post({ id: m.id, error: { code: -32601, message: "Unknown method" } });
+      });
+      try {
+        const kit = import("/.air/html-kit.js").catch(() => null);
+        const init = await request("ui/initialize", {
+          protocolVersion: "2026-01-26",
+          appInfo: { name: appId, version: "1" },
+          appCapabilities: {},
+        });
+        const styles = await kit;
+        if (styles)
+          for (const mode of ["light", "dark"]) {
+            const style = el("style", styles.htmlKitCss(mode === "dark"));
+            style.dataset.airKit = mode;
+            style.media = "(prefers-color-scheme: " + mode + ")";
+            document.head.insertBefore(style, document.querySelector("style"));
+          }
+        apply(init.hostContext);
+        post({ method: "ui/notifications/initialized", params: {} });
+        $("refresh").hidden = false;
+        $("refresh").onclick = update;
+        $("summary").textContent = "Читаю планы…";
+        document.body.style.visibility = "visible";
+        await update();
+        refreshTimer = setInterval(() => {
+          if (!document.hidden && !timer && !$("refresh").disabled) update();
+        }, 30000);
+      } catch (e) {
+        $("error").textContent = e.message;
+        document.body.style.visibility = "visible";
+      }
+    </script>
+  </body>
+</html>

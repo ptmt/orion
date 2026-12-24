@@ -1,0 +1,31 @@
+format: 1
+id: orion-player
+name: Orion Player
+description: 3D-плеер сцен Orion с покадровым просмотром, свободной камерой и локальными рендерами.
+server:
+  command: node
+  args: [.air/apps/orion-pipeline/server.mjs, --player]
+covers:
+  - .air/apps/orion-pipeline/page.html
+  - .air/apps/orion-pipeline/player.js
+  - .air/apps/orion-pipeline/vendor/three.min.js
+  - .air/apps/orion-pipeline/export_scene.py
+views:
+  main:
+    resource: ui://orion-player/main
+    place: window
+    window: { width: 1180, height: 760 }
+  tab:
+    resource: ui://orion-player/main
+    place: editor
+actions:
+  - id: open-player
+    text: Orion Player
+    icon: AllIcons.Actions.Execute
+    run: { view: main }
+  - id: open-player-tab
+    text: Orion Player во вкладке
+    icon: AllIcons.Actions.OpenNewTab
+    run: { view: tab }
+agent:
+  tools: model

@@ -1,0 +1,24 @@
+format: 1
+id: orion-gamma
+name: Орион · Гамма-вспышка
+views:
+  main:
+    page: orion-gamma/page.html
+    place: window
+    window: { width: 1240, height: 900 }
+  tab:
+    page: orion-gamma/page.html
+    place: editor
+  studio:
+    page: orion-gamma/studio.html
+    place: window
+    window: { width: 1370, height: 980 }
+actions:
+  - id: open-studio
+    text: Орион · Монтаж гамма-вспышки в 3D
+    icon: AllIcons.Actions.MoveToWindow
+    run: { view: studio }
+  - id: open-tab
+    text: Открыть аниматик Ориона во вкладке
+    icon: AllIcons.Actions.OpenNewTab
+    run: { view: tab }

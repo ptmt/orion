@@ -1,3 +1,27 @@
+# Orion Player in Air
+
+Use **Find Action → Orion Player** to watch a shot in its own window, or **Orion Player во вкладке** to keep it in an editor tab. You can also run `air-ide app open orion-player main` or `air-ide app open orion-player tab`. On first use, approve the [player app](../.air/apps/orion-player.yaml) in the Air banner. It uses the same Node.js 18+ server and WebGL 2 viewer as Orion Pipeline.
+
+The player opens the [bundled 1B transfer](../.air/apps/orion-player/1b.gz) at frame one. This five-second 3D preview works on a clean checkout without Blender or FFmpeg. Use **Пуск** to play, **−1** and **+1** to step, and **1×** to cycle between full, half and quarter speed. Switch to **Свободная камера** to orbit, pan and zoom. With the viewport focused, Space toggles playback and the arrow keys step through frames.
+
+The library lists shots with local media. Select a shot and choose a take below the viewer. **Встроенная сцена** is a snapshot. Click **3D Blender** for the current local scene, or select a frame sequence or movie for rendered playback. The graph and job records remain in Orion Pipeline.
+
+# Orion Pipeline in Air
+
+Open the project in Air and run `air-ide app open orion-pipeline`. Approve the local Node.js server in the tool window on first use. The [project app](../.air/apps/orion-pipeline.yaml) needs Node.js 18 or later. Install FFmpeg and ffprobe for silent playback of rendered PNG sequences and MP4 previews.
+
+For interactive 3D, install Blender 5.2 in `/Applications/Blender.app` or put `blender` on your PATH. Choose a shot with a local Blender file, such as **1B** after building the [opening](draft/README.md). Click **▷ 3D** on its Blender row. Use **Пуск** or the frame slider to inspect the animation. Switch to **Свободная камера** to orbit by dragging, zoom with the wheel and pan with the right mouse button. **Камера Blender** restores the shot framing. **Развернуть** enlarges the player. Esc returns to the graph.
+
+On demand, [the exporter](../.air/apps/orion-pipeline/export_scene.py) runs Blender in the background with automatic scripts and online access disabled. It bakes animation to a temporary GLB and samples the shot camera at each frame. The bundled Three.js player needs WebGL 2 and uses preview lighting without textures. Inspect final materials and effects in the rendered frames. The server keeps the last compressed preview in memory until you load another file, modify the shot file or restart it. For changes to linked assets alone, restart with `air-ide app restart orion-pipeline`. The current limits are 3,600 frames, 128 MiB of GLB and three minutes per export.
+
+Select a sequence, a shot and then a take. The graph reads the opening cut, the optional Gamma animatic, the performance studies and the assembly and lunar renders. It refreshes on demand and every 30 seconds while visible and paused. The team shares the app. Each checkout shows its own media and job records under `renders/`, which Git ignores.
+
+The app never submits jobs. A JSON record with a `request_id` means a request was submitted. A nonempty output file with the same stem means a local result exists. A missing file alone cannot distinguish a running request from a failed job or a pending download. The graph does not track creative approval.
+
+Gamma uses the default shot order in `orion-gamma/page.html` and zero-based frame positions. Edits made in the animatic window stay in that window. For each shot, use a folder such as `renders/gamma/G05/` with an optional `start.png`, `detail1.json` and `detail1.png` for detail work, and `take1.json` and `take1.mp4` for animation. Check the shot IDs again if the default cut changes.
+
+Run `node --test .air/apps/orion-pipeline/server.test.mjs` from the repository root to test the app without Air or local renders. Set `ORION_TEST_BLEND=renders/draft/scenes/1b.blend` for the optional Blender integration test.
+
 # Shared ship model
 
 Edit [models/current/Orion.blend](../models/current/Orion.blend) and save it. Blender reads the changes when you open a film scene or start a fresh background render. Keep the relative paths between the scene and the master intact.
