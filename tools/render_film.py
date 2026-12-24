@@ -1,13 +1,15 @@
-"""Orion film plates. Flybys 03 and 04 take the 115 m split scene, earlier shots use R1."""
+"""Build film plates around linked components of the current Orion."""
 
-import argparse, json, math, sys
+import argparse, math, sys
 from pathlib import Path
-from math import sin, cos, tau
+from math import sin, cos
 import bpy
 from mathutils import Vector
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "tools"))
+for folder in ("tools", "film", "film/assembly", "film/draft", "film/cinema", "film/performance"):
+    sys.path.insert(0, str(ROOT / folder))
+from ship_library import link_shield, link_ship
 
 
 parser = argparse.ArgumentParser()
@@ -19,10 +21,10 @@ parser.add_argument("--samples", type=int, default=64)
 parser.add_argument("--frames", type=int, nargs="+", default=[48])
 parser.add_argument("--movie", action="store_true")
 parser.add_argument("--save", action="store_true")
+parser.add_argument("--save-only", action="store_true", help="Build and save without rendering")
 parser.add_argument("--cpu", action="store_true")
 args = parser.parse_args(sys.argv[sys.argv.index("--") + 1 :])
-split = args.shot in ("flyby3", "flyby4")
-revised = split or args.shot == "flyby2"
+revised = args.shot in ("flyby2", "flyby3", "flyby4")
 flyby = revised or args.shot == "flyby"
 ground = args.shot in ("hangar", "shield")
 out = (
@@ -43,42 +45,12 @@ if ground:
     bpy.ops.wm.read_factory_settings(use_empty=True)
     s = bpy.context.scene
     s.unit_settings.system = "METRIC"
-elif split:
-    s = bpy.context.scene
-    if not s.objects.get("H1 habitat external shell"):
-        raise ValueError("This shot requires models/split-layout/Orion-split-115.blend")
-    s.objects["Envelope profile"].hide_set(True)
 else:
-    from render_r5_layout import build_r5
+    from space import Deep, weather
 
-    s = build_r5(
-        json.loads((ROOT / "docs/evidence/r5-layout/summary.json").read_text())[
-            "layout"
-        ]
-    )
-    # Reuse R5 fore structure and translate the complete aft bank as a unit.
-    for ob in s.objects:
-        if ob.hide_render:
-            continue
-        if (
-            ob.type in ("LIGHT", "CAMERA")
-            or ob.name.startswith(
-                (
-                    "Hull stencil",
-                    "Protected",
-                    "Service panel",
-                    "R5 rim",
-                    "R5 store",
-                    "Common load",
-                    "Axial service",
-                )
-            )
-            or ob.users_collection[0].name.startswith("01 | Physical")
-        ):
-            ob.hide_render = True
-            ob.hide_set(True)
-        elif min((ob.matrix_world @ Vector(p)).x for p in ob.bound_box) > 25:
-            ob.location.x += 14.3
+    vehicle = Deep()
+    weather(vehicle)
+    s = vehicle.s
 s.name = "Orion / " + args.shot
 
 
@@ -120,15 +92,6 @@ gold = finish("Foil", (0.68, 0.32, 0.073), 0.87, 0.32, 19)
 red = finish("Vermilion", (0.76, 0.086, 0.016), 0.28)
 tile = finish("Graphite sectors", (0.12, 0.145, 0.16), 0.45, 0.42, 3)
 silver = finish("Pale ceramic", (0.46, 0.51, 0.53), 0.5, 0.4, 4)
-finish("Diagnostic R5 rim", (0.18, 0.19, 0.2), 0.75)
-for name, c in [
-    ("Store casing A", (0.56, 0.51, 0.43)),
-    ("Store casing B", (0.43, 0.39, 0.33)),
-    ("Habitat warm sink / envelope only", (0.04, 0.084, 0.12)),
-    ("SiC look / dark ribbed panel", (0.048, 0.06, 0.073)),
-    ("SiC look / alternate panel", (0.069, 0.085, 0.097)),
-]:
-    finish(name, c, 0.52, 0.36, 9)
 
 # Batch machined parts by finish to keep the scene responsive.
 parts = {}
@@ -160,44 +123,6 @@ def box(mat, pos, size, a=0):
             for i, j in [(-u, -v), (u, -v), (u, v), (-u, v)]
         ],
     )
-
-
-def radial(origin, x, r, a):
-    return origin + Vector((x, r * cos(a), r * sin(a)))
-
-
-def ring(origin, mat, x, depth, r1, r2, count=96, gap=0):
-    for i in range(count):
-        a = tau * i / count
-        b = tau * (i + 1) / count
-        solid(
-            mat,
-            [
-                radial(origin, t, r, ang)
-                for t in (x - depth / 2, x + depth / 2)
-                for r, ang in [
-                    (r1, a + gap),
-                    (r2, a + gap),
-                    (r2, b - gap),
-                    (r1, b - gap),
-                ]
-            ],
-        )
-
-
-def lettering(body, pos, size, mat, rot=(math.pi / 2, 0, 0)):
-    font = bpy.data.curves.new(body, "FONT")
-    font.body = body
-    font.align_x = "CENTER"
-    font.align_y = "CENTER"
-    font.size = size
-    font.space_character = 1.18
-    font.extrude = 0.002
-    o = bpy.data.objects.new(body, font)
-    s.collection.objects.link(o)
-    o.location = pos
-    o.rotation_euler = rot
-    font.materials.append(mat)
 
 
 def light(kind, pos, target, power, color, size):
@@ -239,28 +164,24 @@ def emit(name):
     parts.clear()
 
 
-from film_hull import build
+if ground:
+    from film_hull import build
 
-build(
-    "split" if split else "orbit" if flyby else args.shot,
-    box,
-    ring,
-    radial,
-    lettering,
-    light,
-    finish,
-    parts,
-    emit,
-)
-if not ground:
-    if not split:
-        nose = Vector()
-        # Carry the outboard brake housings back to the shield and inner frame.
-        for j in range(4):
-            a = math.radians(30 + j * 90)
-            box(steel, radial(nose, 1.35, 4.19, a), (2.42, 0.15, 0.22), a)
-            box(steel, radial(nose, 2.4, 3.28, a), (0.18, 1.95, 0.18), a)
-            box(gold, radial(nose, 1.27, 4.19, a), (0.32, 0.18, 0.25), a)
+    if args.shot == "shield":
+        shield = link_shield(s)
+        shield.rotation_euler.y = math.pi / 2
+        shield.location.z = 0.78
+    else:
+        groups = link_ship(s, ("03",))
+        cradle = bpy.data.objects.new("Habitat jig", None)
+        s.collection.objects.link(cradle)
+        cradle.location = (-21.5, -1, 8.5)
+        for group in groups.values():
+            for obj in group.objects:
+                obj.parent = cradle
+    build(args.shot, box, light, finish, parts, emit)
+    emit("High bay")
+else:
     light(
         "SUN",
         (-10, 11, 20) if flyby else (-18, -5, 20),
@@ -273,12 +194,14 @@ if not ground:
         light("AREA", (38, -28, -21), (32, 0, 0), 5200, (0.58, 0.74, 1), 44)
     light("AREA", (23, -17, -24), (23, 0, 0), 10500, (0.32, 0.56, 1), 37)
 
-emit("High bay" if ground else "Flight structure")
 
 s.world = bpy.data.worlds.new("Stage")
+s.world.use_nodes = True
 s.world.color = (0.035, 0.051, 0.08) if ground else (0.002, 0.003, 0.006)
-cam = bpy.data.objects.new("Dolly", bpy.data.cameras.new("Cinema"))
-s.collection.objects.link(cam)
+cam = s.camera
+if not cam:
+    cam = bpy.data.objects.new("Dolly", bpy.data.cameras.new("Cinema"))
+    s.collection.objects.link(cam)
 s.camera = cam
 cam.data.lens = {
     "hangar": 32,
@@ -293,31 +216,10 @@ cam.data.clip_end = 2000
 if flyby:
     sys.path.insert(0, str(ROOT))
     from film.environments import orbit
-    from film.shots import flyby_01
-    from film.geometry import hardware
+    from film.shots import flyby_01, flyby_02, flyby_03, flyby_04
 
-    hardware.detail(box, ring, radial, lettering, finish, emit, parts, split=split)
-    if revised:
-        from film.shots import flyby_02
-        from film.geometry import finishes
-
-        if split:
-            from film.shots import flyby_03
-            from film.geometry import split_hull
-
-            if args.shot == "flyby3":
-                flyby_03.animate(s, cam)
-        else:
-            flyby_02.animate(s, cam)
-        finishes.apply(s, box, ring, radial, emit, parts)
-        if split:
-            split_hull.dress(s, box, ring, radial, finish, emit, parts)
-            if args.shot == "flyby4":
-                from film.shots import flyby_04
-
-                flyby_04.animate(s, cam)
-    else:
-        flyby_01.animate(s, cam)
+    moves = {"flyby": flyby_01, "flyby2": flyby_02, "flyby3": flyby_03, "flyby4": flyby_04}
+    moves[args.shot].animate(s, cam)
     orbit.build(s, revised=revised)
 
 
@@ -391,7 +293,7 @@ s.view_settings.look = "AgX - Medium High Contrast"
 s.view_settings.exposure = -1.25 if ground else (-0.56 if revised else -0.28)
 s.render.filepath = str(out) + "/"
 s.frame_set(args.frames[0])
-if args.save:
+if args.save or args.save_only:
     for screen in bpy.data.screens:
         for area in screen.areas:
             if area.type == "VIEW_3D":
@@ -399,6 +301,8 @@ if args.save:
                 area.spaces.active.overlay.show_overlays = False
     bpy.ops.file.pack_all()
     bpy.ops.wm.save_as_mainfile(filepath=str(out / "Orion.blend"))
+if args.save_only:
+    sys.exit(0)
 if flyby and not args.movie:
     s.render.use_motion_blur = False
 if args.movie:

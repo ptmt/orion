@@ -1,14 +1,11 @@
 """Full-size high bay set. Coordinates and all lengths in metres."""
 
-import math
 from math import sin, cos, tau, pi
-from mathutils import Vector, Matrix
+from mathutils import Vector
 import bpy
 
 
-def build(shot, box, ring, radial, label, light, finish, parts, emit):
-    ground = shot not in ("orbit", "split")
-
+def build(shot, box, light, finish, parts, emit):
     def mat(name):
         return bpy.data.materials[name]
 
@@ -73,184 +70,6 @@ def build(shot, box, ring, radial, label, light, finish, parts, emit):
         ob = bpy.data.objects.new("Umbilical", data)
         bpy.context.scene.collection.objects.link(ob)
         data.materials.append(m)
-
-    origin = Vector()
-    if shot != "hangar":
-        # Rotate the flight disc onto the assembly jig, tiled face upward.
-        shield = Vector((0, 0, 0.94)) if ground else origin
-        rotation = Matrix.Rotation(pi / 2 if ground else 0, 3, "Y")
-        rod(ink, (-0.31, 0, 0), (0.38, 0, 0), 7.98, 144)
-        for i in range(10):
-            r = 0.53 + i * 0.69
-            ring(
-                origin,
-                [slate, slate, silver, slate, steel][i % 5],
-                -0.35,
-                0.15,
-                r,
-                r + 0.672,
-                12 * (i + 1),
-                0.012 / r,
-            )
-        for r, w, m in [
-            (0.42, 0.09, steel),
-            (7.44, 0.07, foil),
-            (7.54, 0.38, silver),
-            (7.94, 0.06, steel),
-        ]:
-            ring(origin, m, -0.33, 0.24, r, r + w, 96, 0.001)
-        for j in range(96):
-            a = tau * j / 96
-            box(
-                orange if j % 8 == 0 else steel,
-                radial(origin, 0.02, 7.963, a),
-                (0.76, 0.074, 0.46),
-                a,
-            )
-            box(ink, radial(origin, -0.47, 7.74, a), (0.055, 0.085, 0.085), a)
-            if j % 8 == 0:
-                box(orange, radial(origin, -0.46, 7.64, a), (0.07, 0.59, 0.22), a)
-        for verts, _ in parts.values():
-            for i, p in enumerate(verts):
-                verts[i] = shield + rotation @ Vector(p)
-
-        emit("Shield")
-    if shot != "shield":
-        # Six 3 m barrel bays between two 2 m tapered pressure heads.
-        center = Vector((8, -1, 7.65)) if ground else Vector((29.5, 0, 0))
-
-        def at(x, r=0, a=0):
-            return radial(center, x, r, a)
-
-        lathe(
-            ink,
-            at(-11),
-            at(11),
-            [
-                (0, 1.6),
-                (0.02, 3.45),
-                (0.055, 5.12),
-                (2 / 22, 5.94),
-                (20 / 22, 5.94),
-                (0.97, 4),
-                (1, 1.6),
-            ],
-            128,
-        )
-        for end in (-1, 1):
-            for i in range(5):
-                x0 = 9 + 0.4 * i
-                r0 = [5.99, 5.76, 5.36, 4.76, 3.82, 1.58][i]
-                r1 = [5.76, 5.36, 4.76, 3.82, 1.58][i]
-                lathe(
-                    fabric if i % 2 else ivory,
-                    at(end * x0),
-                    at(end * (x0 + 0.398)),
-                    [(0, r0), (1, r1)],
-                    128,
-                )
-                ring(center, steel, end * x0, 0.052, r0 - 0.09, r0 + 0.022, 128)
-            for j in range(24):
-                a = tau * j / 24
-                for i, (r0, r1) in enumerate(
-                    zip([5.99, 5.76, 5.36, 4.76, 3.82], [5.76, 5.36, 4.76, 3.82, 1.58])
-                ):
-                    rod(
-                        steel,
-                        at(end * (9 + 0.4 * i), r0, a),
-                        at(end * (9.4 + 0.4 * i), r1, a),
-                        0.022,
-                    )
-                box(ink, at(end * 10.86, 2.67, a), (0.124, 0.31, 0.18), a)
-        for i in range(6):
-            x = -7.5 + i * 3
-            ring(center, ivory if i != 4 else silver, x, 2.82, 5.91, 6, 48, 0.0024)
-            for j in range(48):
-                a = tau * j / 48
-                for dx in (-1.24, 1.24):
-                    box(steel, at(x + dx, 6, a), (0.112, 0.04, 0.16), a)
-                if j % 6 == 0:
-                    box(steel, at(x, 6, a), (1.96, 0.06, 0.49), a)
-                    box(ink, at(x, 6.04, a), (1.79, 0.04, 0.36), a)
-                    for k in range(14):
-                        box(
-                            wall,
-                            at(x - 0.81 + 0.125 * k, 6.07, a),
-                            (0.04, 0.04, 0.33),
-                            a,
-                        )
-                if j % 6 == 2:
-                    box(orange, at(x - 1, 6, a), (0.35, 0.03, 0.075), a)
-            label(
-                f"{i+1:02}", at(x, 6.04, pi + 0.392), 0.48, ink, (pi / 2 + 0.392, 0, 0)
-            )
-        for i in range(7):
-            x = -9 + 3 * i
-            ring(center, steel, x, 0.155, 5.84, 6.068, 128)
-            ring(center, foil if i in (0, 6) else ink, x, 0.089, 6.04, 6.085, 128)
-        for a in (pi - 0.55, pi + 0.59):
-            for i in range(3):
-                rod(
-                    steel if i else foil,
-                    at(-9, 6.14, a + i * 0.033),
-                    at(9, 6.14, a + i * 0.033),
-                    0.078,
-                    16,
-                )
-            for i in range(19):
-                box(ink, at(i - 9, 6.114, a + 0.033), (0.09, 0.29, 0.62), a + 0.033)
-        box(ivory, at(0, 6.13, pi), (5.5, 0.15, 1.33))
-        box(orange, at(-2.44, 6.22, pi), (0.33, 0.05, 1.33))
-        label("ORION", at(0.22, 6.22, pi), 1.01, ink)
-        # Recessed service doors, small handrails and tie-downs.
-        for i in range(6):
-            x = -7.5 + i * 3
-            for j in range(4):
-                a = pi * 0.5 * j + 0.26
-                box(steel, at(x, 6.01, a), (1.21, 0.08, 0.67), a)
-                box(ink, at(x, 6.06, a), (1.14, 0.04, 0.61), a)
-                box(silver, at(x, 6.09, a), (1.09, 0.035, 0.56), a)
-                box(ink, at(x + 0.34, 6.121, a), (0.14, 0.036, 0.25), a)
-                for dx in (-0.98, 0.98):
-                    for b in (-0.09, 0.09):
-                        rod(steel, at(x + dx, 6, a + b), at(x + dx, 6.18, a + b), 0.03)
-                    rod(
-                        orange,
-                        at(x + dx, 6.18, a - 0.09),
-                        at(x + dx, 6.18, a + 0.09),
-                        0.033,
-                    )
-        # A human-scale hatch and two concentric capture flanges.
-        for x, r, m in [
-            (-11, 1.72, steel),
-            (-11.14, 1.5, ink),
-            (-11.25, 1.28, foil),
-            (-11.36, 1.16, steel),
-            (-11.43, 0.97, ink),
-            (-11.48, 0.88, silver),
-        ]:
-            rod(m, at(x + 0.14), at(x), r, 96)
-        for j in range(32):
-            a = tau * j / 32
-            rod(steel, at(-11.12, 1.39, a), at(-11.21, 1.39, a), 0.055, 6)
-        rod(steel, at(-11.47), at(-11.55), 0.45, 48)
-        rod(ink, at(-11.54), at(-11.56), 0.35, 48)
-        emit("Habitat")
-    if not ground:
-        for i in range(8):
-            a = tau * i / 8 + pi / 8
-            rod(
-                steel, radial(origin, 0.33, 2.52, a), radial(origin, 11, 2.52, a), 0.098
-            )
-            rod(
-                steel, radial(origin, 0.31, 6.9, a), radial(origin, 3.8, 2.52, a), 0.097
-            )
-            rod(steel, radial(origin, 16, 1.4, a), at(-10.2, 4.92, a), 0.085)
-            rod(steel, at(10.2, 4.92, a), at(13.5, 1.55, a), 0.085)
-        if shot == "split":
-            return
-        rod(ink, (10.9, 0, 0), (67.4, 0, 0), 0.78, 64)
-        return
 
     # Individual articulated figures. Floor to hard hat is 1.80 m.
     def worker(x, y, z, heading, pose=0, suit=blue):
@@ -409,8 +228,8 @@ def build(shot, box, ring, radial, label, light, finish, parts, emit):
             (0.1, 0.24, 1.3, 1.9, 2.48, 2.64, 3.35, 3.55, 4.35, 5.1, 5.23, 5.97)
         ):
             worker(
-                8.43 * cos(a),
-                8.43 * sin(a),
+                10.15 * cos(a),
+                10.15 * sin(a),
                 0,
                 a + pi / 2,
                 i % 2,

@@ -12,9 +12,10 @@ assert (scene.frame_start, scene.frame_end, scene.render.fps) == (1, 768, 24)
 assert cam.data.lens == 34 and scene.render.use_motion_blur
 for name in ("8k_earth_daymap.jpg", "8k_earth_clouds.jpg"):
     assert bpy.data.images[name].packed_file
+attached = set(earth.children_recursive + ship.children_recursive)
 for ob in scene.objects:
     if ob.type in {"MESH", "FONT", "CURVE"} and not ob.hide_render:
-        assert ob.parent in (earth, ship), ob.name
+        assert ob in attached, ob.name
 assert sum(o.name.startswith("Working fluid ") for o in ship.children) == 24
 assert sum(o.name.startswith("Radiator fin ") for o in ship.children) == 8
 stations = {0, 29.5, 51, 61.1, 71, 95.7, 115}
@@ -38,14 +39,15 @@ for frame in range(1, 769):
             stations.remove(station)
 assert not stations, stations
 assert initial != earth.matrix_world
-aft = scene.objects["Aft geometric screen / optional reverse control"]
-assert (
-    max(
-        world_to_camera_view(scene, cam, aft.matrix_world @ p.co).x
-        for p in aft.data.vertices
-    )
-    < 0
-)
+for ob in ship.children:
+    if ob.type == "MESH" and not ob.hide_render:
+        assert (
+            max(
+                world_to_camera_view(scene, cam, ob.matrix_world @ Vector(p)).x
+                for p in ob.bound_box
+            )
+            < 0
+        ), ob.name
 print(
     "768 frames, all hull sections passed, camera locked from frame 193, stern clears frame."
 )

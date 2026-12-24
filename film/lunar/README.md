@@ -1,5 +1,7 @@
 # Orion above a far-side station
 
+[Horizontal pass · Kling 4.5](../../references/Orion-crossing-kling45.mp4) · [Cycles version](../../references/Orion-crossing.mp4) · [Nine frames](../../renders/lunar/zenith/crossing.png) · [Edit and rebuild](crossing.md)
+
 [Zenith · Kling 4.5](../../references/Orion-zenith-kling45.mp4) · [100 km overhead with a tracking telescope](../../references/Orion-zenith.mp4) · [Flight geometry, optics and radiator comparison](zenith.md)
 
 ## Oblique pass

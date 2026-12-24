@@ -2,7 +2,7 @@
 
 [Watch the cut](../../references/Orion-cutoff.mp4) · [4K exterior](../../references/Orion-stern-4K.mp4) · [Bridge insert](../../references/Orion-console.mp4) · [Monitor feed](../../references/Orion-flight-display.mp4) · [Doppler comparison](../../renders/stern/long/doppler.png)
 
-The edit cuts from Orion to its instrument panel at 14 s with six seconds left on the clock. All sources cover the same 480 frames at 24 fps. The exterior is 3840 × 1600, the console insert 2400 × 1000 and each display texture 2560 × 1440. The [ship](../../renders/stern/long/Orion-stern.blend) and [console](../../renders/stern/long/Orion-console.blend) have separate Blender scenes. Keep the [guidance](../../renders/stern/long/guidance.mp4), [vehicle](../../references/Orion-flight-display.mp4) and [power](../../renders/stern/long/systems.mp4) movies with the project when moving the console scene.
+The edit cuts from Orion to its instrument panel at 14 s with six seconds left on the clock. All sources cover the same 480 frames at 24 fps. The exterior is 3840 × 1600, the console insert 2400 × 1000 and each display texture 2560 × 1440. The [ship](../../renders/stern/long/Orion-stern.blend) and [console](../../renders/stern/long/Orion-console.blend) have separate Blender scenes. Keep the [guidance](../../renders/stern/long/guidance.mp4), [instruments](../../renders/stern/long/instruments.mp4) and [power](../../renders/stern/long/systems.mp4) movies with the project when moving the console scene.
 
 ### Exterior
 
@@ -18,7 +18,7 @@ The [converter](../../docs/mission-study.md) uses annihilation energy to acceler
 
 The [console](../../renders/stern/long/insert.png) is an original film set. The shared centre display follows the three-unit layout described in [NASA's Artemis II reference guide](https://www.nasa.gov/wp-content/uploads/2026/01/a2-reference-guide-012825.pdf#page=89). The angled screens, restrained palette and bank of physical controls below them draw on [Crew Dragon flight displays](https://shanemielke.com/work/spacex/crew-dragon-displays/). The guarded switches and labels are specific to this fictional vehicle.
 
-The centre display uses an orthographic render of the exterior model. The left instrument tracks yaw and pitch errors in milliradians with a one-second trail. The right shows six seconds of bus and cold-stage history and polls each pump in turn. The pointing errors, fluctuations and polling sequence are illustrative. The power reserves and active path count come from the mission sample.
+The centre display in Blender combines the instrument feed with a linked model of Orion. The standalone display movie and fast preview use an orthographic render of the exterior model. The left instrument tracks yaw and pitch errors in milliradians with a one-second trail. The right shows six seconds of bus and cold-stage history and polls each pump in turn. The pointing errors, fluctuations and polling sequence are illustrative. The power reserves and active path count come from the mission sample.
 
 The [Blender camera](console.py) shifts with the operator's breathing and makes small framing and roll corrections. All three screens play their movies in Blender. For the preview, the [renderer](project.cpp) rasterises the console mesh at every camera pose and maps the three feeds onto the angled glass. It reuses one oversized Cycles image for the switches and bezels and approximates the movement of the reflections.
 

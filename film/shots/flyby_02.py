@@ -13,13 +13,17 @@ MARKS = [
     (-12.35, -30.8, 6.27, 39, 7, 2, 49),
     (-16.45, -43.1, 8.05, 46, 8, 3, 61),
     (-19.33, -54.4, 9.36, 51, 8, 4, 70),
-    (-20.34, -62.2, 10.1, 54, 8, 4.6, 76),
+    (-20.34, -63.3, 10.1, 54, 8, 4.6, 76),
     (-20.12, -64.7, 10.43, 55, 8, 5, 79),
 ]
 
 
 def pose(frame):
-    return interpolate(MARKS, (frame - 1) / 24)
+    x, y, z, yaw, pitch, roll, focus = interpolate(MARKS, (frame - 1) / 24)
+    # Start on the 19.5 m rim, then widen to cover the full length.
+    t = min(1, max(0, (frame - 1) / 239))
+    scale = 1 + 0.52 * t * t * (3 - 2 * t)
+    return (x * scale, y * scale - 1.75, z * scale, yaw, pitch, roll, focus * scale)
 
 
 def animate(s, cam):

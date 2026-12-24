@@ -1,3 +1,13 @@
+# Orion at 0.50c · stern
+
+[Watch the 20 s cut](../references/Orion-cutoff.mp4) · [Exterior · 4K](../references/Orion-stern-4K.mp4) · [Bridge insert](../references/Orion-console.mp4) · [Flight display](../references/Orion-flight-display.mp4) · [Physics and render instructions](stern/README.md)
+
+The camera moves out from behind the drive at the end of acceleration. Six seconds before cutoff, the edit switches to the [centre flight display](../renders/stern/long/insert.png) showing proton tracks and dust around the ship. The two shots share the same 20 seconds before cutoff.
+
+# Lunar flyby
+
+[Flight path and render instructions](lunar/README.md) · [Tracking telescope](lunar/zenith.md) · [Reverse view](lunar/crossing.md)
+
 # Tank 06B · orbital assembly
 
 [Watch the 30 s scene](../references/Orion-berth.mp4) · [Six frames](../renders/berth/Orion-berth.jpg) · [Edit, sound and takes](berth/README.md)
@@ -54,7 +64,7 @@ The [camera](shots/flyby_04.py) closes from 25 to 14 m laterally from the ship�
 
 The commands below generate `renders/flyby4/Orion-Flyby.mp4`, a compact `references/Orion-Flyby4.mp4` and `references/Flyby4-*.jpg` stills locally.
 
-This shot uses the same split layout and Earth maps as Flyby 03. The close view adds lighter graphite radiator panels, seam strips and fasteners.
+This shot uses the same linked hull and Earth maps as Flyby 03.
 
 ## Render Flyby 04
 
@@ -63,7 +73,7 @@ Run from the repository root with Blender 5.2 and FFmpeg. Set `ORION_METAL=1` fo
 ```sh
 B=${B:-blender}
 sh film/get_maps.sh
-"$B" -b models/split-layout/Orion-split-115.blend --python-exit-code 1 \
+"$B" -b --factory-startup --python-exit-code 1 \
   -P tools/render_film.py -- flyby4 --width 2400 --samples 20 --cpu --frames 1 77 239 390 563 700 --save
 "$B" -b renders/flyby4/Orion.blend --python-exit-code 1 -P film/check_pass.py
 "$B" -b --factory-startup --python-exit-code 1 -P film/export_stills.py -- flyby4
@@ -76,11 +86,11 @@ sh film/encode.sh flyby4 review
 
 Watch the full hull pass · 26 seconds · 24 fps · silent
 
-The [camera](shots/flyby_03.py) starts 26 m ahead of the forward screen, tracks along the habitat, crosses both banks of working fluid cells and turns back toward the radiator fins from 26 m beyond the stern. Three-second ramps ease the camera into and out of the pass. Peak speed drops from 13.41 to 7.28 m/s and peak rotation from 16.88 to 6.37°/s compared with Flyby 02.
+The [camera](shots/flyby_03.py) starts 26 m ahead of the forward screen, tracks along the habitat, crosses both banks of working fluid cells and turns back toward the radiator fins from 26 m beyond the stern. Three-second ramps ease the camera into and out of the pass. Peak speed is 7.28 m/s and peak rotation is 6.37°/s.
 
 The commands below generate `renders/flyby3/Orion-Flyby.mp4`, a compact `references/Orion-Flyby3.mp4` and `references/Flyby3-*.jpg` stills locally.
 
-The source is the [115 m split layout](../models/split-layout/Orion-split-115.blend). The [film detail pass](geometry/split_hull.py) uses the source meshes for the 17 m screen, H1 shell, 24 capsules and eight fins. The optional aft disk is visible as a geometric study. Its supports and surface finish are artistic additions. Earth uses the same credited Solar System Scope maps as Flyby 02.
+The [shared loader](ship_library.py) links the [current 115 m ship](../models/current/Orion.blend), including its 19.5 m shield, habitat windings, 24 tanks and eight fins. Keep the model available when reopening the saved scene. Earth uses the same credited Solar System Scope maps as Flyby 02.
 
 ## Render Flyby 03
 
@@ -89,7 +99,7 @@ Run from the repository root with Blender 5.2 and FFmpeg. Set `ORION_METAL=1` fo
 ```sh
 B=${B:-blender}
 sh film/get_maps.sh
-"$B" -b models/split-layout/Orion-split-115.blend --python-exit-code 1 \
+"$B" -b --factory-startup --python-exit-code 1 \
   -P tools/render_film.py -- flyby3 --width 2400 --samples 24 --cpu --frames 1 173 312 476 624 --save
 "$B" -b renders/flyby3/Orion.blend --python-exit-code 1 -P film/check_flyby.py
 "$B" -b --factory-startup --python-exit-code 1 -P film/export_stills.py -- flyby3
@@ -102,7 +112,7 @@ sh film/encode.sh flyby3 review
 
 [Watch the 960 × 400 review clip](../references/Orion-Flyby2.mp4) · 10 seconds · 24 fps · silent
 
-The camera follows the [70.3 m film hull](../docs/film.md) for ten seconds at 24 fps. It tracks across the shield, holds the rim in the foreground as the crew module appears, then slows into the wide view. The camera stays ahead of the shield plane throughout.
+The archived clip and stills show the [70.3 m film hull](../docs/film.md). Rebuilding the shot uses the current 115 m model and an adjusted ten-second camera path at 24 fps. It tracks across the shield, holds the rim in the foreground as the crew module appears, then slows into the wide view. The camera stays ahead of the shield plane throughout.
 
 ![Frame 19. Brushed metal, graphite and locking marks](../references/Flyby2-019.jpg)
 
@@ -110,7 +120,7 @@ The camera follows the [70.3 m film hull](../docs/film.md) for ten seconds at 24
 
 ![Frame 232. Full ship with Earth below](../references/Flyby2-232.jpg)
 
-## Timing comparison
+## Timing comparison for the archived 70.3 m hull
 
 | Measured at 24 fps | First cut | Second cut |
 |---|---:|---:|
@@ -124,8 +134,7 @@ The camera follows the [70.3 m film hull](../docs/film.md) for ten seconds at 24
 ## Shot construction
 
 - [Camera](shots/flyby_02.py) uses a fixed 34 mm lens, animated focus and a 0.42-frame shutter for motion. The stills freeze the same poses with motion blur off.
-- [Surface treatment](geometry/finishes.py) separates brushed metal, ceramic, graphite and insulation. Curved blanket panels, looms and clips cast shadows across the forward shell. A warm grazing sun and a broad blue light below the ship replace the earlier three-light setup.
-- [Close detail](geometry/hardware.py) adds socket screws, inspection markings, roughness, feeds, clamps and radiator edge strips to the existing Blender film model. These are visual details only.
+- [Surface treatment](assembly/detail.py) adds insulation seams, creases and weathering to local copies of the hull materials.
 - [Earth](environments/orbit.py) uses a 6,371 km sphere, a separate cloud shell 7 km above it and a view-dependent atmospheric tint on an 80 km shell. The camera and ship stay in a local metre-scale frame at a nominal altitude of 420 km. The map rotates to suggest orbital ground motion. Lighting uses a fixed sun and broad blue fill. The atmosphere and motion are artistic approximations.
 - Earth day and cloud maps by [Solar System Scope](https://www.solarsystemscope.com/textures/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The scene adjusts surface saturation and brightness and adds procedural cloud detail. Retain the credit with published renders.
 
@@ -136,7 +145,7 @@ Run from the repository root with Blender 5.2, curl, shasum and FFmpeg. The map 
 ```sh
 B=${B:-blender}
 sh film/get_maps.sh
-"$B" -b models/integration-r1/Orion-Integration-R1.blend --python-exit-code 1 \
+"$B" -b --factory-startup --python-exit-code 1 \
   -P tools/render_film.py -- flyby2 --width 2400 --samples 24 --cpu --frames 19 115 232 --save
 "$B" -b renders/flyby2/Orion.blend --python-exit-code 1 -P film/check_flyby.py
 "$B" -b --factory-startup --python-exit-code 1 -P film/export_stills.py -- flyby2
