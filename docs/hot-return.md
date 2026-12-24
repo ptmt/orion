@@ -70,6 +70,21 @@ Even with **zero** added series loss the single-path screen carries only about 6
 
 Do not credit an uninterrupted full-duty transfer after isolation. Compare a verified overlapping transfer for planned switching, and a separate fault case with a measured interruption, a justified heat destination or an immediate reduction in converter heat. The last option requires a new trajectory and braking-reserve check; thermal duty fraction is not assumed to be thrust fraction. If isolation is required before the spare can open, the planned overlap does not cover that fault. The check is against the existing 55 kW emergency basis, not the unverified twin-generator fit. No change to fins, pipe geometry or the reference mission is made here.
 
+### Planned overlap: keep the two banks separate
+
+The clearance model ends each housing route at its assigned header: the active pair at x = 108.4 m and the spare pair at x = 109.3 m. The [probe](../tools/probe_hot_return.py) checks contact with those endpoints, not connectivity inside either header, mixed-pair heat delivery, or simultaneous flow. Do not count a cross-bank connection that is not modeled.
+
+Compare two hypothetical **planned** transfers at full aggregate flow. Let `x` be the fraction transferred from old to new across the two pairs. The ratios below use one path's nominal flow as the unit. As above, each path draws `3.0467 × r³ kW` with the 5 kPa interface trial, independent pumps and fixed efficiency.
+
+| Transfer | Path flow ratios (old pair; new pair) | Midpoint pump draw | Highest draw over the transfer |
+| --- | --- | ---: | ---: |
+| One path at a time | `[1, 1−x; x, 0]` for the first half of the operation; mirror for the other path | 3.81 kW per step | 6.09 kW |
+| Both paths together | `[1−x, 1−x; x, x]` | 1.52 kW | 6.09 kW |
+
+The lower midpoint does not solve the endpoints. Routine emergency power falls **0.77 kW** short there for either sequence. In the existing load-shed rescue inventory, the endpoints leave **2.26 kW** for all unpriced switching loads combined. That is an electrical budget, not evidence that rescue or switching can run with those loads. Start with the intact-pair transfer, which does not require the mixed-pair assumption. It still requires both banks to operate independently at the same time and converter heat to follow the flow split; neither has been demonstrated. The cubic relation does not include common-header or valve-throttling losses, minimum controllable flow, or fixed pump overhead. Check the effect of using both opposing pairs on braking separately.
+
+For the conservative 113.4 m leg, the 180 mm bore holds about **1.30 t** at the trial density. At 23.71 kg/s the mean parcel transit is about **55 s one way**, or 110 s at half that flow. This is not a valve delay, pressure-signal delay or time to first heat absorption. In the next transient, track heat accepted at the housing, stored in fluid and metal, and delivered at the fin separately. A short valve overlap alone does not establish that an unconditioned bank can accept full duty. The unplanned isolation case above is separate. No geometry, fin area or mission inputs change.
+
 ## Radiator glow and the SpaceX comparison
 
 ![Fin temperatures, visible glow and comparison with published SpaceX AI1 power](evidence/mission/thermal-glow.svg)
