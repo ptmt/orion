@@ -85,6 +85,22 @@ The lower midpoint does not solve the endpoints. Routine emergency power falls *
 
 For the conservative 113.4 m leg, the 180 mm bore holds about **1.30 t** at the trial density. At 23.71 kg/s the mean parcel transit is about **55 s one way**, or 110 s at half that flow. This is not a valve delay, pressure-signal delay or time to first heat absorption. In the next transient, track heat accepted at the housing, stored in fluid and metal, and delivered at the fin separately. A short valve overlap alone does not establish that an unconditioned bank can accept full duty. The unplanned isolation case above is separate. No geometry, fin area or mission inputs change.
 
+### When the spare bank first receives hot coolant
+
+A transfer that fits the electrical budget can still remove the old bank from duty before the spare receives hot coolant. Screen the intact-pair transfer on the **load-shed** electrical basis, without claiming that the switches or heat exchangers fit. Make the fraction sent to the spare rise linearly from zero to one over `T` seconds, holding combined flow and converter heat at **47.42 kg/s** and **39.83 MW**. Assume the heat source can deposit its assigned share into each flowing pair immediately. Model the two spare supply legs as identical plug-flow pipes, initially at trial return temperature (1,300 K), with incoming hot coolant at 1,500 K. Ignore dispersion, wall exchange, ambient losses and the return transient. Treat heat arriving at the fin inlet as available to the fin, not as heat already radiated.
+
+The nominal one-way parcel time is `τ = 54.77 s`. The leading hot parcel arrives once `∫ x(t) dt = τ`, where `x` is the spare flow fraction. This gives `sqrt(2τT)` when the front arrives during the ramp, and `τ + T/2` when it arrives afterward.
+
+| Linear transfer time | First hot coolant at the spare fin inlet | Time without hot spare flow after old flow stops | Energy held in spare supply liquid at ramp end, above the initial state |
+| --- | ---: | ---: | ---: |
+| 10 s | 59.8 s | 49.8 s | 0.20 GJ |
+| 55 s | 82.3 s | 27.3 s | 1.10 GJ |
+| 120 s | 114.6 s | none in this screen | 2.18 GJ |
+
+Before arrival, the old fin inlet still receives its share, `(1−x) × 39.83 MW`, but the spare inlet receives none of the new converter heat. That difference is accounted for as rising enthalpy in the spare supply liquid, not as heat left in the converter. At first arrival the two legs contain **2.18 GJ** above their assumed starting state. This is modeled moving inventory, **not** proven local storage or an allowable thermal excursion. With an already conditioned spare at incoming temperature, this idealized front disappears; holding it in that state has an unpriced standby heat and power cost.
+
+Do not use the 120 s comparison as a minimum transfer time or a pass. It only avoids a complete interruption of hot inlet flow in this model; just before arrival, about **38 MW** is still in transit rather than reaching either inlet. For the next model, track the return leg and wall/panel temperatures, actual net rejection and source temperature limits; compare a conditioned bank against a controlled reduction of converter heat before touching radiators or the braking profile. The abrupt one-path failure remains a separate case.
+
 ## Radiator glow and the SpaceX comparison
 
 ![Fin temperatures, visible glow and comparison with published SpaceX AI1 power](evidence/mission/thermal-glow.svg)
