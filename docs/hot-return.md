@@ -101,6 +101,21 @@ Before arrival, the old fin inlet still receives its share, `(1−x) × 39.83 MW
 
 Do not use the 120 s comparison as a minimum transfer time or a pass. It only avoids a complete interruption of hot inlet flow in this model; just before arrival, about **38 MW** is still in transit rather than reaching either inlet. For the next model, track the return leg and wall/panel temperatures, actual net rejection and source temperature limits; compare a conditioned bank against a controlled reduction of converter heat before touching radiators or the braking profile. The abrupt one-path failure remains a separate case.
 
+### Stage the transfer before sizing standby preheat
+
+Keep the same intact banks, ideal plug flow and load-shed electrical comparison. In the staged case, ramp spare flow from zero to half in 10 s, hold half until the modeled front first arrives, then ramp to full in 10 s. The first ramp displaces 2.5 nominal-flow seconds of fluid. The hold lasts `2 × (54.768 − 2.5) = 104.54 s`. Compare with a linear ramp of the same **124.54 s** total duration. Using front arrival to end the hold is a modeling device, not a control command.
+
+| Profile | First hot arrival | Initial spare supply at 1,300 K: peak inlet deficit | Initial spare supply at 1,400 K: peak inlet deficit | Ideal pump electricity over the transfer |
+| --- | ---: | ---: | ---: | ---: |
+| Linear | 116.80 s | 37.36 MW | 18.68 MW | 379 kJ |
+| Staged | 114.54 s | 19.92 MW | 9.96 MW | 220 kJ |
+
+Deficits are measured against instant delivery at the **fin inlet**, not against actual radiation. The staged case keeps half of the duty on the old pair until first arrival instead of leaving it with only 6% just before first arrival in the linear case. For uniform initial spare supply temperature `T₀`, let `h = (T₀ − 1300 K) / 200 K`. Before first arrival the displaced liquid carries the preloaded share into the fin inlet. The remaining inlet deficit is `39.83 MW × x × (1 − h)`, and the two supply legs contain `2.182 GJ × h` of initial preheat above the 1,300 K reference. Neither profile changes the 2.18 GJ ideal inventory at first arrival above that reference. A 1,500 K initial supply is the zero-deficit control, not a target standby temperature.
+
+At an **illustrative** peak inlet deficit of 10 MW, the linear case needs about 1,446 K and 1.60 GJ of initial supply preheat; the staged case needs about 1,400 K and 1.09 GJ. The difference is about **0.51 GJ** of energy to put into standby ahead of the transfer, not additional radiator capacity. The pump-energy column integrates `6.093 kW × [(1−x)³ + x³]`; both profiles still peak at 6.09 kW and fail the routine emergency endpoint budget. It excludes fixed loads, valve work and preheat.
+
+Use the staged transfer as the first intact-bank transient to check, not as the selected operating procedure. Price heat and power to bring the reserve to temperature and hold it there. Require usable fin rejection and acceptable converter/return temperatures before the final ramp. This screen does not establish mixed-bank braking behavior, hardware limits, or safe abrupt isolation. No change to geometry, radiator size or reference flight.
+
 ## Radiator glow and the SpaceX comparison
 
 ![Fin temperatures, visible glow and comparison with published SpaceX AI1 power](evidence/mission/thermal-glow.svg)
