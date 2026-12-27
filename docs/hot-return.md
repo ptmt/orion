@@ -116,6 +116,23 @@ At an **illustrative** peak inlet deficit of 10 MW, the linear case needs about 
 
 Use the staged transfer as the first intact-bank transient to check, not as the selected operating procedure. Price heat and power to bring the reserve to temperature and hold it there. Require usable fin rejection and acceptable converter/return temperatures before the final ramp. This screen does not establish mixed-bank braking behavior, hardware limits, or safe abrupt isolation. No change to geometry, radiator size or reference flight.
 
+### The return temperature can limit the final ramp
+
+Supply preheat lowers the fin-inlet deficit, but a warmer **return at the converter** reduces the heat the converter can put into the fluid at the same flow and outlet temperature. Keep the 47.42 kg/s flow and a trial 1,500 K converter outlet ceiling. Hold the old return at 1,300 K and let `x` be the spare flow fraction. For a spare return temperature `Tᵣ` at the converter, the upper bound on heat acceptance is `39.83 MW × [1 − x × (Tᵣ − 1300 K) / 200 K]`. It assumes perfect heat exchange and no hardware or pump penalty beyond the prior screen.
+
+| Spare return at converter | At 50% spare flow | At 75% spare flow | At 100% spare flow |
+| --- | ---: | ---: | ---: |
+| 1,300 K | 39.83 MW | 39.83 MW | 39.83 MW |
+| 1,350 K | 34.85 MW | 32.36 MW | 29.87 MW |
+| 1,400 K | 29.87 MW | 24.90 MW | 19.92 MW |
+| 1,450 K | 24.90 MW | 17.43 MW | 9.96 MW |
+
+For example, with a 1,400 K spare return, even a half-flow hold requires about 10 MW less converter heat input or an independently demonstrated sink for the difference; full transfer raises that gap to about 20 MW. If converter heat can actually be reduced by 10 MW, full transfer at this flow and outlet ceiling would still require the spare return to be about 1,350 K or cooler. The earlier 10 MW **fin-inlet** deficit was only a comparison and does not establish that the converter can tolerate or shed 10 MW. Supply and return temperatures are independent inputs to this screen; a 1,400 K standby supply does not imply a 1,400 K return.
+
+For a timing control only, give the return leg the same fluid volume as the supply leg and omit exchanger and panel residence. The parcel that first reaches the spare fin at 114.54 s reaches the converter again at **171.80 s** under the earlier ramp, **47.27 s after** old flow stops. Return flow exists earlier; this is a parcel marker, not a first-flow or temperature result. Holding half flow until that marker would put it at **224.07 s**, with full transfer at **234.07 s**. The extra 109.54 s costs about 167 kJ in the ideal pump term alone, not including standby heat, auxiliaries or continuous losses. The hold does not change the full-flow power shortfall on routine emergency supply.
+
+Use measured or modeled net fin rejection, return temperature at the converter, and the remaining source/storage margin as separate inputs to the final-ramp decision. The next comparison needs panel and pipe heat capacity plus a converter load-shed limit, so it can resolve those inputs over at least one full circulation. The parcel marker is not a switch command. No layout or flight-profile change follows from this screen.
+
 ## Radiator glow and the SpaceX comparison
 
 ![Fin temperatures, visible glow and comparison with published SpaceX AI1 power](evidence/mission/thermal-glow.svg)
