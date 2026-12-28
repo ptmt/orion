@@ -133,6 +133,32 @@ For a timing control only, give the return leg the same fluid volume as the supp
 
 Use measured or modeled net fin rejection, return temperature at the converter, and the remaining source/storage margin as separate inputs to the final-ramp decision. The next comparison needs panel and pipe heat capacity plus a converter load-shed limit, so it can resolve those inputs over at least one full circulation. The parcel marker is not a switch command. No layout or flight-profile change follows from this screen.
 
+### Brake handover checks: heat, power and arrival
+
+These are independent controls for the Ø19.5 m × 115 m integration study. The planned case keeps both banks intact. The abrupt case removes that premise. Neither changes the reference flight, the hull or the assumed drive.
+
+**Planned transfer: extra flow is not free.** At a spare return of 1,400 K, old return of 1,300 K and trial outlet ceiling of 1,500 K, restoring the full 39.83 MW at spare fraction `x` requires a total flow multiplier `r = 1/(1 − 0.5x)` relative to 47.42 kg/s. The intact-pair screen then charges `6.0934 kW × r³ × [(1−x)³ + x³]`, with the same 5 kPa interface trial and fixed pump efficiency.
+
+| Spare share | Coolant flow for 39.83 MW | Ideal pump electricity demand | Within 8.36 kW load-shed budget? |
+| --- | ---: | ---: | --- |
+| 50% | 63.23 kg/s | 3.61 kW | Yes, with two intact pairs |
+| 75% | 75.87 kg/s | 10.92 kW | No |
+| 100% | 94.84 kg/s | 48.75 kW | No |
+
+The rising branch crosses that optimistic budget around 70.33% spare. With only the spare in use, the maximum flow is about 1.111 times nominal and the return must be about 1,320 K or colder to carry 39.83 MW. At 1,400 K it can accept at most **22.13 MW** under these assumptions. This is not a switch threshold: real pump curves, auxiliaries, pressure limits and net fin rejection may tighten it. Recompute parcel travel using the actual flow history rather than the fixed-flow timing marker.
+
+**Finite heat inventory check.** Independently hold nominal flow and both return temperatures fixed. Assume 10 MW less converter heat as a trial input, not a demonstrated capability. Ramp spare share from 50% to 100% in 10 s. The unaccepted heat rate is `max(0, 19.915 × x − 10) MW`: its integral during the ramp is 49.36 MJ, with 9.915 MW still unaccepted at the endpoint. If that endpoint is deliberately held for another 47.27 s as a stress test, the integral is **0.518 GJ** total. This is energy an independent sink would have to accept if the load stays on, not available storage and not the earlier standby supply preheat saving. The 47.27 s is an imposed duration, not a prediction of hot return. A passing transient must track both storage capacity and charge rate and balance deposited heat against net radiation and energy remaining in the hardware and coolant.
+
+**Abrupt fault: a stop must occur at the same target.** Use an independent 1D check at 0.50c with nominal longitudinal proper deceleration 0.10 g. Impose 60% of nominal for 120 onboard seconds at brake entry. The 60% is a test input, not a conversion from available cooling. For `a = 0.980665 m/s²`, `y = atanh(0.5)`, `f = 0.6` and `d = fa × 120 s / c`, define `D(y,d) = 2 sinh(y − d/2) sinh(d/2)`. Resuming nominal braking leaves a miss `Δx = (c²/a)(1/f−1)D(y,d)`. For a recovery window `R` immediately after the fault interval, subtract `(c²/a)(1−1/g)D(y−d,gaR/c)` for a recovery at factor `g` before returning to nominal. A zero residual is a fixed-target stop; it need not occur at the original arrival time.
+
+| Prescribed recovery | Fixed-target check |
+| --- | --- |
+| Resume nominal immediately | Stop 8.308 million km beyond target; cross it at 127.65 km/s, despite only 48 extra onboard seconds to zero speed |
+| Recover only lost rapidity over one hour (+1.333333%) | Still overshoot by 101.10 km |
+| Solve for position over one hour (+1.333350%) | Zero target miss by construction; hardware feasibility unknown |
+
+A 10-minute position match needs about +8.00%. Applying the separate [intact static audit](ship-thermal-audit.md)'s 195.01 TW jet and 0.25 ppm placeholder locally gives about 3.90 MW extra deposition, more than its 3.30 MW intact fin margin. One hour gives about 0.65 MW extra on that basis, not a post-fault pass. Do not mix that static margin with the converter-loop budget above. The existing [range and fault screen](../tools/mission.py) samples a prescribed trajectory. A coupled case needs to integrate the actual longitudinal acceleration and along-track position with the selected mass and steering conventions, then report velocity at the original target and the location of zero speed alongside heat rejection and pump margins. Do not credit above-nominal thrust until the surviving thermal, electrical and propellant limits allow it.
+
 ## Radiator glow and the SpaceX comparison
 
 ![Fin temperatures, visible glow and comparison with published SpaceX AI1 power](evidence/mission/thermal-glow.svg)
