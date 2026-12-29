@@ -1,0 +1,16 @@
+chapter,in,out,seconds,working_title,story_beat,material
+01,00:00,01:40,100,The Shield,A single plate travels from inspection to the shield,expand
+02,01:40,03:45,125,Orbital Yard,One transfer line connects the tanker and the ship,expand
+03,03:45,05:00,75,Last Light,A lunar observer picks out the ship by its glint,expand
+04,05:00,07:03,123,Outbound,Two scouts find a crossing track and fall behind,cut_v6
+05,07:03,09:00,117,Watch Handover,A vacant scout channel triggers a final check on the bow,proposed
+06,09:00,11:15,135,Six Decks,A routine inspection establishes the route to sickbay,expand
+07,11:15,13:00,105,Messages Home,Two replies make the increasing delay tangible,proposed
+08,13:00,15:15,135,Four Seats,An archive reveals how the crew was selected,proposed
+09,15:15,17:00,105,Year Five,An ordinary task repeats against a changing star field,expand
+10,17:00,19:30,150,The Flash,Four crew react at different times across three decks,expand
+11,19:30,21:30,120,One More Rung,Yan sees the medical hatch and tries to reach it,expand
+12,21:30,23:45,135,Three Carriers,The first carrier returns for the fourth patient,expand
+13,23:45,26:00,135,Three Weeks,The watch changes on the instruments but the patients remain still,expand
+14,26:00,28:15,135,First Breath,Mara wakes and learns how far the ship has travelled,expand
+15,28:15,30:00,105,Cutoff,The engine falls silent at half light speed,expand

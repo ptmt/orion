@@ -204,6 +204,55 @@ async function scan() {
   const zenith = shot("Луна", "zenith", "Телескоп");
   await asset(zenith, "draft", "Blender", "renders/lunar/zenith/Orion-zenith-daylight.blend");
   await jobs(zenith, "renders/lunar", /^zenith-kling\.json$/);
+  const voyage = "Orion · 3D";
+  const master = shot(voyage, "V00", "Full Cut");
+  await asset(master, "edit", "Film · 6", "references/Orion-voyage-v6.mp4");
+  await asset(master, "edit", "Outbound", "references/Orion-outbound.mp4");
+  await asset(master, "edit", "Lunar Flyby", "references/Orion-lunar-v6.mp4");
+  await asset(master, "edit", "Film · 5", "references/Orion-voyage-v5.mp4");
+  await asset(master, "edit", "Five Minutes to the Med Bay", "references/Orion-incident-v5.mp4");
+  await asset(master, "edit", "Film · 4", "references/Orion-voyage-v4.mp4");
+  await asset(master, "edit", "Med Bay · 4", "references/Orion-incident-v4.mp4");
+  await asset(master, "edit", "Film · 3", "references/Orion-voyage-v3.mp4");
+  await asset(master, "edit", "Med Bay · 3", "references/Orion-incident.mp4");
+  await asset(master, "edit", "Film · 2", "references/Orion-voyage-v2.mp4");
+  await asset(master, "edit", "First Cut", "references/Orion-voyage.mp4");
+  for (const [id, title, scene, takes] of [
+    ["V01", "Shield", ["bolt", "wave"], ["shield", "bolt", "wave"]],
+    ["V02", "Assembly and Refueling", ["clamp", "valve"], ["clamp", "weld", "pair", "valve", "fleet"]],
+    ["V03", "Lunar Flyby", ["pass"], ["surface", "scope", "pass"]],
+    ["V04", "Deck Tour", [], ["burn", "optics", "climb", "gym", "ward", "mess", "lake", "memory", "ladder", "glasses"]],
+    ["V05", "Gamma-Ray Burst", [], [
+      "dose", "power", "order", "react", "lower", "brace", "run", "pause", "dizzy",
+      "ilya", "spoon", "stumble", "mara", "rungs", "entry", "reach", "call", "floor",
+    ]],
+    ["V06", "Med Bay", [], ["backup", "lift", "haul", "cot", "refuge", "drip", "therapy", "wake", "iris"]],
+    ["V07", "Engine Cutoff", ["depart"], ["stern", "console", "depart"]],
+  ]) {
+    const row = shot(voyage, id, title);
+    for (const lens of scene) {
+      const version = lens === "pass" && await exists("renders/voyage6/pass.blend") ? 6 : 4;
+      await asset(row, "draft", "Blender · " + lens, `renders/voyage${version}/${lens}.blend`);
+    }
+    if (id === "V02") await asset(row, "draft", "Starship", "renders/voyage2/transfer.blend");
+    if (id === "V03") await asset(row, "draft", "Station", "renders/voyage2/station.blend");
+    for (const take of takes) {
+      const wide = `renders/voyage6/${take}.mp4`;
+      const path = id === "V03" && await exists(wide) ? wide : `renders/voyage5/reels/${take}.mp4`;
+      await asset(row, "animation", take, path);
+    }
+    if (id === "V03" && await exists("film/outbound/cuts.json")) {
+      const cuts = await json("film/outbound/cuts.json");
+      let section;
+      let index = 0;
+      for (const entry of Array.isArray(cuts) ? cuts : []) {
+        if (!Array.isArray(entry) || !/^[a-z0-9_]+$/.test(entry[0])) continue;
+        const [take, , , title] = entry;
+        if (title) section = shot(voyage, "V03" + String.fromCharCode(65 + index++), title);
+        if (section) await asset(section, "animation", take, `renders/voyage6/reels/${take}.mp4`);
+      }
+    }
+  }
   return { shots: shots.filter((s) => s.group === "Два удара" || s.nodes.length), warnings };
 }
 

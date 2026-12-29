@@ -229,13 +229,14 @@ def framecentre(t):
     return round(x), round(y)
 
 
-def telescope(track, i, daylight=False, reference=False):
+def telescope(track, i, daylight=False, reference=False, *, field_factor=1, reflection=None):
     t = CUT + (i - 0.5) / FPS
     a = track.pose(t, reference=reference)
     path = OUT / ("daylight" if daylight else "hull") / f"{i:04d}.exr"
     plate = oi.ImageBuf(str(path)).get_pixels()
     if plate is None or plate.shape != (800, 1088, 4):
         raise ValueError(f"Incomplete plate {path}")
+    a["zoom"] *= field_factor
     if a["zoom"] > 1:
         plate = resize(plate, round(1088 / a["zoom"]), round(800 / a["zoom"]))
     cx, cy = framecentre(t)
@@ -287,6 +288,8 @@ def telescope(track, i, daylight=False, reference=False):
     hull = np.maximum(plate[..., :3], 0) * np.array([0.69, 0.75, 0.80], np.float32)
     hull[..., 0] -= 0.65 * np.maximum(0, hull[..., 0] - 1.8 * hull[..., 1])
     win += hull
+    if reflection is not None:
+        reflection(win, plate[..., 3], a, i, scale)
     # Filmic shoulder and lens scatter. Compress the thermal red for the film cut.
     light += 0.11 * scatter(light, 7) + 0.07 * scatter(light, 30)
     colour = light * (2.51 * light + 0.03) / (light * (2.43 * light + 0.59) + 0.14)

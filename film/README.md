@@ -1,3 +1,15 @@
+# Orion · From assembly to 0.50c
+
+[Watch cut 6](../references/Orion-voyage-v6.mp4) · [Outbound](../references/Orion-outbound.mp4) · [Lunar flyby](../references/Orion-lunar-v6.mp4) · [Shot board](../renders/voyage6/boards.jpg) · [Edit archive](../renders/voyage6/Orion-edit-v6.zip) · [Rebuild and 30-minute plan](outbound/README.md)
+
+Cut 6 runs 4 min 22 s. At 00:29.7 the lunar telescope catches a glint off the hull. At 00:35.3 two scouts leave their cradles. The ship tracks and deflects a meteoroid, leaves the scouts behind and crosses the heliopause. Open **Orion · 3D → V00** in Orion Player for the three cuts. V03 and V03A–D contain the lunar and outbound takes.
+
+## Previous cut
+
+[Watch the fifth 3D cut](../references/Orion-voyage-v5.mp4) · [Incident only](../references/Orion-incident-v5.mp4) · [Face comparison](../renders/voyage5/Orion-portraits.mp4) · [Close-ups](../renders/voyage5/coverage.jpg) · [Shot board](../renders/voyage5/boards.jpg) · [Cameras, edit and rebuild](voyage/README.md) · [Incident notes](../plot/incident.md)
+
+The film runs 2 min 19 s at 24 fps. Li Yan descends three decks as the crew lose consciousness one by one after a gamma flash. Intensive cell therapy takes weeks. In Orion Player, choose **Orion · 3D** to compare the clean camera takes or watch earlier edits.
+
 # Orion Player in Air
 
 Use **Find Action → Orion Player** to watch a shot in its own window, or **Orion Player во вкладке** to keep it in an editor tab. You can also run `air-ide app open orion-player main` or `air-ide app open orion-player tab`. On first use, approve the [player app](../.air/apps/orion-player.yaml) in the Air banner. It uses the same Node.js 18+ server and WebGL 2 viewer as Orion Pipeline.

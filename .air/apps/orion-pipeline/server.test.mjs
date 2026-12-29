@@ -92,6 +92,58 @@ test("Player lists only viewable assets and distinguishes the local 1B from the 
   assert.equal(shots[1].nodes[0].path, "models/performance/Mara-jump.blend");
 });
 
+test("Voyage camera pairs appear together even before the master is rendered", async (t) => {
+  const { file, call } = await setup(t, true);
+  await file("renders/voyage4/pass.blend", "scene");
+  await file("renders/voyage2/station.blend", "scene");
+  for (const take of ["surface", "scope", "pass", "depart.part"]) {
+    await file(`renders/voyage5/reels/${take}.mp4`, "clip");
+  }
+  const shots = async () => (await call("facts")).structuredContent.shots.filter(s => s.id.startsWith("V"));
+  const before = await shots();
+  assert.deepEqual(before.map(s => s.id), ["V03"]);
+  assert.deepEqual(before[0].nodes.map(n => n.label), ["Blender · pass", "Station", "surface", "scope", "pass"]);
+  await file("references/Orion-voyage.mp4", "film");
+  await file("references/Orion-voyage-v2.mp4", "film");
+  await file("references/Orion-voyage-v3.mp4", "film");
+  await file("references/Orion-incident.mp4", "clip");
+  await file("references/Orion-voyage-v4.mp4", "film");
+  await file("references/Orion-incident-v4.mp4", "clip");
+  await file("references/Orion-voyage-v5.mp4", "film");
+  await file("references/Orion-incident-v5.mp4", "clip");
+  for (const take of ["entry", "call", "therapy", "wake", "iris"]) await file(`renders/voyage5/reels/${take}.mp4`, "clip");
+  const after = await shots();
+  assert.deepEqual(after.map(s => s.id), ["V00", "V03", "V05", "V06"]);
+  assert.deepEqual(after[2].nodes.map(n => n.label), ["entry", "call"]);
+  assert.deepEqual(after[3].nodes.map(n => n.label), ["therapy", "wake", "iris"]);
+  assert.deepEqual(after[0].nodes.map(n => n.label), [
+    "Film · 5", "Five Minutes to the Med Bay", "Film · 4", "Med Bay · 4", "Film · 3", "Med Bay · 3", "Film · 2", "First Cut",
+  ]);
+});
+
+test("The sixth cut uses the wider Moon takes and groups outbound cameras in edit order", async (t) => {
+  const { file, call } = await setup(t, true);
+  for (const clip of ["voyage-v6", "outbound", "lunar-v6"]) await file(`references/Orion-${clip}.mp4`, "film");
+  await file("renders/voyage5/reels/surface.mp4", "clip");
+  await file("renders/voyage5/reels/pass.mp4", "old");
+  await file("renders/voyage6/pass.mp4", "new");
+  await file("renders/voyage6/pass.blend", "scene");
+  await file("film/outbound/cuts.json", [
+    ["launch", 5, "Separation", "Beyond the Moon"], ["wing", 5, "Flanking stations"],
+    ["stone", 5, "Meteoroid", "Crossing Track"],
+  ]);
+  for (const take of ["stone", "wing", "launch"]) await file(`renders/voyage6/reels/${take}.mp4`, "clip");
+  const { shots } = (await call("facts")).structuredContent;
+  const rows = shots.filter(s => s.id.startsWith("V"));
+  assert.deepEqual(rows.map(s => s.id), ["V00", "V03", "V03A", "V03B"]);
+  assert.deepEqual(rows[0].nodes.map(n => n.label), ["Film · 6", "Outbound", "Lunar Flyby"]);
+  assert.deepEqual(rows[1].nodes.map(n => n.path), [
+    "renders/voyage6/pass.blend", "renders/voyage5/reels/surface.mp4", "renders/voyage6/pass.mp4",
+  ]);
+  assert.deepEqual(rows[2].nodes.map(n => n.label), ["launch", "wing"]);
+  assert.equal(rows[3].nodes[0].label, "stone");
+});
+
 test("Air advertises a read-only graph and loads its page with no media", async (t) => {
   const { rpc, call } = await setup(t);
   const { tools } = await rpc("tools/list");
