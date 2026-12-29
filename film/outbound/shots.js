@@ -17,35 +17,40 @@ function shoot(name,u,t,e){
   const post=[];
   const place=(ob,x,y,z)=>{ob.visible=true;ob.position.set(x,y,z)};
   const fly=(x=0,y=0,z=0)=>{place(ship,x,y,z);shadow([x+38,y,z],67);post.push(exhaust)};
-  const pair=(x,r,deploying=1)=>{
-    for(const [j,obj] of [A,B].entries()){
+  const scouts=[A,B],docks=ship.userData.docks;
+  const pair=(x,r,open=1,y=r*.35)=>{
+    scouts.forEach((obj,j)=>{
       const s=j?-1:1;
-      place(obj,x,s*r*.35,s*r);
-      deploy(obj,deploying,s*.136,0)
-    }
+      place(obj,x,s*y,s*r);
+      deploy(obj,open,s*.136*open,0)
+    })
   };
+  const rimLight=()=>{
+    bounce.intensity=3.5;sky.intensity=1.09;
+    kicker.position.copy(B.position).add(V(0,3,-2));kicker.intensity=29
+  };
+  // Explicit state also for a single frame rendered out of sequence.
+  const stowed=['escort','alone'].includes(name);
+  for(const setLock of docks)setLock(stowed?1:0);
   ship.userData.station.visible=!['shutter','turret','quiet'].includes(name);
   const laser=emitter.userData;
   switch(name){
     case 'escort':
       view([-74,29,100],[35,0,0],23,-.087);
-      fly(10-16*u);pair(8-16*u,8.48,0);planet(1196,397,59,.25-.07*u);
+      fly(10-16*u);pair(ship.position.x+berthX,berthZ,0,berthY);planet(1196,397,59,.25-.07*u);
       post.push(()=>caption('MISSION DAY 01     /     OUTBOUND','Beyond the Moon',u));
       break;
     case 'unlock':
-      view([-4.4,3.8,11.3],[-1.02,2.95,8.53],24,.12);
-      fly();shadow([0,3,8.5],4);
-      place(A,-1.34-.79*smooth(u,.51,1)**2,2.95,8.5);deploy(A,0,0,0);
-      place(emitter,-1.31,2.95,8.5);emitter.scale.setScalar(.43);
-      laser.frame.rotation.z=-1.52;
-      laser.scope.rotation.y=0;
-      laser.iris.children.forEach(b=>b.children[0].position.y=.78*smooth(u,.06,.47));
+      view([1.61,4.41,12.85],[3.34,1.85,8.99],34,.08);
+      fly();shadow([3.5,2,8.5],4);
+      for(const setLock of docks)setLock(1-smooth(u,.06,.47));
+      pair(berthX,berthZ+1.4*smooth(u,.51,1),0,berthY);
       post.push(()=>camera('BOW  /  03',t,'SCOUT 01    /    '+(u<.51?'STANDBY':'RELEASED')));
       break;
     case 'launch':
-      view([-32,6,29],[-4,0,0],28,-.11);
-      fly();pair(-2.13-12*u*u,8.48+4*e,0);shadow([0,0,0],24);
-      break;
+      view([-5-24*e,35-21*e,1+27*e],[-4*e,0,0],32,-.11);
+      fly();pair(berthX-17.68*smooth(u,.25,1),lerp(berthZ+1.4,12.48,smooth(u,0,.49)),0,lerp(berthY,4.37,e));
+      shadow([0,0,0],24);rimLight();break;
     case 'extend':
       view([-3.8,1.24,5.66],[0,0,0],44,.092);
       place(A,0,0,0);deploy(A,smooth(u,.08,.82),.19*smooth(u,.6,1),.065);
@@ -139,25 +144,47 @@ function shoot(name,u,t,e){
       laser.frame.rotation.z=.08-.34*e;laser.scope.rotation.y=.086+.6*e;
       laser.iris.children.forEach(b=>b.children[0].position.y=.768*(1-smooth(u,0,.65)));
       post.push(()=>camera('BOW   /   01',t,'M–17    /    CLEAR'));break;
-    case 'turn':
-      view([-15,2.1,19],[-7,1.6,10],30,.067);
-      fly(-27*u*u);place(A,-8+3*u,2.13,11.84);A.rotation.y=-.13-1.51*e;deploy(A,1,.23+.43*e,.19);
-      shadow([-7,2,11],11);break;
-    case 'astern':
-      view([149,12,-30],[69,0,0],31,.1);
-      fly(-17-18*u-86*u*u);
-      place(A,88+30*u,-2.36,-29+3*u);
-      place(B,86+32*u,6,-5-4*u);
-      deploy(A,1,.1,.2);deploy(B,1,-.28,.2);
-      A.rotation.y=-1.67;B.rotation.y=1.67;
-      post.push(()=>camera('EXTERNAL   /   AFT',t,'SCOUTS   /   RELEASED'));break;
+    case 'recall':
+      view([4,34,0],[-3.4+3.1*e,0,0],31);
+      fly();shadow([1,0,0],18);
+      pair(lerp(-8,berthX,smooth(u,0,.83)),lerp(11.84,berthZ+1.4,smooth(u,.75,1)),
+           1-smooth(u,.12,.84),lerp(4.14,berthY,smooth(u,0,.72)));
+      rimLight();
+      post.push(()=>camera('ORION   /   BOW',t,'SCOUTS   /   RETURN TO SHIP'));break;
+    case 'dock':{
+      place(ship,0,0,0);
+      // Synchronized port and starboard cameras. Set both poses before either exposure.
+      const locks=scouts.map((obj,j)=>{
+        const side=j?-1:1,clock=t-.66*j;
+        const gap=1.4*(1-smooth(clock,0,2.52)),lock=smooth(clock,2.55,3.32);
+        place(obj,berthX,side*berthY,side*(berthZ+gap));deploy(obj,0,0,0);
+        docks[j](lock);
+        return lock
+      });
+      for(const [j,lock] of locks.entries()){
+        const side=j?-1:1,mid=360+720*j;
+        view([2.92,side*berthY+2.35,side*14.25],[3.3,side*berthY,side*8.93],33);
+        bounce.intensity=3.7;sky.intensity=.93;
+        kicker.position.set(3.1,side*berthY+1.9,side*11.74);kicker.intensity=j?18:6;
+        shadow([berthX,side*berthY,side*berthZ],4);
+        ctx.save();ctx.beginPath();ctx.rect(mid-360,0,720,600);ctx.clip();
+        ctx.translate(mid-720,0);compose();ctx.restore();
+        const status=lock===1?'LOCKED':lock>0?'CAPTURING':'APPROACH';
+        ctx.fillStyle='#06101cdc';ctx.fillRect(mid-302,483,604,61);
+        text(j?'SCOUT 02   /   STARBOARD':'SCOUT 01   /   PORT',mid-278,514,18);
+        text(status,mid+278,514,19,lock===1?ice:golden,'right')
+      }
+      path([[720,0],[720,600]],'#07111b',6);
+      camera('BOW   /   DOCKING',t,locks.every(v=>v===1)?'BOTH SECURE':'CAPTURE SEQUENCE');
+      return
+    }
     case 'earth':
       view([0,0,0],[0,0,-1],32);
       planet(720,300,192*exp(-u*3.47),.46+.76*u);
       post.push(()=>camera('ORION   /   AFT 01',t,'EARTH   /   TIME LAPSE'));break;
     case 'alone':
       view([-57,23,112],[48,0,0],26,-.085);
-      fly(-23*u);sun.position.copy(sun.target.position).add(V(68,17,53));sun.intensity=1.89;sky.intensity=.23;
+      fly(-23*u);pair(ship.position.x+berthX,berthZ,0,berthY);sun.position.copy(sun.target.position).add(V(68,17,53));sun.intensity=1.89;sky.intensity=.23;
       post.push(()=>{glitter(1210,390,64,.91);caption('MISSION DAY 72     /     BEYOND THE HELIOPAUSE','Interstellar space',u)});break;
     default:throw Error(name)
   }

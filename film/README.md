@@ -2,7 +2,7 @@
 
 [Watch cut 6](../references/Orion-voyage-v6.mp4) · [Outbound](../references/Orion-outbound.mp4) · [Lunar flyby](../references/Orion-lunar-v6.mp4) · [Shot board](../renders/voyage6/boards.jpg) · [Edit archive](../renders/voyage6/Orion-edit-v6.zip) · [Rebuild and 30-minute plan](outbound/README.md)
 
-Cut 6 runs 4 min 22 s. At 00:29.7 the lunar telescope catches a glint off the hull. At 00:35.3 two scouts leave their cradles. The ship tracks and deflects a meteoroid, leaves the scouts behind and crosses the heliopause. Open **Orion · 3D → V00** in Orion Player for the three cuts. V03 and V03A–D contain the lunar and outbound takes.
+Cut 6 runs 4 min 22 s. At 00:29.7 the lunar telescope catches a glint off the hull. At 00:35.3 two scouts leave their cradles. After Orion deflects a meteoroid, both scouts return behind the bow shield at 02:07.3. The ship crosses the heliopause with the pair secured for reuse on final approach. Open **Orion · 3D → V00** in Orion Player for the three cuts. V03 and V03A–D contain the lunar and outbound takes.
 
 ## Previous cut
 

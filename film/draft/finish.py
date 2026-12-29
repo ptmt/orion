@@ -133,13 +133,13 @@ def caption(path, note, fps):
                 "4c": "АРХИВ   /   СОПРОВОЖДЕНИЕ",
                 "4d": "СВОДКА ОБЕИХ КАМЕР",
                 "4e": "АРХИВ   /   ОТЛЁТ",
-                "4f": "ПУТЕВОЙ ЖУРНАЛ",
+                "4f": "FLIGHT LOG",
             }[shot]
         )
         if shot == "4d":
             tag("СБЛИЖЕНИЕ" if t < 4 else "ПРОХОД СВОБОДЕН", True)
         if shot == "4f":
-            tag(f"СУТКИ {round(36*min(1,t/11)):02}", True)
+            tag(f"DAY {round(36*min(1,t/11)):02}", True)
     elif shot in ("4a", "4g"):
         tag("D4   /   СЕЙЧАС")
     for label, x, y in note["labels"]:

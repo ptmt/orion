@@ -1,6 +1,7 @@
-"""Decode the three deliverables, compare their edits and publish contact sheets."""
+"""Decode the deliverables, compare their edits and publish contact sheets."""
 
 from conform import CUT, NEW, FILM, CLIP, MOON, MARKS, OUT, STATION, LAST, FIRST, OLD, PLAN, REELS, edit
+from conform import DOCK, RECALL, SECURE
 import json, subprocess as sp, zipfile
 from PIL import Image, ImageChops, ImageStat, ImageDraw
 
@@ -71,6 +72,7 @@ def proof(file, cut, labels, dest, columns):
             "crust": 17,
             "miss": 43,
             "shutter": 65,
+            "dock": 107,
             "wind": 114,
         }.get(name, (b - a) // 2)
         frames[a + offset] = (j, name, a)
@@ -113,9 +115,14 @@ def main():
         events = list(edit.timeline(cut))
         validate(path, events[-1][-1], [(a, labels[n]) for n, _, _, a, b in events if n in labels])
     validate(MOON, LAST - STATION, [])
+    validate(DOCK, SECURE - RECALL, [])
     full = list(proxy(FILM))
     assert len(full) == sum(b - a for _, a, b in CUT)
-    for path, start, n in [(MOON, STATION, LAST - STATION), (CLIP, LAST, sum(b for _, _, b in NEW))]:
+    for path, start, n in [
+        (MOON, STATION, LAST - STATION),
+        (CLIP, LAST, sum(b for _, _, b in NEW)),
+        (DOCK, LAST + RECALL, SECURE - RECALL),
+    ]:
         clip = list(proxy(path))
         assert len(clip) == n
         err = max(

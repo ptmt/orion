@@ -439,19 +439,19 @@ def s4f():
     k.stars(count=900)
     au, km = 10.0, 1.495978707e8
     planets = [  # Name, AU, days, starting angle. Alignment is illustrative.
-        ("Меркурий", 0.387, 88, 40),
-        ("Венера", 0.723, 225, 200),
-        ("Земля", 1, 365, 300),
-        ("Марс", 1.524, 687, 95),
-        ("Юпитер", 5.2, 4333, 20),
-        ("Сатурн", 9.58, 10759, 150),
-        ("Уран", 19.2, 30687, 250),
-        ("Нептун", 30.07, 60190, 60),
+        ("Mercury", 0.387, 88, 40),
+        ("Venus", 0.723, 225, 200),
+        ("Earth", 1, 365, 300),
+        ("Mars", 1.524, 687, 95),
+        ("Jupiter", 5.2, 4333, 20),
+        ("Saturn", 9.58, 10759, 150),
+        ("Uranus", 19.2, 30687, 250),
+        ("Neptune", 30.07, 60190, 60),
     ]
     ship = k.ball(k.mat((1, 0.27, 0.02), glow=5), (0, 0, 0), 1, 16)
     k.labels["ORION"] = ship  # First, so it wins when labels crowd.
-    k.labels["Солнце"] = k.ball(k.mat(0, glow=6), (0, 0, 0), 0.9)
-    light = bpy.data.lights.new("Солнце", "SUN")
+    k.labels["Sun"] = k.ball(k.mat(0, glow=6), (0, 0, 0), 0.9)
+    light = bpy.data.lights.new("Sun", "SUN")
     light.energy = 2
     k.add(bpy.data.objects.new("Fill", light))
     ring_mat = k.mat(0, glow=0.22)
@@ -473,8 +473,8 @@ def s4f():
         w = radians(angle) + tau * days / period
         ob.location = (a * au * cos(w), a * au * sin(w), 0)
 
-    place("Земля", 0)
-    origin = bodies["Земля"][0].location.copy()
+    place("Earth", 0)
+    origin = bodies["Earth"][0].location.copy()
     # Alpha Centauri A. Ecliptic J2000 direction.
     lon, lat = radians(239.5), radians(-42.6)
     heading = Vector((cos(lat) * cos(lon), cos(lat) * sin(lon), sin(lat)))
@@ -501,12 +501,12 @@ def s4f():
         eye = Vector((cos(swing), sin(swing), 0.42)).normalized() * view * au * 1.35
         k.look(aim + eye, aim)
         if t < 5:
-            return "За Луной мы отпустили обоих."
+            return "Both scouts docked behind the shield."
         if t < 9:
-            return "А ты ещё полчаса смотрел им вслед."
+            return "You said they'd be there to meet us, too."
         return ""
 
-    k.run("4f", "За орбитой Нептуна", 12, FPS, update)
+    k.run("4f", "Beyond Neptune", 12, FPS, update)
 
 
 def s4g():

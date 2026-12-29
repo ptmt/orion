@@ -73,7 +73,7 @@ def write(path, audio):
 
 
 hiss(0, end, 0.024, 64, 0.6)
-for a, b in [("unlock", "stone"), ("solve", "pulse"), ("update", "astern"), ("orbits", "alone")]:
+for a, b in [("unlock", "stone"), ("solve", "pulse"), ("update", "dock"), ("orbits", "alone")]:
     hiss(at(a) - 0.33, at(b) + 0.32, 0.014, 308, 0.44)
 for name, delay, dur, side in [
     ("unlock", 0.17, 1.28, -0.35),
@@ -83,7 +83,9 @@ for name, delay, dur, side in [
     ("turret", -0.32, 3.59, 0.18),
     ("shutter", 0.12, 1.86, 0.13),
     ("quiet", 0.07, 1.91, 0.12),
-    ("turn", 0.48, 2.86, -0.37),
+    ("recall", 0.48, 2.86, -0.37),
+    ("dock", 2.55, 0.77, -0.58),
+    ("dock", 3.21, 0.77, 0.58),
 ]:
     a = at(name, delay)
     servo(a, dur, side)
@@ -111,7 +113,7 @@ for name, delay in [("pulse", 1.1), ("plume", 0.79), ("crust", 0.55)]:
     mix(a, 0.169 * np.sin(2 * np.pi * (44 * t + 4.1 * (1 - np.exp(-21 * t)))) * np.exp(-4.3 * t))
     hiss(a, a + 1.1, 0.035, 1297, 0.087)
 hiss(at("miss", 0.74), at("miss", 2.92), 0.054, 114, 0.94)
-hiss(at("astern", 1.5), at("earth", 0.44), 0.012, 1245, 0.55)
+tone(at("dock", 4.12), 0)
 for j in range(7):
     click(at("orbits", 0.23 + 0.82 * j), 0.032)
 # Pad both ends of the standalone episode. In the feature, interpolate the

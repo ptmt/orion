@@ -89,7 +89,42 @@ async function hull(){
     tor.rotation.y=PI/2
   }
   const stationBase=station();stationBase.position.set(-1.25,6,5.7);o.add(stationBase);o.userData.station=stationBase;
+  o.userData.docks=[cradle(o,1),cradle(o,-1)];
   return o
+}
+// Ship coordinates, metres. Each scout approaches radially after clearing the rim.
+const berthX=3.55,berthY=1.85,berthZ=8.36;
+function cradle(hull,side){
+  const base=group(hull,berthX,side*berthY,side*berthZ);
+  base.scale.z=side;
+  const jaws=[],lamps=[];
+  box(base,carbon,0,0,-.87,2.38,1.66,.22,.07);
+  box(base,nickel,0,0,-.743,2.22,1.54,.06,.025);
+  box(base,black,0,0,-.702,2.07,1.39,.04);
+  for(const s of [-1,1]){
+    // Two trussed rails tied to the back of the shield.
+    box(base,carbon,.25-berthX,.62*s,-1,.16,.47,1.21,.04);
+    box(base,nickel,-1.69,.62*s,-.94,3.31,.14,.15,.025);
+    line(base,gold,[.31-berthX,.62*s,-1.49],[-.28,.62*s,-1],.07);
+    box(base,nickel,.49,.82*s,-.84,.52,.86,.24,.05);
+    box(base,black,.49,.91*s,-.71,.32,.67,.05);
+    for(const x of [-.8,.85]){
+      box(base,gold,x,.62*s,-.655,.36,.078,.05);
+      cyl(base,nickel,x,.46*s,-.65,.068,.07,'z',.068,6)
+    }
+    const jaw=group(base,.49,0,0);
+    jaws.push(jaw);
+    box(jaw,carbon,0,s*.14,-.27,.39,.23,.91,.05);
+    box(jaw,orange,0,s*.14,.16,.41,.24,.23,.036);
+    box(jaw,nickel,0,s*.04,0,.26,.08,.23,.014);
+    lamps.push(box(jaw,white,0,s*.14,.28,.25,.048,.012));
+    cyl(jaw,carbon,0,s*.27,-.18,.118,.074,'y');
+    cyl(jaw,gold,0,s*.315,-.18,.07,.028,'y',.07,6)
+  }
+  return lock=>{
+    jaws.forEach((jaw,i)=>jaw.position.y=(i?1:-1)*lerp(.96,.61,lock));
+    for(const lamp of lamps)lamp.material=lock===1?cyan:white
+  }
 }
 function optics(p,r){
   const eye=group(p);eye.scale.setScalar(r);
@@ -116,6 +151,7 @@ function scout(id){
   box(body,carbon,0,0,0,1.67,.88,1.02,.106);
   const band=id===1?orange:blue;
   for(const s of [-1,1]){
+    cyl(body,nickel,.49,.54*s,0,.103,.14,'y');
     box(body,ceramic,.05,.458*s,0,1.46,.06,.93,.018);
     box(body,band,-.455,.493*s,0,.19,.012,.91);
     box(body,ceramic,0,0,.508*s,1.45,.746,.052,.025);

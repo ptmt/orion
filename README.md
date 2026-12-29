@@ -21,4 +21,10 @@ During departure and final approach, meteoroids can approach from angles that le
 - **Autonomous scout drones** would fly ahead and to either side of Orion, track objects crossing its path and relay predicted close approaches to the ship.
 - **Optical stations** at the bow and stern would combine those reports with onboard observations. Given enough warning, pulsed lasers could deflect a larger meteoroid by vaporizing a small patch of its surface.
 
+In [the film](references/Orion-docking.mp4), both scouts return to cradles behind the bow shield. The same pair can fly again at low speed near the destination once the forward brake jets are off.
+
+**Why reuse the pair?** Carrying two pairs all the way would cost about 4.07 kg at departure per extra kilogram delivered, including propellant. This is the [flight model](tools/ship_model.py) mass ratio at 0.50c with [the selected converter](mission_design.json) and 20° brake cant, holding the rest of the ship fixed. If the first pair instead docks at a lunar station, only one pair crosses between stars in either case. The deciding costs then include the return maneuvers, station support and any difference in hardware mass.
+
+For scale, the nine-second [return in the film](film/outbound/shots.js) requires about 21 m/s of velocity change per scout if played in real time. From formation to latch closure, integrate the magnitude of the vector sum of the scout’s ship-relative acceleration and Orion’s 0.10 g acceleration toward the bow. It excludes the preceding patrol, attitude control and reserves. A full energy comparison needs scout propulsion data and a trajectory to the alternative station.
+
 Both systems are proposals. Detection range, laser power and the drones’ ability to maintain formation remain unverified. At 0.50c the mission model assumes no active interception of interstellar dust.

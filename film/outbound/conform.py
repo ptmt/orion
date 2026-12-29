@@ -17,12 +17,15 @@ OLD = ROOT / "renders/voyage5"
 FILM = ROOT / "references/Orion-voyage-v6.mp4"
 CLIP = ROOT / "references/Orion-outbound.mp4"
 MOON = ROOT / "references/Orion-lunar-v6.mp4"
+DOCK = ROOT / "references/Orion-docking.mp4"
 PLAN = json.loads((HERE / "cuts.json").read_text())
 NEW = [(q[0], 0, q[1] * 24) for q in PLAN]
 MARKS = {r[0]: r[3] for r in PLAN if len(r) > 3}
 ORIGINAL = list(edit.timeline())
 FIRST = next(a for n, _, _, a, b in ORIGINAL if n == "scope")
 LAST = next(a for n, _, _, a, b in ORIGINAL if n == "burn")
+RECALL = next(a for n, _, _, a, b in edit.timeline(NEW) if n == "recall")
+SECURE = next(b for n, _, _, a, b in edit.timeline(NEW) if n == "dock")
 STATION = next(a for n, _, _, a, b in ORIGINAL if n == "surface")
 CUT = []
 for name, lo, hi in edit.CUT:
@@ -87,6 +90,15 @@ def mux(target, files, audio, metadata, frames):
     temp.replace(target)
 
 
+def excerpt(target, files, start, end):
+    audio = CACHE / (target.stem + ".wav")
+    with wave.open(str(OUT / "mix.wav"), "rb") as f, wave.open(str(audio), "wb") as sound:
+        sound.setparams(f.getparams())
+        f.setpos(start * 2000)
+        sound.writeframes(f.readframes((end - start) * 2000))
+    mux(target, files, audio, None, end - start)
+
+
 def main():
     total = edit.lists(OUT, CUT, {**edit.CHAPTERS, **MARKS})
     count = edit.lists(EP, NEW, MARKS, "Orion | Outbound")
@@ -119,17 +131,9 @@ def main():
         )
     edit.check(flyby, 84)
     mux(FILM, [opening, scope, flyby, *chapter, ending], OUT / "mix.wav", OUT / "chapters.txt", total)
-    with wave.open(str(OUT / "mix.wav"), "rb") as f, wave.open(str(CACHE / "moon.wav"), "wb") as sound:
-        sound.setparams(f.getparams())
-        f.setpos(STATION * 2000)
-        sound.writeframes(f.readframes((LAST - STATION) * 2000))
-    mux(
-        MOON,
-        [cache_section("station", STATION, FIRST), scope, flyby],
-        CACHE / "moon.wav",
-        None,
-        LAST - STATION,
-    )
+    excerpt(MOON, [cache_section("station", STATION, FIRST), scope, flyby], STATION, LAST)
+    recovery = [file for file, (_, _, _, a, b) in zip(chapter, edit.timeline(NEW)) if RECALL <= a and b <= SECURE]
+    excerpt(DOCK, recovery, LAST + RECALL, LAST + SECURE)
 
 
 if __name__ == "__main__":
