@@ -159,6 +159,25 @@ The rising branch crosses that optimistic budget around 70.33% spare. With only 
 
 A 10-minute position match needs about +8.00%. Applying the separate [intact static audit](ship-thermal-audit.md)'s 195.01 TW jet and 0.25 ppm placeholder locally gives about 3.90 MW extra deposition, more than its 3.30 MW intact fin margin. One hour gives about 0.65 MW extra on that basis, not a post-fault pass. Do not mix that static margin with the converter-loop budget above. The existing [range and fault screen](../tools/mission.py) samples a prescribed trajectory. A coupled case needs to integrate the actual longitudinal acceleration and along-track position with the selected mass and steering conventions, then report velocity at the original target and the location of zero speed alongside heat rejection and pump margins. Do not credit above-nominal thrust until the surviving thermal, electrical and propellant limits allow it.
 
+### Six-minute coolant and panel energy screen
+
+Run `node tools/brake_handover.mjs` for a reduced-order transient. Each bank has a supply and return pipe with the prior 54.768 s nominal displacement time. The converter apportions accepted heat by available return-side capacity without exceeding a 1,500 K outlet. Heat transfer into each bank uses effectiveness `1 − exp(−UA / (ṁ cₚ))`. One lumped panel per bank radiates as `kT⁴`. Choose `UA` and `k` so that 1,500 K supply, 1,300 K return and 1,250 K panel balance at 39.83 MW and nominal flow. This is a calibration by construction, not a measured fin or exchanger. The spare panel starts at a trial 1,000 K; its liquid starts independently at the temperatures below. Use 6 MJ/K panel heat capacity, with 2 and 12 MJ/K sensitivities. Pipe-wall capacity, external heating, preheat energy supply and switch losses remain unpriced.
+
+The intact transfer ramps to half flow in 10 s, then completes the ramp either at 114.54 s or after the 224.07 s nominal marker time. These schedules are imposed, not triggered by a simulated sensor. The abrupt case removes the entire old bank at time zero and **grants instantaneous full nominal spare circulation**. The latter is an intentionally favorable hydraulic boundary, not the prior one-path failure case or a pump-power pass.
+
+| Case, initial spare supply / return | Peak unaccepted converter heat | Unaccepted over 360 s | Net radiation at 300 s |
+| --- | ---: | ---: | ---: |
+| Intact staged, 1,300 / 1,300 K | 0 MW | 0 GJ | 40.59 MW |
+| Intact staged, 1,400 / 1,300 K | 0 MW | 0 GJ | 41.41 MW |
+| Intact longer hold, 1,400 / 1,300 K | 0 MW | 0 GJ | 42.59 MW |
+| Abrupt loss, 1,400 / 1,300 K | 0 MW | 0 GJ | 36.73 MW |
+| Abrupt loss, 1,400 / 1,400 K | 19.92 MW | ≈0.99 GJ | 36.81 MW |
+| Same warm return, with an imposed 10 MW heat reduction | 9.92 MW | ≈0.48 GJ | 31.42 MW |
+
+Radiation can briefly exceed converter input because the intact case also discharges thermal inventory, including from the old still-warm fin. Conversely, in the abrupt cold-return case zero converter deficit does not mean full rejection: the modeled surviving pipe fluid and panel end 1.91 GJ above their initial state. For the abrupt case with 1,300 K initial return and the trial reduced heat input, varying panel capacity from 2 to 12 MJ/K changes radiation at 300 s from 32.32 to 29.69 MW. Neither initial return temperature nor panel capacity is established for Orion. The sign of the spare's performance is sensitive to which inventory is credited at the start, not just how warm the supply starts.
+
+Each run checks energy closure across converter input, unaccepted heat, circulation inventory and emitted energy. Refining from 64 to 128 cells per leg and from 0.1 to 0.05 s changed integrated rejection or unaccepted heat by less than 0.04 GJ in these cases. No converter buffer is credited. The next gate is to constrain the initial return and panel conditions and couple feasible pump flow to the fault; only then compare an explicitly finite buffer against a reduced-thrust trajectory at the fixed target. No geometry change or safe braking result follows from this screen.
+
 ## Radiator glow and the SpaceX comparison
 
 ![Fin temperatures, visible glow and comparison with published SpaceX AI1 power](evidence/mission/thermal-glow.svg)
