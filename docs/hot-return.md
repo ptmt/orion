@@ -178,6 +178,31 @@ Radiation can briefly exceed converter input because the intact case also discha
 
 Each run checks energy closure across converter input, unaccepted heat, circulation inventory and emitted energy. Refining from 64 to 128 cells per leg and from 0.1 to 0.05 s changed integrated rejection or unaccepted heat by less than 0.04 GJ in these cases. No converter buffer is credited. The next gate is to constrain the initial return and panel conditions and couple feasible pump flow to the fault; only then compare an explicitly finite buffer against a reduced-thrust trajectory at the fixed target. No geometry change or safe braking result follows from this screen.
 
+
+### Reserve startup under an electrical cap
+
+Extend the preceding six-minute screen without changing the coolant inventory, panel parameters or nominal flight. Remove the old bank at time zero and **assume both paths of the spare pair remain available**. Grant a linear startup from zero flow to the allowed flow in 10 s; compare instantaneous and 30 s startups. There is no model of the switch or pump acceleration. With the earlier 5 kPa interface trial and the cubic fixed-efficiency proxy, cap the spare flow fraction at `min(1, (P_available / 6.0934 kW)^(1/3))`. The routine emergency budget (5.327 kW) allows 95.62% of nominal flow, about 45.34 kg/s; the 8.36 kW load-shed budget allows nominal flow with 2.27 kW left for unpriced loads. Neither result proves the real pump can supply that flow. No over-nominal flow is credited. Advance each pipe cell using the integrated actual flow, including the startup ramp, rather than a fixed parcel-arrival time.
+
+All cases below start the spare supply at 1,400 K and its panel at 1,000 K with the trial 6 MJ/K capacity. The 10 MW reduction is imposed from the fault instant, not derived from thrust or demonstrated converter behavior.
+
+| Spare startup / budget | Initial return | Imposed reduction | Unaccepted heat over 360 s | Net radiation at 300 s |
+| --- | ---: | ---: | ---: | ---: |
+| Instantaneous / routine | 1,300 K | 0 MW | 0.08 GJ | 36.05 MW |
+| 10 s / routine | 1,300 K | 0 MW | 0.28 GJ | 35.74 MW |
+| 30 s / routine | 1,300 K | 0 MW | 0.68 GJ | 35.17 MW |
+| 10 s / routine | 1,300 K | 10 MW | 0.12 GJ | 30.15 MW |
+| 10 s / routine | 1,400 K | 0 MW | 1.28 GJ | 35.87 MW |
+| 10 s / routine | 1,400 K | 10 MW | 0.69 GJ | 30.57 MW |
+| 10 s / load-shed | 1,300 K | 0 MW | 0.20 GJ | 36.38 MW |
+| 10 s / load-shed | 1,400 K | 0 MW | 1.18 GJ | 36.47 MW |
+| 10 s / load-shed, imposed 80% flow limit | 1,300 K | 0 MW | 0.78 GJ | 36.15 MW |
+
+The peak deficit at the beginning of a zero-flow startup approaches the whole imposed load (39.83 MW, or 29.83 MW in the reduced-load cases). The energy column is the cumulative heat not accepted by the converter loop, not an available buffer capacity or stored energy in the flowing coolant. An independent sink covering the entire deficit without discharge would need at least that much usable energy capacity and the corresponding instantaneous acceptance rate. With nominal spare flow, a 10 s cold-return ramp alone produces the triangular deficit `39.83 MW × 5 s ≈ 0.20 GJ`, even before a warm return can reach the converter. A faster restoration of electrical power cannot remove the deficit during a zero-flow interval. Pump electricity is counted separately (about 1.88 MJ routine or 2.15 MJ load-shed during 360 s); its heat destination is not included in the hot-loop energy balance.
+
+These are results from `node tools/brake_handover.mjs`, using 128 cells per leg and 0.05 s steps; the 64-cell / 0.1 s comparison stays within 0.05 GJ of the reported totals. An additional 256-cell / 0.025 s check of the no-reduction routine cold/warm return and load-shed warm return changes the integrated unaccepted heat by up to 0.032 GJ, so the values are approximate. All checked energy balances close to within 0.002 J numerically. That verifies bookkeeping, not the physical assumptions.
+
+**Next integration gate:** a finite independently available heat sink, an allowable converter temperature excursion, or an explicitly imposed interruption of the fictional heat input. Do not equate any of these coolant fractions with available longitudinal acceleration. The loss of only one surviving path, real pump curves, electrical transients, standby conditioning and thermal capacity remain separate unknowns. No hull, coolant material, hardware, fin geometry or braking profile is selected by this result.
+
 ## Radiator glow and the SpaceX comparison
 
 ![Fin temperatures, visible glow and comparison with published SpaceX AI1 power](evidence/mission/thermal-glow.svg)
