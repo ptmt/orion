@@ -1,10 +1,13 @@
 // Reduced-order Orion brake-loop screen. Run: node tools/brake_handover.mjs
 const flow = 47.42, cp = 4200, tau = 54.768;
+const pairPumpKW = 6.0934; // trial cubic source-side demand at nominal pair flow
+const routineKW = 5.327, rescueKW = 8.36;
+const pairFlowCap = budget => Math.min(1, Math.cbrt(budget / pairPumpKW));
 const H = flow * cp, duty = H * 200, ceiling = 1500;
 const UA = H * Math.log(5), k = duty / 1250 ** 4;
 const firstFront = 10 + 2 * (tau - 2.5);
 const roundTrip = 10 + 2 * (2 * tau - 2.5);
-function run({scenario, preheat, finC, returnStart = 1300, shed = 0, N = 64, dt = 0.1}) {
+function run({scenario, preheat, finC, returnStart = 1300, shed = 0, pumpBudgetKW = Infinity, startup = 0, trialFlowCap = 1, N = 64, dt = 0.1}) {
   const cellC = H * tau / N;
   const bank = (s, r, panel) => ({
     s: Array(N).fill(s), r: Array(N).fill(r), panel,
@@ -18,7 +21,7 @@ function run({scenario, preheat, finC, returnStart = 1300, shed = 0, N = 64, dt 
     [...b.s, ...b.r].reduce((sum, T) => sum + T - 1300, 0), 0);
   const start = inventory();
   const load = duty - shed;
-  let rejected = 0, unmet = 0, peak = 0, at = null;
+  let rejected = 0, unmet = 0, peak = 0, at = null, pumpKJ = 0, peakPumpKW = 0, flowSeconds = 0;
   const duration = 360; // onboard seconds
   if (N * dt > tau) throw Error("unstable pipe step");
   const advect = (p, entry, f) => {
@@ -30,7 +33,16 @@ function run({scenario, preheat, finC, returnStart = 1300, shed = 0, N = 64, dt 
     const finalRamp = scenario === "hold" ? roundTrip : firstFront;
     const spare = scenario === "loss" ? 1 :
       0.5 * Math.min(t / 10, 1) + 0.5 * Math.min(Math.max(0, t - finalRamp) / 10, 1);
-    const fractions = banks.length === 1 ? [1] : [1 - spare, spare];
+    // For abrupt loss, grant a healthy spare pair but cap its aggregate flow.
+    // The startup ramp and power budget are imposed sensitivities, not a pump curve.
+    const lossFlow = Math.min(pairFlowCap(pumpBudgetKW), trialFlowCap) *
+      (startup ? Math.min(t / startup, 1) : 1);
+    const fractions = banks.length === 1 ? [lossFlow] : [1 - spare, spare];
+    const pumpKW = pairPumpKW * fractions.reduce((sum, f) => sum + f ** 3, 0);
+    if (scenario === "loss" && pumpKW > pumpBudgetKW + 1e-8) throw Error("power cap exceeded");
+    pumpKJ += dt * pumpKW;
+    peakPumpKW = Math.max(peakPumpKW, pumpKW);
+    flowSeconds += dt * fractions.reduce((sum, f) => sum + f, 0);
     const capacity = banks.map((b, i) => H * fractions[i] * Math.max(0, ceiling - b.r[N-1]));
     const total = capacity.reduce((a, b) => a + b, 0);
     const accepted = Math.min(load, total);
@@ -57,7 +69,8 @@ function run({scenario, preheat, finC, returnStart = 1300, shed = 0, N = 64, dt 
   const stored = inventory() - start;
   const imbalance = load*duration - rejected - unmet - stored;
   if (Math.abs(imbalance) > 10) throw Error("energy accounting failed");
-  return {scenario, preheat, returnStart, finC, shed, peakMW:peak/1e6, unmetGJ:unmet/1e9,
+  return {scenario, preheat, returnStart, finC, shed, pumpBudgetKW, startup, trialFlowCap,
+    peakPumpKW, pumpKJ, flowSeconds, peakMW:peak/1e6, unmetGJ:unmet/1e9,
     radiatedGJ:rejected/1e9, storedGJ:stored/1e9, at, imbalanceJ:imbalance};
 }
 const cases = [
@@ -70,6 +83,14 @@ const cases = [
   {scenario:"loss", preheat:1400, finC:12e6, shed:10e6},
   {scenario:"loss", preheat:1400, returnStart:1400, finC:6e6},
   {scenario:"loss", preheat:1400, returnStart:1400, finC:6e6, shed:10e6},
+  // Abrupt loss of old pair, both paths of spare pair assumed healthy.
+  ...[routineKW, rescueKW].flatMap(pumpBudgetKW =>
+    [1300, 1400].flatMap(returnStart =>
+      [0, 10e6].map(shed => ({scenario:"loss", preheat:1400, finC:6e6,
+        returnStart, shed, pumpBudgetKW, startup:10})))),
+  {scenario:"loss", preheat:1400, finC:6e6, returnStart:1300, pumpBudgetKW:routineKW, startup:0},
+  {scenario:"loss", preheat:1400, finC:6e6, returnStart:1300, pumpBudgetKW:routineKW, startup:30},
+  {scenario:"loss", preheat:1400, finC:6e6, returnStart:1300, pumpBudgetKW:rescueKW, startup:10, trialFlowCap:0.8},
 ];
 for (const opts of cases) {
   const a = run(opts), b = run({...opts, N:128, dt:0.05});
