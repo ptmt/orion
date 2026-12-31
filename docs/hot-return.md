@@ -203,6 +203,28 @@ These are results from `node tools/brake_handover.mjs`, using 128 cells per leg 
 
 **Next integration gate:** a finite independently available heat sink, an allowable converter temperature excursion, or an explicitly imposed interruption of the fictional heat input. Do not equate any of these coolant fractions with available longitudinal acceleration. The loss of only one surviving path, real pump curves, electrical transients, standby conditioning and thermal capacity remain separate unknowns. No hull, coolant material, hardware, fin geometry or braking profile is selected by this result.
 
+
+### A thermal buffer must recover, not merely survive startup
+
+Extend the preceding trial to 1,800 onboard seconds with a purely abstract extra heat inventory. Assume the store starts empty, is independently available after loss, and has separately imposed usable energy, maximum acceptance rate and maximum discharge rate. At each step, the store can accept only the remaining heat that the converter loop cannot accept, up to both its rate and its remaining capacity. It can discharge only into spare **converter-loop acceptance capacity** after the current heat input is carried. That energy travels through the same pipe and panel model before being emitted; dispensing heat into a loop is not immediate radiation. No separate radiator, instantaneous reset, real heat storage material, hardware mass, or source temperature response is credited. This mathematical trial is not a storage design.
+
+Keep the preceding 10 s startup and full imposed 39.83 MW heat input, 1,400 K spare supply and 1,000 K initial panel, with both spare paths available. Compare two illustrative capacity brackets: 0.35 GJ with the cooler initial return and 1.40 GJ with the warmer initial return. Both are given a hypothetical 40 MW charge limit and 5 MW discharge limit unless noted. They have not been derived from a component.
+
+| Initial return / electrical case | Trial store | Store at 360 s | Store at 1,800 s | Heat still unaccepted over 1,800 s |
+| --- | ---: | ---: | ---: | ---: |
+| 1,300 K / routine | 0.35 GJ | 0.00 GJ | 0.35 GJ | 0.14 GJ |
+| 1,400 K / routine | 1.40 GJ | 0.32 GJ | 1.00 GJ | 0.00 GJ |
+| 1,300 K / load-shed | 0.35 GJ | 0.00 GJ | 0.00 GJ | 0.00 GJ |
+| 1,400 K / load-shed | 1.40 GJ | 0.09 GJ | 0.08 GJ | 0.00 GJ |
+| 1,300 K / routine, 20 MW acceptance limit | 0.35 GJ | 0.00 GJ | 0.35 GJ | 0.19 GJ |
+| 1,400 K / routine, no discharge | 1.40 GJ | 1.28 GJ | 1.40 GJ | 0.35 GJ |
+
+The cold routine case is a particularly important counterexample: by six minutes the store has emptied and no residual heat has been lost from the balance, which looks favorable. By 30 minutes it is full again and a further 0.14 GJ cannot enter either the loop or the store. Reducing the acceptance-rate limit to 20 MW additionally leaves 0.052 GJ unaccepted during early startup, even though room remains in the store. The warm load-shed case accepts all imposed heat over the half hour but has not reset its store. These are not repeated-fault passes.
+
+An independent equilibrium calculation explains the slow return of the deficit. In the existing lumped fin calibration, at the outlet ceiling, let `h = f × ṁ_nominal × cp` and `e = 1 − exp(−UA/h)`. Solve `h e (1500 K − T_panel) = k T_panel⁴`. At routine 95.618% nominal flow, the calculated equilibrium rejection at the ceiling is **39.35 MW**, approximately **0.48 MW below** the imposed 39.83 MW. A finite store cannot close that sustained imbalance; in the model it eventually fills again. At nominal flow the calibration gives 39.83 MW exactly, leaving no sustained surplus for resetting a nonempty store. The surviving system needs an independently demonstrated heat-input reduction, additional rejection/transfer capacity, or another heat destination before a buffer can be credited as a renewable reserve. The 0.48 MW is a property of the trial panel/UA calibration and pump proxy, not a measured shortfall or a selected hardware requirement.
+
+Reproduce with `node tools/brake_handover.mjs`: the long-horizon runs use the same 128-cell, 0.05 s grid, with 64-cell / 0.1 s controls. Integrated radiation, unaccepted heat and final store energy differ by less than 0.05 GJ; numerical energy closure including both moving thermal inventory and abstract store is within 0.06 J. The equilibrium equation is a separate calculation, not based on interpreting a transient plot. The next comparison must separate a real recovery margin from an added reservoir and establish what can be assumed about heat input; do not map the heat deficit to a thrust fraction or select new geometry based on these limits alone.
+
 ## Radiator glow and the SpaceX comparison
 
 ![Fin temperatures, visible glow and comparison with published SpaceX AI1 power](evidence/mission/thermal-glow.svg)
