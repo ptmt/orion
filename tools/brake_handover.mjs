@@ -7,7 +7,7 @@ const H = flow * cp, duty = H * 200, ceiling = 1500;
 const UA = H * Math.log(5), k = duty / 1250 ** 4;
 const firstFront = 10 + 2 * (tau - 2.5);
 const roundTrip = 10 + 2 * (2 * tau - 2.5);
-function run({scenario, preheat, finC, returnStart = 1300, shed = 0, pumpBudgetKW = Infinity, startup = 0, trialFlowCap = 1, N = 64, dt = 0.1}) {
+function run({scenario, preheat, finC, returnStart = 1300, shed = 0, pumpBudgetKW = Infinity, startup = 0, trialFlowCap = 1, bufferGJ = 0, chargeMW = 0, dischargeMW = 0, duration = 360, N = 64, dt = 0.1}) {
   const cellC = H * tau / N;
   const bank = (s, r, panel) => ({
     s: Array(N).fill(s), r: Array(N).fill(r), panel,
@@ -22,7 +22,10 @@ function run({scenario, preheat, finC, returnStart = 1300, shed = 0, pumpBudgetK
   const start = inventory();
   const load = duty - shed;
   let rejected = 0, unmet = 0, peak = 0, at = null, pumpKJ = 0, peakPumpKW = 0, flowSeconds = 0;
-  const duration = 360; // onboard seconds
+  // Abstract initially empty, isolated heat store. No hardware/material is assumed.
+  let bufferJ = 0, maxBufferJ = 0, collectedJ = 0, releasedJ = 0, peakChargeMW = 0, lastUnmet = 0;
+  let at60 = null, at360 = null;
+  const bufferLimit = bufferGJ * 1e9;
   if (N * dt > tau) throw Error("unstable pipe step");
   const advect = (p, entry, f) => {
     const factor = f * dt * N / tau;
@@ -45,10 +48,23 @@ function run({scenario, preheat, finC, returnStart = 1300, shed = 0, pumpBudgetK
     flowSeconds += dt * fractions.reduce((sum, f) => sum + f, 0);
     const capacity = banks.map((b, i) => H * fractions[i] * Math.max(0, ceiling - b.r[N-1]));
     const total = capacity.reduce((a, b) => a + b, 0);
-    const accepted = Math.min(load, total);
-    const residual = load - accepted;
-    unmet += dt * residual;
-    peak = Math.max(peak, residual);
+    const direct = Math.min(load, total);
+    const residual = load - direct;
+    const charge = Math.min(residual, chargeMW * 1e6, Math.max(0, bufferLimit-bufferJ)/dt);
+    const release = Math.min(Math.max(0,total-direct), dischargeMW * 1e6, bufferJ/dt);
+    if (charge > 0 && release > 0) throw Error("simultaneous charge and discharge");
+    bufferJ += dt * (charge-release);
+    if (bufferJ < -0.01 || bufferJ > bufferLimit + 0.01) throw Error("buffer bound exceeded");
+    collectedJ += dt*charge;
+    releasedJ += dt*release;
+    maxBufferJ = Math.max(maxBufferJ, bufferJ);
+    peakChargeMW = Math.max(peakChargeMW, charge/1e6);
+    const accepted = direct + release;
+    lastUnmet = residual - charge;
+    unmet += dt * lastUnmet;
+    peak = Math.max(peak, lastUnmet);
+    if (t <= 60 && t + dt > 60) at60 = {bufferGJ:bufferJ/1e9, unmetGJ:unmet/1e9};
+    if (t <= 360 && t + dt > 360) at360 = {bufferGJ:bufferJ/1e9, unmetGJ:unmet/1e9};
     let net = 0;
     for (const [i, b] of banks.entries()) {
       const f = fractions[i], h = H * f, out = b.s[N-1], ret = b.r[N-1];
@@ -67,9 +83,11 @@ function run({scenario, preheat, finC, returnStart = 1300, shed = 0, pumpBudgetK
       at = {netMW: net/1e6, spareReturnK: banks.at(-1).r[N-1]};
   }
   const stored = inventory() - start;
-  const imbalance = load*duration - rejected - unmet - stored;
+  const imbalance = load*duration - rejected - unmet - stored - bufferJ;
   if (Math.abs(imbalance) > 10) throw Error("energy accounting failed");
   return {scenario, preheat, returnStart, finC, shed, pumpBudgetKW, startup, trialFlowCap,
+    bufferGJ, chargeMW, dischargeMW, duration, maxBufferGJ:maxBufferJ/1e9, endBufferGJ:bufferJ/1e9,
+    collectedGJ:collectedJ/1e9, releasedGJ:releasedJ/1e9, peakChargeMW, lastUnmetMW:lastUnmet/1e6, at60, at360,
     peakPumpKW, pumpKJ, flowSeconds, peakMW:peak/1e6, unmetGJ:unmet/1e9,
     radiatedGJ:rejected/1e9, storedGJ:stored/1e9, at, imbalanceJ:imbalance};
 }
@@ -98,4 +116,30 @@ for (const opts of cases) {
       Math.abs(b.radiatedGJ - a.radiatedGJ) > 0.05) throw Error("pipe refinement changed result");
   console.log(JSON.stringify({...b, coarseUnmetDeltaGJ:b.unmetGJ-a.unmetGJ,
     coarseRadiatedDeltaGJ:b.radiatedGJ-a.radiatedGJ}));
+}
+
+ // Long-horizon check: initial standby temperature is a trial input, not a conditioning system.
+function equilibrium(f) {
+  const h = H*f, e = -Math.expm1(-UA/h);
+  let lo=0, hi=ceiling;
+  for(let i=0;i<80;i++) {
+    const T=(lo+hi)/2;
+    if(h*e*(ceiling-T)>k*T**4) lo=T; else hi=T;
+  }
+  const T=(lo+hi)/2, q=k*T**4;
+  return {fraction:f,panelK:T,heatMW:q/1e6,deficitMW:(duty-q)/1e6};
+}
+console.log(JSON.stringify({equilibrium:[equilibrium(pairFlowCap(routineKW)),equilibrium(1)]}));
+const finiteCases = [
+  [1300,routineKW,0.35,40,5], [1400,routineKW,1.4,40,5],
+  [1300,rescueKW,0.35,40,5], [1400,rescueKW,1.4,40,5],
+  [1300,routineKW,0.35,20,5], [1400,routineKW,1.4,40,0],
+];
+for (const [returnStart,pumpBudgetKW,bufferGJ,chargeMW,dischargeMW] of finiteCases) {
+  const opts={scenario:"loss",preheat:1400,finC:6e6,returnStart,pumpBudgetKW,
+    startup:10,bufferGJ,chargeMW,dischargeMW,duration:1800};
+  const a=run({...opts,N:64,dt:0.1}), b=run({...opts,N:128,dt:0.05});
+  const differences=[b.unmetGJ-a.unmetGJ,b.endBufferGJ-a.endBufferGJ,b.radiatedGJ-a.radiatedGJ];
+  if(differences.some(d=>Math.abs(d)>0.05)) throw Error("buffer refinement changed result");
+  console.log(JSON.stringify({...b,coarseDeltasGJ:differences}));
 }
