@@ -7,7 +7,7 @@ const H = flow * cp, duty = H * 200, ceiling = 1500;
 const UA = H * Math.log(5), k = duty / 1250 ** 4;
 const firstFront = 10 + 2 * (tau - 2.5);
 const roundTrip = 10 + 2 * (2 * tau - 2.5);
-function run({scenario, preheat, finC, returnStart = 1300, shed = 0, pumpBudgetKW = Infinity, startup = 0, trialFlowCap = 1, bufferGJ = 0, chargeMW = 0, dischargeMW = 0, duration = 360, N = 64, dt = 0.1}) {
+function run({scenario, preheat, finC, returnStart = 1300, shed = 0, pumpBudgetKW = Infinity, startup = 0, trialFlowCap = 1, bufferGJ = 0, chargeMW = 0, dischargeMW = 0, extraRejectMW = 0, duration = 360, N = 64, dt = 0.1}) {
   const cellC = H * tau / N;
   const bank = (s, r, panel) => ({
     s: Array(N).fill(s), r: Array(N).fill(r), panel,
@@ -24,7 +24,7 @@ function run({scenario, preheat, finC, returnStart = 1300, shed = 0, pumpBudgetK
   let rejected = 0, unmet = 0, peak = 0, at = null, pumpKJ = 0, peakPumpKW = 0, flowSeconds = 0;
   // Abstract initially empty, isolated heat store. No hardware/material is assumed.
   let bufferJ = 0, maxBufferJ = 0, collectedJ = 0, releasedJ = 0, peakChargeMW = 0, lastUnmet = 0;
-  let at60 = null, at360 = null;
+  let at60 = null, at360 = null, independentRejectedJ = 0, lastOccupied = 0;
   const bufferLimit = bufferGJ * 1e9;
   if (N * dt > tau) throw Error("unstable pipe step");
   const advect = (p, entry, f) => {
@@ -54,6 +54,12 @@ function run({scenario, preheat, finC, returnStart = 1300, shed = 0, pumpBudgetK
     const release = Math.min(Math.max(0,total-direct), dischargeMW * 1e6, bufferJ/dt);
     if (charge > 0 && release > 0) throw Error("simultaneous charge and discharge");
     bufferJ += dt * (charge-release);
+    // Optional independent heat destination, an imposed accounting limit only.
+    // It may empty stored heat concurrently with charge, but cannot reject energy not in this store.
+    const extraReject = Math.min(extraRejectMW*1e6, Math.max(0, bufferJ)/dt);
+    bufferJ -= extraReject*dt;
+    independentRejectedJ += extraReject*dt;
+    if (bufferJ > 1e7) lastOccupied = (j+1)*dt;
     if (bufferJ < -0.01 || bufferJ > bufferLimit + 0.01) throw Error("buffer bound exceeded");
     collectedJ += dt*charge;
     releasedJ += dt*release;
@@ -83,10 +89,10 @@ function run({scenario, preheat, finC, returnStart = 1300, shed = 0, pumpBudgetK
       at = {netMW: net/1e6, spareReturnK: banks.at(-1).r[N-1]};
   }
   const stored = inventory() - start;
-  const imbalance = load*duration - rejected - unmet - stored - bufferJ;
+  const imbalance = load*duration - rejected - unmet - stored - bufferJ - independentRejectedJ;
   if (Math.abs(imbalance) > 10) throw Error("energy accounting failed");
   return {scenario, preheat, returnStart, finC, shed, pumpBudgetKW, startup, trialFlowCap,
-    bufferGJ, chargeMW, dischargeMW, duration, maxBufferGJ:maxBufferJ/1e9, endBufferGJ:bufferJ/1e9,
+    bufferGJ, chargeMW, dischargeMW, extraRejectMW, independentRejectedGJ:independentRejectedJ/1e9, lastOccupied, duration, maxBufferGJ:maxBufferJ/1e9, endBufferGJ:bufferJ/1e9,
     collectedGJ:collectedJ/1e9, releasedGJ:releasedJ/1e9, peakChargeMW, lastUnmetMW:lastUnmet/1e6, at60, at360,
     peakPumpKW, pumpKJ, flowSeconds, peakMW:peak/1e6, unmetGJ:unmet/1e9,
     radiatedGJ:rejected/1e9, storedGJ:stored/1e9, at, imbalanceJ:imbalance};
@@ -141,5 +147,19 @@ for (const [returnStart,pumpBudgetKW,bufferGJ,chargeMW,dischargeMW] of finiteCas
   const a=run({...opts,N:64,dt:0.1}), b=run({...opts,N:128,dt:0.05});
   const differences=[b.unmetGJ-a.unmetGJ,b.endBufferGJ-a.endBufferGJ,b.radiatedGJ-a.radiatedGJ];
   if(differences.some(d=>Math.abs(d)>0.05)) throw Error("buffer refinement changed result");
+  console.log(JSON.stringify({...b,coarseDeltasGJ:differences}));
+}
+
+// Conditional abstract recovery margin comparison under the same routine-flow limit.
+// An independent heat destination and an imposed input reduction are distinct premises.
+const recoveryCases = [[0.5,0],[1,0],[2,0],[0,0.5],[0,1],[0,2]];
+for (const returnStart of [1300,1400]) for (const [reductionMW, extraRejectMW] of recoveryCases) {
+  const opts={scenario:"loss",preheat:1400,finC:6e6,returnStart,pumpBudgetKW:routineKW,
+    startup:10,bufferGJ:returnStart===1300?0.35:1.4,chargeMW:40,dischargeMW:5,duration:1800,
+    shed:reductionMW*1e6,extraRejectMW};
+  const a=run({...opts,N:64,dt:0.1}), b=run({...opts,N:128,dt:0.05});
+  const differences=[b.unmetGJ-a.unmetGJ,b.endBufferGJ-a.endBufferGJ,b.radiatedGJ-a.radiatedGJ,
+    b.independentRejectedGJ-a.independentRejectedGJ];
+  if(differences.some(d=>Math.abs(d)>0.05)) throw Error("recovery refinement changed result");
   console.log(JSON.stringify({...b,coarseDeltasGJ:differences}));
 }
