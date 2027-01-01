@@ -16,7 +16,7 @@ SRC = HERE.parent / "gamma/three"
 BUILD = ROOT / "renders/gamma/build"
 
 
-def build(need_archive):
+def build(need_archive, *, geometry_hook="", set_file=BUILD / "ascent.bin"):
     frames = []
     if need_archive:
         for i in range(142, 194):
@@ -39,6 +39,8 @@ def build(need_archive):
         (HERE / name).read_text()
         for name in ("portrait.js", "acting.js", "crew.js", "lighting.js", "incident.js", "cabin.js")
     )
+    if geometry_hook:
+        code.append(geometry_hook)
     js = subprocess.run(
         [BUILD / "node_modules/.bin/esbuild", "--bundle", "--minify", "--format=iife"],
         cwd=BUILD,
@@ -47,7 +49,7 @@ def build(need_archive):
         stdout=subprocess.PIPE,
         check=True,
     ).stdout
-    data = b64encode((BUILD / "ascent.bin").read_bytes()).decode()
+    data = b64encode(set_file.read_bytes()).decode()
     crew = (ROOT / "renders/voyage5/crew.json").read_text()
     portrait = (OUT / "portrait.json").read_text()
     return f'<script id="portrait" type="application/json">{portrait}</script><script id="recording" type="application/json">{json.dumps(frames)}</script><script id="wardrobe"  type="application/json">{crew}</script><canvas id="scene"></canvas><script id="ship" type="application/octet-stream">{data}</script><script>{js}</script>'

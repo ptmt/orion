@@ -1,0 +1,58 @@
+ORION | The Other Left
+One 45-second 21:9 sequence from an original, hand-drawn Japanese science fiction anime film for adults. A natural English performance by two close friends aboard a ship skimming over the Moon. The title and shot numbers are notes only. Deliver the edited full-screen moving scene, straight hard cuts on the listed times. Open immediately on one full-screen unbroken moving view of the ship over the lunar surface. Never display a grid, storyboard, panel borders, titles, subtitles or text.
+
+STORY
+Seven hours out from Earth, two crewmates have come to the observation room for the last few seconds of their lunar flyby. They sit side by side watching the live feed from Orion's belly camera. There is only a sliver of illuminated terrain left. Yan tries to get a photograph for her mother with the camera built into her glasses. Ilya assumes she wants the Moon and keeps trying to lean OUT of the picture. She wants her mother to see who is travelling with her. Let the audience work it out a moment before he does. Their teasing comes easily. The ending is an unguarded smile. These are familiar people in an extraordinary place, nobody is explaining the flight.
+
+ART DIRECTION
+Match all eight input drawings as a single original cel anime feature. Expressive finely tapered ink lines, shapely silhouettes, broad planes of painted light, two-tone cel shadows and exquisite hand-painted gouache backgrounds with tactile industrial detail. Prussian blue and charcoal shadows, warm amber practical lights grazing copper hair, cool silvery grey on the planes of the faces nearest the screen. Quiet, cinematic, human. Preserve edges in motion. Precise hand-drawn acting, with the eyes leading the turn of the head, little changes in the mouth, breath, a blink or a raised brow while listening. Personality in the pauses. Give each line clear, understated English mouth shapes. Smooth parallax through layers of hand-painted terrain. Keep the 2D anime look through every cut including the exterior shots. No 3D renders, no live-action footage, no morphs or comic effects.
+
+INPUT MAP
+@Image1 defines the long spacecraft, the opening shot and the almost dark lunar landscape. The disk at the LEFT end of the ship is its solid dark forward shield.
+@Image2 defines the seated room, scale and single electronic wall monitor behind a thick bezel. View from behind the chairs.
+@Image3 defines LI YAN's face, freckles, glasses, rust-red bob, burgundy jacket, graphite glasses arm and the finger gesture to take the photograph.
+@Image4 defines ILYA's face, stubble, tousled dark hair, blue uniform and expression as he glances towards Yan.
+@Image5 is the framing of the candid photo Yan takes. Ilya is the sharp subject and just a corner of the monitor with some lunar ground is visible behind him. This is her POV.
+@Image6 defines the last patch of visible crater ridges at the lower left of the working monitor as the ship passes over the night side.
+@Image7 defines the receding rear quarter view of Orion on the night side.
+@Image8 defines their two-shot, matching ochre seats, the distance and easy friendship between these two people. The man is frame LEFT. The woman is frame RIGHT.
+Use each input as a design reference, filling the widescreen frame with a single angle. Extend backgrounds laterally, keeping face proportions intact. Use these same TWO adults in every interior. No third voice or other crew.
+
+GEOGRAPHY AND LIGHT
+This is a low, fast pass about 100 km above the lunar surface. The terrain is enormous. Only a narrow oblique fragment of the cratered surface can be seen. The ground runs beyond the frame on both sides. A few crater rims catch the last silver grazing light on the left. The terrain on the right is already in ink-black shadow, and that black region grows until the last ridge leaves the monitor. No visible Sun, no bright reflections of the Sun, no glare, lens flare, illuminated night ground, blue atmosphere or clouds. Never show a round Moon or a crescent hanging in the sky. No other planet. Outside, the nose points LEFT and a faint short pale blue exhaust streams RIGHT. Orion stays rigid as the ground rushes right beneath it.
+Inside, it is a windowless room. Their only view of the Moon is on a single rectangular, flat electronic monitor attached to the wall in front of the two padded chairs. Its dark bezel, physical buttons and little amber indicator are always visible in the screen shots. It shows a moving close view of the same terrain flowing across the image. No ship appears on the monitor. The screen gradually loses its silver fill, the amber chair lamps stay steady. The monitor continues to work after the ground is black. There is no power failure. In reverse angles the monitor is off camera, never behind their heads.
+
+ACTORS AND VOICES
+The man, ILYA, is on screen LEFT in the two-shots. He wears a blue jumpsuit with graphite collar, never glasses. His voice is an adult man's slightly rough low conversational English. Relaxed, curious, a bit too keen to help. He looks right at Yan. The woman, LI YAN, is screen RIGHT. Freckled adult face, auburn bob, round bronze glasses with wide dark temples, burgundy jacket, charcoal cuffs. Her voice is a warm, dry adult woman's English with a smile just beneath the words. She looks left at him. Her glasses have a tiny integrated camera, no handheld device. Both remain seated. Keep the same side of the axis for singles. Small turns and shifts of weight only, backs supported, no floating. Keep their two voices distinct and near the microphone. Only the named speaker moves their lips. Lines marked OFF are spoken from the adjacent seat over the picture, with the same sound as their on-camera voice. Play the lines as quick affectionate conversation with air between exchanges. Never speak the names of the speakers or any stage directions.
+
+TIMED SHOT LIST | times counted from first frame, hard cuts
+00.00-04.50 | 01. Wide exterior lateral tracking shot like @Image1. An enormous expanse of shadow. The long white ship is already gliding left above the last side-lit ridge. One sharply inked crater sweeps to the right in the foreground faster than the horizon. We hear the low ventilation inside their cabin even over space. At 3.3 seconds YAN, female OFF, gently getting his attention: "Ilya?"
+
+04.50-08.00 | 02. Hard cut to @Image2. Interior wide, camera behind their two chairs. On the monitor, a deeply shadowed chain of craters moves past. Both seated at ease watching it. The man's head at left partly overlaps a corner of the screen. YAN, female, quietly directing him: "Little bit to your left." Ilya leans the wrong way. Soft seat creak.
+
+08.00-10.50 | 03. Cut to Ilya's close-up, @Image4, face turned right. Eyebrows up, checking if he got it right. ILYA, male, lightly: "Here?" Leave him listening, mouth still.
+
+10.50-13.50 | 04. Reverse close-up @Image3. Yan is judging the framing through her glasses. YAN, female, an impatient little laugh in her voice: "Your other left." Her finger rises near the temple of her glasses. Do not take the picture yet.
+
+13.50-17.00 | 05. Medium two-shot @Image8, faces in three-quarter view. He shifts over a few inches, glances at her poised fingertip. ILYA, male, puzzled, half smiling: "Are you taking a picture of the screen?" She keeps concentrating with her mouth closed.
+
+17.00-20.00 | 06. Cut to Yan, matching @Image3. Tight close-up, eyes tracking Ilya, finger hovering over her glasses. YAN, female, casually: "Mum asked for a photo." A wisp of red hair settles by her cheek.
+
+20.00-23.50 | 07. Cut outside, wider and slightly astern. The same Orion in @Image1 sweeps over a crater wall, its shadowed basin swallowing the bottom of frame. Only the highest left edges are still silver. Carry the conversation across the cut. ILYA, male OFF, helpful and slightly incredulous: "I can send her the actual feed."
+
+23.50-26.50 | 08. Back inside, intimate close-up of Yan, @Image3. She suddenly sees the right framing. YAN, female, low and quick: "Wait. Stay like that." Her index finger makes a tiny press on the dark temple of her glasses. No flash.
+
+26.50-29.50 | 09. Cut to Yan's exact point of view @Image5. Candid, not posed. Ilya is the sharp subject in front of the last little fragment of visible Moon on the monitor. He half turns back toward her with a crooked smile at 27.5. He blinks once just as a tiny camera shutter tick sounds at that instant. Keep moving naturally through the click. No viewfinder graphics.
+
+29.50-32.50 | 10. Insert @Image6. Fixed metal monitor, amber indicator steady. The last thin jagged silver edge slips out of the picture and the feed goes almost completely black. Let the audience see it disappear. ILYA, male OFF at the very end: "Get it?"
+
+32.50-35.50 | 11. Reverse to Yan, softly lit by warm practical light now that the screen is dark. She lowers her hand, looks him in the eye. YAN, female, pleased: "Yeah. You blinked."
+
+35.50-38.00 | 12. Cut close on Ilya, @Image4. A baffled beat, then ILYA, male, genuinely confused: "Me? What about the Moon?"
+
+38.00-41.50 | 13. Cut to @Image8, both seated, dark cabin behind them. Yan looks straight at Ilya, a tiny amused smile. YAN, female, matter of fact and fond: "She knows what the Moon looks like." Let him catch on. A quiet involuntary chuckle, no more words.
+
+41.50-45.00 | 14. Hard cut to the same long spacecraft receding over the completely dark terrain as in @Image7. The faint engine trace dwindles with distance. The last edge of rock recedes off screen. Let his breath of laughter carry across the cut and fade into ventilation. Hold the moving ship to the last frame.
+
+SOUND AND FINISH
+Only the twelve short quoted lines in English. Use believable conversational timing, not a trailer voice. Subtle cloth and chair sounds, the camera tick, a low constant air circulation bed. The exterior shots continue the room sound without any exterior whoosh. No score, music, singing, narration, subtitles, captions, logos, credits, dialogue balloons or added lettering in any language. No on-screen text. Keep the image full screen with hard cuts and no fading between plans.

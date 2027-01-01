@@ -1,5 +1,117 @@
 # Orion · From assembly to 0.50c
 
+## Living aboard · Six-deck interior study
+
+[Room views](../docs/evidence/living/board.png) · [Research and design decisions](living/README.md) · [Blender set](../models/living/Orion-Living.blend)
+
+Open **Orion · 3D → V04** for the nine panoramas. Compare cabin 02 by day and before sleep, then look across the table and back towards the lounge. The departure edits below keep their original sets.
+
+## Cut 23 · First weight
+
+[D1 · 5 s](../references/Orion-gravity-v23.mp4) · [Departure · 28 s](../references/Orion-launch-v23.mp4) · [Full film](../references/Orion-voyage-v23.mp4) · [Six frames](../renders/voyage23/gravity.jpg) · [Blender set](../renders/voyage23/gravity.blend) · [Motion and sound](weight/README.md)
+
+The camera stays over Li Yan's shoulder through ignition. A pocket log, a roll of tape and a pen settle on her desk as thrust builds to 0.10 g. The exterior follows the last bounce. The D6 camera check through Mara's glasses and the three seats on D1 remain in the edit.
+
+## Cut 22 · Two decks above Earth
+
+[Departure · 25 s](../references/Orion-launch-v22.mp4) · [Full film](../references/Orion-voyage-v22.mp4) · [Shot board](../renders/voyage22/launch.jpg) · [D1 and D6 in Blender](../renders/voyage22/decks.blend) · [Panoramas, camera notes and checks](horizon/README.md)
+
+Three crew members watch Earth from the D1 desks while Mara checks a camera mount on D6. Two taps turn Yan's head. After ignition we see the mount through Mara's AR glasses. In Orion Player open **Orion · 3D → V00** for the films and **V02** for the interactive Earth panorama and the view from each seat.
+
+## Cut 21 · Departure from Earth orbit
+
+[Film](../references/Orion-voyage-v21.mp4) · [Station and engine start](../references/Orion-launch-v21.mp4) · [Deep space](../references/Orion-flight-v21.mp4) · [Cutoff](../references/Orion-cutoff-v21.mp4) · [Lighting comparison](../renders/voyage21/Orion-lighting-compare.mp4) · [Lighting audit and Blender sets](departure/README.md)
+
+The station camera watches the completed ship drift clear. A second observer sees the drive start. Beyond the heliopause a sequence of inspections reveals the dark hull. The radiator faces remain faintly red immediately after cutoff.
+
+## Cut 20 · Lunar pass on a 1,200 mm prime
+
+[Prime · 7 s](../references/Orion-prime-v20.mp4) · [400 vs 1,200 mm](../references/Orion-lenses-v20.mp4) · [Lunar flyby](../references/Orion-lunar-v20.mp4) · [Tracking alternate](../references/Orion-tracking-v20.mp4) · [Full film](../references/Orion-voyage-v20.mp4) · [Camera and checks](telephoto/README.md)
+
+Cut 20 replaces the seven-second surface tracking shot in Cut 19. The ship resolves into a 55-pixel silhouette at closest approach. The alternate follows the same shot with the continuous exterior pass from Cut 18.
+
+## Cut 19 · Inspection lights
+
+[Scout 02 · 4 s](../references/Orion-inspection-v19.mp4) · [Three Pulses · 42 s](../references/Orion-deflection-v19.mp4) · [Full film](../references/Orion-voyage-v19.mp4) · [Lighting test and camera limits](inspection/README.md)
+
+Cut 19 keeps the fixed angles from Cut 17. At 02:30.5, Scout 02 records two banks of inspection lights switching on as M-17 clears the shield.
+
+## Cut 18 · Lunar pass on a 400 mm prime
+
+[Lunar flyby · 24.4 s](../references/Orion-lunar-v18.mp4) · [Surface views · 16 s](../references/Orion-surface-v18.mp4) · [With the crew reaction · 40.4 s](../references/Orion-watch-v18.mp4) · [Full film](../references/Orion-voyage-v18.mp4) · [Cameras and checks](telephoto/README.md)
+
+At nine seconds the observer picks up Orion on a fixed 400 mm lens. At sixteen seconds a new port-side camera passes the tanks and forward shield, keeping the bow to the right.
+
+## Cut 17 · Fixed cameras
+
+[Full film](../references/Orion-voyage-v17.mp4) · [Cut 16 and 17 comparison](../renders/voyage17/Orion-camera-compare.mp4) · [Laser](../references/Orion-laser-v17.mp4) · [Tank 06B](../references/Orion-tank-v17.mp4) · [Lunar crossing](../references/Orion-lunar-v17.mp4) · [Emergency and med bay](../references/Orion-incident-v17.mp4) · [Blender sets and checks](locked/README.md)
+
+Cut 17 uses 19 fixed angles across six sets. It shares the three surface views with the parallel Cut 18. The two versions use different cameras above the highlands. In Orion Player open **Orion · 3D → V00** and select **Film · 17**.
+
+## Cut 16 · Across the ridge
+
+[Lunar flyby · 24.4 s](../references/Orion-lunar-v16.mp4) · [One take · 9 s](../references/Orion-single-v16.mp4) · [From Earth orbit to the crew · 40.4 s](../references/Orion-watch-v16.mp4) · [Full film](../references/Orion-voyage-v16.mp4) · [Cameras and checks](crossing/README.md)
+
+Orion crosses the upper third of the frame from left to right. At three seconds the camera cuts from the distant outpost to the observer's side of the glass. The one-take alternative holds the wide shot for all nine seconds.
+
+## Cut 15 · Bow laser
+
+[Watch Cut 15](../references/Orion-voyage-v15.mp4) · [Laser lift and return · 11 s](../references/Orion-laser-v15.mp4) · [Three Pulses · 42 s](../references/Orion-deflection-v15.mp4) · [Side view](../renders/voyage15/L01.png) · [Blender set, timing and checks](boom/README.md)
+
+At 01:52.5 the laser rises above the shield. At 02:14.5 the covers close and the mechanism retracts behind the disk. In Orion Player open **Orion · 3D → V00** for the films and **V03C** for the set.
+
+## Lunar window edit · 14
+
+[Lunar flyby · 24.4 s](../references/Orion-lunar-v14.mp4) · [From Earth orbit to the crew · 40.4 s](../references/Orion-watch-v14.mp4) · [Shot board](../renders/voyage14/lunar.jpg) · [Camera and assembly](window/README.md)
+
+The station establishes the observer's location for three seconds. From inside the window, the camera follows the light for six seconds before the telescope resolves the hull. Both edits are in **Orion · 3D → V00**.
+
+## Cut 13
+
+[Watch cut 13](../references/Orion-voyage-v13.mp4) · [Tank 06B](../references/Orion-tank-v13.mp4) · [Lunar pass](../references/Orion-lunar-v13.mp4) · [Emergency and med bay](../references/Orion-incident-v13.mp4) · [Compare cuts 12 and 13](../renders/voyage13/Orion-camera-compare.mp4)
+
+Cut 13 follows tank 06B into its cradle, passes Orion above the lunar highlands and changes the camera paths at D4 and berth B1. [Shot times, motion curves and engineering checks](motion/README.md). In Orion Player, open **Orion · 3D → V00** for the films, **V02** for the assembly, **V03** for the pass and **V05–V06** for the interior cameras.
+
+## Cut 12
+
+[Watch cut 12](../references/Orion-voyage-v12.mp4) · [Emergency and med bay](../references/Orion-incident-v12.mp4) · [Compare cuts 11 and 12](../renders/voyage12/Orion-emergency-compare.mp4) · [Cameras, sound and engineering checks](tension/README.md)
+
+Cut 12 follows Yan's hand from the last rung to the call station. After she falls, the camera stays on the stored signal. Three weeks later, the first thing Mara sees is the light under the bunk above her. In Orion Player, open **Orion · 3D → V00** for the edits, **V05** for the rail and call station, or **V06** for the view from B1.
+
+## Cut 11
+
+[Filmmaking handbook](handbook/README.md) · [V11 shot breakdown of the emergency and the med bay](handbook/incident-v11.md)
+
+[Watch cut 11](../references/Orion-voyage-v11.mp4) · [Emergency and med bay](../references/Orion-incident-v11.mp4) · [Compare the interior shots](../renders/voyage11/Orion-emergency-compare.mp4) · [Shield assembly](../references/Orion-shield-v11.mp4) · [A07 section](../renders/voyage11/A07.png) · [Blender sets and engineering notes](emergency/README.md)
+
+Cut 11 follows Yan down to D4 after a radiation alarm. The camera stays on the call light after her hand slips away. The emergency bus, retrieval and three weeks in medical care follow. In Orion Player, open **Orion · 3D → V00** for the edits, **V01** for the shield, **V05** for the alarm and descent and **V06** for the medical shelter.
+
+## Cut 10
+
+[Watch cut 10](../references/Orion-voyage-v10.mp4) · [Selected scenes · 60 s](../references/Orion-scenes-v10.mp4) · [Compare camera work](../renders/voyage10/Orion-camera-compare.mp4) · [Blender sets and rebuild](coverage/README.md)
+
+Cut 10 holds on the Earth rising behind the tanker, then follows the last daylight across the crew's monitor. The scouts return in four shots at 02:25. The deck tour at 03:08 lingers on life aboard before the alarm. In Orion Player, open **Orion · 3D → V00** for the edits, **V02** for Earth orbit and **V03** for the watch and scout cameras.
+
+## Cut 9
+
+[Watch cut 9](../references/Orion-voyage-v9.mp4) · [Selected scenes · 35 s](../references/Orion-scenes-v9.mp4) · [Compare portraits](../renders/voyage9/Orion-faces-compare.mp4) · [Lunar flyby](../references/Orion-lunar-v9.mp4) · [Blender sets and rebuild](close/README.md)
+
+Cut 9 holds the lunar base in frame and keeps the telescope at a fixed magnification. New close-ups of Yan, Ilya and Mara use sculpted lips, individual brow hairs, skin maps and detailed eyes. Open **Orion · 3D → V00** for the edits, **V03** for the observers and station and **V06** for Mara.
+
+## Cut 8
+
+[Watch cut 8](../references/Orion-voyage-v8.mp4) · [Selected scenes · 46 s](../references/Orion-scenes-v8.mp4) · [Yan and Ilya](../references/Orion-portraits-v8.mp4) · [Mara](../references/Orion-awakening-v8.mp4) · [Lunar flyby](../references/Orion-lunar-v8.mp4) · [Scout capture](../references/Orion-docking-v8.mp4) · [Blender sets and rebuild](reaction/README.md)
+
+Cut 8 follows a streak over the lunar base at 00:21, then cuts to Yan and Ilya at the monitor. The scouts brake in short pulses at 02:21. Mara opens her eye at 04:20. In Orion Player, open **Orion · 3D → V00** for the film and extracts, **V03** for the lunar and docking sets and **V06** for the med bay.
+
+## Cut 7
+
+[Watch cut 7](../references/Orion-voyage-v7.mp4) · [Lunar watch](../references/Orion-lunar-v7.mp4) · [Scout capture](../references/Orion-docking-v7.mp4) · [Compare the latches](../renders/voyage7/Orion-capture-compare.mp4) · [Blender sets and rebuild](inserts/README.md)
+
+Cut 7 adds a quiet moment with Ilya and Yan at the lunar monitor at 00:35. The scouts start their return at 02:13. At 02:17 the camera cuts from the bow view to the port scout, then follows the two locking pins. Open **Orion · 3D → V00** for the edits and **V03** for the Blender sets.
+
+## Cut 6
+
 [Watch cut 6](../references/Orion-voyage-v6.mp4) · [Outbound](../references/Orion-outbound.mp4) · [Lunar flyby](../references/Orion-lunar-v6.mp4) · [Shot board](../renders/voyage6/boards.jpg) · [Edit archive](../renders/voyage6/Orion-edit-v6.zip) · [Rebuild and 30-minute plan](outbound/README.md)
 
 Cut 6 runs 4 min 22 s. At 00:29.7 the lunar telescope catches a glint off the hull. At 00:35.3 two scouts leave their cradles. After Orion deflects a meteoroid, both scouts return behind the bow shield at 02:07.3. The ship crosses the heliopause with the pair secured for reuse on final approach. Open **Orion · 3D → V00** in Orion Player for the three cuts. V03 and V03A–D contain the lunar and outbound takes.

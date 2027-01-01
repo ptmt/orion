@@ -123,7 +123,9 @@ test("Voyage camera pairs appear together even before the master is rendered", a
 
 test("The sixth cut uses the wider Moon takes and groups outbound cameras in edit order", async (t) => {
   const { file, call } = await setup(t, true);
-  for (const clip of ["voyage-v6", "outbound", "lunar-v6"]) await file(`references/Orion-${clip}.mp4`, "film");
+  for (const clip of [
+    "voyage-v6", "lunar-watch", "outbound", "through-the-rail", "through-the-rail-anime", "through-the-rail-compare", "lunar-v6",
+  ]) await file(`references/Orion-${clip}.mp4`, "film");
   await file("renders/voyage5/reels/surface.mp4", "clip");
   await file("renders/voyage5/reels/pass.mp4", "old");
   await file("renders/voyage6/pass.mp4", "new");
@@ -136,7 +138,10 @@ test("The sixth cut uses the wider Moon takes and groups outbound cameras in edi
   const { shots } = (await call("facts")).structuredContent;
   const rows = shots.filter(s => s.id.startsWith("V"));
   assert.deepEqual(rows.map(s => s.id), ["V00", "V03", "V03A", "V03B"]);
-  assert.deepEqual(rows[0].nodes.map(n => n.label), ["Film · 6", "Outbound", "Lunar Flyby"]);
+  assert.deepEqual(rows[0].nodes.map(n => n.label), [
+    "Film · 6", "The Other Left · Anime 480p", "Outbound", "Through the Rail · Kling 480p", "Through the Rail · Anime 480p",
+    "Through the Rail · Comparison", "Lunar Flyby",
+  ]);
   assert.deepEqual(rows[1].nodes.map(n => n.path), [
     "renders/voyage6/pass.blend", "renders/voyage5/reels/surface.mp4", "renders/voyage6/pass.mp4",
   ]);
@@ -299,3 +304,309 @@ test(
     assert.equal(json.images, undefined);
   },
 );
+
+test("Cut 9 exposes the close-ups, flight and Blender sets alongside earlier cuts", async (t) => {
+  const { file, call } = await setup(t, true);
+  for (const clip of [
+    "voyage-v9", "scenes-v9", "portraits-v9", "awakening-v9", "lunar-v9",
+    "voyage-v8", "scenes-v8", "portraits-v8", "awakening-v8", "lunar-v8", "docking-v8",
+    "voyage-v7", "lunar-v7", "docking-v7", "voyage-v6",
+  ])
+    await file(`references/Orion-${clip}.mp4`, "film");
+  await file("renders/voyage9/Orion-faces-compare.mp4", "comparison");
+  await file("renders/voyage9/Orion-lunar-compare.mp4", "comparison");
+  for (const set of ["portrait", "base", "awake"])
+    await file(`renders/voyage9/${set}.blend`, "scene");
+  for (const set of ["portrait", "base", "orbit", "rcs", "awake"])
+    await file(`renders/voyage8/${set}.blend`, "scene");
+  for (const set of ["watch", "strip", "capture"])
+    await file(`renders/voyage7/${set}.blend`, "scene");
+  await file("renders/voyage7/Orion-capture-compare.mp4", "comparison");
+  const { shots } = (await call("facts")).structuredContent;
+  const labels = id => shots.find(s => s.id === id).nodes.map(n => n.label);
+  assert.deepEqual(labels("V00"), [
+    "Film · 9", "Selected Scenes · 9", "Faces · 8 vs 9", "Yan and Ilya · 9", "Mara · 9", "Lunar Flyby · 9",
+    "Lunar Flyby · 8 vs 9",
+    "Film · 8", "Selected Scenes · 8", "Yan and Ilya · 8", "Mara · 8", "Lunar Flyby · 8", "Scout Capture · 8",
+    "Film · 7", "Lunar Watch · 7", "Scout Capture · 7", "Scout Capture · 6 vs 7", "Film · 6",
+  ]);
+  assert.deepEqual(labels("V03"), [
+    "Blender · portrait · 9", "Blender · base · 9",
+    "Blender · portrait", "Blender · base", "Blender · orbit", "Blender · rcs",
+    "Blender · watch", "Blender · strip", "Blender · capture",
+  ]);
+  assert.deepEqual(labels("V06"), ["Blender · awake · 9", "Blender · awake"]);
+});
+
+test("Cut 10 leads the edit list and links its three camera sets", async (t) => {
+  const { file, call } = await setup(t, true);
+  for (const clip of ["voyage-v10", "scenes-v10", "voyage-v9"])
+    await file(`references/Orion-${clip}.mp4`, "film");
+  await file("renders/voyage10/Orion-camera-compare.mp4", "comparison");
+  for (const set of ["limb", "watch", "approach"])
+    await file(`renders/voyage10/${set}.blend`, "scene");
+  const { shots } = (await call("facts")).structuredContent;
+  const labels = id => shots.find(s => s.id === id).nodes.map(n => n.label);
+  assert.deepEqual(labels("V00"), ["Film · 10", "Selected Scenes · 10", "Camera · 9 vs 10", "Film · 9"]);
+  assert.deepEqual(labels("V02"), ["Blender · limb · 10"]);
+  assert.deepEqual(labels("V03"), ["Blender · watch · 10", "Blender · approach · 10"]);
+});
+
+test("Cut 11 exposes the joint section, emergency coverage and shelter", async (t) => {
+  const { file, call } = await setup(t, true);
+  for (const clip of ["voyage-v11", "incident-v11", "shield-v11", "voyage-v10"])
+    await file(`references/Orion-${clip}.mp4`, "film");
+  await file("renders/voyage11/A07.png", "drawing");
+  await file("renders/voyage11/Orion-emergency-compare.mp4", "comparison");
+  for (const set of ["sector", "section", "alarm", "descent", "call", "hold", "ward"])
+    await file(`renders/voyage11/${set}.blend`, "scene");
+  const { shots } = (await call("facts")).structuredContent;
+  const labels = id => shots.find(s => s.id === id).nodes.map(n => n.label);
+  assert.deepEqual(labels("V00"), [
+    "Film · 11", "Emergency and Med Bay · 11", "Shield Assembly · 11", "Emergency · 10 vs 11", "Film · 10",
+  ]);
+  assert.deepEqual(labels("V01"), ["A07 · joint section", "Blender · sector · 11", "Blender · section · 11"]);
+  assert.deepEqual(labels("V05"), [
+    "Blender · alarm · 11", "Blender · descent · 11", "Blender · call · 11", "Blender · hold · 11",
+  ]);
+  assert.deepEqual(labels("V06"), ["Blender · ward · 11"]);
+});
+
+test("Cut 12 exposes both edits and new cameras ahead of the previous cut", async (t) => {
+  const { file, call } = await setup(t, true);
+  for (const clip of ["voyage-v12", "incident-v12", "voyage-v11"])
+    await file(`references/Orion-${clip}.mp4`, "film");
+  await file("renders/voyage12/Orion-emergency-compare.mp4", "comparison");
+  for (const set of ["grip", "contact", "bedside"])
+    await file(`renders/voyage12/${set}.blend`, "scene");
+  const { shots } = (await call("facts")).structuredContent;
+  const labels = id => shots.find(s => s.id === id).nodes.map(n => n.label);
+  assert.deepEqual(labels("V00"), [
+    "Film · 12", "Emergency and Med Bay · 12", "Emergency · 11 vs 12", "Film · 11",
+  ]);
+  assert.deepEqual(labels("V05"), ["Blender · grip · 12", "Blender · contact · 12"]);
+  assert.deepEqual(labels("V06"), ["Blender · bedside · 12"]);
+});
+
+test("Cut 13 offers the tank, flight, emergency and new camera moves", async (t) => {
+  const { file, call } = await setup(t, true);
+  for (const clip of ["voyage-v13", "tank-v13", "lunar-v13", "incident-v13", "voyage-v12"])
+    await file(`references/Orion-${clip}.mp4`, "film");
+  await file("renders/voyage13/Orion-camera-compare.mp4", "comparison");
+  for (const set of ["tank", "flight", "grip", "contact", "bedside"])
+    await file(`renders/voyage13/${set}.blend`, "scene");
+  const { shots } = (await call("facts")).structuredContent;
+  const labels = id => shots.find(s => s.id === id).nodes.map(n => n.label);
+  assert.deepEqual(labels("V00"), [
+    "Film · 13", "Tank 06B · 13", "Lunar Flyby · 13", "Emergency and Med Bay · 13",
+    "Camera · 12 vs 13", "Film · 12",
+  ]);
+  assert.deepEqual(labels("V02"), ["Blender · tank · 13"]);
+  assert.deepEqual(labels("V03"), ["Blender · flight · 13"]);
+  assert.deepEqual(labels("V05"), ["Blender · grip · 13", "Blender · contact · 13"]);
+  assert.deepEqual(labels("V06"), ["Blender · bedside · 13"]);
+});
+
+test("The window edit plays independently of the full film", async (t) => {
+  const { file, call } = await setup(t, true);
+  for (const clip of ["lunar-v14", "watch-v14", "lunar-v13"])
+    await file(`references/Orion-${clip}.mp4`, "film");
+  await file("renders/voyage14/window.blend", "scene");
+  const { shots } = (await call("facts")).structuredContent;
+  const labels = id => shots.find(s => s.id === id).nodes.map(n => n.label);
+  assert.deepEqual(labels("V00"), ["Lunar Flyby · 14", "Lunar Watch · 14", "Lunar Flyby · 13"]);
+  assert.deepEqual(labels("V03"), ["Blender · window · 14"]);
+});
+
+test("Cut 15 stows the boom before the passage replay", async (t) => {
+  const { file, call } = await setup(t, true);
+  for (const clip of ["voyage-v15", "laser-v15", "deflection-v15"])
+    await file(`references/Orion-${clip}.mp4`, "film");
+  await file("renders/voyage15/boom.blend", "scene");
+  await file("renders/voyage15/L01.png", "profile");
+  await file("film/outbound/cuts.json", [
+    ["turret", 4, "Station", "Three Pulses"], ["shutter"], ["recoil"], ["miss"], ["quiet"],
+  ]);
+  for (const take of ["turret", "shutter", "recoil", "miss", "quiet"])
+    await file(`renders/voyage6/reels/${take}.mp4`, "old");
+  for (const take of ["raise15", "iris15", "stow15", "miss"])
+    await file(`renders/voyage15/reels/${take}.mp4`, "new");
+  const { shots } = (await call("facts")).structuredContent;
+  assert.deepEqual(shots.find(s => s.id === "V00").nodes.map(n => n.label),
+    ["Film · 15", "Laser · 15", "Deflection · 15"]);
+  assert.deepEqual(shots.find(s => s.id === "V03A").nodes.map(n => n.path), [
+    "renders/voyage15/boom.blend", "renders/voyage15/L01.png", "renders/voyage15/reels/raise15.mp4",
+    "renders/voyage15/reels/iris15.mp4", "renders/voyage6/reels/recoil.mp4",
+    "renders/voyage15/reels/stow15.mp4", "renders/voyage15/reels/miss.mp4",
+  ]);
+});
+
+test("Cut 16 shows the lateral crossing and the uninterrupted take with the deck camera", async (t) => {
+  const { file, call } = await setup(t, true);
+  for (const clip of ["voyage-v16", "lunar-v16", "watch-v16", "single-v16", "voyage-v15"])
+    await file(`references/Orion-${clip}.mp4`, "film");
+  await file("renders/voyage16/deck.blend", "scene");
+  const { shots } = (await call("facts")).structuredContent;
+  const labels = id => shots.find(s => s.id === id).nodes.map(n => n.label);
+  assert.deepEqual(labels("V00"), [
+    "Film · 16", "Lunar Flyby · 16", "Lunar Watch · 16", "One Take · 16", "Film · 15",
+  ]);
+  assert.deepEqual(labels("V03"), ["Blender · deck · 16"]);
+});
+
+test("Cut 17 opens on the wide shot and returns to a fixed view of the rim", async (t) => {
+  const { file, call } = await setup(t, true);
+  for (const clip of ["voyage", "laser", "deflection", "tank", "lunar", "incident"])
+    await file(`references/Orion-${clip}-v17.mp4`, "film");
+  await file("references/Orion-voyage-v16.mp4", "film");
+  await file("renders/voyage17/Orion-camera-compare.mp4", "comparison");
+  for (const scene of ["tank", "flight", "grip", "contact", "bedside", "boom"])
+    await file(`renders/voyage17/${scene}.blend`, "set");
+  await file("film/outbound/cuts.json", [
+    ["turret", 4, "Station", "Three Pulses"], ["shutter"], ["recoil"], ["miss"], ["quiet"],
+  ]);
+  for (const take of ["turret", "shutter", "recoil", "miss", "quiet"])
+    await file(`renders/voyage6/reels/${take}.mp4`, "earlier");
+  for (const take of ["raise15", "iris15", "stow15", "miss"])
+    await file(`renders/voyage15/reels/${take}.mp4`, "previous");
+  for (const take of ["bow17", "lift17", "glass17", "shut17", "park17"])
+    await file(`renders/voyage17/reels/${take}.mp4`, "current");
+  const { shots } = (await call("facts")).structuredContent;
+  const labels = id => shots.find(s => s.id === id).nodes.map(n => n.label);
+  assert.deepEqual(labels("V00"), [
+    "Film · 17", "Laser · 17", "Deflection · 17", "Tank 06B · 17", "Lunar Flyby · 17",
+    "Emergency and Med Bay · 17", "Camera · 16 vs 17", "Film · 16",
+  ]);
+  assert.deepEqual(labels("V03A"), [
+    "Blender · laser · 17", "bow17", "lift17", "glass17", "recoil", "shut17", "park17", "miss",
+  ]);
+  assert.deepEqual(labels("V02"), ["Blender · tank · 17"]);
+  assert.deepEqual(labels("V03"), ["Blender · flight · 17"]);
+  assert.deepEqual(labels("V05"), ["Blender · grip · 17", "Blender · contact · 17"]);
+  assert.deepEqual(labels("V06"), ["Blender · bedside · 17"]);
+});
+
+test("Cut 18 lists the surface take and both native cameras", async (t) => {
+  const { file, call } = await setup(t, true);
+  for (const clip of ["voyage-v18", "lunar-v18", "surface-v18", "watch-v18", "voyage-v16"])
+    await file(`references/Orion-${clip}.mp4`, "film");
+  for (const set of ["prime", "flight"]) await file(`renders/voyage18/${set}.blend`, "scene");
+  const { shots } = (await call("facts")).structuredContent;
+  const labels = id => shots.find(s => s.id === id).nodes.map(n => n.label);
+  assert.deepEqual(labels("V00"), [
+    "Film · 18", "Lunar Flyby · 18", "Surface · 400 mm · 18", "Lunar Watch · 18", "Film · 16",
+  ]);
+  assert.deepEqual(labels("V03"), ["Blender · 400 mm · 18", "Blender · port pass · 18"]);
+});
+
+test("Cut 19 replaces only the Scout 02 replay when the new reel exists", async (t) => {
+  const { file, call } = await setup(t, true);
+  for (const clip of ["voyage", "inspection", "deflection"])
+    await file(`references/Orion-${clip}-v19.mp4`, "film");
+  await file("film/outbound/cuts.json", [["near", 3, "Crossing", "Three Pulses"], ["miss"]]);
+  await file("renders/voyage6/reels/near.mp4", "before");
+  await file("renders/voyage15/reels/miss.mp4", "before");
+  for (const name of ["inspection.blend", "lights.png", "shell.png", "reels/miss19.mp4"])
+    await file("renders/voyage19/" + name, "after");
+  const { shots } = (await call("facts")).structuredContent;
+  const labels = id => shots.find(s => s.id === id).nodes.map(n => n.label);
+  assert.deepEqual(labels("V00"), ["Film · 19", "Inspection lights · 19", "Deflection · 19"]);
+  assert.deepEqual(labels("V03A"), [
+    "near", "Blender · inspection · 19", "Inspection lights", "Hull · 165 mm", "miss19",
+  ]);
+});
+
+test("Cut 20 keeps both primes and the tracking alternate available", async (t) => {
+  const { file, call } = await setup(t, true);
+  for (const clip of ["voyage", "lunar", "prime", "lenses", "surface", "tracking"])
+    await file(`references/Orion-${clip}-v20.mp4`, "film");
+  await file("references/Orion-voyage-v19.mp4", "film");
+  for (const version of [18, 20]) await file(`renders/voyage${version}/prime.blend`, "scene");
+  const { shots } = (await call("facts")).structuredContent;
+  const labels = id => shots.find(s => s.id === id).nodes.map(n => n.label);
+  assert.deepEqual(labels("V00"), [
+    "Film · 20", "Lunar Flyby · 20", "1,200 mm · 20", "400 vs 1,200 mm · 20",
+    "Surface · 20", "Lunar Flyby · tracking · 20", "Film · 19",
+  ]);
+  assert.deepEqual(labels("V03"), ["Blender · 1,200 mm · 20", "Blender · 400 mm · 18"]);
+});
+
+test("Cut 21 adds the departure and replaces the four deep-space exteriors", async (t) => {
+  const { file, call } = await setup(t, true);
+  for (const clip of ["voyage", "launch", "departure", "flight", "cutoff"])
+    await file(`references/Orion-${clip}-v21.mp4`, "film");
+  await file("renders/voyage21/lighting.png", "still");
+  await file("renders/voyage21/Orion-lighting-compare.mp4", "comparison");
+  await file("film/outbound/cuts.json", [["alone", 6, "Day 72", "Outbound"]]);
+  await file("renders/voyage6/reels/alone.mp4", "old");
+  for (const k of ["release", "ignite", "alone", "burn", "stern", "depart"]) {
+    await file(`renders/voyage21/${k}.blend`, "scene");
+    await file(`renders/voyage21/reels/${k}21.mp4`, "reel");
+  }
+  for (const k of ["burn", "stern", "console", "depart"])
+    await file(`renders/voyage5/reels/${k}.mp4`, "previous");
+  const { shots } = (await call("facts")).structuredContent;
+  const labels = id => shots.find(s => s.id === id).nodes.map(n => n.label);
+  assert.deepEqual(labels("V00"), [
+    "Film · 21", "Earth Departure · 21", "Earth Orbit · 21", "Deep Space · 21", "Engine Cutoff · 21",
+    "Hull lighting · 20 vs 21", "Lighting · 20 vs 21",
+  ]);
+  assert.deepEqual(labels("V02"), ["Blender · release · 21", "release21", "Blender · ignite · 21", "ignite21"]);
+  assert.deepEqual(labels("V03A"), ["Blender · alone · 21", "alone21"]);
+  assert.deepEqual(labels("V04"), ["Blender · burn · 21", "burn21"]);
+  assert.deepEqual(labels("V07"), ["Blender · stern · 21", "stern21", "console", "Blender · depart · 21", "depart21"]);
+});
+
+test("Cut 22 keeps all seat panoramas and the launch in edit order", async (t) => {
+  const { file, call } = await setup(t, true);
+  for (const clip of ["voyage-v22", "launch-v22", "voyage-v21"])
+    await file(`references/Orion-${clip}.mp4`, "film");
+  for (const name of ["release", "ignite"])
+    await file(`renders/voyage21/reels/${name}21.mp4`, "exterior");
+  for (const name of ["desks", "taps", "yan", "optics", "mara", "lens", "home"])
+    await file(`renders/voyage22/reels/${name}22.mp4`, "interior");
+  await file("renders/voyage22/decks.blend", "scene");
+  await file("renders/voyage22/earth.png", "panorama");
+  for (let i = 1; i <= 4; i++) await file(`renders/voyage22/seat${i}.png`, "panorama");
+  const { shots } = (await call("facts")).structuredContent;
+  const nodes = id => shots.find(s => s.id === id).nodes;
+  assert.deepEqual(nodes("V00").map(n => n.label), ["Film · 22", "Earth Departure · 22", "Film · 21"]);
+  assert.deepEqual(nodes("V02").filter(n => n.panorama).map(n => n.label),
+    ["Earth · 360°", "D1 · Li Yan · 360°", "D1 · Ilya · 360°", "D6 · Mara · 360°", "D1 · Crew 04 · 360°"]);
+  assert.deepEqual(nodes("V02").filter(n => !n.panorama).map(n => n.label),
+    ["release21", "Blender · D1 + D6 · 22", "desks22", "taps22", "yan22", "optics22", "mara22", "ignite21", "lens22", "home22"]);
+});
+
+test("Cut 23 shows one engine start, inside D1, before the exterior under thrust", async (t) => {
+  const { file, call } = await setup(t, true);
+  for (const clip of ["voyage-v23", "launch-v23", "gravity-v23", "voyage-v22"])
+    await file(`references/Orion-${clip}.mp4`, "film");
+  await file("renders/voyage21/reels/ignite21.mp4", "previous ignition");
+  await file("renders/voyage22/reels/mara22.mp4", "before");
+  await file("renders/voyage22/reels/lens22.mp4", "after");
+  await file("renders/voyage22/reels/home22.mp4", "previous return");
+  await file("renders/voyage23/gravity.blend", "scene");
+  await file("renders/voyage23/returning.blend", "return");
+  for (const name of ["gravity", "drive", "home"])
+    await file(`renders/voyage23/reels/${name}23.mp4`, "launch");
+  const { shots } = (await call("facts")).structuredContent;
+  const labels = id => shots.find(s => s.id === id).nodes.map(n => n.label);
+  assert.deepEqual(labels("V00"), ["Film · 23", "Earth Departure · 23", "D1 · First weight · 23", "Film · 22"]);
+  assert.deepEqual(labels("V02"), ["mara22", "Blender · D1 · 23", "gravity23", "drive23", "lens22",
+    "Blender · D1 return · 23", "home23"]);
+});
+
+test("Living aboard keeps partial deck renders separate from the departure edit", async (t) => {
+  const { file, call } = await setup(t, true);
+  await file("renders/voyage22/seat1.png", "old");
+  await file("docs/evidence/living/board.png", "board");
+  for (const name of ["seat1.png", "cabin360.png", "evening.png", "seat3.png", "Orion-Living.blend"])
+    await file("renders/living/" + name, "study");
+  const { shots } = (await call("facts")).structuredContent;
+  const nodes = id => shots.find(s => s.id === id).nodes;
+  assert.deepEqual(nodes("V02").map(n => n.path), ["renders/voyage22/seat1.png"]);
+  assert.deepEqual(nodes("V04").filter(n => n.panorama).map(n => n.label),
+    ["D1 · Li Yan · 360°", "D2 · Cabin 02 · 360°", "D6 · Mara · 360°"]);
+  assert.deepEqual(nodes("V04").filter(n => !n.panorama).map(n => n.label),
+    ["Living aboard · Six decks", "D2 · Evening", "Blender · Living aboard"]);
+});

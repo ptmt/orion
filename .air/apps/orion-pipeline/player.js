@@ -105,3 +105,76 @@ async function unpackScene(bytes) {
   const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
   return new Response(stream).arrayBuffer();
 }
+
+// A still from the cyclopean eye point. Map a perspective view into the
+// equirectangular image, wrapping longitude across the rear panel.
+function openPanorama(canvas, img, pitch = 0) {
+  const width = 800, height = 400, f = 375;
+  const source = document.createElement("canvas");
+  source.width = img.width;
+  source.height = img.height;
+  const context = source.getContext("2d");
+  context.drawImage(img, 0, 0);
+  const pixels = new Uint32Array(context.getImageData(0, 0, img.width, img.height).data.buffer);
+  canvas.width = width;
+  canvas.height = height;
+  const surface = canvas.getContext("2d");
+  const frame = surface.createImageData(width, height);
+  const out = new Uint32Array(frame.data.buffer);
+  let yaw = 0, scheduled = 0;
+  function draw() {
+    scheduled = 0;
+    const c = Math.cos(pitch), s = Math.sin(pitch), scale = img.width / (2 * Math.PI);
+    for (let y = 0; y < height; y++) {
+      const up = height / 2 - y, dy = up * c + f * s, dz = f * c - up * s;
+      for (let x = 0; x < width; x++) {
+        const dx = x - width / 2;
+        const u = Math.floor(img.width / 2 + scale * (yaw + Math.atan2(dx, dz)));
+        const v = Math.floor(img.height / 2 - scale * Math.atan2(dy, Math.sqrt(dx * dx + dz * dz)));
+        out[y * width + x] = pixels[v * img.width + ((u % img.width) + img.width) % img.width];
+      }
+    }
+    surface.putImageData(frame, 0, 0);
+  }
+  function turn(dx, dy) {
+    yaw += dx;
+    pitch = Math.max(-1, Math.min(1, pitch + dy));
+    if (!scheduled) scheduled = requestAnimationFrame(draw);
+  }
+  const events = new AbortController();
+  const on = (name, fn) => canvas.addEventListener(name, fn, { signal: events.signal });
+  let x, y;
+  canvas.tabIndex = 0;
+  canvas.style.cursor = "grab";
+  canvas.setAttribute("aria-label", "360° panorama. Drag or use arrow keys.");
+  on("pointerdown", (e) => {
+    canvas.setPointerCapture(e.pointerId);
+    x = e.clientX;
+    y = e.clientY;
+  });
+  on("pointermove", (e) => {
+    if (!canvas.hasPointerCapture(e.pointerId)) return;
+    const scale = width / (canvas.getBoundingClientRect().width * f);
+    turn((x - e.clientX) * scale, (e.clientY - y) * scale);
+    x = e.clientX;
+    y = e.clientY;
+  });
+  on("keydown", (e) => {
+    const delta = { ArrowLeft: [-0.16, 0], ArrowRight: [0.16, 0], ArrowUp: [0, 0.12], ArrowDown: [0, -0.12] }[e.key];
+    if (!delta) return;
+    e.stopPropagation();
+    e.preventDefault();
+    turn(...delta);
+  });
+  draw();
+  return {
+    draw,
+    dispose() {
+      events.abort();
+      cancelAnimationFrame(scheduled);
+      canvas.style.cursor = "";
+      canvas.removeAttribute("tabindex");
+      canvas.setAttribute("aria-label", "Rendered frame");
+    },
+  };
+}

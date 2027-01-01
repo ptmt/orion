@@ -41,11 +41,15 @@ function label(p,txt,x,y,z,w,h,side=1){
 async function hull(){
   const raw=await (await fetch('/hull.bin')).arrayBuffer(),data=new DataView(raw),o=group(world);
   const palette={'Screen':carbon,'Cell A':ceramic,'Cell B':nickel,'Source bays':black,'Structure':nickel,'Titanium':nickel,'Coolant blue':blue,'Copper':gold,'Heat rejection':carbon,'Ceramic':ceramic,'Thermal faces A':surface(0x462519),'Thermal faces B':surface(0x542a20)};
+  if(CLEAN_BOW)Object.assign(palette, {
+    'Graphite': carbon, 'Gasket': black, 'Ivory ceramic': ceramic, 'Thermal gold': gold,
+    'Signal orange': orange, 'Polished alloy': nickel, 'Optical coating': blue, 'Indicator': white
+  });
   let offset=0;
   while(offset<raw.byteLength){
     const count=data.getUint32(offset,true),size=data.getUint16(offset+4,true);offset+=6;
     const name=new TextDecoder().decode(new Uint8Array(raw,offset,size));offset+=size;
-    const m=palette[name];
+    const m=palette[name] ?? (CLEAN_BOW && palette[name.replace(/\.\d{3}$/, '')]);
     if(m){
       const xyz=new Float32Array(count*3);
       for(let j=0;j<count;j++){

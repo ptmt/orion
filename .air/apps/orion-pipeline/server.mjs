@@ -206,8 +206,87 @@ async function scan() {
   await jobs(zenith, "renders/lunar", /^zenith-kling\.json$/);
   const voyage = "Orion · 3D";
   const master = shot(voyage, "V00", "Full Cut");
+  await asset(master, "edit", "Film · 23", "references/Orion-voyage-v23.mp4");
+  await asset(master, "edit", "Earth Departure · 23", "references/Orion-launch-v23.mp4");
+  await asset(master, "edit", "D1 · First weight · 23", "references/Orion-gravity-v23.mp4");
+  await asset(master, "edit", "Film · 22", "references/Orion-voyage-v22.mp4");
+  await asset(master, "edit", "Earth Departure · 22", "references/Orion-launch-v22.mp4");
+  for (const [file, label] of [
+    ["voyage", "Film"], ["launch", "Earth Departure"], ["departure", "Earth Orbit"],
+    ["flight", "Deep Space"], ["cutoff", "Engine Cutoff"],
+  ]) await asset(master, "edit", label + " · 21", `references/Orion-${file}-v21.mp4`);
+  await asset(master, "detail", "Hull lighting · 20 vs 21", "renders/voyage21/lighting.png");
+  await asset(master, "edit", "Lighting · 20 vs 21", "renders/voyage21/Orion-lighting-compare.mp4");
+  const flight21 = async (row, key) => {
+    const source = `renders/voyage21/reels/${key}21.mp4`;
+    if (!await exists(source)) return false;
+    await asset(row, "draft", "Blender · " + key + " · 21", `renders/voyage21/${key}.blend`);
+    await asset(row, "animation", key + "21", source);
+    return true;
+  };
+  for (const [file, label] of [
+    ["voyage", "Film"], ["lunar", "Lunar Flyby"], ["prime", "1,200 mm"], ["lenses", "400 vs 1,200 mm"],
+    ["surface", "Surface"], ["tracking", "Lunar Flyby · tracking"],
+  ]) await asset(master, "edit", label + " · 20", `references/Orion-${file}-v20.mp4`);
+  for (const [file, label] of [
+    ["voyage", "Film"], ["inspection", "Inspection lights"], ["deflection", "Deflection"],
+  ]) await asset(master, "edit", label + " · 19", `references/Orion-${file}-v19.mp4`);
+  for (const [file, label] of [
+    ["voyage", "Film"], ["lunar", "Lunar Flyby"], ["surface", "Surface · 400 mm"], ["watch", "Lunar Watch"],
+  ]) await asset(master, "edit", label + " · 18", `references/Orion-${file}-v18.mp4`);
+  for (const [file, label] of [
+    ["voyage", "Film"], ["laser", "Laser"], ["deflection", "Deflection"], ["tank", "Tank 06B"],
+    ["lunar", "Lunar Flyby"], ["incident", "Emergency and Med Bay"],
+  ]) await asset(master, "edit", label + " · 17", `references/Orion-${file}-v17.mp4`);
+  await asset(master, "edit", "Camera · 16 vs 17", "renders/voyage17/Orion-camera-compare.mp4");
+  await asset(master, "edit", "Film · 16", "references/Orion-voyage-v16.mp4");
+  await asset(master, "edit", "Lunar Flyby · 16", "references/Orion-lunar-v16.mp4");
+  await asset(master, "edit", "Lunar Watch · 16", "references/Orion-watch-v16.mp4");
+  await asset(master, "edit", "One Take · 16", "references/Orion-single-v16.mp4");
+  await asset(master, "edit", "Film · 15", "references/Orion-voyage-v15.mp4");
+  await asset(master, "edit", "Laser · 15", "references/Orion-laser-v15.mp4");
+  await asset(master, "edit", "Deflection · 15", "references/Orion-deflection-v15.mp4");
+  await asset(master, "edit", "Film · 14", "references/Orion-voyage-v14.mp4");
+  await asset(master, "edit", "Lunar Flyby · 14", "references/Orion-lunar-v14.mp4");
+  await asset(master, "edit", "Lunar Watch · 14", "references/Orion-watch-v14.mp4");
+  await asset(master, "edit", "Film · 13", "references/Orion-voyage-v13.mp4");
+  await asset(master, "edit", "Tank 06B · 13", "references/Orion-tank-v13.mp4");
+  await asset(master, "edit", "Lunar Flyby · 13", "references/Orion-lunar-v13.mp4");
+  await asset(master, "edit", "Emergency and Med Bay · 13", "references/Orion-incident-v13.mp4");
+  await asset(master, "edit", "Camera · 12 vs 13", "renders/voyage13/Orion-camera-compare.mp4");
+  await asset(master, "edit", "Film · 12", "references/Orion-voyage-v12.mp4");
+  await asset(master, "edit", "Emergency and Med Bay · 12", "references/Orion-incident-v12.mp4");
+  await asset(master, "edit", "Emergency · 11 vs 12", "renders/voyage12/Orion-emergency-compare.mp4");
+  await asset(master, "edit", "Film · 11", "references/Orion-voyage-v11.mp4");
+  await asset(master, "edit", "Emergency and Med Bay · 11", "references/Orion-incident-v11.mp4");
+  await asset(master, "edit", "Shield Assembly · 11", "references/Orion-shield-v11.mp4");
+  await asset(master, "edit", "Emergency · 10 vs 11", "renders/voyage11/Orion-emergency-compare.mp4");
+  await asset(master, "edit", "Film · 10", "references/Orion-voyage-v10.mp4");
+  await asset(master, "edit", "Selected Scenes · 10", "references/Orion-scenes-v10.mp4");
+  await asset(master, "edit", "Camera · 9 vs 10", "renders/voyage10/Orion-camera-compare.mp4");
+  await asset(master, "edit", "Film · 9", "references/Orion-voyage-v9.mp4");
+  await asset(master, "edit", "Selected Scenes · 9", "references/Orion-scenes-v9.mp4");
+  await asset(master, "edit", "Faces · 8 vs 9", "renders/voyage9/Orion-faces-compare.mp4");
+  await asset(master, "edit", "Yan and Ilya · 9", "references/Orion-portraits-v9.mp4");
+  await asset(master, "edit", "Mara · 9", "references/Orion-awakening-v9.mp4");
+  await asset(master, "edit", "Lunar Flyby · 9", "references/Orion-lunar-v9.mp4");
+  await asset(master, "edit", "Lunar Flyby · 8 vs 9", "renders/voyage9/Orion-lunar-compare.mp4");
+  await asset(master, "edit", "Film · 8", "references/Orion-voyage-v8.mp4");
+  await asset(master, "edit", "Selected Scenes · 8", "references/Orion-scenes-v8.mp4");
+  await asset(master, "edit", "Yan and Ilya · 8", "references/Orion-portraits-v8.mp4");
+  await asset(master, "edit", "Mara · 8", "references/Orion-awakening-v8.mp4");
+  await asset(master, "edit", "Lunar Flyby · 8", "references/Orion-lunar-v8.mp4");
+  await asset(master, "edit", "Scout Capture · 8", "references/Orion-docking-v8.mp4");
+  await asset(master, "edit", "Film · 7", "references/Orion-voyage-v7.mp4");
+  await asset(master, "edit", "Lunar Watch · 7", "references/Orion-lunar-v7.mp4");
+  await asset(master, "edit", "Scout Capture · 7", "references/Orion-docking-v7.mp4");
+  await asset(master, "edit", "Scout Capture · 6 vs 7", "renders/voyage7/Orion-capture-compare.mp4");
   await asset(master, "edit", "Film · 6", "references/Orion-voyage-v6.mp4");
+  await asset(master, "edit", "The Other Left · Anime 480p", "references/Orion-lunar-watch.mp4");
   await asset(master, "edit", "Outbound", "references/Orion-outbound.mp4");
+  await asset(master, "edit", "Through the Rail · Kling 480p", "references/Orion-through-the-rail.mp4");
+  await asset(master, "edit", "Through the Rail · Anime 480p", "references/Orion-through-the-rail-anime.mp4");
+  await asset(master, "edit", "Through the Rail · Comparison", "references/Orion-through-the-rail-compare.mp4");
   await asset(master, "edit", "Lunar Flyby", "references/Orion-lunar-v6.mp4");
   await asset(master, "edit", "Film · 5", "references/Orion-voyage-v5.mp4");
   await asset(master, "edit", "Five Minutes to the Med Bay", "references/Orion-incident-v5.mp4");
@@ -230,26 +309,145 @@ async function scan() {
     ["V07", "Engine Cutoff", ["depart"], ["stern", "console", "depart"]],
   ]) {
     const row = shot(voyage, id, title);
+    if (id === "V04") {
+      const base = "renders/living/";
+      await asset(row, "detail", "Living aboard · Six decks", "docs/evidence/living/board.png");
+      for (const [file, label] of [
+        ["seat1", "D1 · Li Yan"], ["seat2", "D1 · Ilya"], ["seat4", "D1 · Crew 04"],
+        ["cabin360", "D2 · Cabin 02"], ["table360", "D3 · Supper"], ["lounge360", "D3 · Lounge"],
+        ["ward360", "D4 · Care"], ["run360", "D5 · Exercise"], ["seat3", "D6 · Mara"],
+      ]) {
+        const path = base + file + ".png";
+        if (await exists(path)) row.nodes.push({ stage: "detail", label: label + " · 360°", path, panorama: true });
+      }
+      for (const [file, label] of [
+        ["watch", "D1 · Watch"], ["cabin", "D2 · Day"], ["evening", "D2 · Evening"],
+        ["pillow", "D2 · Bedside"], ["table", "D3 · Table"], ["lounge", "D3 · Game"],
+        ["ward", "D4 · Care"], ["run", "D5 · Exercise"], ["bench", "D6 · Service"],
+      ]) await asset(row, "detail", label, base + file + ".png");
+      await asset(row, "draft", "Blender · Living aboard", base + "Orion-Living.blend");
+    }
+    if (id === "V03") {
+      await asset(row, "draft", "Blender · 1,200 mm · 20", "renders/voyage20/prime.blend");
+      await asset(row, "draft", "Blender · 400 mm · 18", "renders/voyage18/prime.blend");
+      await asset(row, "draft", "Blender · port pass · 18", "renders/voyage18/flight.blend");
+    }
+    const locked = { V02: ["tank"], V03: ["flight"], V05: ["grip", "contact"], V06: ["bedside"] };
+    for (const set of locked[id] || [])
+      await asset(row, "draft", "Blender · " + set + " · 17", `renders/voyage17/${set}.blend`);
+    if (id === "V01") await asset(row, "detail", "A07 · joint section", "renders/voyage11/A07.png");
+    if (id === "V03") {
+      await asset(row, "draft", "Blender · deck · 16", "renders/voyage16/deck.blend");
+      await asset(row, "draft", "Blender · window · 14", "renders/voyage14/window.blend");
+    }
+    const motion = { V02: ["tank"], V03: ["flight"], V05: ["grip", "contact"], V06: ["bedside"] };
+    for (const set of motion[id] || [])
+      await asset(row, "draft", "Blender · " + set + " · 13", `renders/voyage13/${set}.blend`);
+    const tension = { V05: ["grip", "contact"], V06: ["bedside"] };
+    for (const set of tension[id] || [])
+      await asset(row, "draft", "Blender · " + set + " · 12", `renders/voyage12/${set}.blend`);
+    const coverage = { V01: ["sector", "section"], V05: ["alarm", "descent", "call", "hold"], V06: ["ward"] };
+    for (const set of coverage[id] || [])
+      await asset(row, "draft", "Blender · " + set + " · 11", `renders/voyage11/${set}.blend`);
     for (const lens of scene) {
       const version = lens === "pass" && await exists("renders/voyage6/pass.blend") ? 6 : 4;
       await asset(row, "draft", "Blender · " + lens, `renders/voyage${version}/${lens}.blend`);
     }
+    if (id === "V02") await asset(row, "draft", "Blender · limb · 10", "renders/voyage10/limb.blend");
     if (id === "V02") await asset(row, "draft", "Starship", "renders/voyage2/transfer.blend");
+    if (id === "V06") {
+      await asset(row, "draft", "Blender · awake · 9", "renders/voyage9/awake.blend");
+      await asset(row, "draft", "Blender · awake", "renders/voyage8/awake.blend");
+    }
     if (id === "V03") await asset(row, "draft", "Station", "renders/voyage2/station.blend");
+    if (id === "V03") {
+      for (const set of ["watch", "approach"])
+        await asset(row, "draft", "Blender · " + set + " · 10", `renders/voyage10/${set}.blend`);
+      for (const set of ["portrait", "base"])
+        await asset(row, "draft", "Blender · " + set + " · 9", `renders/voyage9/${set}.blend`);
+      for (const set of ["portrait", "base", "orbit", "rcs"])
+        await asset(row, "draft", "Blender · " + set, `renders/voyage8/${set}.blend`);
+      for (const set of ["watch", "strip", "capture"])
+        await asset(row, "draft", "Blender · " + set, `renders/voyage7/${set}.blend`);
+    }
     for (const take of takes) {
+      if (["burn", "stern", "depart"].includes(take) && await flight21(row, take)) continue;
       const wide = `renders/voyage6/${take}.mp4`;
       const path = id === "V03" && await exists(wide) ? wide : `renders/voyage5/reels/${take}.mp4`;
       await asset(row, "animation", take, path);
     }
+    if (id === "V02") {
+      await flight21(row, "release");
+      await asset(row, "draft", "Blender · D1 + D6 · 22", "renders/voyage22/decks.blend");
+      const earth = "renders/voyage22/earth.png";
+      if (await exists(earth))
+        row.nodes.push({ stage: "detail", label: "Earth · 360°", path: earth, panorama: true, pitch: -0.5 });
+      for (const [i, name] of ["D1 · Li Yan", "D1 · Ilya", "D6 · Mara", "D1 · Crew 04"].entries()) {
+        const path = `renders/voyage22/seat${i + 1}.png`;
+        if (await exists(path))
+          row.nodes.push({ stage: "detail", label: name + " · 360°", path, panorama: true });
+      }
+      for (const key of ["desks22", "taps22", "yan22", "optics22", "mara22"])
+        await asset(row, "animation", key, `renders/voyage22/reels/${key}.mp4`);
+      if (await exists("renders/voyage23/reels/gravity23.mp4") && await exists("renders/voyage23/reels/drive23.mp4")) {
+        await asset(row, "draft", "Blender · D1 · 23", "renders/voyage23/gravity.blend");
+        for (const key of ["gravity23", "drive23"])
+          await asset(row, "animation", key, `renders/voyage23/reels/${key}.mp4`);
+      } else {
+        await flight21(row, "ignite");
+      }
+      await asset(row, "animation", "lens22", "renders/voyage22/reels/lens22.mp4");
+      if (await exists("renders/voyage23/reels/home23.mp4")) {
+        await asset(row, "draft", "Blender · D1 return · 23", "renders/voyage23/returning.blend");
+        await asset(row, "animation", "home23", "renders/voyage23/reels/home23.mp4");
+      } else {
+        await asset(row, "animation", "home22", "renders/voyage22/reels/home22.mp4");
+      }
+    }
     if (id === "V03" && await exists("film/outbound/cuts.json")) {
       const cuts = await json("film/outbound/cuts.json");
+      const boom = "renders/voyage15/boom.blend";
+      const reels = "renders/voyage15/reels/";
+      const latest = await exists("references/Orion-laser-v17.mp4");
+      const ready = latest || await exists("references/Orion-voyage-v15.mp4");
+      const fixedTake = async (section, key) =>
+        asset(section, "animation", key, `renders/voyage17/reels/${key}.mp4`);
       let section;
       let index = 0;
       for (const entry of Array.isArray(cuts) ? cuts : []) {
         if (!Array.isArray(entry) || !/^[a-z0-9_]+$/.test(entry[0])) continue;
         const [take, , , title] = entry;
         if (title) section = shot(voyage, "V03" + String.fromCharCode(65 + index++), title);
-        if (section) await asset(section, "animation", take, `renders/voyage6/reels/${take}.mp4`);
+        if (!section) continue;
+        if (take === "turret") {
+          await asset(section, "draft", "Blender · laser · 17", "renders/voyage17/boom.blend");
+          await asset(section, "draft", "Blender · laser · 15", boom);
+          await asset(section, "detail", "L01 · side view", "renders/voyage15/L01.png");
+        }
+        if (ready && take === "quiet") continue;
+        if (take === "alone" && await flight21(section, take)) continue;
+        if (take === "miss" && await exists("renders/voyage19/reels/miss19.mp4")) {
+          await asset(section, "draft", "Blender · inspection · 19", "renders/voyage19/inspection.blend");
+          await asset(section, "detail", "Inspection lights", "renders/voyage19/lights.png");
+          await asset(section, "detail", "Hull · 165 mm", "renders/voyage19/shell.png");
+          await asset(section, "animation", "miss19", "renders/voyage19/reels/miss19.mp4");
+          continue;
+        }
+        if (latest && (take === "turret" || take === "shutter")) {
+          for (const key of take === "turret" ? ["bow17", "lift17"] : ["glass17"])
+            await fixedTake(section, key);
+          continue;
+        }
+        const key = ({ turret: "raise15", shutter: "iris15" })[take] ?? take;
+        if (ready && await exists(reels + key + ".mp4"))
+          await asset(section, "animation", key, reels + key + ".mp4");
+        else await asset(section, "animation", take, `renders/voyage6/reels/${take}.mp4`);
+        if (latest && take === "recoil") {
+          await fixedTake(section, "shut17");
+          await fixedTake(section, "park17");
+        } else if (ready && take === "recoil") {
+          await asset(section, "animation", "stow15", reels + "stow15.mp4");
+        }
       }
     }
   }
@@ -318,7 +516,7 @@ async function preview({ path, start = 0 }) {
     input.push("-framerate", String(fps), "-start_number", String(start + 1), "-start_number_range", "1");
     file += "/%04d.png";
   }
-  const filters = [movie && "fps=12", "scale=384:-2", "tile=" + count + "x1"].filter(Boolean);
+  const filters = [movie && "fps=12", node.panorama ? "scale=2048:1024" : "scale=384:-2", "tile=" + count + "x1"].filter(Boolean);
   const { stdout } = await run(
     "ffmpeg",
     [
@@ -335,7 +533,7 @@ async function preview({ path, start = 0 }) {
       "-frames:v",
       "1",
       "-q:v",
-      "8",
+      node.panorama ? "5" : "8",
       "-f",
       "mjpeg",
       "pipe:1",

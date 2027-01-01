@@ -1,0 +1,58 @@
+ORION | Through the Rail
+45 seconds, widescreen 21:9, one edited sequence from an original Japanese hand-drawn 2D science-fiction anime feature for adults. All thirteen shots are moving anime. Every shot is a full-screen composition from edge to edge, expanding the painted backgrounds sideways for widescreen. The first frame of the movie is the profile from @Image1, eyes open. Start directly in her world. Treat every input as a separate cel design off screen. If a guide sheet is present at the head, cut it off instantly with a hard cut to shot 01. Never zoom out of or into a grid. Use the exact hard cut times in the list. No title cards.
+
+ART DIRECTION
+Match the supplied original anime art across the whole film. Warm hand-inked contours with fine tapered lines. Bold broad planes of painted light and flat two-tone cel shadows with clean boundaries. Inky petrol blue shadows complement the gold light, rust-red hair and burgundy jacket. The stillness of a real place in the morning. Painted gouache backgrounds with distant mountains in layered atmospheric perspective, thin glints wavering across the lake and long shadows on the deck. A few strands of hair move separately as Yan turns. Use precise hand-drawn in-betweens, changes in silhouette and purposeful pauses. Let character motion lead the camera. Preserve the eyeglass rims and the cluster of freckles across the bridge of the nose. Subtle movement of eyes and eyebrows, restrained animation of the mouth in sync with English dialogue. Carefully inked mechanical animation, clean rotations and sliding parts. All settings and inserts share this drawn look. No photorealism, CG animation, painted-over video, dissolving or warping between poses.
+
+CONTEXT
+On the first morning of an interstellar voyage two small unmanned optical scouts come home to the ship. A private game between two friends. Ilya, off camera on the intercom, challenges watch officer Li Yan to tell when both scouts have docked with her eyes closed. She can feel their latches through the metal of a ladder. The audience gradually discovers how. The one thing we must see is how the tension in a hand changes when the second latch closes. Quiet wit between people who know each other well. There is no danger.
+
+INPUT MAP
+@Image1 is the opening composition, Li Yan's profile and the sunlit room at the top of the ladder.
+@Image2 is the hand on the silver rung, the worn orange side rail, the sleeve and the over-shoulder angle.
+@Image3 is the definitive face and glasses of Li Yan. Use that identity in every angle.
+@Image4 is the low wide reverse view up the shaft and the scale of the space. Same woman, same costume.
+@Image5 is the outline and relative sizes of the large ship Orion, its dark circular shield and the two small scouts outside.
+@Image6 is the orange-striped port scout 01, its stowed panels, mechanical jaws and final seated position. Its lens faces screen left in the insert.
+@Image7 is the blue-striped starboard scout 02 in its own cradle on the opposite side. Its lens faces screen right in the insert.
+@Image8 is the instant her index finger is raised during one tap. @Image2 is the resting hand. These are two poses of the same hand for shot 13 only.
+These are separate design references. Never show a sheet, a split screen or the reference pictures themselves. The first four all show ONE woman. Retain the mechanical cel art in the exterior references. Each lens is part of its drone and stays firmly attached. The moving orange clamps belong to the docking cradles and grip the white chassis from above and below, clear of the optics. Keep all markings as drawn, in English.
+
+LOCATION AND POSITIONS
+Inside: a narrow vertical access shaft opens through the floor of a lived-in observation room. Twin orange uprights, round horizontal brushed aluminium rungs, warm grey panels. The distant sunlit lake is a wall display across the room. Keep it softly out of focus. Li Yan is alone, standing on the ladder with her head and shoulders above the opening. Her boots are planted on one step throughout. She faces left, close to the rungs. Her upper hand is curled over a single horizontal silver rung at collarbone height. Other hand lower, out of the close-ups. The upper hand stays on this same rung until the end. Low gravity under continuous thrust, stable down direction. No floating or climbing.
+Outside: black space, two opposing docking bays on the rear surface of the shield, sheltered behind its rim. The small craft have already matched the ship's speed. They slide gently into their own open clamps. Nothing breaks loose. Both stay aboard.
+
+PERFORMANCE AND CAMERA
+Li Yan is an adult woman with freckles, a short auburn bob, round bronze glasses with dark thick temples, burgundy work jacket with a pale band on the sleeve. Mature angular face, hazel eyes, fine copper flyaway hairs drawn in silhouette. A restrained, observant performance. Joy almost concealed. She closes her eyes deliberately, fully alert. Ilya is ONLY an adult man's offscreen intercom voice. He never appears. Keep Yan's mouth still when he talks.
+Maintain the same warm raking light across her face in every angle. A little cool light from inside the shaft. Crisp amber rim light on cheek and hair, warm silver highlights on the rails, painted pools of shade. Use a single precise camera move or a still camera for each shot. Hard cuts only, preserve screen direction. The forearm, glasses and the shaft's uprights never change shape. Use shallow focus to direct attention. Quiet frames, no handheld shake.
+
+TIMED SHOT LIST | times measured from the first frame of the movie
+
+00.00-04.50 | 01. Eye-level profile, 50 mm, like @Image1. Hold her on the right, facing left, with empty chairs and the lake beyond. She is in the middle of looking out over the room when we join her. At 1.0 seconds a tiny intercom squelch. ILYA, male, off screen, amused, in English: "Yan. Close your eyes." She glances sideways, lips still. The camera creeps forward a few centimetres.
+
+04.50-08.00 | 02. Cut low, looking up the length of the ladder as in @Image4. Fixed wide 28 mm. Her boots remain where they are. At the top of the shaft she tips her chin slightly, listening. ILYA continues over the intercom: "Tell me when they're both home." A breath of silence after his line.
+
+08.00-11.50 | 03. Cut to a tight three-quarter view of her face from the height of the rung, @Image3. 85 mm. One corner of her mouth lifts. LI YAN, adult woman, natural close voice, dry and playful: "All right." She gently closes both eyes. Stay on the closed eyelids for a full beat. Her eyes stay shut until after the second latch.
+
+11.50-16.50 | 04. Hard cut to black space. Wide three-quarter view of Orion, @Image5. The enormous dark round bow shield fills the right half of the frame. The camera tracks with the ship. A tiny scout glides across the thin sunlit rim and slips behind it. The other small scout is converging on the opposite edge. Keep the ship solid, the stars nearly still. Cabin ventilation continues very softly across this cut.
+
+16.50-20.00 | 05. Cut over her shoulder to @Image2. Tight 75 mm detail. The index finger stays curled here. The hand is already around the horizontal silver rung. Her thumb slowly presses the pad of her index finger closer against the metal, her knuckles paling slightly. One small sound of fabric settling. Hold focus on the contact between skin and metal. Her face is beyond focus.
+
+20.00-23.50 | 06. Cut outside behind the shield. Macro side view of the orange-striped unit @Image6. Its folded solar panels are still. The last few centimetres of the approach, slowly closing the gap between a metal guide pin and the open clamp. Cut before the jaw closes. Black sky in the gaps. No sound effect yet.
+
+23.50-27.00 | 07. Cut to the opposing reverse angle, @Image7. The blue-striped unit settles into its matching guide. It is fractionally behind the first one. A thin band of sunlight runs across a bevel and stops. Stay close to the open jaw, let the machinery fill the frame. A low mechanical vibration builds in the cabin sound.
+
+27.00-30.00 | 08. Cut back inside to her closed eyes in profile. 100 mm, motionless camera. The lake is a soft amber line reflected in her glasses. She holds a breath. Fade the fan down so that we strain to hear with her. Still no click.
+
+30.00-32.00 | 09. Cut to the pin of the orange scout in extreme close-up. The orange jaw slides into its final locked position. At 31.65 seconds the first small, hard metallic CLACK is heard through the ship's structure. No rebound. Cut on the tail of the sound.
+
+32.00-33.50 | 10. Match cut to the corresponding jaw of the blue scout, mirror angle. At 32.31 seconds it seats with a second slightly lower CLACK. The blue scout is secure. Hold on the motionless mechanism. Both clicks are short, dry and distinct, two thirds of a second apart.
+
+33.50-36.50 | 11. Cut back to the same hand and silver rung as shot 05. Her grip softens without letting go. The colour returns to her knuckles. She lets out the breath she was holding. The cabin fan returns to normal level.
+
+36.50-40.50 | 12. Cut back to her opening profile. Her eyes are still closed when she answers. LI YAN, quietly certain, in English: "Both home." Now she opens her eyes. From the intercom, ILYA, surprised: "How?" She looks down at her hand, a tiny private smile.
+
+40.50-45.00 | 13. Hard cut to a still macro of the upper hand on the rung. In answer, she taps the same metal twice with just her index finger. Start on @Image2. Twice animate the index finger from the metal up to the pose in @Image8 and back down to contact. The other fingers keep their grip. Two much softer hollow ticks at 42.0 and 42.66 seconds, echoing the timing of the docking latches. Finger comes to rest. Let the faint ring decay into room tone. Hold the final image steady to the very last frame.
+
+SOUND AND FINISH
+Spoken English throughout. Only the five short English lines quoted above. Keep the two voices distinct. Ilya sounds lightly band-limited through a little loudspeaker. Yan is present, close and unprocessed. No narration. No Japanese dialogue or writing. The sounds over the space shots are heard from inside the habitat through the metal structure. Soft ventilation and breathing carry across cuts. Preserve quiet between events. No music, no score, no singing. No titles, subtitles, captions, logos, graphics, HUD, clocks or added text. Any existing legible equipment markings are in English. End inside the ship on the relaxed hand. No fade.

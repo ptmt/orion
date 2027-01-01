@@ -740,9 +740,14 @@
           if (token !== epoch || index !== position) return;
           const c = $("screen"),
             w = part.img.width / part.count;
-          c.width = w;
-          c.height = part.img.height;
-          c.getContext("2d").drawImage(part.img, (index % 6) * w, 0, w, c.height, 0, 0, w, c.height);
+          if (active.panorama) {
+            viewport = openPanorama(c, part.img, active.pitch);
+            $("info").textContent = active.label + " · Drag to look around or focus the view and use the arrow keys";
+          } else {
+            c.width = w;
+            c.height = part.img.height;
+            c.getContext("2d").drawImage(part.img, (index % 6) * w, 0, w, c.height, 0, 0, w, c.height);
+          }
           total = part.frames;
           fps = part.fps;
           transport(index);

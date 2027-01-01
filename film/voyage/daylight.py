@@ -9,8 +9,8 @@ ROOT = Path(__file__).resolve().parents[2] / "renders"
 scene = bpy.context.scene
 
 
-def expose(view, n, source="voyage", output="voyage2", camera_name=None):
-    path = Path("frames") / view / f"{n:04d}.png"
+def expose(view, n, source="voyage", output="voyage2", camera_name=None, folder="frames", ship_x=0.0):
+    path = Path(folder) / view / f"{n:04d}.png"
     src = oi.ImageBuf(str(ROOT / source / path)).get_pixels(oi.UINT8)[:, :, :3]
     height, width = src.shape[:2]
     scene.frame_set(n)
@@ -19,6 +19,7 @@ def expose(view, n, source="voyage", output="voyage2", camera_name=None):
     # In a basis around the X axis, the two transverse coordinates of the
     # observer are (R,0). Find the closest approach to that axis on every ray.
     px, py, pz = camera.matrix_world.translation
+    px -= ship_x
     R = np.hypot(py, pz)
     matrix = np.asarray(camera.matrix_world.to_3x3(), dtype=np.float32)
     y, x = np.ogrid[:height, :width]
@@ -60,7 +61,19 @@ def expose(view, n, source="voyage", output="voyage2", camera_name=None):
         raise IOError(dest)
 
 
-if Path(bpy.data.filepath).stem == "pass":
+version = Path(bpy.data.filepath).parent.name
+if Path(bpy.data.filepath).stem == "flight" and version in ("voyage17", "voyage18"):
+    for frame in range(scene.frame_start, scene.frame_end + 1):
+        scene.frame_set(frame)
+        expose("flight", frame, version, f"{version}/graded", scene.camera.name,
+               folder="", ship_x=scene.objects["Forward geometric screen"].matrix_world.translation.x)
+elif Path(bpy.data.filepath).stem == "flight" and Path(bpy.data.filepath).parent.name == "voyage13":
+    for frame in range(scene.frame_start, scene.frame_end + 1):
+        expose("flight", frame, "voyage13", "voyage13/graded", "Highlands", folder="")
+elif Path(bpy.data.filepath).stem == "orbit" and Path(bpy.data.filepath).parent.name == "voyage8":
+    for frame in range(scene.frame_start, scene.frame_end + 1):
+        expose("orbit", frame, "voyage8", "voyage8/graded", "Night limb", folder="")
+elif Path(bpy.data.filepath).stem == "pass":
     version = Path(bpy.data.filepath).parent.name
     for frame in range(28, 112):
         expose("pass", frame, version, f"{version}/graded", "pass_stand")

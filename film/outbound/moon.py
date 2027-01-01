@@ -36,39 +36,40 @@ def reflection(win, alpha, pose, i, scale):
     win += ((core + blade) * intensity)[..., None] * [1, 0.89, 0.67]
 
 
-with subprocess.Popen(
-    [
-        "ffmpeg",
-        "-v",
-        "error",
-        "-y",
-        "-f",
-        "rawvideo",
-        "-pix_fmt",
-        "rgb24",
-        "-s",
-        "1920x1080",
-        "-r",
-        "24",
-        "-i",
-        "-",
-        "-vf",
-        "scale=1440:810:flags=lanczos,crop=1440:600",
-        "-c:v",
-        "libx264",
-        "-preset",
-        "fast",
-        "-crf",
-        "14",
-        "-pix_fmt",
-        "yuv420p",
-        out / "scope.mp4",
-    ],
-    stdin=subprocess.PIPE,
-) as pipe:
-    for i in range(22, 167):
-        picture = telescope(track, i, True, field_factor=1.25, reflection=reflection)
-        pipe.stdin.write(picture.tobytes())
-    pipe.stdin.close()
-    if pipe.wait():
-        raise RuntimeError("Encode failed")
+if __name__ == "__main__":
+    with subprocess.Popen(
+        [
+            "ffmpeg",
+            "-v",
+            "error",
+            "-y",
+            "-f",
+            "rawvideo",
+            "-pix_fmt",
+            "rgb24",
+            "-s",
+            "1920x1080",
+            "-r",
+            "24",
+            "-i",
+            "-",
+            "-vf",
+            "scale=1440:810:flags=lanczos,crop=1440:600",
+            "-c:v",
+            "libx264",
+            "-preset",
+            "fast",
+            "-crf",
+            "14",
+            "-pix_fmt",
+            "yuv420p",
+            out / "scope.mp4",
+        ],
+        stdin=subprocess.PIPE,
+    ) as pipe:
+        for i in range(22, 167):
+            picture = telescope(track, i, True, field_factor=1.25, reflection=reflection)
+            pipe.stdin.write(picture.tobytes())
+        pipe.stdin.close()
+        if pipe.wait():
+            raise RuntimeError("Encode failed")

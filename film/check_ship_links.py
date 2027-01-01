@@ -72,7 +72,10 @@ def verify(path, master, probes):
             assert Path(bpy.path.abspath(obj.data.library.filepath)).samefile(master)
             assert obj.data.vertices[0].co.x == x, (path, name)
             count += 1
-    assert keys in (set(probes), {"01"}, {"03", COILS}), (path, keys)
+    if path.resolve() == ROOT / "renders/voyage15/boom.blend":
+        assert keys == {"01", "02", "03", COILS}, (path, keys)
+    else:
+        assert keys in (set(probes), {"01"}, {"03", COILS}), (path, keys)
     return count
 
 

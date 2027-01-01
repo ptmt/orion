@@ -34,9 +34,9 @@ for name, lo, hi in edit.CUT:
     CUT.append((name, 0, hi - lo) if name == "scope" else (name, lo, hi))
 
 
-def cache_section(name, lo, hi):
+def cache_section(name, lo, hi, *, cache=CACHE):
     source = OLD / "picture.mp4"
-    target = CACHE / (name + ".mp4")
+    target = cache / (name + ".mp4")
     if not target.exists() or source.stat().st_mtime > target.stat().st_mtime:
         temp = target.with_suffix(".part.mp4")
         sp.run(
@@ -49,14 +49,16 @@ def cache_section(name, lo, hi):
     return target
 
 
-def mux(target, files, audio, metadata, frames):
+def mux(target, files, audio, metadata, frames, *, work=OUT):
     with wave.open(str(audio), "rb") as f:
         assert f.getnframes() == frames * 2000 and f.getframerate() == 48000
-    order = CACHE / (target.stem + ".ffconcat")
+    cache = work / "cache"
+    cache.mkdir(exist_ok=True)
+    order = cache / (target.stem + ".ffconcat")
     order.write_text(
-        "ffconcat version 1.0\n" + "".join(f"file '{os.path.relpath(f,CACHE)}'\n" for f in files)
+        "ffconcat version 1.0\n" + "".join(f"file '{os.path.relpath(f,cache)}'\n" for f in files)
     )
-    temp = OUT / (target.stem + ".part.mp4")
+    temp = work / (target.stem + ".part.mp4")
     chapters = ["-i", metadata, "-map_metadata", "2", "-map_chapters", "2"] if metadata else []
     sp.run(
         [

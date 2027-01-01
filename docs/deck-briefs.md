@@ -1,5 +1,7 @@
 # Orion interior · workstations, a cabin, a shared meal and a medical watch
 
+The [six-deck living study](../film/living/README.md) tests a departure layout with movable privacy screens, individual lighting, a shared table and a separate lounge. [View the nine frames](evidence/living/board.png).
+
 **Detailed interior design follows the [reversible interior requirements](mission-habitat-basis.md#reversible-interiors).** Show both walking surfaces and the changeover during coast. Keep essential services available throughout.
 
 These four rooms sit one above another during departure. From the workstations on D1, go one level aft to the private cabins on D2, another for dinner and one more for the shelter. Going to medical should be possible without crossing a dining table, clearing a workstation or asking someone to move their personal belongings.

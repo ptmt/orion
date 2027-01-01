@@ -32,7 +32,7 @@ function shoot(name,u,t,e){
   // Explicit state also for a single frame rendered out of sequence.
   const stowed=['escort','alone'].includes(name);
   for(const setLock of docks)setLock(stowed?1:0);
-  ship.userData.station.visible=!['shutter','turret','quiet'].includes(name);
+  ship.userData.station.visible=!CLEAN_BOW && !['shutter','turret','quiet'].includes(name);
   const laser=emitter.userData;
   switch(name){
     case 'escort':

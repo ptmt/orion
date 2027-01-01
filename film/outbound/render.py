@@ -10,7 +10,6 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 OUT = ROOT / "renders/voyage6"
 BUILD = ROOT / "renders/gamma/build"
-TAKES = OUT / "reels"
 PLAN = json.loads((HERE / "cuts.json").read_text())
 FPS = 24
 
@@ -34,32 +33,54 @@ def probe(file):
 
 
 def main():
+    out = OUT
     parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--clean-bow",
+        action="store_true",
+        help="V15 background plates without the V6 face-mounted laser",
+    )
     parser.add_argument("--proof", action="store_true")
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--width", type=int, default=1440)
     parser.add_argument("names", nargs="*")
     args = parser.parse_args()
+    if args.clean_bow:
+        plates = {"escort", "unlock", "launch", "wing", "miss", "alone"}
+        if set(args.names) - plates:
+            parser.error("Use film/boom for the deployed laser")
+        args.names = args.names or sorted(plates)
+        out = ROOT / "renders/voyage15"
+    takes = out / "reels"
     if set(args.names) - {row[0] for row in PLAN}:
         parser.error("Unknown take")
     w = 768 if args.proof else args.width
     h = round(w / 2.4)
     if not args.proof and (w != 1440 or h != 600):
         parser.error("Use --proof for low-resolution tests")
-    TAKES.mkdir(exist_ok=True, parents=True)
-    (OUT / "cache").mkdir(exist_ok=True)
-    (OUT / "proofs").mkdir(exist_ok=True)
+    takes.mkdir(exist_ok=True, parents=True)
+    (out / "cache").mkdir(exist_ok=True)
+    (out / "proofs").mkdir(exist_ok=True)
     src = "\n".join(
-        (HERE / f).read_text() for f in ("models.js", "space.js", "rock.js", "display.js", "shots.js")
+        (HERE / f).read_text()
+        for f in ("models.js", "space.js", "rock.js", "display.js", "shots.js")
     )
     bundle = sp.run(
-        ["node_modules/.bin/esbuild", "--bundle", "--log-level=error", "--format=iife"],
+        [
+            "node_modules/.bin/esbuild",
+            "--bundle",
+            "--log-level=error",
+            "--format=iife",
+            "--define:CLEAN_BOW=" + json.dumps(args.clean_bow),
+        ],
         cwd=BUILD,
         input=src.encode(),
         stdout=sp.PIPE,
         check=True,
     ).stdout
     resources = {"bundle.js": bundle, "hull.bin": (OUT / "hull.bin").read_bytes()}
+    if args.clean_bow:
+        resources["hull.bin"] += (out / "parked.bin").read_bytes()
     for key in ("clouds", "daymap"):
         with Image.open(ROOT / f"renders/flyby/8k_earth_{key}.jpg") as tex:
             buf = BytesIO()
@@ -71,8 +92,8 @@ def main():
         name, duration = row[:2]
         if args.names and name not in args.names:
             continue
-        output = TAKES / (name + ".mp4")
-        stamp = OUT / "cache" / (name + ".json")
+        output = takes / (name + ".mp4")
+        stamp = out / "cache" / (name + ".json")
         key = hashlib.sha256((recipe + str((w, h, FPS, row))).encode()).hexdigest()
         if (
             not (args.proof or args.force)
@@ -105,7 +126,8 @@ def main():
 
     with sync_playwright() as pw:
         browser = pw.chromium.launch(
-            channel="chrome", args=["--disable-background-networking", "--enable-unsafe-swiftshader"]
+            channel="chrome",
+            args=["--disable-background-networking", "--enable-unsafe-swiftshader"],
         )
         page = browser.new_page(offline=True)
         page.route("**/*", serve)
@@ -156,11 +178,13 @@ def main():
                 )
             try:
                 for col, i in enumerate([0, n // 2, n - 1] if args.proof else range(n)):
-                    picture = base64.b64decode(page.evaluate("args=>film.draw(...args)", [name, i, n]))
+                    picture = base64.b64decode(
+                        page.evaluate("args=>film.draw(...args)", [name, i, n])
+                    )
                     if errors:
                         raise RuntimeError(errors)
                     if args.proof:
-                        (OUT / "proofs" / f"{name}-{col}.jpg").write_bytes(picture)
+                        (out / "proofs" / f"{name}-{col}.jpg").write_bytes(picture)
                         sheet.paste(
                             Image.open(BytesIO(picture)).resize((360, 150)), (col * 360, row * 171)
                         )
@@ -174,7 +198,7 @@ def main():
                     proc.stdin.close()
                     code = proc.wait()
             if args.proof:
-                sheet.save(OUT / "proof.jpg", quality=94)
+                sheet.save(out / "proof.jpg", quality=94)
             else:
                 if code or probe(tmp) != f"{w},{h},24/1,{n}":
                     raise RuntimeError(name)

@@ -43,7 +43,7 @@ def proxy(file, w=120, h=50):
         assert pipe.wait() == 0
 
 
-def proof(file, cut, labels, dest, columns):
+def proof(file, cut, labels, dest, columns, *, edition="CUT  06", offsets=None, unit="SHOTS"):
     events = list(edit.timeline(cut))
     width = 396
     sheet = Image.new(
@@ -52,13 +52,13 @@ def proof(file, cut, labels, dest, columns):
     draw = ImageDraw.Draw(sheet)
     draw.text(
         (30, 24),
-        "O R I O N     /     " + ("OUTBOUND" if cut == NEW else "CUT  06"),
+        "O R I O N     /     " + ("OUTBOUND" if cut == NEW else edition),
         font=edit.face(24, True),
         fill="#ecc084",
     )
     draw.text(
         (sheet.width - 32, 26),
-        f"{len(events)} SHOTS    /    24 FPS",
+        f"{len(events)} {unit}    /    24 FPS",
         font=edit.face(19, True),
         fill="#a5bbc4",
         anchor="ra",
@@ -74,7 +74,9 @@ def proof(file, cut, labels, dest, columns):
             "shutter": 65,
             "dock": 107,
             "wind": 114,
+            **(offsets or {}),
         }.get(name, (b - a) // 2)
+        assert 0 <= offset < b - a, (name, offset)
         frames[a + offset] = (j, name, a)
     cmd = [
         "ffmpeg",
