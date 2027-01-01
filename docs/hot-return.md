@@ -225,6 +225,25 @@ An independent equilibrium calculation explains the slow return of the deficit. 
 
 Reproduce with `node tools/brake_handover.mjs`: the long-horizon runs use the same 128-cell, 0.05 s grid, with 64-cell / 0.1 s controls. Integrated radiation, unaccepted heat and final store energy differ by less than 0.05 GJ; numerical energy closure including both moving thermal inventory and abstract store is within 0.06 J. The equilibrium equation is a separate calculation, not based on interpreting a transient plot. The next comparison must separate a real recovery margin from an added reservoir and establish what can be assumed about heat input; do not map the heat deficit to a thrust fraction or select new geometry based on these limits alone.
 
+
+### Separate a recovery margin from a reservoir
+
+Keep the same 30-minute model, routine electrical cap, 10 s startup and 0.35 / 1.40 GJ abstract inventory cases. Compare two independent **imposed thermal-accounting premises**, not proposed hardware: either reduce heat entering the modeled system by a constant amount from the fault instant, or give the store a separate heat destination of the same nominal capacity. In the latter case the source input stays unchanged. Independent rejection can draw only from the actual stored energy, and its energy is recorded separately from fin radiation. Charge and release through the existing loop still obey the previous limits. The added destination has no selected mechanism, temperature, area, power cost or mass and must not be interpreted as a rated radiator. No additional coolant flow is granted.
+
+| Imposed change from fault instant | Cooler initial return: store at 30 min | Warmer initial return: store at 30 min | Warmer return: last time above 10 MJ |
+| --- | ---: | ---: | ---: |
+| None | 0.35 GJ (full; 0.14 GJ unaccepted) | 1.00 GJ | Beyond 30 min |
+| Heat input −0.5 MW | 0.00 GJ | 0.13 GJ | Beyond 30 min |
+| Heat input −1.0 MW | 0.00 GJ | 0.00 GJ | 379 s |
+| Heat input −2.0 MW | 0.00 GJ | 0.00 GJ | 314 s |
+| Independent rejection +0.5 MW | 0.00 GJ | 0.095 GJ | Beyond 30 min |
+| Independent rejection +1.0 MW | 0.00 GJ | 0.00 GJ | 337 s |
+| Independent rejection +2.0 MW | 0.00 GJ | 0.00 GJ | 240 s |
+
+All twelve changed cases have zero unaccepted heat in this finite trial. The last-time column is a retrospective inventory marker, not a sensor threshold, an operating procedure or a guarantee of later reserve availability. In the baseline warm case the store has room at 30 minutes but still experiences a persistent steady-state deficit. A half-MW allowance is barely larger than the modeled 0.481 MW deficit and does not restore the warm inventory within the test window. The independent-rejection +1 MW warm trial removes about 1.003 GJ through the extra destination during the half hour; it must not also be credited to the modeled fins. Even with this premise the early transient still demands the separately imposed high-rate heat acceptance, not merely a low steady rejection.
+
+The 0.5, 1 and 2 MW comparisons are a sensitivity scale for a fictional source load. They do not establish that any reduction is available from the source, that an independent destination could fit or survive, or that braking performance is maintained. A favorable inventory trace is not a repeated-fault qualification: it says nothing about standby conditioning, the unavailable bank, common failures, allowable temperature excursion or restoration of the original thermal state. Reproduce in `tools/brake_handover.mjs`: 64/128-cell comparison of the twelve new cases changes the integral of each heat destination or final store by less than 0.032 GJ; all checked balances close within 0.06 J. No geometry change follows. The next layout comparison should clearly distinguish the unresolved source/thermal assumptions from the fixed crew shell, rather than promote a bigger reservoir as a completed solution.
+
 ## Radiator glow and the SpaceX comparison
 
 ![Fin temperatures, visible glow and comparison with published SpaceX AI1 power](evidence/mission/thermal-glow.svg)
