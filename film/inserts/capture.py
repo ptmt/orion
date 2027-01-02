@@ -25,7 +25,8 @@ green = paint("Secure", (0.045, 1, 0.62), glow=6)
 sys.path.insert(0, str(ROOT / "film"))
 from ship_library import link_ship
 
-link_ship(scene, ("01", "02"))
+if "Orion | reference frame" not in scene.objects:
+    link_ship(scene, ("01", "02"))
 
 
 def screw(p, x, y, z, r=0.018):
@@ -132,7 +133,7 @@ def scout(base, side):
     return body
 
 
-def cradle(base, side, lock_frame=None):
+def cradle(base, side, lock_frame=None, *, releasing=False):
     solid(base, black, (0, 0.875, 0), (2.38, 0.22, 1.66), 0.063)
     solid(base, alloy, (0, 0.751, 0), (2.24, 0.058, 1.56), 0.018)
     solid(base, dark, (0, 0.701, 0), (2.07, 0.043, 1.39), 0.015)
@@ -172,8 +173,8 @@ def cradle(base, side, lock_frame=None):
         locked = solid(jaw, green, (0, -0.088, 0.324), (0.203, 0.015, 0.017), 0.004)
         if lock_frame is None:
             lock_frame = 81 if side == 1 else 97
-        key(locked, lock_frame - 1, scale=(0.001,) * 3)
-        key(locked, lock_frame, scale=(1,) * 3)
+        key(locked, lock_frame - 1, scale=(1 if releasing else 0.001,) * 3)
+        key(locked, lock_frame, scale=(0.001 if releasing else 1,) * 3)
         ring(jaw, steel, 0.047, 0.122, 0.073, 0.083)
         ring(jaw, brass, 0.012, 0.132, 0.075, 0.016)
         for j in range(3):

@@ -61,23 +61,24 @@ def expose(view, n, source="voyage", output="voyage2", camera_name=None, folder=
         raise IOError(dest)
 
 
-version = Path(bpy.data.filepath).parent.name
-if Path(bpy.data.filepath).stem == "flight" and version in ("voyage17", "voyage18"):
-    for frame in range(scene.frame_start, scene.frame_end + 1):
-        scene.frame_set(frame)
-        expose("flight", frame, version, f"{version}/graded", scene.camera.name,
-               folder="", ship_x=scene.objects["Forward geometric screen"].matrix_world.translation.x)
-elif Path(bpy.data.filepath).stem == "flight" and Path(bpy.data.filepath).parent.name == "voyage13":
-    for frame in range(scene.frame_start, scene.frame_end + 1):
-        expose("flight", frame, "voyage13", "voyage13/graded", "Highlands", folder="")
-elif Path(bpy.data.filepath).stem == "orbit" and Path(bpy.data.filepath).parent.name == "voyage8":
-    for frame in range(scene.frame_start, scene.frame_end + 1):
-        expose("orbit", frame, "voyage8", "voyage8/graded", "Night limb", folder="")
-elif Path(bpy.data.filepath).stem == "pass":
+if __name__ == "__main__":
     version = Path(bpy.data.filepath).parent.name
-    for frame in range(28, 112):
-        expose("pass", frame, version, f"{version}/graded", "pass_stand")
-else:
-    for name, first in [("limb", 11), ("nadir", 69)]:
-        for frame in range(first, first + 66):
-            expose(name, frame)
+    if Path(bpy.data.filepath).stem == "flight" and version in ("voyage17", "voyage18"):
+        for frame in range(scene.frame_start, scene.frame_end + 1):
+            scene.frame_set(frame)
+            expose("flight", frame, version, f"{version}/graded", scene.camera.name,
+                   folder="", ship_x=scene.objects["Forward geometric screen"].matrix_world.translation.x)
+    elif Path(bpy.data.filepath).stem == "flight" and Path(bpy.data.filepath).parent.name == "voyage13":
+        for frame in range(scene.frame_start, scene.frame_end + 1):
+            expose("flight", frame, "voyage13", "voyage13/graded", "Highlands", folder="")
+    elif Path(bpy.data.filepath).stem == "orbit" and Path(bpy.data.filepath).parent.name == "voyage8":
+        for frame in range(scene.frame_start, scene.frame_end + 1):
+            expose("orbit", frame, "voyage8", "voyage8/graded", "Night limb", folder="")
+    elif Path(bpy.data.filepath).stem == "pass":
+        version = Path(bpy.data.filepath).parent.name
+        for frame in range(28, 112):
+            expose("pass", frame, version, f"{version}/graded", "pass_stand")
+    else:
+        for name, first in [("limb", 11), ("nadir", 69)]:
+            for frame in range(first, first + 66):
+                expose(name, frame)

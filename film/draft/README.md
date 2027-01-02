@@ -1,6 +1,6 @@
 # Orion opening · Two taps
 
-[Watch the cut](../../references/Orion-opening.mp4) · [Screenplay](../../plot/screenplay.md) · [Continuity](../../plot/README.md)
+[Watch the cut](../../references/Orion-opening.mp4) · [Current film plot](../../plot.md)
 
 22 shots, 2:51. Russian intertitles and dialogue subtitles, synthetic guide sound, no recorded voices. The four sequences are rescue and replay, the first meal, the Earth flashback and a departure recording played at the bedside.
 

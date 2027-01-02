@@ -49,7 +49,7 @@ def cache_section(name, lo, hi, *, cache=CACHE):
     return target
 
 
-def mux(target, files, audio, metadata, frames, *, work=OUT):
+def mux(target, files, audio, metadata, frames, *, work=OUT, bitrate="192k"):
     with wave.open(str(audio), "rb") as f:
         assert f.getnframes() == frames * 2000 and f.getframerate() == 48000
     cache = work / "cache"
@@ -81,7 +81,7 @@ def mux(target, files, audio, metadata, frames, *, work=OUT):
             "-c:a",
             "aac",
             "-b:a",
-            "192k",
+            bitrate,
             "-movflags",
             "+faststart",
             temp,

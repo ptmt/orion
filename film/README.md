@@ -1,5 +1,25 @@
 # Orion · From assembly to 0.50c
 
+**Cycles · 180° shutter** · [Four Aboard](../references/Orion-voyage-v29-180.mp4) · [Shield delivery](../references/Orion-voyage-v28-180.mp4) · [Ambient](../references/Orion-voyage-v28-ambient-180.mp4) · [Exterior photography and rebuild](exteriors/README.md)
+
+## Cut 30 · Two Taps
+
+[Watch the film · 6 min 50 s](../references/Orion-voyage-v30.mp4) · [Plot](../plot.md) · [Departure](../references/Orion-departure-v30.mp4) · [Crossing Track](../references/Orion-track-v30.mp4) · [The reply](../references/Orion-reply-v30.mp4) · [Camera and sound](reply/README.md) · [Shot board](../renders/voyage30/boards.jpg)
+
+A finger rests on a rail. Two knocks come from the other side. Follow that hand from Ilya’s flight desk to breakfast without thrust. The new edit combines the clean Cycles exteriors with the four voices from Cut 29 and eight new interior shots.
+
+## Cut 29 · Four Aboard
+
+[Watch the film](../references/Orion-voyage-v29.mp4) · [Boarding and departure](../references/Orion-boarding-v29.mp4) · [Goodbye, Sol](../references/Orion-sol-v29.mp4) · [Plot](../plot/four-aboard.md) · [Photography, dialogue and rebuild](crew/README.md)
+
+Kai Brooks runs the Earth link. His sister wants a selfie with the Sun. His audience wants to know how four people got inside Orion. See his three vertical dispatches from [Station 04](../references/Orion-Kai-001-v29.mp4), [the flight deck](../references/Orion-Kai-002-v29.mp4) and [day 72](../references/Orion-Kai-072-v29.mp4).
+
+## Cut 28 · Shield delivery
+
+[Full film](../references/Orion-voyage-v28.mp4) · [First 80 seconds](../references/Orion-assembly-v28.mp4) · [Opening contact sheet](../renders/voyage28/freight.png) · [Engineering assumptions and rebuild](freight/README.md) · [Plot](../plot.md)
+
+Follow A07 from the fit check to the transport pallet, through launch and into the orbital yard. The clamp opens only when the robot has the plate. The last sector closes the rim before the camera moves aft to tank 06B. This edit drops the on-screen chapter titles and keeps the [Cut 27 sound](sound/README.md) on either side of the insert.
+
 ## Living aboard · Six-deck interior study
 
 [Room views](../docs/evidence/living/board.png) · [Research and design decisions](living/README.md) · [Blender set](../models/living/Orion-Living.blend)

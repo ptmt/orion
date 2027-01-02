@@ -2,7 +2,7 @@
 
 [Watch the cut](../../references/Orion-cinema.mp4) · [Factory](factory.py) · [Orbit and flight](space.py) · [Crew](people.py)
 
-Three shots at 24 fps in the finish of the assembly shot [`seat`](../assembly/README.md): path traced, weathered surfaces, film grade. They follow the [screenplay](../../plot/screenplay.md) and are not in the opening cut yet.
+Three shots at 24 fps in the finish of the assembly shot [`seat`](../assembly/README.md): path traced, weathered surfaces, film grade. They follow the [original animatic](../draft/README.md) and are not in the opening cut yet.
 
 | Shot | Story beat | Seconds | Action and camera |
 |---|---|---:|---|

@@ -2,7 +2,7 @@
 
 [Film](../../references/Orion-berth.mp4) · [Smaller copy](../../renders/berth/Orion-berth-review.mp4) · [Six frames](../../renders/berth/Orion-berth.jpg)
 
-An alternate version of the orbital assembly in [Two taps](../../plot/screenplay.md). The last shot skips forward to the completed ship with the shield and radiators in place. The docking pin, indicators and tug details are production design. The engineering model and the existing opening cut are unchanged.
+An alternate version of the orbital assembly in [Two taps](../draft/README.md). The last shot skips forward to the completed ship with the shield and radiators in place. The docking pin, indicators and tug details are production design. The engineering model and the existing opening cut are unchanged.
 
 | Start at 24 fps | Plan | Take | Source frames, inclusive |
 |---|---|---|---|

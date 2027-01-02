@@ -1,0 +1,224 @@
+{
+  "arch": {
+    "seconds": 60,
+    "caption": {
+      "description": "Original instrumental space film score for Orion. The Architects and First Light. The gleam of a vast spacecraft taking shape above Earth. A memorable ascending three-note gesture answered by high glassy strings, lots of space. The organ should become immense and radiant, rich wind through pipes under layered, soaring bowed strings. Two long waves of increasing scale. Spacious acoustic stereo, slow long harmonic movement in D minor with an open fifth on D, 48 bpm felt in long phrases, unmetered ambient music. Monumental and deeply emotional, detailed natural timbres, clean cinematic low end. Pure music only. No beats, drums, ticking, voices, choir, speech or sound effects.",
+      "genres": [
+        "cinematic ambient",
+        "orchestral minimalism"
+      ],
+      "instruments": [
+        "pipe organ",
+        "analog synthesizer",
+        "cellos",
+        "orchestral strings",
+        "felt piano"
+      ]
+    },
+    "sections": [
+      {
+        "start": 0,
+        "end": 14,
+        "description": "From a thread of distant analog warmth and low bowed cellos, a very slow spacious motif appears in viola harmonics."
+      },
+      {
+        "start": 14,
+        "end": 25,
+        "description": "Gather in waves, deep open string chord widens to reveal a single soaring high line. Subside to near stillness."
+      },
+      {
+        "start": 25,
+        "end": 39,
+        "description": "New soft pipe organ pedals blooming slowly with suspended strings, a sense of the horizon opening."
+      },
+      {
+        "start": 39,
+        "end": 47,
+        "description": "First intense swell of majestic organ and very broad high strings, noble light bursting out over Earth."
+      },
+      {
+        "start": 47,
+        "end": 51,
+        "description": "Pull back gently to leave a hole in the middle register."
+      },
+      {
+        "start": 51,
+        "end": 60,
+        "description": "A final great rising breath of organ and basses peaks at second 56 then hangs in the air as the launch completes."
+      }
+    ]
+  },
+  "cross": {
+    "extends": "arch",
+    "seconds": 82,
+    "caption": {
+      "description": "Original instrumental space film score for Orion. Continue the huge orchestral organ swell and ascending high string motif from First Light. The last chord evaporates, then the lunar horizon opens. Evolve from awe into slow, dark tension, with a precise transparent mix, no ostinato. Reserve the biggest colour change for a single sustained chord in the final ten seconds. Let the listener see an object loom closer. Spacious acoustic stereo, slow long harmonic movement in D minor with an open fifth on D, 48 bpm felt in long phrases, unmetered ambient music. Monumental and deeply emotional, detailed natural timbres, clean cinematic low end. Pure music only. No beats, drums, ticking, voices, choir, speech or sound effects.",
+      "genres": [
+        "cinematic ambient",
+        "orchestral minimalism"
+      ],
+      "instruments": [
+        "pipe organ",
+        "analog synthesizer",
+        "cellos",
+        "orchestral strings",
+        "felt piano"
+      ]
+    },
+    "sections": [
+      {
+        "start": 0,
+        "end": 8,
+        "description": "Dissolve immediately into a very quiet translucent tail of the previous chord, distant and cold."
+      },
+      {
+        "start": 8,
+        "end": 22,
+        "description": "Return of the high strings floating over a slow warm swelling pipe organ chord and a soft glass-like shimmer."
+      },
+      {
+        "start": 22,
+        "end": 40,
+        "description": "Beyond the Moon. Ethereal open harmonies, low viola answering the high string motif and long stereo synth textures. Slowly thin away."
+      },
+      {
+        "start": 40,
+        "end": 58,
+        "description": "Intersection. Darken. Low cellos climb very slowly by half steps inside a sustained, unstable chord, tension building underneath sparse harmonics."
+      },
+      {
+        "start": 58,
+        "end": 71,
+        "description": "Increasingly dense swirling strings that rise over a dark pedal, bands of analog tone widening, orchestra opens out in one unbroken crescendo."
+      },
+      {
+        "start": 71,
+        "end": 79,
+        "description": "Three Pulses. Sustain a great bright orchestral suspended chord, smoothly cresting then retreating, no impacts."
+      },
+      {
+        "start": 79,
+        "end": 82,
+        "description": "Break away into a nearly empty soft reverb tail."
+      }
+    ]
+  },
+  "sol": {
+    "seconds": 62,
+    "caption": {
+      "description": "Original instrumental space film score for Orion. Leaving Sol. The immense scale and heartbreak of leaving Earth for the last time. Monumental cathedral organ chords surging from a deep analogue drone. A yearning ascending three-note viola gesture answered by sweeping strings and double bass. Evoke scale with a gigantic slow crescendo whose harmonic release is overwhelming. Let it fill the stereo field and lift into radiant major harmony at the peak. The finest detail of bow and pipe air, long resonant decays. Spacious acoustic stereo, slow long harmonic movement in D minor with an open fifth on D, 48 bpm felt in long phrases, unmetered ambient music. Monumental and deeply emotional, detailed natural timbres, clean cinematic low end. Pure music only. No beats, drums, ticking, voices, choir, speech or sound effects.",
+      "genres": [
+        "cinematic ambient",
+        "orchestral minimalism"
+      ],
+      "instruments": [
+        "pipe organ",
+        "analog synthesizer",
+        "cellos",
+        "orchestral strings",
+        "felt piano"
+      ]
+    },
+    "sections": [
+      {
+        "start": 0,
+        "end": 12,
+        "description": "Mysterious low bowed strings grow from blackness, soft spacious organ pedal underneath."
+      },
+      {
+        "start": 12,
+        "end": 21,
+        "description": "Earth appears. A clear ascending gesture opens out over a vast new luminous pipe organ chord and growing high violins."
+      },
+      {
+        "start": 21,
+        "end": 32,
+        "description": "Build in a single sustained arc. Monumental organ, great layered waves of strings and resonant bass gather power."
+      },
+      {
+        "start": 32,
+        "end": 39,
+        "description": "The emotional summit. Full organ and soaring orchestral strings bloom into a huge luminous suspended major chord, floating high above the bass."
+      },
+      {
+        "start": 39,
+        "end": 48,
+        "description": "Drop in scale. Let the luminous harmony ring on only glassy high strings."
+      },
+      {
+        "start": 48,
+        "end": 62,
+        "description": "Three widely spaced felt piano tones over an intimate, fragile sustained high string and distant bass pedal. A last thread of harmony left in the air."
+      }
+    ]
+  },
+  "coda": {
+    "extends": "sol",
+    "seconds": 31.7,
+    "caption": {
+      "description": "Original instrumental space film score for Orion. Continue Leaving Sol's hushed piano and high string tail. A final reprise of the vast organ and yearning three-note string gesture. Still Alive then Half the Speed of Light. Intimate human frailty turning into a magnificent, deeply moving last chord. End in silence. Spacious acoustic stereo, slow long harmonic movement in D minor with an open fifth on D, 48 bpm felt in long phrases, unmetered ambient music. Monumental and deeply emotional, detailed natural timbres, clean cinematic low end. Pure music only. No beats, drums, ticking, voices, choir, speech or sound effects.",
+      "genres": [
+        "cinematic ambient",
+        "orchestral minimalism"
+      ],
+      "instruments": [
+        "pipe organ",
+        "analog synthesizer",
+        "cellos",
+        "orchestral strings",
+        "felt piano"
+      ]
+    },
+    "sections": [
+      {
+        "start": 0,
+        "end": 9,
+        "description": "A very quiet isolated felt piano note, pause and a soft answering note. A glassy string floats behind them, close and vulnerable."
+      },
+      {
+        "start": 9,
+        "end": 17.8,
+        "description": "Softly reprise the ascending viola phrase above an almost imperceptible organ bass. Gather warmth."
+      },
+      {
+        "start": 17.8,
+        "end": 25.9,
+        "description": "One enormous final radiant chord. Bass pipes, glowing analog synth, double basses and soaring upper strings together, broad and timeless. Hold the full chord through second 25."
+      },
+      {
+        "start": 25.9,
+        "end": 31.7,
+        "description": "The organ abruptly releases into a beautiful long trailing high shimmer and cavernous natural reverb. Fade all the way to silence."
+      }
+    ]
+  },
+  "halo": {
+    "seconds": 46,
+    "caption": {
+      "description": "Original instrumental space ambient film score layer. One single quiet low D pedal, motion glacial, no rhythm. Warm vintage analog synthesizer with drifting overtones like sunlight on the rim of a planet. Enormous depth, subtly rippling wide stereo harmonics hovering over very stable centered sub bass. Minimal transparent texture designed to sit under orchestra. No other changes of pitch or chord, no melody, no voices, no choir, no drums, no pulses, no sound effects.",
+      "genres": [
+        "ambient drone"
+      ],
+      "instruments": [
+        "analog synthesizer"
+      ]
+    },
+    "sections": [
+      {
+        "start": 0,
+        "end": 15,
+        "description": "Very soft bloom of the low D with changing airy harmonics."
+      },
+      {
+        "start": 15,
+        "end": 32,
+        "description": "A delicate stereo halo unfolds, deeper and more luminous. Stable pitch, restrain the highs."
+      },
+      {
+        "start": 32,
+        "end": 46,
+        "description": "Slowly close the filter and let the warmth of the low note remain, tapering away."
+      }
+    ]
+  }
+}

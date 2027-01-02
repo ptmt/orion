@@ -62,7 +62,7 @@ def sky(image, p, prev, next_):
         image[c:d, a:b] += flux * np.exp(-r2[..., None] / (2 * sigma**2)) * [0.84, 0.91, 1]
 
 
-def hull(p, i):
+def hull(p, i, scale=1):
     # Map the original detector onto the prime's focal plane. Both cameras
     # are right handed. Only optical rotation, perspective and sampling change.
     src = oi.ImageBuf(str(PLATES / f"{i:04d}.exr")).get_pixels(oi.FLOAT)
@@ -71,29 +71,33 @@ def hull(p, i):
     axes = p["view"] @ p["cam"][:2].T
     # Top-left pixel coordinates on the two image planes use downward Y.
     jac = (axes[:2] - np.outer(q[:2] / q[2], axes[2])) / (-q[2])
-    matrix = np.diag([1, -1]) @ jac @ np.diag([1, -1]) * F * p["px"] / p["metres"]
+    matrix = np.diag([1, -1]) @ jac @ np.diag([1, -1]) * F * scale * p["px"] / p["metres"]
     assert np.linalg.det(matrix) > 0
     lit = src[:, :, :3].copy()
     reflection(lit, src[:, :, 3], p, i, p["px"])
     src[:, :, :3] += 0.62 * (lit - src[:, :, :3])
-    step = 4 if LONG else 8
+    step = (4 if LONG else 8) if scale == 1 else 2
     small = resize(src, 1088 // step, 800 // step)
-    size = 80 if LONG else 32
+    size = 2 * round((40 if LONG else 16) * scale)
     # Integrate the subpixel hull and its glint before sampling the output.
     m = np.eye(3)
     m[:2, :2] = matrix * step * 4
     origin = np.array(small.shape[1::-1]) / 2
-    m[:2, 2] = 2 * size + 4 * (p["centre"] - np.rint(p["centre"])) - m[:2, :2] @ origin
+    m[:2, 2] = 2 * size + 4 * (scale*p["centre"] - np.rint(scale*p["centre"])) - m[:2, :2] @ origin
     patch = warp(oi.ImageBuf(np.ascontiguousarray(small)), m, size * 4, size * 4, 4)
     return np.maximum(resize(patch, size, size), 0)
 
 
-def target(image, p, i, prev, next_):
+def target(image, p, i, prev, next_, scale=1, gain=1):
     x, y = p["centre"]
-    u, v = round(x), round(y)
-    assert 265 < u < W - 100 and 80 < v < H - 80
-    yy, xx = np.ogrid[-78:78, -264:96]
-    dx, dy = xx + u + 0.5 - p["engine"][0], yy + v + 0.5 - p["engine"][1]
+    assert 265 < x < W - 100 and 80 < y < H - 80
+    u, v = round(x*scale), round(y*scale)
+    h, left, right = (round(n*scale) for n in (78,264,96))
+    yy, xx = np.ogrid[-h:h, -left:right]
+    if scale != 1:
+        yy, xx = yy/scale, xx/scale
+    dx = xx + (u+0.5)/scale - p["engine"][0]
+    dy = yy + (v+0.5)/scale - p["engine"][1]
     aft = p["engine"] - p["bow"]
     length = np.linalg.norm(aft)
     along = (aft[0] * dx + aft[1] * dy) / length
@@ -113,9 +117,9 @@ def target(image, p, i, prev, next_):
     light = jet[..., None] * np.array([0.14, 0.46, 1.0], "f")
     spot = np.exp(-0.5 * (dx**2 + dy**2) / (0.55 + (1.65 / metres) ** 2))
     light += spot[..., None] * [0.63, 1.1, 1.85]
-    body = hull(p, i)
+    body = hull(p, i, scale)
     r = len(body) // 2
-    area = light[78 - r : 78 + r, 264 - r : 264 + r]
+    area = light[h - r : h + r, left - r : left + r]
     area *= 1 - np.minimum(body[:, :, 3:], 1)
     # Protect the sunlit tanks from clipping once the hull is resolved.
     if LONG:
@@ -126,19 +130,19 @@ def target(image, p, i, prev, next_):
     drift = (next_["centre"] - prev["centre"]) * FPS * SHUTTER / 2
     sigma = 0.48 if LONG else 0.65
     radii = np.sqrt(sigma**2 + (blur(p) / 4) ** 2 + drift**2 / 12)
-    kernel = A.make_kernel("gaussian", *(6 * radii + 1))
+    kernel = A.make_kernel("gaussian", *(6 * scale * radii + 1))
     buf = oi.ImageBuf(np.ascontiguousarray(light, dtype="f"))
     focused = A.convolve(buf, kernel)
     halo = A.convolve(
         A.resize(focused, roi=oi.ROI(0, 90, 0, 39, 0, 1, 0, 3)), A.make_kernel("gaussian", 11, 11)
     ).get_pixels()
-    patch = focused.get_pixels() + (0.075 if LONG else 0.37) * resize(halo, 360, 156)
+    patch = focused.get_pixels() + (0.075 if LONG else 0.37) * resize(halo, left+right, 2*h)
     # A faint flare centred on the sunlit facet as it turns past the observer.
     flash = np.exp(-(((i - 116) / 2.25) ** 2))
     flare = np.exp(-np.abs(xx) / 34 - (yy / 1.1) ** 2)
     flare *= np.clip((96 - np.abs(xx)) / 54, 0, 1) ** 2
     patch += flash * (0.018 if LONG else 0.083) * flare[..., None] * [1, 0.74, 0.43]
-    image[v - 78 : v + 78, u - 264 : u + 96] += 2.85 * patch
+    image[v-h:v+h, u-left:u+right] += 2.85 * gain * patch
 
 
 def frames(indices):

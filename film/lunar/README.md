@@ -8,7 +8,7 @@
 
 [Real time · 24 fps](../../references/Orion-lunar.mp4) · [Locked camera · 60 fps](../../references/Orion-lunar-60.mp4) · [Fictional plume · 24 fps](../../references/Orion-lunar-plume.mp4) · [Shutter comparison](../../renders/lunar/comparison.png)
 
-This shot fits between engine ignition and the scouts' release in [Two taps](../../plot/screenplay.md). Watch the light move up from left to right above the dish. All three shots run at real speed. The 60 fps cut includes a little empty sky at both ends.
+This shot fits between engine ignition and the scouts' release in [Two taps](../draft/README.md). Watch the light move up from left to right above the dish. All three shots run at real speed. The 60 fps cut includes a little empty sky at both ends.
 
 ## Where to put the camera
 

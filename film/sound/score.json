@@ -1,0 +1,33 @@
+{
+  "seconds": 32,
+  "caption": {
+    "description": "Original minimalist instrumental film score for Orion, a quiet last view of Earth receding at immense distance. A very slow breathing tempo, about 48 bpm, no percussion or pulse. Sparse low felt piano in a warm room, long translucent viola and cello harmonics, subtle analogue pad like light on glass. Two isolated piano notes form a tender questioning gesture. A single bittersweet harmonic change slowly opens into weightless calm. Long spaces between attacks. Natural wide stereo, utterly intimate and understated with audible piano felt. No vocals, no dialogue, no sound effects.",
+    "genres": [
+      "minimalist",
+      "ambient film score"
+    ],
+    "instruments": [
+      "felt piano",
+      "viola",
+      "cello",
+      "analog synthesizer"
+    ]
+  },
+  "sections": [
+    {
+      "start": 0,
+      "end": 10,
+      "description": "Two spaced soft piano notes emerge from near silence against a thread of bowed sound."
+    },
+    {
+      "start": 10,
+      "end": 23,
+      "description": "One slow warm swell as the violas gently fan out in harmony. A single quiet answer from the piano."
+    },
+    {
+      "start": 23,
+      "end": 32,
+      "description": "Leave only the resonant piano and one high held harmonic fading to silence."
+    }
+  ]
+}

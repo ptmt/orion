@@ -4,7 +4,7 @@
 
 [![Mara at the table on D3](../../references/Orion-interior-mess.jpg)](../../references/Orion-interior.mp4)
 
-The [screenplay](../../plot/screenplay.md) gives Mara a small task after the accident. She has to get breakfast. She takes a packet up the ladder, touches her cup and looks at Ilya’s empty place. The sound of the dispenser prompts the glance. Enable Russian subtitles for the two lines. There are no recorded voices.
+The [original animatic](../draft/README.md) gives Mara a small task after the accident. She has to get breakfast. She takes a packet up the ladder, touches her cup and looks at Ilya’s empty place. The sound of the dispenser prompts the glance. Enable Russian subtitles for the two lines. There are no recorded voices.
 
 This is a Cycles study of 2B and 2C at 960 × 400 and 24 fps. Each Blender file includes the posed character, lights, camera and the [D2–D4 deck model](../../models/deck-briefs/Orion-D2-D4.blend). Open a file in Blender 5.2 and scrub the timeline in camera view. Use Rendered shading to see the lighting and materials.
 

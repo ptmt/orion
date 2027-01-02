@@ -29,6 +29,11 @@ def sources():
 
 def hud(i, track):
     image = Image.open(OUT / "raw" / f"{i+1:04d}.png").convert("RGB")
+    draw_hud(image, i, track)
+    image.save(FINAL / f"{i+1:04d}.png", compress_level=1)
+
+
+def draw_hud(image, i, track, left="SCOUT 02   /   TRACK M–17", right="PASSAGE REPLAY   /   SLOW MOTION"):
     draw = ImageDraw.Draw(image, "RGBA")
 
     def text(x, y, label, size=18, colour=PALE, align="lm"):
@@ -40,34 +45,34 @@ def hud(i, track):
             fill=colour,
         )
 
-    text(61, 49, "SCOUT 02   /   TRACK M–17")
-    text(1382, 49, "PASSAGE REPLAY   /   SLOW MOTION", align="rm")
+    text(61, 49, left)
+    text(1382, 49, right, align="rm")
     text(80, 553, "REC", 17)
     if i % 24 < 17:
         draw.ellipse((60, 548, 70, 558), fill="#ff754c")
     text(1380, 553, f"T + {i//24:02}.{i%24:02}", 16, GREY, "rm")
-    text(155, 553, "INSPECTION LIGHTS", 16, GREY)
-    status = "OFF" if i < 12 else "BOW" if i < 21 else "ON"
-    text(337, 553, status, 16, ICE if i >= 12 else GREY)
-    rx, ry = track[i]
-    # The replay uses the original 35 degree vertical field and a 1 m bounding sphere.
-    depth = (
-        (-11 + 83 * i / 95) * 27 + 33.55 * 39 - 4 * (3.88 + 0.67 * i / 95)
-    ) / hypot(27, 39, 4)
-    radius = round(300 / tan(radians(35) / 2) / depth) + 2
+    if track is not None:
+        text(155, 553, "INSPECTION LIGHTS", 16, GREY)
+        status = "OFF" if i < 12 else "BOW" if i < 21 else "ON"
+        text(337, 553, status, 16, ICE if i >= 12 else GREY)
+        rx, ry = track[i]
+        # The replay uses the original 35 degree vertical field and a 1 m bounding sphere.
+        depth = (
+            (-11 + 83 * i / 95) * 27 + 33.55 * 39 - 4 * (3.88 + 0.67 * i / 95)
+        ) / hypot(27, 39, 4)
+        radius = round(300 / tan(radians(35) / 2) / depth) + 2
     for a in (-1, 1):
         for b in (-1, 1):
             x, y = 720 + a * 687, 300 + b * 275
             draw.line(
                 [(x - 28 * a, y), (x, y), (x, y - 28 * b)], fill="#b2c8ce98", width=2
             )
-            if 64 < rx < 1376:
+            if track is not None and 64 < rx < 1376:
                 x, y = round(rx + a * radius), round(ry + b * radius)
                 arm = round(radius * 0.41)
                 draw.line(
                     [(x - a * arm, y), (x, y), (x, y - b * arm)], fill=AMBER, width=2
                 )
-    image.save(FINAL / f"{i+1:04d}.png", compress_level=1)
 
 
 def compare():

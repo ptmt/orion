@@ -5,3 +5,7 @@ Use English for all text visible in a shot or published visual, including titles
 Write all project documentation and working notes in English.
 
 Keep speaking to the user in their chosen language.
+
+## Film exteriors
+
+Use Blender Cycles and the [exterior release profile](film/exteriors/README.md) for all future outside views of Orion, its assembly, docking and scouts. Render at 3,840 × 1,600 and 24 fps with a centered 180° shutter (1/48 s), at least eight samples, lossless frame intermediates and a 1,920 × 800 master. Register each new shot in film/exteriors/sets.py and validate the release settings before assembly. Keep historical cut scripts available to reproduce older editions.

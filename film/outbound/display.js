@@ -25,6 +25,7 @@ function camera(id,t,tag){
   }
 }
 function caption(tag,line,u){
+  if(typeof OMIT_TITLES !== 'undefined' && OMIT_TITLES)return;
   ctx.save();ctx.globalAlpha=smooth(u,0,.1)*(1-smooth(u,.82,1));
   const g=ctx.createRadialGradient(222,537,0,222,537,465);g.addColorStop(0,'#00030acd');g.addColorStop(1,'#00040b00');
   ctx.fillStyle=g;ctx.fillRect(0,0,740,600);

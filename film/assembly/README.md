@@ -2,7 +2,7 @@
 
 [Watch the cut](../../references/Orion-assembly.mp4) · [Shot list](render.py) · [Yard and robots](yard.py)
 
-Three five-second shots at 24 fps for the assembly beat of the [screenplay](../../plot/screenplay.md). They are not in the opening cut yet, which still uses shot 3E.
+Three five-second shots at 24 fps for the assembly beat of the [original animatic](../draft/README.md). They are not in the opening cut yet, which still uses shot 3E.
 
 | Shot | Action |
 |---|---|
